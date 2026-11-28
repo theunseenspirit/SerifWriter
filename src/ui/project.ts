@@ -35,6 +35,8 @@ export interface ProjectCtx {
   snapshot: (label: string) => Promise<void>;
   /** Phone layout: show the editor or the pages. */
   pane: (which: 'write' | 'pages') => void;
+  /** Opens a passage of a section in the editor and on the pages, and lights it up in both. */
+  revealSource: (sectionId: string, a: number, b: number) => void;
 }
 
 let active: { close: () => Promise<void> } | null = null;
@@ -70,18 +72,38 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
 
   // ───────── components ─────────
   const preview = new Preview({
-    onJump: (sid, line) => {
+    onJump: (sid, line, offset) => {
+      const place = (focus: boolean) => (offset !== null ? editor.revealRange(offset, offset, { focus }) : editor.goToLine(line, focus));
       if (isPhone()) {
         if (document.querySelector('.drawer')) return; // Design is open over the pages: a tap there is for looking
         // A tap on a page opens that paragraph for writing, without throwing the keyboard up.
         select(sid, false);
         showPane('write');
-        requestAnimationFrame(() => editor.goToLine(line, false));
+        requestAnimationFrame(() => place(false));
         return;
       }
-      select(sid, false); requestAnimationFrame(() => editor.goToLine(line));
+      select(sid, false);
+      requestAnimationFrame(() => {
+        place(true);
+        // Linked: line the editor up with the pages, as long as the caret stays in view.
+        const top = linkOn() ? preview.topLine() : null;
+        if (top && top.sectionId === sid) {
+          const was = editor.ta.scrollTop;
+          editor.scrollToLine(top.line);
+          if (!editor.inView(editor.ta.selectionStart)) editor.ta.scrollTop = was;
+        }
+      });
     },
     onZoom: (zoom, spread) => { session.project.ui.previewZoom = zoom; session.project.ui.spread = spread; session.markProjectDirty(); },
+    onLink: (on) => {
+      session.project.ui.linkScroll = on;
+      session.markProjectDirty();
+      if (on && currentId) preview.scrollToLine(currentId, editor.topLine());
+      toast(on ? 'The pages scroll with the editor, and the editor with the pages.' : 'The pages and the editor scroll on their own.', { timeout: 2200 });
+    },
+    onUserScroll: () => pagesLed(),
+    source: (id) => { if (id === currentId) contentSync.flush(); return session.byId.get(id)?.content; },
+    order: () => session.project.order,
   });
   const book = new BookLayout(preview.view);
   book.setAssets(assetUrls);
@@ -93,6 +115,30 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
     onImage: (f) => addImage(f),
     onShortcut: (key, e) => shortcut(key, e),
   });
+
+  // ───────── linked scrolling ─────────
+  // Whichever side you last scrolled leads; the other follows, source line for source line.
+  let quietUntil = 0;
+  let linkFrame = 0;
+  let assembledAt = 0; // pages that move because they were re-typeset are not the writer scrolling
+  const linkOn = () => preview.linked && !isPhone() && preview.visible && !view.classList.contains('focus');
+  const linkSoon = (run: () => void) => { cancelAnimationFrame(linkFrame); linkFrame = requestAnimationFrame(run); };
+  const editorLed = () => {
+    if (!linkOn() || performance.now() < quietUntil || editor.touchedAt < preview.touchedAt) return;
+    linkSoon(() => { if (currentId) preview.scrollToLine(currentId, editor.topLine()); });
+  };
+  const pagesLed = () => {
+    if (!linkOn() || performance.now() < quietUntil || preview.touchedAt < editor.touchedAt || performance.now() - assembledAt < 400) return;
+    linkSoon(() => {
+      const top = preview.topLine();
+      if (!top || !session.byId.has(top.sectionId)) return;
+      if (top.sectionId === currentId) { editor.scrollToLine(top.line); return; }
+      // Scrolled into another section: open it, then line it up (after it has restored its own place).
+      select(top.sectionId, false, false);
+      requestAnimationFrame(() => requestAnimationFrame(() => { if (currentId === top.sectionId) editor.scrollToLine(top.line); }));
+    });
+  };
+  editor.ta.addEventListener('scroll', editorLed, { passive: true });
 
   const sidebar = new Sidebar({
     onStats: () => void openStats(),
@@ -247,6 +293,7 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
   if (ui.preview === false) view.classList.add('no-preview');
   if (ui.previewWidth) layout.style.setProperty('--pv-w', `${ui.previewWidth}px`);
   preview.setView(ui.previewZoom ?? 0, ui.spread ?? false);
+  preview.setLinked(ui.linkScroll !== false, false);
 
   // ───────── layout ─────────
   const applyPageSize = () => {
@@ -261,6 +308,9 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
   book.onChange = () => { preview.updateStatus(); };
   book.onAssembled = () => {
     preview.updateStatus();
+    // Pages moved under a linked view (a chapter grew or shrank): keep them in line with the editor.
+    assembledAt = performance.now();
+    if (!firstLayout && linkOn() && currentId && editor.touchedAt >= preview.touchedAt && performance.now() >= quietUntil) preview.scrollToLine(currentId, editor.topLine());
     sidebar.updateWords(session.byId.get(currentId!) || session.sections[0], totals());
     paintStatus();
     if (firstLayout && currentId && book.sectionPageCount(currentId)) {
@@ -307,7 +357,7 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
     if (s.kind === 'title') book.metaChanged(session.project);
     book.updateSections(session.project, session.sections, [currentId], currentId);
   }, previewDelay);
-  const followSync = debounce(() => { if (currentId) preview.follow(currentId, editor.caretLine()); }, previewDelay + 450);
+  const followSync = debounce(() => { if (currentId && !linkOn()) preview.follow(currentId, editor.caretLine()); }, previewDelay + 450);
   const cursorSync = debounce(() => {
     if (!currentId || editor.sectionId !== currentId) return;
     session.setCursor(currentId, editor.cursor);
@@ -321,7 +371,7 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
 
   const flush = async () => { flushEditor(); previewSync.flush(); await session.flush(); };
 
-  function select(id: string, scrollPreview = true): void {
+  function select(id: string, scrollPreview = true, focus = true): void {
     if (!session.byId.has(id)) return;
     if (id !== currentId) {
       flushEditor();
@@ -334,7 +384,18 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
       paintStatus();
     }
     if (scrollPreview) preview.showSection(id);
-    if (!isPhone()) editor.focus(); // on a phone that would throw the keyboard over the page
+    if (focus && !isPhone()) editor.focus(); // on a phone that would throw the keyboard over the page
+  }
+
+  /** A found passage: open it in the editor and on the pages, lit up briefly in both. */
+  function revealSource(id: string, a: number, b: number): void {
+    quietUntil = performance.now() + 900; // the two views are placed here, not by linked scrolling
+    select(id, false, false);
+    requestAnimationFrame(() => {
+      editor.revealRange(a, b, { focus: !isPhone(), flash: true });
+      const pages = () => { quietUntil = performance.now() + 600; preview.revealSource(id, a, b); };
+      if (book.busy) void book.idle().then(pages); else pages();
+    });
   }
 
   // Saves trigger snapshots and the folder mirror.
@@ -648,6 +709,7 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
     },
     snapshot: async (label) => { await flush(); await createSnapshot(session.project, session.sections, { auto: false, label }); },
     pane: (which) => showPane(which),
+    revealSource,
   };
   currentCtx = ctx;
 
@@ -702,6 +764,7 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
       previewSync.cancel();
       followSync.cancel();
       cursorSync.cancel();
+      cancelAnimationFrame(linkFrame);
       await session.flush();
       await snapshots.maybe();
       await mirror.flush(session.project.id);

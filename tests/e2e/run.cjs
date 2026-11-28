@@ -158,12 +158,71 @@ const idle = (page) => page.waitForFunction(() => { const c = window.serifwriter
   const argXml = strFromU8(unzipSync(fs.readFileSync(await argDocx.path()))['word/document.xml']);
   check('Word sets each premise in a hanging Argument style: label, tab, text', /<w:pStyle w:val="Argument"\/>(?:<w:keepNext\/>)?<\/w:pPr><w:r>(?:<w:rPr>.*?<\/w:rPr>)?<w:t xml:space="preserve">P1<\/w:t><\/w:r><w:r><w:tab\/><\/w:r>/.test(argXml), (argXml.match(/.{0,80}>P1<.{0,120}/) || [''])[0]);
   await page.keyboard.press('Escape');
+
+  // ── Find opens the passage in the editor and on the page, lit up in both; the pages copy as Markdown and scroll with the editor ──
+  await page.locator('.editor-ta').evaluate((ta) => { ta.value += '\n\nR1: A label followed by a no-break space.\n\tR1.1: A step that **mentions Zeno** once.'; ta.dispatchEvent(new Event('input')); });
+  await page.waitForTimeout(1600);
+  await idle(page);
+  check('a label followed by a no-break space is still a label', await page.evaluate(() => Array.from(document.querySelectorAll('.pv-root p.arg-line .arg-label')).some((l) => l.textContent.trim() === 'R1')));
+  await page.locator('.editor-ta').press('Control+Home');
+  await page.locator('.editor-ta').press('Control+f');
+  await page.locator('.find-dlg input').first().fill('zeno');
+  await page.waitForTimeout(300);
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(300);
+  const found = await page.evaluate(() => {
+    const ta = window.serifwriter.project().editor.ta;
+    const sc = document.querySelector('.pv-scroll').getBoundingClientRect();
+    const fl = document.querySelector('.pv-flash .sw-flash')?.getBoundingClientRect();
+    const under = fl && document.caretRangeFromPoint(fl.left + fl.width / 2, fl.top + fl.height / 2);
+    return { sel: ta.value.slice(ta.selectionStart, ta.selectionEnd), editorFlash: document.querySelectorAll('.editor .sw-flash').length, onPage: under ? under.startContainer.textContent : '', inView: !!fl && fl.top > sc.top && fl.bottom < sc.bottom };
+  });
+  check('Find selects the match in the editor and lights it up there', found.sel === 'Zeno' && found.editorFlash === 1, JSON.stringify(found));
+  check('and scrolls the pages to it, lit up on the page', found.inView && found.onPage.includes('Zeno'), JSON.stringify(found));
+  const copied = await page.evaluate(() => {
+    const p = Array.from(document.querySelectorAll('.pv-root p.arg-line')).find((x) => x.textContent.startsWith('R1.1'));
+    const r = document.createRange();
+    r.selectNodeContents(p);
+    const out = {};
+    const copy = (range) => { const sel = getSelection(); sel.removeAllRanges(); sel.addRange(range); const dt = new DataTransfer(); p.dispatchEvent(new ClipboardEvent('copy', { clipboardData: dt, bubbles: true, cancelable: true })); return dt.getData('text/plain'); };
+    out.line = copy(r);
+    const t = Array.from(p.querySelector('strong').childNodes)[0];
+    const w = document.createRange(); w.setStart(t, t.data.indexOf('Zeno')); w.setEnd(t, t.data.indexOf('Zeno') + 4);
+    out.word = copy(w);
+    getSelection().removeAllRanges();
+    return out;
+  });
+  check('copying from the pages copies the Markdown written', copied.line === '\tR1.1: A step that **mentions Zeno** once.' && copied.word === 'Zeno**', JSON.stringify(copied));
+  const clickAt = await page.evaluate(() => {
+    const p = Array.from(document.querySelectorAll('.pv-root p.arg-line')).find((x) => x.textContent.startsWith('R1:'.slice(0, 2)) && x.textContent.includes('no-break'));
+    const t = Array.from(p.childNodes).find((n) => n.nodeType === 3 && n.data.includes('followed'));
+    const r = document.createRange(); r.setStart(t, t.data.indexOf('followed') + 3); r.setEnd(t, t.data.indexOf('followed') + 4);
+    const b = r.getBoundingClientRect(); return { x: b.left + 1, y: b.top + b.height / 2 };
+  });
+  await page.mouse.click(clickAt.x, clickAt.y);
+  await page.waitForTimeout(300);
+  check('a click on a page puts the caret on the word clicked', await page.evaluate(() => { const ta = window.serifwriter.project().editor.ta; return ta.value.slice(ta.selectionStart - 3, ta.selectionStart + 5); }) === 'followed');
+  const findSection = await page.evaluate(() => window.serifwriter.project().currentId());
+  const topLines = () => page.evaluate(() => { const c = window.serifwriter.project(); return [c.editor.topLine(), c.preview.topLine()?.line ?? -1]; });
+  await page.locator('.editor-ta').press('Control+Home');
+  await page.mouse.move(500, 500);
+  for (let i = 0; i < 5; i++) { await page.mouse.wheel(0, 250); await page.waitForTimeout(50); }
+  await page.waitForTimeout(400);
+  const [ed, pv] = await topLines();
+  check('linked: the pages scroll with the editor, line for line', ed > 3 && Math.abs(ed - pv) < 0.6, `${ed.toFixed(2)} / ${pv.toFixed(2)}`);
+  await page.mouse.move(1150, 500);
+  for (let i = 0; i < 3; i++) { await page.mouse.wheel(0, -200); await page.waitForTimeout(50); }
+  await page.waitForTimeout(400);
+  const [ed2, pv2] = await topLines();
+  check('and the editor with the pages', ed2 < ed && Math.abs(ed2 - pv2) < 0.6, `${ed2.toFixed(2)} / ${pv2.toFixed(2)}`);
+  await page.evaluate((id) => window.serifwriter.project().select(id), findSection);
   await page.evaluate(() => { const c = window.serifwriter.project(); c.session.project.overrides = { page: { margins: { inside: 0.3 } } }; return c.relayout(); });
   await page.locator('.pj-bar').getByRole('button', { name: 'Export' }).click();
   check('Export warns when the inside margin is too narrow to print', /inside margin \(0\.3 in\) is narrower than the 0\.375 in Amazon KDP asks/.test(await page.locator('.exp-warn').textContent()));
   await page.keyboard.press('Escape');
-  await page.evaluate(() => { const c = window.serifwriter.project(); c.session.project.templateId = 'classic'; c.session.project.overrides = {}; return c.relayout(); });
+  await page.evaluate(() => { const c = window.serifwriter.project(); c.session.project.templateId = 'classic'; c.session.project.overrides = {}; c.session.markProjectDirty(); return c.relayout(); });
   await idle(page);
+  await page.evaluate(() => window.serifwriter.project().flush());
 
   // ── service worker: works offline ──
   await page.evaluate(() => navigator.serviceWorker.ready);

@@ -219,7 +219,7 @@ for books that contain math. Errors show in red, with the message on hover.
 | ⌘B / ⌘I / ⌘K | bold / italic / link |
 | ⌘⇧N | footnote at the caret: `^[…]`, written right where it belongs |
 | ⌘S | save now (it already saved) |
-| ⌘F | find & replace in the whole book (match case, whole words, regular expressions) |
+| ⌘F | find & replace in the whole book (match case, whole words, regular expressions). Return opens the next match after the caret, in the editor and on the page, and lights it up in both |
 | ⌘⇧K | insert a citation: search your bibliography by author, year, title or key |
 | ⌘⇧L | insert a symbol: logic, philosophy and maths, searchable by name or meaning |
 | ⌘⇧X | add the selected word to the index |
@@ -229,7 +229,10 @@ for books that contain math. Errors show in red, with the message on hover.
 | Tab / ⇧Tab | indent / outdent the line or the selected lines (in a list: the item) |
 | Reading mode | ← → Space PageUp PageDown Home End, Esc to close |
 
-Click anywhere on a page in the preview to jump to that paragraph in the editor. Drop a `.bib`,
+Click a word on a page in the preview to put the caret on it in the editor. Select text on the
+pages and copy it (⌘C) to copy the Markdown it was set from — labels, `**bold**` and all. The pages
+and the editor scroll together, line for line, whichever one you scroll; the link button in the
+preview bar unlinks them. Drop a `.bib`,
 `.md` or `.txt` file onto the editor to insert its text, or an image to place it.
 
 ## Writing stats

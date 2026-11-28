@@ -22,6 +22,9 @@ export async function openFind(ctx: ProjectCtx): Promise<void> {
   const results = h('ol', { class: 'find-results' });
   const status = h('span', { class: 'find-status' });
   find.value = editor.ta.value.slice(editor.ta.selectionStart, editor.ta.selectionEnd).split('\n')[0];
+  // Enter goes to the first match after the caret (so ⌘F, Enter, ⌘F, Enter steps through the book).
+  const here = { sec: session.sections.findIndex((s) => s.id === ctx.currentId()), pos: editor.ta.selectionStart === editor.ta.selectionEnd ? editor.ta.selectionStart : editor.ta.selectionEnd };
+  let next: (() => void) | null = null;
 
   const pattern = (): RegExp | null => {
     if (!find.value) return null;
@@ -33,29 +36,35 @@ export async function openFind(ctx: ProjectCtx): Promise<void> {
   const search = () => {
     const re = pattern();
     results.replaceChildren();
+    next = null;
+    let nextLi: HTMLElement | null = null;
+    let firstGo: (() => void) | null = null;
     if (!re) { status.textContent = find.value && rx.checked ? 'Not a valid regular expression' : ''; return; }
     let n = 0;
-    for (const s of session.sections) {
+    session.sections.forEach((s, si) => {
       for (const mt of s.content.matchAll(re)) {
         if (!mt[0]) break;
-        if (++n > MAX) continue;
         const a = mt.index!;
         const b = a + mt[0].length;
+        const go = () => { m.close(); ctx.revealSource(s.id, a, b); };
+        firstGo ??= go;
+        const after = !next && (si > here.sec || (si === here.sec && a >= here.pos));
+        if (after) next = go;
+        if (++n > MAX) continue;
         const before = s.content.slice(Math.max(0, a - 50), a).replace(/^\S*\s/, '…');
-        const after = s.content.slice(b, b + 60);
+        const rest = s.content.slice(b, b + 60);
         const li = h('li', { tabindex: 0 }, h('span', { class: 'find-sec' }, sectionTitle(s)));
         li.appendChild(h('span', { class: 'find-ctx' }));
-        (li.lastChild as HTMLElement).innerHTML = `${escapeHtml(before)}<mark>${escapeHtml(mt[0])}</mark>${escapeHtml(after)}`.replace(/\n+/g, ' ¶ ');
-        const go = () => {
-          m.close();
-          ctx.select(s.id);
-          requestAnimationFrame(() => { editor.goToLine(s.content.slice(0, a).split('\n').length - 1); editor.ta.setSelectionRange(a, b); });
-        };
+        (li.lastChild as HTMLElement).innerHTML = `${escapeHtml(before)}<mark>${escapeHtml(mt[0])}</mark>${escapeHtml(rest)}`.replace(/\n+/g, ' ¶ ');
+        if (after) { li.classList.add('next'); li.title = 'Return goes here: the next match after the caret'; nextLi = li; }
         li.addEventListener('click', go);
         li.addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
         results.appendChild(li);
       }
-    }
+    });
+    next ??= firstGo; // past the last match: back to the first
+    if (!nextLi) (results.firstElementChild as HTMLElement | null)?.classList.add('next');
+    (nextLi as HTMLElement | null)?.scrollIntoView({ block: 'nearest' });
     status.textContent = n ? `${n.toLocaleString()} match${n > 1 ? 'es' : ''}${n > MAX ? ` (showing ${MAX})` : ''}` : 'No matches';
   };
 
@@ -80,7 +89,7 @@ export async function openFind(ctx: ProjectCtx): Promise<void> {
 
   const run = debounce(search, 150);
   for (const el of [find, cs, ww, rx]) el.addEventListener('input', run);
-  find.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); (results.firstElementChild as HTMLElement | null)?.click(); } });
+  find.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); run.flush(); next?.(); } });
   m.body.append(h('div', { class: 'find-row' }, find, repl), h('div', { class: 'find-opts' }, csL, wwL, rxL, status), results);
   m.footer.append(button('Close', { onClick: () => m.close() }), button('Replace all', { class: 'primary', onClick: () => void replaceAll() }));
   search();

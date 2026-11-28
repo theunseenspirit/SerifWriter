@@ -135,7 +135,8 @@ function isPlainParagraph(el: Element): boolean {
 
 // Arguments: a line opening with a label — P1:, P2.1:, A3:, R1., C: — is a premise, assumption, rule or
 // conclusion. A colon, a full stop or a tab ends the label.
-const ARG_LABEL = /^\s*([A-Z]{1,2}\d{0,3}(?:\.\d{1,3})*'*)\s*(?:[:.]\s+|\t\s*)/;
+// (Read from HTML, where a no-break space after the colon is written &nbsp;.)
+const ARG_LABEL = /^(?:\s|&nbsp;)*([A-Z]{1,2}\d{0,3}(?:\.\d{1,3})*'*)(?:\s|&nbsp;)*(?:[:.](?:\s|&nbsp;)+|\t(?:\s|&nbsp;)*)/;
 /** One argument line: its label in a column, the text hanging beside it; `level` steps it in (sub-premises). */
 const argLine = (m: RegExpExecArray, line: string, level = 0) =>
   h('p', `arg-line ${m[1].startsWith('C') ? 'arg-concl' : 'arg-prem'}${level ? ` arg-l${Math.min(level, 4)}` : ''}`, `<span class="arg-label">${m[1]} </span>${line.slice(m[0].length)}`);

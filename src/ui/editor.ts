@@ -21,6 +21,12 @@ export class Editor {
   private hint: HTMLElement;
   sectionId: string | null = null;
   private opts: EditorOptions;
+  private flashLayer: HTMLElement;
+  private flashInner: HTMLElement;
+  private geo: { key: string; tops: number[] } | null = null;
+  private version = 0;
+  /** When the writer last scrolled, typed or clicked here (programmatic scrolling does not count). */
+  touchedAt = 0;
 
   constructor(opts: EditorOptions) {
     this.opts = opts;
@@ -29,8 +35,12 @@ export class Editor {
       placeholder: 'Begin writing…',
     }) as HTMLTextAreaElement;
     this.hint = h('div', { class: 'editor-hint' });
-    this.el = h('div', { class: 'editor' }, this.hint, h('div', { class: 'editor-scroll' }, this.ta));
-    this.ta.addEventListener('input', (e) => { this.symbolOnInput(e as InputEvent); opts.onInput(); });
+    this.flashInner = h('div', { class: 'editor-flash-in' });
+    this.flashLayer = h('div', { class: 'editor-flash', 'aria-hidden': 'true' }, this.flashInner);
+    this.el = h('div', { class: 'editor' }, this.hint, h('div', { class: 'editor-scroll' }, this.ta, this.flashLayer));
+    this.ta.addEventListener('input', (e) => { this.version++; this.symbolOnInput(e as InputEvent); opts.onInput(); });
+    for (const ev of ['wheel', 'touchstart', 'pointerdown', 'keydown']) this.ta.addEventListener(ev, () => { this.touchedAt = performance.now(); }, { passive: true });
+    this.ta.addEventListener('scroll', () => { this.flashInner.style.transform = `translateY(${-this.ta.scrollTop}px)`; }, { passive: true });
     this.ta.addEventListener('keydown', (e) => this.onKey(e));
     for (const ev of ['keyup', 'pointerup', 'select']) this.ta.addEventListener(ev, () => opts.onCursor());
     this.ta.addEventListener('scroll', () => opts.onCursor(), { passive: true });
@@ -39,6 +49,8 @@ export class Editor {
   }
 
   load(s: Section): void {
+    this.version++;
+    this.flashInner.replaceChildren();
     this.sectionId = s.id;
     this.ta.value = s.content;
     const info = KINDS[s.kind];
@@ -82,18 +94,100 @@ export class Editor {
       if (nl === -1) break;
       pos = nl + 1;
     }
-    if (focus) this.ta.focus({ preventScroll: true });
-    this.ta.setSelectionRange(pos, pos);
-    // Scroll so the line is about a third from the top.
-    const before = v.slice(0, pos);
-    const mirror = h('div', { class: 'editor-measure' });
+    this.revealRange(pos, pos, { focus });
+  }
+
+  /** A hidden copy of the textarea, laid out exactly like it, for measuring where text falls. */
+  private mirror(): HTMLElement {
     const cs = getComputedStyle(this.ta);
-    Object.assign(mirror.style, { width: `${this.ta.clientWidth}px`, font: cs.font, lineHeight: cs.lineHeight, padding: cs.padding, whiteSpace: 'pre-wrap', overflowWrap: 'break-word', letterSpacing: cs.letterSpacing });
-    mirror.textContent = before;
-    document.body.appendChild(mirror);
-    const y = mirror.offsetHeight;
-    mirror.remove();
-    this.ta.scrollTop = Math.max(0, y - this.ta.clientHeight / 3);
+    const m = h('div', { class: 'editor-measure' });
+    const props = ['fontFamily', 'fontSize', 'fontWeight', 'fontStyle', 'fontVariant', 'fontFeatureSettings', 'fontVariantLigatures', 'lineHeight', 'letterSpacing', 'wordSpacing', 'textIndent', 'textTransform',
+      'paddingTop', 'paddingRight', 'paddingBottom', 'paddingLeft', 'tabSize', 'wordBreak', 'overflowWrap', 'hyphens'] as const;
+    for (const p of props) (m.style as any)[p] = cs[p];
+    Object.assign(m.style, { boxSizing: 'border-box', width: `${this.ta.clientWidth}px`, whiteSpace: 'pre-wrap', border: '0' });
+    document.body.appendChild(m);
+    return m;
+  }
+
+  /** Top (in the textarea's scrolled content) of every source line, and the end of the last. */
+  private lineTops(): number[] {
+    const key = `${this.version}|${this.ta.value.length}|${this.ta.clientWidth}|${getComputedStyle(this.ta).fontSize}`;
+    if (this.geo?.key === key) return this.geo.tops;
+    const m = this.mirror();
+    const lines = this.ta.value.split('\n');
+    const divs = lines.map((l) => { const d = document.createElement('div'); d.textContent = l || '\u200b'; return d; });
+    m.append(...divs);
+    const tops = divs.map((d) => d.offsetTop);
+    const last = divs[divs.length - 1];
+    tops.push(last.offsetTop + last.offsetHeight);
+    m.remove();
+    this.geo = { key, tops };
+    return tops;
+  }
+
+  /** The source line at the top of the view, with the fraction of it scrolled past. */
+  topLine(): number {
+    const tops = this.lineTops();
+    const y = this.ta.scrollTop;
+    let lo = 0;
+    let hi = tops.length - 2;
+    if (hi < 0 || y <= tops[0]) return 0;
+    while (lo < hi) {
+      const mid = (lo + hi + 1) >> 1;
+      if (tops[mid] <= y) lo = mid; else hi = mid - 1;
+    }
+    const span = tops[lo + 1] - tops[lo];
+    return lo + (span > 0 ? Math.min(1, (y - tops[lo]) / span) : 0);
+  }
+
+  /** Scrolls so a (fractional) source line is at the top of the view. */
+  scrollToLine(lineF: number): void {
+    const tops = this.lineTops();
+    const i = Math.max(0, Math.min(tops.length - 2, Math.floor(lineF)));
+    const y = lineF <= 0 ? 0 : tops[i] + (tops[i + 1] - tops[i]) * Math.min(1, lineF - i);
+    if (Math.abs(this.ta.scrollTop - y) > 1) this.ta.scrollTop = y;
+  }
+
+  /** Where the text between two offsets falls, in the textarea's scrolled content. */
+  private rangeRects(a: number, b: number): DOMRect[] {
+    const v = this.ta.value;
+    const m = this.mirror();
+    const span = h('span', null, v.slice(a, b) || '\u200b');
+    m.append(document.createTextNode(v.slice(0, a)), span, document.createTextNode(v.slice(b, b + 1)));
+    const base = m.getBoundingClientRect();
+    const rects = Array.from(span.getClientRects()).filter((r) => r.width > 0 || a === b)
+      .map((r) => new DOMRect(r.left - base.left, r.top - base.top, r.width, r.height));
+    m.remove();
+    return rects;
+  }
+
+  /** Whether the line holding an offset is on screen. */
+  inView(offset: number): boolean {
+    const r = this.rangeRects(offset, offset)[0];
+    return !!r && r.top >= this.ta.scrollTop && r.bottom <= this.ta.scrollTop + this.ta.clientHeight;
+  }
+
+  /** Selects a passage, scrolls it to about a third of the way down and, if asked, flashes it. */
+  revealRange(a: number, b: number, opts: { focus?: boolean; flash?: boolean } = {}): void {
+    if (opts.focus !== false) this.ta.focus({ preventScroll: true });
+    this.ta.setSelectionRange(a, b);
+    const rects = this.rangeRects(a, b);
+    if (!rects.length) return;
+    const top = rects[0].top;
+    const bottom = rects[rects.length - 1].bottom;
+    const h3 = this.ta.clientHeight / 3;
+    this.ta.scrollTop = Math.max(0, bottom - top > h3 * 2 ? top - 24 : top - h3);
+    this.flashInner.style.transform = `translateY(${-this.ta.scrollTop}px)`;
+    if (opts.flash && b > a) this.flash(rects);
+  }
+
+  private flash(rects: DOMRect[]): void {
+    this.flashInner.replaceChildren(...rects.map((r) => {
+      const d = h('div', { class: 'sw-flash' });
+      Object.assign(d.style, { left: `${r.left - 2}px`, top: `${r.top}px`, width: `${r.width + 4}px`, height: `${r.height}px` });
+      d.addEventListener('animationend', () => d.remove());
+      return d;
+    }));
   }
 
   focus(): void { this.ta.focus({ preventScroll: true }); }
