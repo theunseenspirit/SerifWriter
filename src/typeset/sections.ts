@@ -133,10 +133,14 @@ function isPlainParagraph(el: Element): boolean {
   return text.length > 0 && !el.querySelector('img');
 }
 
-// Arguments: a line opening with a label — P1:, A3:, R1., C: — is a premise, assumption, rule or conclusion.
-const ARG_LABEL = /^\s*([A-Z]{1,2}\d{0,3}'*)\s*[:.]\s+/;
-const argLines = (el: Element | undefined): string[] | null => {
-  if (!el || !isPlainParagraph(el)) return null;
+// Arguments: a line opening with a label — P1:, P2.1:, A3:, R1., C: — is a premise, assumption, rule or
+// conclusion. A colon, a full stop or a tab ends the label.
+const ARG_LABEL = /^\s*([A-Z]{1,2}\d{0,3}(?:\.\d{1,3})*'*)\s*(?:[:.]\s+|\t\s*)/;
+/** One argument line: its label in a column, the text hanging beside it; `level` steps it in (sub-premises). */
+const argLine = (m: RegExpExecArray, line: string, level = 0) =>
+  h('p', `arg-line ${m[1].startsWith('C') ? 'arg-concl' : 'arg-prem'}${level ? ` arg-l${Math.min(level, 4)}` : ''}`, `<span class="arg-label">${m[1]} </span>${line.slice(m[0].length)}`);
+const argLines = (el: Element | undefined, orIndented = false): string[] | null => {
+  if (!el || !(isPlainParagraph(el) || (orIndented && el.tagName === 'P' && el.classList.contains('ind')))) return null;
   const lines = el.innerHTML.split(/<br\s*\/?>\s*/);
   return lines.every((l) => ARG_LABEL.test(l)) ? lines : null;
 };
@@ -147,11 +151,10 @@ const argLines = (el: Element | undefined): string[] | null => {
  */
 function argument(el: HTMLElement, prev?: Element, next?: Element): HTMLElement[] | null {
   const lines = argLines(el);
-  if (!lines || (lines.length < 2 && !argLines(prev) && !argLines(next))) return null;
+  if (!lines || (lines.length < 2 && !argLines(prev, true) && !argLines(next, true))) return null;
   const first = Number(el.dataset.line || 0);
   const out = lines.map((line, k) => {
-    const m = ARG_LABEL.exec(line)!;
-    const p = h('p', `arg-line ${m[1].startsWith('C') ? 'arg-concl' : 'arg-prem'}`, `<span class="arg-label">${m[1]} </span>${line.slice(m[0].length)}`);
+    const p = argLine(ARG_LABEL.exec(line)!, line);
     if (el.dataset.line) p.dataset.line = String(first + k);
     return p;
   });
@@ -303,6 +306,15 @@ function processFlow(frag: DocumentFragment, ctx: RenderCtx, sec: Section, set: 
       el.innerHTML = `${n ? `<span class="cap-label">Table ${n}.</span> ` : ''}${el.innerHTML.replace(/^\s*Table:\s*/, '').replace(/\s*\{#tbl:[\w:.-]+\}\s*$/, '')}`;
       el.className = 'tbl-cap keep-next';
       if (blocks.at(-1)?.tagName === 'TABLE') blocks.splice(blocks.length - 1, 0, el); else blocks.push(el);
+      continue;
+    }
+    // A labelled line indented with Tab is a nested step (P2.1 under P2): one label column in per Tab.
+    const sub = s.type.arguments && el.tagName === 'P' && el.classList.contains('ind') ? ARG_LABEL.exec(el.innerHTML) : null;
+    if (sub) {
+      const p = argLine(sub, el.innerHTML, Number(/\bind(\d)/.exec(el.className)?.[1] || 1));
+      if (el.dataset.line) p.dataset.line = el.dataset.line;
+      blocks.push(p);
+      wantDrop = afterBreak = false;
       continue;
     }
     const arg = s.type.arguments ? argument(el, children[i - 1], children[i + 1]) : null;

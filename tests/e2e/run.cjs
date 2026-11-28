@@ -84,7 +84,7 @@ const idle = (page) => page.waitForFunction(() => { const c = window.serifwriter
   await page.evaluate(() => { const c = window.serifwriter.project(); c.session.project.overrides = { citations: 'note' }; return c.relayout(); });
   await idle(page);
   const noteCite = await page.evaluate(() => Array.from(document.querySelectorAll('.pv-root .pg-notes .fn')).some((n) => n.textContent.includes('Hannah Arendt, The Human Condition (Chicago: University of Chicago Press, 1958), 7–9.')));
-  check('notes style turns citations into Chicago footnotes', noteCite);
+  check('notes style turns citations into Chicago footnotes', noteCite, noteCite ? '' : (await page.evaluate(() => Array.from(document.querySelectorAll('.pv-root .pg-notes .fn')).map((n) => n.textContent.slice(0, 90)).join(' | '))));
   await page.locator('.pj-bar').getByRole('button', { name: 'Export' }).click();
   const [docx] = await Promise.all([page.waitForEvent('download'), page.locator('.exp-list > *', { hasText: 'Word document' }).getByRole('button', { name: 'Download' }).click()]);
   const { unzipSync, strFromU8 } = require('fflate');
@@ -119,6 +119,7 @@ const idle = (page) => page.waitForFunction(() => { const c = window.serifwriter
   // ── paragraphs: indenting off, and Return starting a new line ──
   await page.locator('.editor-ta').press('Control+End');
   await page.keyboard.type('\n\nP1. All men are mortal.\nP2. Socrates is a man.\n\nC. So Socrates is mortal. (P1, P2)');
+  await page.locator('.editor-ta').evaluate((ta) => { ta.value += '\n\nQ1: A first step.\n\tQ1.1: A sub-step, long enough to wrap onto a second line of the page, which should hang under its own text.\n\tD1\tA conclusion indented the same way.\nQ2: Back at the margin.'; ta.dispatchEvent(new Event('input')); });
   await page.waitForTimeout(1600);
   await idle(page);
   const indentOf = () => page.evaluate(() => { const p = Array.from(document.querySelectorAll('.pv-root .pg-content p')).find((x) => x.textContent.startsWith('C. So Socrates')); return p ? getComputedStyle(p).textIndent : null; });
@@ -147,7 +148,9 @@ const idle = (page) => page.waitForFunction(() => { const c = window.serifwriter
   await page.waitForTimeout(800);
   await idle(page);
   const arg = await page.evaluate(() => Array.from(document.querySelectorAll('.pv-root p.arg-line')).map((p) => [p.querySelector('.arg-label').textContent.trim(), p.textContent.replace(/^\S+\s+/, '')]));
-  check('Syllogism sets each premise and the conclusion on its own labelled line, citations left inline', JSON.stringify(arg) === '[["P1","All men are mortal."],["P2","Socrates is a man."],["C","So Socrates is mortal. (P1, P2)"]]', JSON.stringify(arg));
+  check('Syllogism sets each premise and the conclusion on its own labelled line, citations left inline', JSON.stringify(arg.slice(0, 3)) === '[["P1","All men are mortal."],["P2","Socrates is a man."],["C","So Socrates is mortal. (P1, P2)"]]', JSON.stringify(arg));
+  const nest = await page.evaluate(() => Object.fromEntries(['Q1', 'Q1.1', 'D1', 'Q2'].map((l) => { const p = Array.from(document.querySelectorAll('.pv-root p.arg-line')).find((x) => x.querySelector('.arg-label').textContent.trim() === l); const r = p && document.createRange(); if (r) r.selectNodeContents(p.lastChild); const rects = r ? Array.from(r.getClientRects()) : []; return [l, p ? { label: Math.round(p.querySelector('.arg-label').getBoundingClientRect().left), text: rects.map((x) => Math.round(x.left)) } : null]; })));
+  check('sub-steps (P2.1, or a Tab-indented line) step one label column in, their text hanging evenly', nest.Q1 && nest['Q1.1'] && nest.D1 && nest.Q2 && nest['Q1.1'].label === nest.D1.label && nest['Q1.1'].label === nest.Q1.text[0] && nest.Q2.label === nest.Q1.label && nest['Q1.1'].text.length > 1 && new Set(nest['Q1.1'].text).size === 1 && nest.D1.text[0] === nest['Q1.1'].text[0], JSON.stringify(nest));
   // Publishing: Word gets arguments as a hanging "Argument" style (label, tab, text); Export warns of margins a printer would reject.
   await page.locator('.pj-bar').getByRole('button', { name: 'Export' }).click();
   check('Export raises no margin warning for a template as designed', await page.locator('.exp-warn').count() === 0);

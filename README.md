@@ -271,7 +271,8 @@ Seven templates, each a folder of **JSON settings + CSS** (`src/templates/<id>/`
 * **Syllogism** — the Scholarly Monograph page for books of arguments, kept plain. A paragraph
   whose lines start with labels — `P1:`, `A3:`, `R1:`, `C:` — is set as an argument: each premise
   and conclusion on its own line, the label in a column and the text hanging beside it, citations
-  such as `(1.6)` left inline as written. Section titles are in sentence case; a numbered one
+  such as `(1.6)` left inline as written. Sub-steps (`P2.1:`) on a line indented with Tab step one
+  label column in — two tabs, two columns — with their text hanging just as evenly. Section titles are in sentence case; a numbered one
   (`## 1.3 …`) gives the running head its number alone (`§ 1.3`), and a title never breaks across
   pages. Any template can lay out arguments with *Design ▸ Paragraphs &
   line breaks ▸ Lay out arguments*.
