@@ -161,7 +161,10 @@ async function blockXml(root: HTMLElement, ctx: Ctx, defaultStyle = 'Normal', li
         }
       }
       const lvl = /\bind(\d)\b/.exec(el.className)?.[1];
-      out += para(style, await inlineRuns(el, {}, ctx), numPr + (c.contains('keep-next') ? '<w:keepNext/>' : '') + (lvl ? `<w:ind w:left="${+lvl * 480}" w:firstLine="0"/><w:jc w:val="left"/>` : ''));
+      const argLvl = Number(/\barg-l(\d)\b/.exec(el.className)?.[1] || 0);
+      const hang = Math.round(2.6 * ctx.book.settings.type.size * 20);
+      const ind = argLvl ? `<w:ind w:left="${hang * (argLvl + 1)}" w:hanging="${hang}"/>` : lvl ? `<w:ind w:left="${+lvl * 480}" w:firstLine="0"/><w:jc w:val="left"/>` : '';
+      out += para(style, await inlineRuns(el, {}, ctx), numPr + (c.contains('keep-next') ? '<w:keepNext/>' : '') + ind);
       continue;
     }
     if (/^H[1-6]$/.test(tag)) {

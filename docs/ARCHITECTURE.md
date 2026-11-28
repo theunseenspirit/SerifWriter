@@ -243,7 +243,7 @@ All eleven phases are built. Measured results (Chromium, CPU throttled 4× ≈ 2
 | Re-paginate the edited chapter (12 pages) after a pause | 64 ms, sliced | 118 ms, sliced |
 | Longest main-thread task while writing | 66 ms (after a pause) | 116 ms (after a pause) |
 
-Verification: 43 unit tests (`npm test`) and 81 browser checks (`npm run e2e`, 21 of them on an emulated iPhone 14 Plus and 7 syncing a Mac-sized and a phone-sized window through a stand-in for GitHub): autosave across
+Verification: 43 unit tests (`npm test`) and 82 browser checks (`npm run e2e`, 21 of them on an emulated iPhone 14 Plus and 7 syncing a Mac-sized and a phone-sized window through a stand-in for GitHub): autosave across
 reload, crash-journal recovery on tab close, offline launch, folder mirror, image paste, section
 operations, versions, templates, backup → delete → restore, citations in all three styles, the
 bibliography, cross-references, math, find & replace, the citation picker, writing stats, symbol shortcuts, and
