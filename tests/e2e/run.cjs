@@ -160,9 +160,20 @@ const idle = (page) => page.waitForFunction(() => { const c = window.serifwriter
   await page.keyboard.press('Escape');
 
   // ── Find opens the passage in the editor and on the page, lit up in both; the pages copy as Markdown and scroll with the editor ──
-  await page.locator('.editor-ta').evaluate((ta) => { ta.value += '\n\nR1: A label followed by a no-break space.\n\tR1.1: A step that **mentions Zeno** once.'; ta.dispatchEvent(new Event('input')); });
+  await page.locator('.editor-ta').evaluate((ta) => { ta.value += '\n\nR1: A label followed by a no-break space.\n\tR1.1: A step that **mentions Zeno** once.\n\t\tR1.1.1: A long label on a step long enough to wrap onto a second line, which must not run into its text.'; ta.dispatchEvent(new Event('input')); });
   await page.waitForTimeout(1600);
   await idle(page);
+  const long = await page.evaluate(() => {
+    const find = (t) => Array.from(document.querySelectorAll('.pv-root p.arg-line')).find((x) => x.querySelector('.arg-label').textContent.trim() === t);
+    const p = find('R1.1.1');
+    const parent = find('R1.1');
+    const l = p.querySelector('.arg-label'); const glyphs = document.createRange(); glyphs.selectNodeContents(l);
+    const r = document.createRange(); r.setStartAfter(l); r.setEnd(p, p.childNodes.length);
+    const lines = Array.from(r.getClientRects()).filter((x) => x.width > 1);
+    const pr = document.createRange(); pr.setStartAfter(parent.querySelector('.arg-label')); pr.setEnd(parent, parent.childNodes.length);
+    return { labelEnd: Math.round(glyphs.getBoundingClientRect().right), textStart: Math.round(lines[0].left), lefts: [...new Set(lines.map((x) => Math.round(x.left)))], labelLeft: Math.round(l.getBoundingClientRect().left), parentText: Math.round(pr.getClientRects()[0].left) };
+  });
+  check('a long label (R1.1.1) never runs into its text; its step starts under its parent’s text', long.labelEnd < long.textStart && long.lefts.length === 1 && long.labelLeft === long.parentText, JSON.stringify(long));
   check('a label followed by a no-break space is still a label', await page.evaluate(() => Array.from(document.querySelectorAll('.pv-root p.arg-line .arg-label')).some((l) => l.textContent.trim() === 'R1')));
   await page.locator('.editor-ta').press('Control+Home');
   await page.locator('.editor-ta').press('Control+f');

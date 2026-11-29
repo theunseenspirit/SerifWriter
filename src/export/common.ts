@@ -138,7 +138,7 @@ a { color: inherit; }
 .bib-entry { text-indent: -2em; padding-left: 2em; text-align: left; margin-bottom: .4em; }
 .sc { font-variant: small-caps; }
 .abbr { font-variant: all-small-caps; letter-spacing: .04em; }
-p.arg-line { padding-left: 2.6em; text-indent: -2.6em; text-align: left; margin: .2em 0 0; font-variant-numeric: lining-nums; } p.arg-l1 { padding-left: 5.2em; } p.arg-l2 { padding-left: 7.8em; } p.arg-l3 { padding-left: 10.4em; } p.arg-l4 { padding-left: 13em; } .arg-label { display: inline-block; width: 2.6em; text-indent: 0; }
+p.arg-line { --arg-col: 2.6em; --lvl: 0; padding-left: calc(var(--arg-in, calc(var(--arg-col) * var(--lvl))) + var(--arg-col)); text-indent: calc(-1 * var(--arg-col)); text-align: left; margin: .2em 0 0; font-variant-numeric: lining-nums; } p.arg-l1 { --lvl: 1; } p.arg-l2 { --lvl: 2; } p.arg-l3 { --lvl: 3; } p.arg-l4 { --lvl: 4; } .arg-label { display: inline-block; min-width: var(--arg-col); padding-right: .3em; box-sizing: border-box; white-space: nowrap; text-indent: 0; }
 p.ind { text-indent: 0; text-align: left; } p.ind1 { margin-left: 2em; } p.ind2 { margin-left: 4em; } p.ind3 { margin-left: 6em; } p.ind4 { margin-left: 8em; }
 .tbl-cap { text-indent: 0; text-align: center; font-size: .85em; }
 .cap-label { font-style: normal; font-variant: small-caps; }
