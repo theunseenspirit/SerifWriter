@@ -4,6 +4,18 @@ import { toast } from './ui/dialogs.ts';
 // and whenever it comes back to the screen; "Check for updates" looks now and,
 // if there is one, saves your writing and restarts into it.
 
+export const APP_VERSION = typeof __APP_VERSION__ === 'string' ? __APP_VERSION__ : 'development';
+const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+
+/** What the Mac's server last reported about pulling new versions (only when served by `npm start`). */
+async function serverReport(): Promise<{ ok: boolean; message: string; head: string; branch: string } | null> {
+  if (!LOCAL) return null;
+  try {
+    const r = await fetch(`./update-status.json?t=${Date.now()}`, { cache: 'no-store' });
+    return r.ok ? await r.json() : null;
+  } catch { return null; }
+}
+
 let registration: ServiceWorkerRegistration | null = null;
 let beforeRestart: () => Promise<void> = async () => {};
 
@@ -33,9 +45,19 @@ export async function checkForUpdates(): Promise<void> {
   const dismiss = toast('Checking for a new version…', { timeout: 0 });
   window.dispatchEvent(new CustomEvent('sw-checking', { detail: true }));
   try {
-    await reg.update();
+    try { await reg.update(); } catch (e) {
+      // The installed app opens from its own copy; with no server behind it there is nothing to update from.
+      throw new Error(LOCAL ? 'the SerifWriter server on this Mac is not running. Start it (npm start, or npm run autostart once to keep it running), then try again.' : String((e as Error).message || e));
+    }
     const w = reg.installing || reg.waiting;
-    if (!w) { window.dispatchEvent(new CustomEvent('sw-checking', { detail: false })); dismiss(); toast('You have the latest version.', { kind: 'success', timeout: 2400 }); return; }
+    if (!w) {
+      window.dispatchEvent(new CustomEvent('sw-checking', { detail: false }));
+      dismiss();
+      const rep = await serverReport();
+      if (rep && !rep.ok) toast(`This Mac could not download the newest version (${rep.message}). You have ${APP_VERSION}.`, { kind: 'error', timeout: 0, action: 'OK' });
+      else toast(`You have the latest version (${APP_VERSION}).`, { kind: 'success', timeout: 3000 });
+      return;
+    }
     if (!(await installed(w))) throw new Error('the new version did not download');
     dismiss();
     toast('Updating to the new version…', { timeout: 0 });

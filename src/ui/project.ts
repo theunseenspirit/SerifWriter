@@ -232,7 +232,7 @@ export async function openProjectView(root: HTMLElement, project: Project): Prom
       { label: 'Read', icon: 'read', onClick: () => void openRead() },
       { separator: true, label: '' },
       { label: 'Book details…', icon: 'edit', onClick: () => void bookDetails() },
-      { label: 'Check for updates', icon: 'sync', onClick: () => void import('../updates.ts').then((u) => u.checkForUpdates()) },
+      { label: 'Check for updates', icon: 'sync', hint: typeof __APP_VERSION__ === 'string' ? __APP_VERSION__.split(' ·')[0] : '', onClick: () => void import('../updates.ts').then((u) => u.checkForUpdates()) },
     ]);
   }, 'pj-more');
 

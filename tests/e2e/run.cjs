@@ -395,6 +395,29 @@ const idle = (page) => page.waitForFunction(() => { const c = window.serifwriter
   const restoredImg = await page.evaluate(() => { const i = document.querySelector('.pv-root figure img'); return i ? i.naturalWidth : 0; });
   check('and its images', restoredImg === 300);
 
+  // ── re-typesetting after an edit keeps untouched pages, and they match a full layout exactly ──
+  const kept = await page.evaluate(async () => {
+    const c = window.serifwriter.project(); const book = c.book;
+    const s = c.session.sections.find((x) => x.kind === 'chapter');
+    const original = s.content;
+    const paras = Array.from({ length: 300 }, (_, i) => (i % 37 === 0 ? `## Heading ${i}\n\n` : '') + `Paragraph ${i} has words enough to wrap across two or three lines of the page, so splitting and widows come into play${i % 29 === 0 ? `[^k${i}]` : ''}.` + (i % 29 === 0 ? `\n\n[^k${i}]: A note for ${i}.` : ''));
+    const set = async (t) => { c.session.setContent(s.id, t); book.updateSections(c.session.project, c.session.sections, [s.id], s.id); await book.idle(); };
+    const snap = () => book.pageRefs.filter((r) => r.sectionId === s.id && !r.blank).map((r) => r.page.querySelector('.pg-content').innerHTML + '|' + r.page.querySelector('.pg-notes').innerHTML + '|' + r.page.dataset.rh);
+    let text = paras.join('\n\n');
+    await set(text);
+    const before = book.pageRefs.filter((r) => r.sectionId === s.id && !r.blank).map((r) => r.page);
+    text = text.replace('Paragraph 150 has', Array.from({ length: 40 }, (_, i) => `Pasted ${i}, a line of its own.`).join('\n\n') + '\n\nParagraph 150 has');
+    await set(text);
+    const after = book.pageRefs.filter((r) => r.sectionId === s.id && !r.blank).map((r) => r.page);
+    const reused = after.filter((p) => before.includes(p)).length;
+    const inc = snap();
+    const st = book.states.get(s.id); st.layout = undefined; st.key = ''; book.enqueue(s.id, true); await book.idle();
+    const ref = snap();
+    await set(original);
+    return { reused, pages: after.length, same: inc.length === ref.length && inc.every((p, i) => p === ref[i]) };
+  });
+  check('an edit mid-chapter keeps the pages before and after it, identical to a full layout', kept.same && kept.reused > kept.pages / 2, JSON.stringify(kept));
+
   // ── library: new book, duplicate ──
   await page.goto(URL + '#/');
   await page.getByRole('button', { name: 'New book' }).first().click();

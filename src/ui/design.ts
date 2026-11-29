@@ -306,7 +306,7 @@ function render(ctx: ProjectCtx, drawer: HTMLElement, close: () => void): void {
       row('Widows', number('widows', 1, 1, 4), 'Minimum lines of a paragraph carried to the top of a page.')),
     sec('Custom CSS', h('p', { class: 'ds-note' }, 'Applies to this book only. Pages use .page, .pg-head, .pg-foot, .opener, .op-label, .op-title, .dropcap, .scene-break, .toc-entry…'), css),
     sec('App', row('Preview delay', previewDelay, 'How long after you stop typing the pages update.'), row('Appearance', theme),
-      row('Updates', button('Check for updates', { onClick: () => void import('../updates.ts').then((u) => u.checkForUpdates()) }), 'New versions also arrive by themselves within 15 minutes.')),
+      row('Updates', button('Check for updates', { onClick: () => void import('../updates.ts').then((u) => u.checkForUpdates()) }), `This copy: ${typeof __APP_VERSION__ === 'string' ? __APP_VERSION__ : 'development'}. New versions also arrive by themselves within 15 minutes.`)),
   );
 
   const head = h('div', { class: 'drawer-head' }, h('h2', null, 'Design'), h('button', { class: 'btn icon', type: 'button', 'aria-label': 'Close', onclick: close }, icon('close')));

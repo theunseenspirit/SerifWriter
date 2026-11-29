@@ -7,7 +7,7 @@
 // running. Set SERIFWRITER_UPDATE_MINUTES=0 to turn checking off.
 
 import { spawn, execFileSync } from 'node:child_process';
-import { existsSync, renameSync, rmSync } from 'node:fs';
+import { existsSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -26,17 +26,28 @@ function build() {
   rmSync(at('dist-old'), { recursive: true, force: true });
 }
 
+/** Leaves a note in dist/ for the app's "Check for updates": when this Mac last looked, and what went wrong. */
+function report(ok, message) {
+  try {
+    const head = run('git', ['log', '-1', '--format=%h %cs']);
+    writeFileSync(at('dist/update-status.json'), JSON.stringify({ ok, message, head, branch: run('git', ['rev-parse', '--abbrev-ref', 'HEAD']), checkedAt: new Date().toISOString() }));
+  } catch { /* nothing to report into */ }
+}
+
 function update() {
   try {
     run('git', ['fetch', '--quiet']);
-    if (run('git', ['rev-list', '--count', 'HEAD..@{u}']) === '0') return;
+    if (run('git', ['rev-list', '--count', 'HEAD..@{u}']) === '0') { report(true, ''); return; }
     const before = run('git', ['rev-parse', 'HEAD']);
     run('git', ['pull', '--ff-only', '--quiet']);
     if (run('git', ['diff', '--name-only', before, 'HEAD', '--', 'package-lock.json'])) run(npm, ['install', '--no-audit', '--no-fund']);
     build();
     log(`Updated to ${run('git', ['log', '-1', '--format=%h %s'])}. The app will offer to restart.`);
+    report(true, '');
   } catch (e) {
-    log(`Update skipped: ${String(e.stderr || e.message || e).trim().split('\n')[0]}`);
+    const why = String(e.stderr || e.message || e).trim().split('\n')[0];
+    log(`Update skipped: ${why}`);
+    report(false, why);
   }
 }
 

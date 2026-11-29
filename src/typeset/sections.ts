@@ -1,8 +1,8 @@
 import type { BookMeta, HeadingRole, Section, SectionKind, TemplateSettings } from '../model/types.ts';
-import { renderMarkdown, renderInline } from '../md/render.ts';
+import { renderMarkdown, renderInline, markdownHtml, htmlFragment } from '../md/render.ts';
 import { splitFrontMatter, fmString } from '../md/frontmatter.ts';
 import { ORNAMENT_SETS, sceneBreakHtml, type OrnamentSet } from './ornaments.ts';
-import { formatLabel, escapeHtml } from '../util.ts';
+import { formatLabel, escapeHtml, yieldToMain } from '../util.ts';
 import { roundedWords } from '../model/words.ts';
 import { FONTS } from './fonts.ts';
 import { bibliographyHtml, LABEL, type CiteCtx } from '../md/cite.ts';
@@ -527,16 +527,43 @@ export function renderSection(sec: Section, ctx: RenderCtx): Rendered {
       const blocks = (ctx.cite ? bibliographyHtml(ctx.cite) : []).map((html) => h('p', 'bib-entry', html));
       return { ...base, opener: opener('section', title, '', set, s, sec.id), blocks, toc: [{ id: sec.id, kind: 'back', title, plain: textOf(title) }], rh: textOf(title) };
     }
-    default: {
-      const numbered = sec.kind === 'chapter';
-      const frag = renderMarkdown(fm.body, { lang, lineOffset, cite: ctx.cite, breaks: s.type.lineBreaks !== false });
-      const flow = processFlow(frag, ctx, sec, set, numbered);
-      const titleHtml = fm.data.title ? renderInline(fmString(fm.data.title), lang) : flow.leadTitle ?? escapeHtml(sec.title || 'Untitled');
-      const sub = fm.data.subtitle ? renderInline(fmString(fm.data.subtitle), lang) : flow.leadSub;
-      const kind = sec.kind === 'about' ? 'about' : numbered ? 'chapter' : 'section';
-      const op = opener(kind, titleHtml, sub, set, s, sec.id);
-      const own: TocEntry = { id: sec.id, kind: sec.kind === 'about' ? 'back' : numbered ? 'chapter' : 'section', title: titleHtml, plain: textOf(titleHtml) };
-      return { ...base, opener: op, blocks: flow.blocks, notes: flow.notes, toc: [own, ...flow.toc], rh: textOf(titleHtml) };
-    }
+    default:
+      return flowSection(sec, ctx, renderMarkdown(fm.body, { lang, lineOffset, cite: ctx.cite, breaks: s.type.lineBreaks !== false }), base);
   }
+}
+
+const FLOW_KINDS = new Set<SectionKind>(['title', 'copyright', 'dedication', 'epigraph', 'part', 'toc', 'index', 'bibliography']);
+
+/**
+ * renderSection, in steps for running text: Markdown, then HTML, then the page blocks, giving
+ * way to typing between them, so a long chapter never holds up a keystroke for the whole render.
+ */
+export async function renderSectionAsync(sec: Section, ctx: RenderCtx): Promise<Rendered> {
+  if (FLOW_KINDS.has(sec.kind)) return renderSection(sec, ctx);
+  const s = ctx.settings;
+  const fm = splitFrontMatter(sec.content);
+  const html = markdownHtml(fm.body, { lang: ctx.meta.language || 'en', lineOffset: fm.lines, cite: ctx.cite, breaks: s.type.lineBreaks !== false });
+  await yieldToMain();
+  const frag = htmlFragment(html, fm.body);
+  await yieldToMain();
+  return flowSection(sec, ctx, frag, {
+    id: sec.id, kind: sec.kind, hidden: s.hiddenKinds.includes(sec.kind), fixed: null, decor: [], opener: null,
+    blocks: [], notes: new Map(), toc: [], rh: '', pageClass: `k-${sec.kind}`,
+  });
+}
+
+/** Running text (chapters, sections, front and back matter written as prose): blocks, opener, contents entries. */
+function flowSection(sec: Section, ctx: RenderCtx, frag: DocumentFragment, base: Rendered): Rendered {
+  const s = ctx.settings;
+  const set = ORNAMENT_SETS[s.ornaments] || ORNAMENT_SETS.classic;
+  const lang = ctx.meta.language || 'en';
+  const fm = splitFrontMatter(sec.content);
+  const numbered = sec.kind === 'chapter';
+  const flow = processFlow(frag, ctx, sec, set, numbered);
+  const titleHtml = fm.data.title ? renderInline(fmString(fm.data.title), lang) : flow.leadTitle ?? escapeHtml(sec.title || 'Untitled');
+  const sub = fm.data.subtitle ? renderInline(fmString(fm.data.subtitle), lang) : flow.leadSub;
+  const kind = sec.kind === 'about' ? 'about' : numbered ? 'chapter' : 'section';
+  const op = opener(kind, titleHtml, sub, set, s, sec.id);
+  const own: TocEntry = { id: sec.id, kind: sec.kind === 'about' ? 'back' : numbered ? 'chapter' : 'section', title: titleHtml, plain: textOf(titleHtml) };
+  return { ...base, opener: op, blocks: flow.blocks, notes: flow.notes, toc: [own, ...flow.toc], rh: textOf(titleHtml) };
 }

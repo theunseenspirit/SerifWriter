@@ -109,18 +109,35 @@ export class Editor {
     return m;
   }
 
-  /** Top (in the textarea's scrolled content) of every source line, and the end of the last. */
+  /**
+   * Top (in the textarea's scrolled content) of every source line, and the end of the last.
+   * A line's wrapped height depends only on its own text, so heights are kept by text and
+   * only lines not seen before are measured: typing measures one line, a paste only its own.
+   */
+  private heights = new Map<string, number>();
+  private heightsKey = '';
   private lineTops(): number[] {
-    const key = `${this.version}|${this.ta.value.length}|${this.ta.clientWidth}|${getComputedStyle(this.ta).fontSize}`;
+    const cs = getComputedStyle(this.ta);
+    const width = this.ta.clientWidth;
+    const key = `${this.version}|${this.ta.value.length}|${width}|${cs.fontSize}`;
     if (this.geo?.key === key) return this.geo.tops;
-    const m = this.mirror();
+    const metrics = `${width}|${cs.font}|${cs.letterSpacing}|${cs.paddingLeft}|${cs.paddingRight}|${cs.tabSize}`;
+    if (metrics !== this.heightsKey) { this.heights.clear(); this.heightsKey = metrics; }
     const lines = this.ta.value.split('\n');
-    const divs = lines.map((l) => { const d = document.createElement('div'); d.textContent = l || '\u200b'; return d; });
-    m.append(...divs);
-    const tops = divs.map((d) => d.offsetTop);
-    const last = divs[divs.length - 1];
-    tops.push(last.offsetTop + last.offsetHeight);
-    m.remove();
+    if (this.heights.size > lines.length * 3 + 1000) this.heights.clear(); // forget lines long gone
+    const missing = [...new Set(lines.filter((l) => !this.heights.has(l)))];
+    if (missing.length) {
+      const m = this.mirror();
+      Object.assign(m.style, { paddingTop: '0', paddingBottom: '0' });
+      const divs = missing.map((l) => { const d = document.createElement('div'); d.textContent = l || '\u200b'; return d; });
+      m.append(...divs);
+      divs.forEach((d, i) => this.heights.set(missing[i], d.getBoundingClientRect().height));
+      m.remove();
+    }
+    const tops = new Array<number>(lines.length + 1);
+    let y = parseFloat(cs.paddingTop) || 0;
+    for (let i = 0; i < lines.length; i++) { tops[i] = y; y += this.heights.get(lines[i])!; }
+    tops[lines.length] = y;
     this.geo = { key, tops };
     return tops;
   }

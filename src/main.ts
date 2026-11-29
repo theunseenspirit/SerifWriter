@@ -130,6 +130,16 @@ function registerServiceWorker(): void {
     navigator.serviceWorker.addEventListener('controllerchange', () => { if (!reloading) { reloading = true; location.reload(); } else reloading = false; });
     // Look for a new version every 15 minutes and whenever you come back to the app.
     const check = () => reg.update().catch(() => undefined);
+    // On a Mac the installed app opens without its server; say so (once a day), or it never updates.
+    if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+      reg.update().catch(() => {
+        let last = 0;
+        try { last = Number(localStorage.getItem('sw-offline-note') || 0); } catch { /* private mode */ }
+        if (Date.now() - last < 24 * 3600_000) return;
+        try { localStorage.setItem('sw-offline-note', String(Date.now())); } catch { /* ignore */ }
+        toast('The SerifWriter server on this Mac isn’t running, so this copy can’t update. Start it with npm start (or npm run autostart once, to keep it running).', { timeout: 0, action: 'OK' });
+      });
+    }
     setInterval(check, 15 * 60 * 1000);
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') check(); });
   }).catch((e) => console.warn('Service worker registration failed', e));
