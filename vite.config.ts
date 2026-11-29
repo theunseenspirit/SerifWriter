@@ -2,6 +2,16 @@ import { defineConfig, type Plugin } from 'vite';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { createHash } from 'node:crypto';
+import { execSync } from 'node:child_process';
+
+/** "0e7298f · 29 Nov 2026": the commit this build came from, shown in Design ▸ App. */
+function buildVersion(): string {
+  try {
+    const out = execSync('git log -1 --format=%h%x20%cs', { encoding: 'utf8' }).trim().split(' ');
+    const d = new Date(out[1] + 'T12:00:00Z');
+    return `${out[0]} · ${d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`;
+  } catch { return 'development'; }
+}
 
 /**
  * Emits dist/sw.js: a tiny cache-first service worker that precaches every
@@ -42,6 +52,7 @@ function precacheServiceWorker(): Plugin {
 
 export default defineConfig({
   base: './',
+  define: { __APP_VERSION__: JSON.stringify(buildVersion()) },
   plugins: [precacheServiceWorker()],
   build: {
     target: ['chrome110', 'safari16.4'],

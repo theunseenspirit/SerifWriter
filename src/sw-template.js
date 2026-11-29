@@ -31,6 +31,7 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (url.pathname.endsWith('/update-status.json')) return; // the Mac server's update report: always fresh
   if (req.mode === 'navigate') {
     event.respondWith(
       caches.open(CACHE).then(async (cache) => (await cache.match('./')) || (await cache.match('index.html')) || fetch(req)),
