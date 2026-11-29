@@ -10,6 +10,7 @@ import { sampleProject } from './model/defaults.ts';
 import { renderHome } from './ui/home.ts';
 import { openProjectView, closeProjectView, getProjectCtx } from './ui/project.ts';
 import { toast } from './ui/dialogs.ts';
+import { setRegistration, restartInto, onBeforeRestart } from './updates.ts';
 import { projectFromSingleMarkdown } from './storage/serialize.ts';
 import { trackViewport, syncThemeColor } from './ui/viewport.ts';
 import { sync } from './sync/engine.ts';
@@ -105,14 +106,19 @@ function handleLaunchFiles(): void {
 
 function registerServiceWorker(): void {
   if (!('serviceWorker' in navigator) || !import.meta.env.PROD) return;
+  onBeforeRestart(async () => { await getProjectCtx()?.flush(); });
   navigator.serviceWorker.register('./sw.js').then((reg) => {
+    setRegistration(reg);
+    let checking = false; // a check you asked for restarts by itself; don't also offer it
     const offer = (w: ServiceWorker) => {
+      if (checking) return;
       toast('A new version of SerifWriter is ready.', {
         action: 'Restart',
         timeout: 0,
-        onAction: () => { w.postMessage('skipWaiting'); },
+        onAction: () => { void restartInto(w); },
       });
     };
+    window.addEventListener('sw-checking', (e) => { checking = (e as CustomEvent).detail; });
     // An update that was waiting when the app opens is applied straight away, before any writing.
     if (reg.waiting && navigator.serviceWorker.controller) reg.waiting.postMessage('skipWaiting');
     reg.addEventListener('updatefound', () => {

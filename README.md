@@ -30,7 +30,10 @@ whole app, fonts included, is cached by its service worker.
 * **Updates are automatic.** While `npm start` runs, it checks GitHub every 15 minutes; a new
   version is pulled, rebuilt and swapped in, and the open app shows *“A new version is ready —
   Restart”* (an update waiting when you open the app is applied straight away). Local edits or a
-  failed build leave the current version running.
+  failed build leave the current version running. To get a new version sooner, use **Check for
+  updates** (in ⋯ on a phone, or Design ▸ App): it saves your writing and restarts into it at once.
+  On the Mac this finds what the server has already pulled; on the iPhone, what GitHub Pages has
+  published.
 * **Always on (macOS):** `npm run autostart` runs the server in the background whenever you're
   logged in, so the app stays current without a terminal; `npm run autostart -- off` undoes it.
   Its log is `serifwriter.log`.
