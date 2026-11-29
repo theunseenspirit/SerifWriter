@@ -1,13 +1,22 @@
 import { h, iconButton } from './dom.ts';
 import type { BookLayout, PageRef } from '../typeset/book.ts';
+import { lineAtY, locateSource, pointToSource, selectionToSource, yForLine } from './pagemap.ts';
 
 // The live page preview. Pages are real-size DOM scaled with a transform (no
 // relayout), and offscreen pages use content-visibility so only the visible
 // few are ever painted.
 
 export interface PreviewOptions {
-  onJump: (sectionId: string, line: number) => void;
+  /** A click on a page: the source line of the block, and the exact offset when it can be told. */
+  onJump: (sectionId: string, line: number, offset: number | null) => void;
   onZoom: (zoom: number, spread: boolean) => void;
+  /** Linked scrolling switched on or off. */
+  onLink: (linked: boolean) => void;
+  /** The pages were scrolled by the reader. */
+  onUserScroll: () => void;
+  /** A section's Markdown, and the book's order of sections. */
+  source: (sectionId: string) => string | undefined;
+  order: () => string[];
 }
 
 export class Preview {
@@ -26,14 +35,23 @@ export class Preview {
   private programmatic = false;
   private ro: ResizeObserver;
   private opts: PreviewOptions;
+  private flashLayer: HTMLElement;
+  private linkBtn: HTMLElement;
+  /** Whether the pages scroll with the editor (and the editor with them). */
+  linked = true;
+  private onCopy = (e: ClipboardEvent) => this.copySource(e);
 
   constructor(opts: PreviewOptions) {
     this.opts = opts;
     this.view = h('div', { class: 'sw-book pv-root' });
-    this.scroller = h('div', { class: 'pv-scroll' }, h('div', { class: 'pv-pad' }, this.view));
+    this.flashLayer = h('div', { class: 'pv-flash', 'aria-hidden': 'true' });
+    this.scroller = h('div', { class: 'pv-scroll' }, h('div', { class: 'pv-pad' }, this.view, this.flashLayer));
     this.status = h('span', { class: 'pv-status' });
     this.zoomLabel = h('button', { class: 'btn pv-zoom-label', type: 'button', title: 'Fit to width' }, 'Fit');
     this.zoomLabel.addEventListener('click', () => this.setZoom(0));
+    this.linkBtn = iconButton('link', 'Scroll the pages with the editor', () => this.setLinked(!this.linked));
+    this.linkBtn.setAttribute('aria-pressed', 'true');
+    this.linkBtn.classList.add('on', 'pv-link');
     const spreadBtn = iconButton('spread', 'Two-page spreads', () => { this.spread = !this.spread; spreadBtn.classList.toggle('on', this.spread); this.apply(); this.opts.onZoom(this.zoom, this.spread); });
     this.el = h('section', { class: 'preview', 'aria-label': 'Page preview' },
       h('div', { class: 'pv-bar' },
@@ -42,24 +60,34 @@ export class Preview {
           iconButton('zoomout', 'Zoom out', () => this.step(-1)),
           this.zoomLabel,
           iconButton('zoomin', 'Zoom in', () => this.step(1)),
-          spreadBtn)),
+          spreadBtn, this.linkBtn)),
       this.scroller);
     (this as any).spreadBtn = spreadBtn;
     this.scroller.addEventListener('scroll', () => {
       if (!this.programmatic) this.lastUserScroll = performance.now();
       this.updateStatus();
+      if (!this.programmatic && this.touchedAt > performance.now() - 1500) this.opts.onUserScroll();
     }, { passive: true });
     this.view.addEventListener('click', (e) => this.onClick(e));
     for (const ev of ['pointerdown', 'wheel', 'touchstart']) this.scroller.addEventListener(ev, () => { this.touchedAt = performance.now(); }, { passive: true });
     this.ro = new ResizeObserver(() => { if (this.zoom === 0) this.apply(); });
     this.ro.observe(this.scroller);
+    document.addEventListener('copy', this.onCopy);
+  }
+
+  setLinked(on: boolean, notify = true): void {
+    this.linked = on;
+    this.linkBtn.classList.toggle('on', on);
+    this.linkBtn.setAttribute('aria-pressed', String(on));
+    this.linkBtn.title = on ? 'Pages scroll with the editor — click to unlink' : 'Scroll the pages with the editor';
+    if (notify) this.opts.onLink(on);
   }
 
   attach(book: BookLayout): void {
     this.book = book;
   }
 
-  destroy(): void { this.ro.disconnect(); }
+  destroy(): void { this.ro.disconnect(); document.removeEventListener('copy', this.onCopy); }
 
   setPageSize(wIn: number, _hIn: number): void {
     this.pageWpx = wIn * 96;
@@ -164,12 +192,90 @@ export class Preview {
     if (ref) this.scrollToFrame(ref.frame, 'start', false);
   }
 
+  private selectionHere(): Range | null {
+    const sel = document.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return null;
+    const r = sel.getRangeAt(0);
+    return this.view.contains(r.commonAncestorContainer) ? r : null;
+  }
+
+  /** Copying from the pages copies the Markdown the selection was set from. */
+  private copySource(e: ClipboardEvent): void {
+    const r = this.selectionHere();
+    if (!r || !this.book || !e.clipboardData) return;
+    const src = selectionToSource(this.book, this.opts.source, this.opts.order(), r);
+    if (!src) return;
+    e.clipboardData.setData('text/plain', src);
+    e.preventDefault();
+  }
+
+  /** The section and (fractional) source line at the top of the view. */
+  topLine(): { sectionId: string; line: number } | null {
+    if (!this.book || !this.visible) return null;
+    const y = this.scroller.getBoundingClientRect().top + 8;
+    const ref = this.visiblePage();
+    if (!ref) return null;
+    if (ref.blank) return { sectionId: ref.sectionId, line: 0 };
+    return { sectionId: ref.sectionId, line: lineAtY(this.book, ref.sectionId, y) };
+  }
+
+  /** Scrolls so a (fractional) source line of a section is at the top of the view. */
+  scrollToLine(sectionId: string, lineF: number): void {
+    if (!this.book || !this.visible) return;
+    const y = yForLine(this.book, sectionId, lineF);
+    const sr = this.scroller.getBoundingClientRect();
+    let target: number;
+    if (y === null) {
+      const ref = this.book.pageRefs.find((r) => r.sectionId === sectionId && !r.blank);
+      if (!ref) return;
+      target = this.scroller.scrollTop + ref.frame.getBoundingClientRect().top - sr.top - 16;
+    } else target = this.scroller.scrollTop + y - sr.top - 8;
+    target = Math.max(0, Math.round(target));
+    if (Math.abs(target - this.scroller.scrollTop) < 2) return;
+    this.programmatic = true;
+    this.scroller.scrollTop = target;
+    requestAnimationFrame(() => { this.programmatic = false; });
+  }
+
+  /** Scrolls to where a passage of source is set and lights it up briefly. */
+  revealSource(sectionId: string, a: number, b: number): boolean {
+    const src = this.opts.source(sectionId);
+    if (!this.book || src === undefined || !this.visible) return false;
+    const { range, blocks } = locateSource(this.book, sectionId, src, a, b);
+    const rects = (range ? Array.from(range.getClientRects()) : blocks.flatMap((el) => [el.getBoundingClientRect()])).filter((r) => r.width > 0 && r.height > 0);
+    if (!rects.length) { this.reveal(sectionId, src.slice(0, a).split('\n').length - 1); return false; }
+    const sr = this.scroller.getBoundingClientRect();
+    const top = Math.min(...rects.map((r) => r.top));
+    this.programmatic = true;
+    this.scroller.scrollTop = Math.max(0, this.scroller.scrollTop + top - sr.top - sr.height / 3);
+    this.lastUserScroll = 0;
+    requestAnimationFrame(() => { this.programmatic = false; });
+    const base = this.flashLayer.getBoundingClientRect();
+    const pad = range ? 1.5 : 4;
+    this.flashLayer.replaceChildren(...(range ? Array.from(range.getClientRects()) : blocks.map((el) => el.getBoundingClientRect())).filter((r) => r.width > 0).map((r) => {
+      const d = h('div', { class: 'sw-flash' });
+      Object.assign(d.style, { left: `${r.left - base.left - pad}px`, top: `${r.top - base.top - pad / 2}px`, width: `${r.width + pad * 2}px`, height: `${r.height + pad}px` });
+      d.addEventListener('animationend', () => d.remove());
+      return d;
+    }));
+    return true;
+  }
+
   private onClick(e: MouseEvent): void {
+    if (this.selectionHere()) return; // selecting text to copy, not jumping to it
     const target = e.target as HTMLElement;
     const page = target.closest('.page') as HTMLElement | null;
     if (!page?.dataset.section) return;
     const lineEl = target.closest('[data-line]') as HTMLElement | null;
     const line = lineEl ? Number(lineEl.dataset.line) : Number(page.querySelector<HTMLElement>('[data-line]')?.dataset.line || 0);
-    this.opts.onJump(page.dataset.section, line);
+    let offset: number | null = null;
+    const d = document as any;
+    const at = d.caretPositionFromPoint?.(e.clientX, e.clientY) ?? d.caretRangeFromPoint?.(e.clientX, e.clientY);
+    const node: Node | undefined = at && (at.offsetNode ?? at.startContainer);
+    if (lineEl && this.book && node && lineEl.contains(node)) {
+      const p = pointToSource(this.book, this.opts.source, node, at.offset ?? at.startOffset, 'start');
+      if (p && p.sectionId === page.dataset.section) offset = p.offset;
+    }
+    this.opts.onJump(page.dataset.section, line, offset);
   }
 }

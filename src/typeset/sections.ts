@@ -135,7 +135,8 @@ function isPlainParagraph(el: Element): boolean {
 
 // Arguments: a line opening with a label — P1:, P2.1:, A3:, R1., C: — is a premise, assumption, rule or
 // conclusion. A colon, a full stop or a tab ends the label.
-const ARG_LABEL = /^\s*([A-Z]{1,2}\d{0,3}(?:\.\d{1,3})*'*)\s*(?:[:.]\s+|\t\s*)/;
+// (Read from HTML, where a no-break space after the colon is written &nbsp;.)
+const ARG_LABEL = /^(?:\s|&nbsp;)*([A-Z]{1,2}\d{0,3}(?:\.\d{1,3})*'*)(?:\s|&nbsp;)*(?:[:.](?:\s|&nbsp;)+|\t(?:\s|&nbsp;)*)/;
 /** One argument line: its label in a column, the text hanging beside it; `level` steps it in (sub-premises). */
 const argLine = (m: RegExpExecArray, line: string, level = 0) =>
   h('p', `arg-line ${m[1].startsWith('C') ? 'arg-concl' : 'arg-prem'}${level ? ` arg-l${Math.min(level, 4)}` : ''}`, `<span class="arg-label">${m[1]} </span>${line.slice(m[0].length)}`);
@@ -161,6 +162,37 @@ function argument(el: HTMLElement, prev?: Element, next?: Element): HTMLElement[
   // A final conclusion never starts a page alone.
   if (out[out.length - 1].classList.contains('arg-concl')) out[out.length - 2]?.classList.add('keep-next');
   return out;
+}
+
+/** Rough width (em) of a label in lining, tabular figures: wide enough for capitals, figures and points. */
+const labelWidth = (label: string) => [...label].reduce((w, c) => w + (/[A-Z]/.test(c) ? 0.74 : /\d/.test(c) ? 0.56 : 0.3), 0) + 0.75;
+
+/**
+ * Sizes each argument's label columns to its labels, level by level, so a long
+ * label (P3.2.1.1) never runs into its text: a step's label starts where its
+ * parent's text does, and its text hangs one column of its own level further in.
+ */
+function fitArgColumns(blocks: HTMLElement[]): void {
+  for (let i = 0; i < blocks.length; i++) {
+    if (!blocks[i].classList.contains('arg-line')) continue;
+    let j = i;
+    while (j < blocks.length && blocks[j].classList.contains('arg-line')) j++;
+    const run = blocks.slice(i, j);
+    const level = (p: HTMLElement) => Number(/\barg-l(\d)/.exec(p.className)?.[1] || 0);
+    const cols: number[] = [];
+    for (const p of run) {
+      const l = level(p);
+      cols[l] = Math.max(cols[l] || 2.6, labelWidth(p.querySelector('.arg-label')?.textContent?.trim() || ''));
+    }
+    for (let l = 0; l < cols.length; l++) cols[l] ??= 2.6;
+    for (const p of run) {
+      const l = level(p);
+      const start = cols.slice(0, l).reduce((a, b) => a + b, 0);
+      p.style.setProperty('--arg-col', `${cols[l].toFixed(2)}em`);
+      p.style.setProperty('--arg-in', `${start.toFixed(2)}em`);
+    }
+    i = j - 1;
+  }
 }
 
 /** Sets runs of three or more capitals (NATO, UNESCO, 1990s USA) in small caps, as book typography does; roman numerals are left alone. */
@@ -354,6 +386,7 @@ function processFlow(frag: DocumentFragment, ctx: RenderCtx, sec: Section, set: 
   } else {
     // page-bottom notes reference the number shown in the text
   }
+  fitArgColumns(blocks);
   if (s.type.abbrSmallCaps) for (const b of [...blocks, ...notes.values()]) abbrSmallCaps(b);
   return { blocks, notes, toc, leadTitle, leadSub };
 }

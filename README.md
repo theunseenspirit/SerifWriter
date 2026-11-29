@@ -30,7 +30,10 @@ whole app, fonts included, is cached by its service worker.
 * **Updates are automatic.** While `npm start` runs, it checks GitHub every 15 minutes; a new
   version is pulled, rebuilt and swapped in, and the open app shows *“A new version is ready —
   Restart”* (an update waiting when you open the app is applied straight away). Local edits or a
-  failed build leave the current version running.
+  failed build leave the current version running. To get a new version sooner, use **Check for
+  updates** (in ⋯ on a phone, or Design ▸ App): it saves your writing and restarts into it at once.
+  On the Mac this finds what the server has already pulled; on the iPhone, what GitHub Pages has
+  published.
 * **Always on (macOS):** `npm run autostart` runs the server in the background whenever you're
   logged in, so the app stays current without a terminal; `npm run autostart -- off` undoes it.
   Its log is `serifwriter.log`.
@@ -219,7 +222,7 @@ for books that contain math. Errors show in red, with the message on hover.
 | ⌘B / ⌘I / ⌘K | bold / italic / link |
 | ⌘⇧N | footnote at the caret: `^[…]`, written right where it belongs |
 | ⌘S | save now (it already saved) |
-| ⌘F | find & replace in the whole book (match case, whole words, regular expressions) |
+| ⌘F | find & replace in the whole book (match case, whole words, regular expressions). Return opens the next match after the caret, in the editor and on the page, and lights it up in both |
 | ⌘⇧K | insert a citation: search your bibliography by author, year, title or key |
 | ⌘⇧L | insert a symbol: logic, philosophy and maths, searchable by name or meaning |
 | ⌘⇧X | add the selected word to the index |
@@ -229,7 +232,10 @@ for books that contain math. Errors show in red, with the message on hover.
 | Tab / ⇧Tab | indent / outdent the line or the selected lines (in a list: the item) |
 | Reading mode | ← → Space PageUp PageDown Home End, Esc to close |
 
-Click anywhere on a page in the preview to jump to that paragraph in the editor. Drop a `.bib`,
+Click a word on a page in the preview to put the caret on it in the editor. Select text on the
+pages and copy it (⌘C) to copy the Markdown it was set from — labels, `**bold**` and all. The pages
+and the editor scroll together, line for line, whichever one you scroll; the link button in the
+preview bar unlinks them. Drop a `.bib`,
 `.md` or `.txt` file onto the editor to insert its text, or an image to place it.
 
 ## Writing stats

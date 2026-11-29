@@ -48,6 +48,8 @@ export interface ProjectUI {
   sidebar?: boolean;
   preview?: boolean;
   previewWidth?: number;
+  /** Pages and editor scroll together (default on). */
+  linkScroll?: boolean;
   sidebarWidth?: number;
 }
 

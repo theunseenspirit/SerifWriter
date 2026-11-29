@@ -165,6 +165,7 @@ select.input { padding-right: 26px; }
 .find-results { list-style: none; margin: 0; padding: 0; max-height: 50vh; overflow: auto; border-top: 1px solid var(--line); }
 .find-results li { display: grid; grid-template-columns: 10em 1fr; gap: 12px; padding: 6px 4px; border-bottom: 1px solid var(--line); cursor: pointer; font-size: 13px; line-height: 1.4; }
 .find-results li:hover, .find-results li:focus { background: var(--line); outline: none; }
+.find-results li.next { box-shadow: inset 3px 0 0 var(--accent-ui); }
 .find-sec { color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .find-ctx mark { background: color-mix(in srgb, var(--accent-ui) 22%, transparent); color: inherit; border-radius: 2px; }
 .dlg-more summary { cursor: pointer; color: var(--ink-2); margin-bottom: 10px; }
@@ -317,7 +318,14 @@ select.input { padding-right: 26px; }
 .pj-editor { display: flex; flex-direction: column; min-height: 0; min-width: 0; background: var(--panel); }
 .editor { flex: 1; display: flex; flex-direction: column; min-height: 0; }
 .editor-hint { padding: 8px 20px; font-size: 12px; color: var(--ink-3); border-bottom: 1px solid var(--line); background: var(--bg); }
-.editor-scroll { flex: 1; min-height: 0; display: flex; }
+.editor-scroll { flex: 1; min-height: 0; display: flex; position: relative; }
+.editor-flash { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.editor-flash-in { position: absolute; left: 0; top: 0; width: 100%; }
+/* A found passage lights up briefly, in the source and on the page. */
+.sw-flash { position: absolute; border-radius: 3px; pointer-events: none; background: color-mix(in srgb, #f5c400 55%, transparent); mix-blend-mode: multiply; animation: sw-flash 1.9s ease-out forwards; }
+.editor .sw-flash { background: color-mix(in srgb, var(--accent-ui) 32%, transparent); mix-blend-mode: normal; }
+@keyframes sw-flash { 0% { opacity: 0; } 8% { opacity: 1; } 55% { opacity: 1; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .sw-flash { animation-duration: 2.4s; animation-timing-function: steps(1, end); } }
 .editor-ta {
   tab-size: 2.5em;
   flex: 1; width: 100%; height: 100%; resize: none; border: 0; outline: 0; background: transparent;
@@ -349,7 +357,8 @@ select.input { padding-right: 26px; }
 .pv-tools .btn.icon { width: 28px; height: 28px; }
 .pv-zoom-label { height: 26px; min-width: 52px; justify-content: center; border-color: transparent; background: transparent; font-size: 12px; }
 .pv-scroll { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; }
-.pv-pad { padding: 20px 24px 60vh; display: flex; justify-content: center; }
+.pv-pad { padding: 20px 24px 60vh; display: flex; justify-content: center; position: relative; }
+.pv-flash { position: absolute; left: 0; top: 0; width: 0; height: 0; pointer-events: none; z-index: 2; }
 .pv-root { --pv-scale: .6; display: flex; flex-direction: column; align-items: center; gap: 18px; }
 .pv-root .pv-sec { display: contents; }
 .pv-root .pv-frame {
