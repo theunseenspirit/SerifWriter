@@ -15,6 +15,33 @@ export interface PaginateOptions {
   orphans: number;
   isCancelled: () => boolean;
   budgetMs?: number;
+  /** The section's previous layout: unchanged pages before and after an edit are kept, not laid out again. */
+  prev?: { pages: HTMLElement[]; layout: Layout } | null;
+  /** Receives this layout, to pass back as `prev` next time. */
+  done?: (layout: Layout) => void;
+}
+
+/** What a layout was made from: each block's content, its source line, and which pages open with a whole block. */
+export interface Layout {
+  sigs: string[];
+  lines: number[];
+  /** Pages that open with a whole block: that block's index and the running head in force. */
+  starts: Map<HTMLElement, { block: number; rh: string }>;
+}
+
+const LINE_ATTR = / data-line="\d+"/g;
+/** A block's content, minus its source line (lines move when text above them grows), plus the notes it calls. */
+function signature(el: HTMLElement, notes: Map<string, HTMLElement>): string {
+  let s = el.outerHTML.replace(LINE_ATTR, '');
+  if (notes.size) for (const ref of Array.from(el.querySelectorAll<HTMLElement>('.fn-ref'))) s += '\u0000' + (notes.get(ref.dataset.fn!)?.outerHTML.replace(LINE_ATTR, '') ?? '');
+  return s;
+}
+const firstLine = (el: HTMLElement): number => Number(el.dataset.line ?? el.querySelector<HTMLElement>('[data-line]')?.dataset.line ?? NaN);
+
+/** Moves a kept page's source lines by `delta` (text was added or removed above it). */
+function shiftLines(page: HTMLElement, delta: number): void {
+  if (!delta) return;
+  for (const el of Array.from(page.querySelectorAll<HTMLElement>('[data-line]'))) el.dataset.line = String(Number(el.dataset.line) + delta);
 }
 
 interface Pos { node: Node; offset: number }
@@ -253,8 +280,9 @@ async function loadImages(els: HTMLElement[]): Promise<void> {
 export async function paginate(r: Rendered, host: HTMLElement, opts: PaginateOptions): Promise<HTMLElement[] | null> {
   const budget = opts.budgetMs ?? 8;
   const pages: HTMLElement[] = [];
+  const made = new Set<HTMLElement>(); // pages laid out in this run (the rest are kept from the last)
   let sliceStart = performance.now();
-  const cleanup = () => { for (const p of pages) p.remove(); };
+  const cleanup = () => { for (const p of made) p.remove(); };
 
   const tick = async () => {
     if (performance.now() - sliceStart > budget) {
@@ -286,9 +314,48 @@ export async function paginate(r: Rendered, host: HTMLElement, opts: PaginateOpt
     blocks = [r.fixed, ...blocks];
   }
 
-  const queue: HTMLElement[] = r.opener ? [r.opener, ...blocks] : blocks;
-  await loadImages(queue);
+  const items: HTMLElement[] = r.opener ? [r.opener, ...blocks] : blocks;
+  const layout: Layout = { sigs: items.map((el) => signature(el, r.notes)), lines: items.map(firstLine), starts: new Map() };
+  const itemIndex = new Map(items.map((el, i) => [el, i]));
+  let queue = items.slice();
   let rh = r.rh;
+
+  // ── Keep what an edit did not touch ──
+  // A page that opens with a whole block is laid out from that block on, the same way every time.
+  // So: keep the pages before the first changed block, start from the last of them opening with a
+  // whole block, and once a new page opens on a block past the last change whose old twin opened a
+  // page too, keep the old pages from there.
+  const prev = opts.prev && !r.fixed && opts.prev.pages.length ? opts.prev : null;
+  /** A kept page's page-bottom notes, fresh (a note's own source line may have moved). */
+  const freshNotes = (page: HTMLElement) => {
+    for (const n of Array.from(page.querySelectorAll<HTMLElement>('.pg-notes > .fn'))) {
+      const note = r.notes.get(n.dataset.fn!);
+      if (note) n.replaceWith(note.cloneNode(true));
+    }
+  };
+  let tail = 0; // blocks that match at the end
+  const oldPageAt = new Map<number, number>(); // old block index → old page opening with it
+  if (prev) {
+    const a = layout.sigs;
+    const b = prev.layout.sigs;
+    let d = 0;
+    while (d < a.length && d < b.length && a[d] === b[d]) d++;
+    while (tail < a.length - d && tail < b.length - d && a[a.length - 1 - tail] === b[b.length - 1 - tail]) tail++;
+    prev.pages.forEach((p, i) => { const st = prev.layout.starts.get(p); if (st) oldPageAt.set(st.block, i); });
+    let keep = 0;
+    for (let i = 0; i < prev.pages.length; i++) {
+      const st = prev.layout.starts.get(prev.pages[i]);
+      if (st && st.block <= d) keep = i;
+      if (st && st.block > d) break;
+    }
+    const st = prev.layout.starts.get(prev.pages[keep]);
+    if (st && keep > 0 && (st.block < d || (d === a.length && d === b.length))) {
+      for (const p of prev.pages.slice(0, keep)) { freshNotes(p); pages.push(p); const s = prev.layout.starts.get(p); if (s) layout.starts.set(p, s); }
+      queue = items.slice(st.block);
+      rh = st.rh;
+    }
+  }
+  await loadImages(queue);
   let cur = null as PageParts | null;
   let limit = 0;
   let bodyBottom = 0;
@@ -298,10 +365,31 @@ export async function paginate(r: Rendered, host: HTMLElement, opts: PaginateOpt
     const nh = cur!.notes.childNodes.length ? cur!.notes.getBoundingClientRect().height : 0;
     limit = bodyBottom - nh;
   };
-  const openPage = () => {
+  /** Opening a page on a block whose old twin opened one too, past the last change: keep the old pages from there. */
+  const converge = (first: HTMLElement | undefined): boolean => {
+    if (!prev || !first) return false;
+    const k = itemIndex.get(first);
+    if (k === undefined || k < items.length - tail) return false;
+    const old = k - (items.length - prev.layout.sigs.length);
+    const at = oldPageAt.get(old);
+    if (at === undefined || prev.layout.starts.get(prev.pages[at])!.rh !== rh) return false;
+    const delta = Number.isFinite(layout.lines[k]) && Number.isFinite(prev.layout.lines[old]) ? layout.lines[k] - prev.layout.lines[old] : 0;
+    for (const p of prev.pages.slice(at)) {
+      shiftLines(p, delta);
+      freshNotes(p);
+      pages.push(p);
+      const s = prev.layout.starts.get(p);
+      if (s) layout.starts.set(p, { block: s.block + (k - old), rh: s.rh });
+    }
+    return true;
+  };
+  const openPage = (first: HTMLElement | undefined = queue[0]) => {
     cur = makePage(r.pageClass);
     host.appendChild(cur.page);
     pages.push(cur.page);
+    made.add(cur.page);
+    const fresh = first !== undefined ? itemIndex.get(first) : undefined;
+    if (fresh !== undefined) layout.starts.set(cur.page, { block: fresh, rh });
     const b = cur.body.getBoundingClientRect();
     bodyBottom = b.bottom;
     notesShown.clear();
@@ -348,6 +436,12 @@ export async function paginate(r: Rendered, host: HTMLElement, opts: PaginateOpt
   };
 
   openPage();
+  /** Moves on to a new page, or stops when the old layout can be kept from here. */
+  const nextPage = (first: HTMLElement | undefined = queue[0]): boolean => {
+    if (converge(first)) { queue = []; cur = null; return false; }
+    openPage(first);
+    return true;
+  };
 
   while (queue.length) {
     if (!(await tick())) { cleanup(); return null; }
@@ -355,7 +449,7 @@ export async function paginate(r: Rendered, host: HTMLElement, opts: PaginateOpt
 
     if ((el.classList.contains('force-break') || el.classList.contains('full-page')) && hasContent()) {
       closePage();
-      openPage();
+      if (!nextPage(el)) break;
     }
     if (el.classList.contains('page-break-marker')) continue;
 
@@ -364,8 +458,7 @@ export async function paginate(r: Rendered, host: HTMLElement, opts: PaginateOpt
 
     if (el.classList.contains('full-page')) {
       closePage();
-      if (queue.length) openPage(); else cur = null;
-      if (!cur) break;
+      if (!queue.length || !nextPage()) { cur = null; break; }
       continue;
     }
 
@@ -410,15 +503,14 @@ export async function paginate(r: Rendered, host: HTMLElement, opts: PaginateOpt
     syncNotes();
     queue.unshift(...carry);
     closePage();
-    if (queue.length) openPage();
-    else cur = null;
-    if (!cur) break;
+    if (!queue.length || !nextPage()) { cur = null; break; }
   }
   if (cur) {
     if (!hasContent() && pages.length > 1) { cur.page.remove(); pages.pop(); }
     else closePage();
   }
 
-  for (const p of pages) p.remove();
+  for (const p of made) p.remove();
+  opts.done?.(layout);
   return pages;
 }

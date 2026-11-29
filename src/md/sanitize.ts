@@ -51,9 +51,15 @@ function clean(node: Node): void {
   }
 }
 
-export function sanitizeInto(html: string): DocumentFragment {
+/**
+ * Parses HTML into a fragment, cleaned. `ownMarkup` says the HTML came from Markdown with no raw
+ * HTML or citations in it (no "<" or "@" in the source): then every tag and attribute is the renderer's own, links are
+ * already vetted, and the walk over every element (slow in a long chapter) is skipped.
+ */
+export function sanitizeInto(html: string, ownMarkup = false): DocumentFragment {
   const tpl = document.createElement('template');
   tpl.innerHTML = html;
-  clean(tpl.content);
+  if (!ownMarkup) clean(tpl.content);
+  else for (const a of Array.from(tpl.content.querySelectorAll('a[href^="http"]'))) a.setAttribute('rel', 'noopener');
   return tpl.content;
 }

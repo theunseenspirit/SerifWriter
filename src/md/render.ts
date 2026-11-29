@@ -127,12 +127,24 @@ export function looksHardWrapped(texts: string[]): boolean {
   return multi >= 2 && wrapped / multi >= 0.6;
 }
 
-/** Renders Markdown to a sanitised DocumentFragment. */
-export function renderMarkdown(src: string, opts: { lang?: string; lineOffset?: number; cite?: CiteCtx | null; breaks?: boolean } = {}): DocumentFragment {
-  const html = markdown(opts.lang).render(src, { lineOffset: opts.lineOffset || 0, cite: opts.cite || undefined, breaks: !!opts.breaks });
-  const frag = sanitizeInto(html);
+type MdOpts = { lang?: string; lineOffset?: number; cite?: CiteCtx | null; breaks?: boolean };
+
+/** Markdown → HTML (the first half of renderMarkdown, so a long chapter can be done in steps). */
+export function markdownHtml(src: string, opts: MdOpts = {}): string {
+  return markdown(opts.lang).render(src, { lineOffset: opts.lineOffset || 0, cite: opts.cite || undefined, breaks: !!opts.breaks });
+}
+
+/** HTML from markdownHtml → a sanitised fragment, maths set (the second half). */
+export function htmlFragment(html: string, src: string): DocumentFragment {
+  // No raw HTML and no citations (whose text comes from the bibliography): the markup is all ours.
+  const frag = sanitizeInto(html, !/[<@]/.test(src));
   if (src.includes('$')) typesetMath(frag);
   return frag;
+}
+
+/** Renders Markdown to a sanitised DocumentFragment. */
+export function renderMarkdown(src: string, opts: MdOpts = {}): DocumentFragment {
+  return htmlFragment(markdownHtml(src, opts), src);
 }
 
 /** Renders inline Markdown (titles, labels) to sanitised HTML. */

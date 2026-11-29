@@ -1,4 +1,4 @@
-// Typing-latency and pagination benchmark on a 120,000-word book with the CPU
+// Typing-latency and pagination benchmark on a 155,000-word book (WORDS=… to change) with the CPU
 // throttled (default 4×, roughly a 2018 MacBook Air). Run against a build:
 //   npm run build && npm run preview   (in another terminal)
 //   node tests/e2e/perf.cjs [throttle] [url]
@@ -6,6 +6,7 @@ const { chromium } = require('playwright');
 
 const THROTTLE = Number(process.argv[2] || 4);
 const URL = process.argv[3] || 'http://localhost:4173/';
+const WORDS = Number(process.env.WORDS || 155000);
 
 (async () => {
   const browser = await chromium.launch();
@@ -17,7 +18,7 @@ const URL = process.argv[3] || 'http://localhost:4173/';
   await page.waitForFunction(() => window.serifwriter);
 
   // Build a long book directly in IndexedDB.
-  const projectId = await page.evaluate(async () => {
+  const projectId = await page.evaluate(async (WORDS_PER_CHAPTER) => {
     const { repo } = window.serifwriter;
     const base = [
       'There is an hour before morning that belongs to no one. The streetlights have not yet given up, and the sky has not yet decided what color it will be. In that hour the world feels unfinished, as though it is waiting to be told what it is.',
@@ -36,7 +37,7 @@ const URL = process.argv[3] || 'http://localhost:4173/';
       const paras = [];
       let words = 0;
       let i = c;
-      while (words < 4000) {
+      while (words < WORDS_PER_CHAPTER) {
         let p = base[i % base.length] + ' ' + base[(i * 7 + 3) % base.length];
         if (i % 23 === 0) p += `[^n${i}]`;
         paras.push(p);
@@ -52,7 +53,7 @@ const URL = process.argv[3] || 'http://localhost:4173/';
       order: sections.map((s) => s.id), templateId: 'classic', overrides: {}, customCss: '', lastSectionId: sections[2].id, words: 0, ui: {} };
     await repo.createProject(project, sections);
     return id;
-  });
+  }, Math.ceil(WORDS / 30));
 
   const cdp = await context.newCDPSession(page);
   await cdp.send('Emulation.setCPUThrottlingRate', { rate: THROTTLE });
@@ -66,7 +67,7 @@ const URL = process.argv[3] || 'http://localhost:4173/';
   const pages = await page.evaluate(() => window.serifwriter.project().book.pageRefs.length);
 
   // Type in the middle of chapter 15.
-  await page.locator('.sb-item', { hasText: 'Chapter Title 15' }).click();
+  await page.locator('.sb-item').filter({ has: page.locator('.sb-title', { hasText: /^Chapter Title 15$/ }) }).click();
   await page.waitForTimeout(500);
   await page.evaluate(() => {
     const ta = document.querySelector('.editor-ta');

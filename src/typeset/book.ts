@@ -1,6 +1,6 @@
 import type { Project, Section, TemplateDef, TemplateSettings } from '../model/types.ts';
-import { renderSection, type Rendered, type TocEntry } from './sections.ts';
-import { paginate } from './paginate.ts';
+import { renderSection, renderSectionAsync, type Rendered, type TocEntry } from './sections.ts';
+import { paginate, type Layout } from './paginate.ts';
 import { applyBookRoot, effectiveSettings, getTemplate, injectTemplateCss } from '../templates/index.ts';
 import { ensureFonts } from './fonts.ts';
 import { formatLabel, hashString, toRoman, yieldToMain } from '../util.ts';
@@ -20,6 +20,9 @@ interface SecState {
   gen: number;
   toc: TocEntry[];
   tocKey: string;
+  /** What the current pages were laid out from, so the next layout can keep the pages an edit did not touch. */
+  layout?: Layout;
+  layoutSettings?: string;
 }
 
 export interface LayoutInfo {
@@ -60,7 +63,8 @@ export class BookLayout {
     this.view = view;
     this.measure = document.createElement('div');
     this.measure.setAttribute('aria-hidden', 'true');
-    this.measure.style.cssText = 'position:fixed;left:-30000px;top:0;visibility:hidden;pointer-events:none;width:20in;';
+    // Contained, so laying out a page being measured never makes the browser lay out anything else.
+    this.measure.style.cssText = 'position:fixed;left:-30000px;top:0;visibility:hidden;pointer-events:none;width:20in;height:40in;contain:strict;';
     document.body.appendChild(this.measure);
   }
 
@@ -246,7 +250,7 @@ export class BookLayout {
     let rendered: Rendered;
     performance.mark('sw-render-start');
     try {
-      rendered = renderSection(sec, ctx);
+      rendered = await renderSectionAsync(sec, ctx);
     } catch (e) {
       console.error('render failed', e);
       this.current = null;
@@ -254,15 +258,19 @@ export class BookLayout {
     }
     performance.measure(`sw-render ${sec.kind}`, 'sw-render-start');
     await yieldToMain();
+    if (st.gen !== gen || this.destroyed) { this.current = null; return; } // edited again while rendering
     // A changed chapter title or heading changes the contents page.
     const tk = hashString(sec.title + sec.content) + this.settingsKey;
     const tocChanged = sec.kind !== 'toc' && JSON.stringify(st.toc) !== JSON.stringify(rendered.toc);
     st.toc = rendered.toc;
     st.tocKey = tk;
+    let layout: Layout | undefined;
     const pages = await paginate(rendered, this.measure, {
       widows: this.settings.widows,
       orphans: this.settings.orphans,
       isCancelled: () => st.gen !== gen || this.destroyed,
+      prev: st.pages && st.layout && st.layoutSettings === this.settingsKey ? { pages: st.pages, layout: st.layout } : null,
+      done: (l) => { layout = l; },
     });
     this.current = null;
     if (!pages) return;
@@ -271,7 +279,10 @@ export class BookLayout {
     const old = st.pages;
     st.pages = pages;
     st.key = key;
-    if (old) for (const p of old) this.frames.get(p)?.remove();
+    st.layout = layout;
+    st.layoutSettings = this.settingsKey;
+    const kept = new Set(pages);
+    if (old) for (const p of old) if (!kept.has(p)) this.frames.get(p)?.remove();
     this.onChange(this.info());
     if (tocChanged) for (const s of this.sections) if (s.kind === 'toc') this.enqueue(s.id);
     this.scheduleAssemble();
