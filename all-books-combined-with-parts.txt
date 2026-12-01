@@ -1761,6 +1761,7 @@ P2: The doctrine of inerrancy is that the original texts of the Bible are inerra
     P2.1: The Chicago Statement holds that inspiration "applies only to the autographic text of Scripture." (Chicago Statement on Biblical Inerrancy, Article 10)
 P3: We do not have the original texts of the Bible.
     P3.1: The copies we have of the New Testament differ from one another in more places than there are words in it. (Ehrman 2005)
+        P3.1.1: An evangelical scholar of the text puts the variants near 400,000, against about 138,000 words in the Greek New Testament, while holding that most of them do not change the sense. (Wallace 2013)
 P4: That a text we do not have is inerrant cannot tell us which parts of the texts we have are true.
     P4.1: The reply that the texts we have are close to the originals grants that they are not the same, and does not tell us which of their propositions were in the originals.
 C: Therefore, the doctrine of inerrancy cannot tell us which parts of the Bible we have are true. (P1, P2, P3, P4)
