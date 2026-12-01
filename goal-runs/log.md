@@ -413,7 +413,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 397. 70.2 That Hinduism, as it is held by those who take the Puranas and epics as scripture, is true is unlikely
 - [x] 398. 70.3 A practice of Hinduism that holds no proposition about the world is not judged by these arguments
 - [x] 399. 70.4 We should not believe that Hinduism, as its orthodox schools hold it, is true
-- [ ] 400. 70.5 Not believing that Hinduism, as its orthodox schools hold it, is true is neither believing nor knowing that it is false
+- [x] 400. 70.5 Not believing that Hinduism, as its orthodox schools hold it, is true is neither believing nor knowing that it is false
 - [ ] 401. 70.6 What we should believe about Hinduism, as its orthodox schools hold it, would change if the evidence changed
 - [ ] 402. 71.1 That scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence
 - [ ] 403. 71.2 That the numbers of the Puranas are symbols has not been shown
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 399 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 400 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1888,4 +1888,7 @@ Sections done: 399 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 70.4 We should not believe that Hinduism, as its orthodox schools hold it, is true
+- Reviewed; no change.
+
+### 70.5 Not believing that Hinduism, as its orthodox schools hold it, is true is neither believing nor knowing that it is false
 - Reviewed; no change.
