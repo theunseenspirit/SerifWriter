@@ -491,7 +491,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 475. 102.1 A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires
 - [x] 476. 103.1 That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun
 - [x] 477. 103.3 The Kojiki and the Nihongi state at least one false proposition
-- [ ] 478. 103.4 Checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world
+- [x] 478. 103.4 Checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world
 - [ ] 479. 107.1 A sense of the kami in nature is not evidence that the kami exist
 - [ ] 480. 107.2 The length of the line of emperors does not show that it descends from the goddess of the sun
 - [ ] 481. 107.3 The common arguments for Shinto do not show that it is true, even together
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 477 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 478 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2122,4 +2122,7 @@ Sections done: 477 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 103.1 That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun
+- Reviewed; no change.
+
+### 103.4 Checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world
 - Reviewed; no change.
