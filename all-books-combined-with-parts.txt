@@ -6473,6 +6473,7 @@ P2: The Daodejing states that someone who speaks about the Dao knows it. (P2.1)
         P2.1.2: The Shiji states that Laozi wrote more than 5,000 words on the meaning of the Dao and its virtue. (Shiji 63)
     P2.2: The second states one who speaks about the Dao and knows it, and the first states that no one who speaks about it knows it.
     P2.3: That the first means only that the Dao cannot be told in full is less likely than the plain reading: the Daodejing states again that the sage teaches without speaking, "conveys his instructions without the use of speech," and praises "the teaching without words," which is said of not speaking, not of speaking in part. (Daodejing 2, 43, Legge 1891; 7.2)
+    P2.4: Early readers took the first as stating that the one who speaks does not know: the Tang poet Bai Juyi, quoting "those who speak do not know, those who know are silent," asked why, if Laozi knew, he wrote five thousand words. (Bai Juyi, "Reading Laozi"; 2.36)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other. (P1, P2, P3, P4)

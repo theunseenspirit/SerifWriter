@@ -46,7 +46,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 36. 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
 - [x] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
 - [x] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
-- [ ] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
+- [x] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
 - [ ] 40. 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
 - [ ] 41. 97.3 The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other
 - [ ] 42. 103.2 The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 38 of 500. Cases removed: 17. Cases added: 0. Sources added: 38.
+Sections done: 39 of 500. Cases removed: 17. Cases added: 0. Sources added: 39.
 
 ## Open questions
 
@@ -731,3 +731,8 @@ Sections done: 38 of 500. Cases removed: 17. Cases added: 0. Sources added: 38.
 
 ### 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
 - Reviewed; no change. Both lines are confirmed in Sant Singh Khalsa's translation: Guru Nanak's "What is called meat, and what is called green vegetables? What leads to sin?" (Ang 1289) and Kabir's "Who would cut his throat, to have meat with his bread?" (Ang 1374). Sikh readers differ on Ang 1289 (a mockery of ritual vegetarianism, or a warning against wrangling over diet), and on either reading it denies that meat as such is what leads to sin, which Kabir's line affirms; the plain reading is not beaten.
+
+### 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
+- Before: the case rested on the Daodejing's own words and the Shiji.
+- After: new P2.4 adds an early reader who took chapter 56 as the plain reading does: the Tang poet Bai Juyi (772–846), in "Reading Laozi," asks why, if Laozi knew, he wrote five thousand words (poem and its sense confirmed; translations differ in wording, so only the confirmed line is quoted). A mark of plain statement under 2.36 (early readers).
+- Sources added: Bai Juyi, "Reading Laozi" (1).
