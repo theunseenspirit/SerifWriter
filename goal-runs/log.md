@@ -167,7 +167,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 151. 2.18 A near-death experience is not evidence that a religion is true
 - [x] 152. 2.19 A religious text naming real places is not evidence that it is true
 - [x] 153. 2.20 A religious text surviving in many early manuscripts is not evidence that what it states is true
-- [ ] 154. 2.21 A religion's rapid spread is not evidence that it is true
+- [x] 154. 2.21 A religion's rapid spread is not evidence that it is true
 - [ ] 155. 2.22 A religious text's claimed fulfilled prophecies are not evidence that it is true
 - [ ] 156. 2.23 A religious text's claimed scientific foreknowledge is not evidence that it is true
 - [ ] 157. 2.24 A reported healing is not evidence that a religion is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 153 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 154 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1148,4 +1148,7 @@ Sections done: 153 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. The section draws its examples from several religions alike, and each step follows from what it cites.
 
 ### 2.20 A religious text surviving in many early manuscripts is not evidence that what it states is true
+- Reviewed; no change. The section draws its examples from several religions alike, and each step follows from what it cites.
+
+### 2.21 A religion's rapid spread is not evidence that it is true
 - Reviewed; no change. The section draws its examples from several religions alike, and each step follows from what it cites.
