@@ -408,7 +408,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 392. 69.10 The birth of the Kauravas does not show that ancient India knew of test-tube births
 - [x] 393. 69.11 The astras of the epics do not show that ancient India had guided missiles
 - [x] 394. 69.12 The head of Ganesha does not show that ancient India had plastic surgery
-- [ ] 395. 69.13 The common arguments for Hinduism do not show that it is true, even together
+- [x] 395. 69.13 The common arguments for Hinduism do not show that it is true, even together
 - [ ] 396. 70.1 That Hinduism, as its orthodox schools hold it, is true is unlikely
 - [ ] 397. 70.2 That Hinduism, as it is held by those who take the Puranas and epics as scripture, is true is unlikely
 - [ ] 398. 70.3 A practice of Hinduism that holds no proposition about the world is not judged by these arguments
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 394 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 395 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1873,4 +1873,7 @@ Sections done: 394 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 69.12 The head of Ganesha does not show that ancient India had plastic surgery
+- Reviewed; no change.
+
+### 69.13 The common arguments for Hinduism do not show that it is true, even together
 - Reviewed; no change.
