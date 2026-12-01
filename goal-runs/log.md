@@ -98,7 +98,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 85. 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
 - [x] 86. 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
 - [x] 87. 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
-- [ ] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
+- [x] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
 - [ ] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
 - [ ] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
 - [ ] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 87 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 88 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -934,3 +934,6 @@ Sections done: 87 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
 - Reviewed; no change. Vipassī's 80,000 years; lifespans falling from 80,000 to ten; the true teaching lasting five hundred years once women went forth (with Buddhaghosa's later reading of it as the first of five periods already set out and answered). Added to the open questions whether "the true teaching" (saddhamma) in Anguttara Nikaya 8.51 is better read as the realization of the teaching rather than its being taught, which would weaken the third case.
+
+### 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
+- Reviewed; no change. The newborn's seven strides and speech, weighed under 2.6; the Lotus Sutra as the Buddha's own words, against its composition in stages from about the 1st century BC (Williams 2009) and its Chinese translation of AD 286. The second case touches only Mahayana Buddhists, who hold the Lotus Sutra; 72.2 and 72.3 treat that distinction.
