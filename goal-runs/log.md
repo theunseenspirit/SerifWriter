@@ -483,7 +483,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 467. 97.6 We should not believe that Heaven gives and takes away the right to rule
 - [x] 468. 100.1 The order that Confucian teaching brought to societies does not show that Heaven gives the right to rule
 - [x] 469. 100.2 The comfort of the rites for the ancestors does not show that the dead receive them
-- [ ] 470. 100.3 The common arguments for Confucianism do not show that it is true, even together
+- [x] 470. 100.3 The common arguments for Confucianism do not show that it is true, even together
 - [ ] 471. 101.1 We should not believe that Confucianism, as the classics teach it, is true
 - [ ] 472. 101.2 The teaching of Confucius about how to live is not judged by these arguments
 - [ ] 473. 101.3 Not believing that Confucianism, as the classics teach it, is true is neither believing nor knowing that it is false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 470 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 471 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2102,3 +2102,6 @@ Sections done: 470 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ### 100.2 The comfort of the rites for the ancestors does not show that the dead receive them
 - Reviewed; no change.
+
+### 100.3 The common arguments for Confucianism do not show that it is true, even together
+- Punctuation of the list in P1 made to match the other common-arguments sections.
