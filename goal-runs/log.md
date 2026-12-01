@@ -127,7 +127,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 111. 1.8 Certainty is not evidence
 - [x] 112. 1.9 Faith is not evidence
 - [x] 113. 1.10 The comfort of believing is not evidence
-- [ ] 114. 1.11 Not knowing what explains an event is not evidence
+- [x] 114. 1.11 Not knowing what explains an event is not evidence
 - [ ] 115. 1.12 We should not believe dogmas
 - [ ] 116. 1.13 Our confidence in a proposition about the world should match the strength of the evidence for it
 - [ ] 117. 1.14 We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 113 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 114 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1024,4 +1024,7 @@ Sections done: 113 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Hebrews 11:1 matches the ESV; Newton's Query 31 and Laplace are cited as known.
 
 ### 1.10 The comfort of believing is not evidence
+- Reviewed; no change. Hebrews 11:1 matches the ESV; Newton's Query 31 and Laplace are cited as known.
+
+### 1.11 Not knowing what explains an event is not evidence
 - Reviewed; no change. Hebrews 11:1 matches the ESV; Newton's Query 31 and Laplace are cited as known.
