@@ -32,7 +32,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 22. 34.8 The Quran states propositions about Allah's decree and people's choices that cannot all be true
 - [x] 23. 34.9-removed The Quran states two propositions about changing Allah's words, one requiring the negation of the other
 - [x] 24. 34.9 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
-- [ ] 25. 34.10 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
+- [x] 25. 34.10 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
 - [ ] 26. 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
 - [ ] 27. 49.3 The scriptures of the Latter-day Saints state two propositions about the many wives of David and Solomon, one requiring the negation of the other
 - [ ] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 24 of 500. Cases removed: 14. Cases added: 0. Sources added: 32.
+Sections done: 25 of 500. Cases removed: 14. Cases added: 0. Sources added: 34.
 
 ## Open questions
 
@@ -665,3 +665,8 @@ Sections done: 24 of 500. Cases removed: 14. Cases added: 0. Sources added: 32.
 - Before: P2.1 cited 7.4, P1.1, a line about the ending of Mark, for the claim that the Gospels were copied centuries before Muhammad; the reply that 5:47 addressed the Christians of Jesus's own day was not answered.
 - After: P2.1 cites the manuscripts themselves, Codex Vaticanus and Codex Sinaiticus, both of the 4th century (dates confirmed). New P2.3.1 answers the "Jesus's day" reading from 5:43 and 7:157, which speak of the Torah and Gospel that people in Muhammad's day had "with them." Quotations checked against Pickthall.
 - Sources added: Codex Vaticanus and Codex Sinaiticus as dated witnesses; Quran 5:43 at P2.3.1 (2).
+
+### 34.10 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
+- Before: answered "abrogated in recitation, kept in ruling" only with the timing of Aisha's report.
+- After: new P2.2.2 meets the defender's Quranic grounds for that teaching, "abrogate or cause be forgotten" (2:106) and "save that which Allah willeth" (87:6–7): Aisha has the verse recited as Quran at Muhammad's death, after which nothing could be abrogated, and Umar speaks of the stoning verse as revealed and liable to be missed, not withdrawn. Wording of Sahih Muslim 1452 and Bukhari 6829 confirmed on sunnah.com; Quran checked against Pickthall.
+- Sources added: Quran 2:106 and 87:6–7 (2).

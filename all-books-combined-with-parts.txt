@@ -4042,6 +4042,7 @@ P2: The collections of hadith that Sunni Islam holds sound state that the Quran 
         P2.1.4: Neither verse is in the Quran we have.
     P2.2: A Quran from which verses recited as Quran are missing has not been kept.
         P2.2.1: That Allah took these verses out of recitation, and kept their rulings, is less likely than the plain reading: Aisha's report places the verse of five sucklings in the Quran as it was recited when Muhammad died, and revelation ended with his death: "This day have I perfected your religion for you." (Sahih Muslim 1452; Quran 5:3; 7.2)
+        P2.2.2: That the Quran itself allows Allah to cause verses to be forgotten, "Nothing of our revelation ... do we abrogate or cause be forgotten," and "thou shalt not forget, save that which Allah willeth," does not make the two agree: the verse of five sucklings was still recited as Quran when Muhammad died, after which nothing could be revealed or abrogated, and Umar speaks of the verse of stoning as something Allah revealed and people might later fail to find, not as something Allah had taken back. (Quran 2:106, 87:6–7; Sahih Muslim 1452; Bukhari 6829; 7.2)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other. (P1, P2, P3, P4)
