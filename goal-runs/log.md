@@ -269,7 +269,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 253. 7.5 The Bible cannot tell us which books belong in it
 - [x] 254. 7.10 If the Bible is true, the free will defense does not explain why there is evil
 - [x] 255. 7.13 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
-- [ ] 256. 7.18 The Bible stating a claim about the world does not guarantee that it is true
+- [x] 256. 7.18 The Bible stating a claim about the world does not guarantee that it is true
 - [ ] 257. 7.19 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
 - [ ] 258. 7.20 We should determine whether what the Bible states is true from outside the Bible
 - [ ] 259. 7.21 We should determine whether what the Bible states is true by evidence or reason
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 255 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 256 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1455,4 +1455,7 @@ Sections done: 255 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 - Reviewed; no change. 7.10 answers transworld depravity from the holy angels and the world to come; 7.13 rests on the grounding objection (Adams 1977).
 
 ### 7.13 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
+- Reviewed; no change. 7.10 answers transworld depravity from the holy angels and the world to come; 7.13 rests on the grounding objection (Adams 1977).
+
+### 7.18 The Bible stating a claim about the world does not guarantee that it is true
 - Reviewed; no change. 7.10 answers transworld depravity from the holy angels and the world to come; 7.13 rests on the grounding objection (Adams 1977).
