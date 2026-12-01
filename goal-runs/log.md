@@ -490,7 +490,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 474. 101.4 What we should believe about Confucianism, as the classics teach it, would change if the evidence changed
 - [ ] 475. 102.1 A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires
 - [ ] 476. 103.1 That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun
-- [ ] 477. 103.3 The Kojiki and the Nihongi state at least one false proposition
+- [x] 477. 103.3 The Kojiki and the Nihongi state at least one false proposition
 - [ ] 478. 103.4 Checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world
 - [ ] 479. 107.1 A sense of the kami in nature is not evidence that the kami exist
 - [ ] 480. 107.2 The length of the line of emperors does not show that it descends from the goddess of the sun
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 426 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 427 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1969,4 +1969,7 @@ Sections done: 426 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - P1 cited "any one of" a list of one section, with wording unlike that section's title. It now restates the cited section word for word, with P1.1 (a proposition and its negation cannot both be true), as 72.3 and 80.4 do.
 
 ### 93.3 The Daoist scriptures state at least one false proposition
+- P1 cited "any one of" a list of one section, with wording unlike that section's title. It now restates the cited section word for word, with P1.1 (a proposition and its negation cannot both be true), as 72.3 and 80.4 do.
+
+### 103.3 The Kojiki and the Nihongi state at least one false proposition
 - P1 cited "any one of" a list of one section, with wording unlike that section's title. It now restates the cited section word for word, with P1.1 (a proposition and its negation cannot both be true), as 72.3 and 80.4 do.
