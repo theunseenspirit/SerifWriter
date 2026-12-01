@@ -109,7 +109,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 96. 93.5 The Daoist scriptures state a proposition about long life that is unlikely
 - [x] 97. 98.1-removed The Confucian texts state a proposition about what things are made of that is unlikely
 - [x] 98. 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
-- [ ] 99. 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
+- [x] 99. 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
 - [ ] 100. 105.1 The Kojiki states at least one proposition about the early emperors that is unlikely
 - [ ] 101. 106.1 The Kojiki states at least one proposition about wonders that is unlikely
 - [ ] 102. 110.1 Reports of miracles since the Bible state at least one proposition about the world that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 98 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 99 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -976,3 +976,6 @@ Sections done: 98 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
 - Reviewed; no change. Mencius's true king every five hundred years (which Mencius himself found past due, "Judging numerically, the date is past") and the Yue Ling's unseasonable rain from wrong ordinances, each answered against the round-number and "teaching to keep the seasons" readings.
+
+### 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
+- Reviewed; no change. Onogoro from the brine of the spear, against the geology of Japan; Jimmu's accession in 660 BC, kept as a national founding day from 1873 (Ruoff 2010), against the archaeology of the Kofun period (Kidder 2007). Each answers the figurative and counted-back readings.
