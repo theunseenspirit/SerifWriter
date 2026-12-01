@@ -417,7 +417,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 401. 70.6 What we should believe about Hinduism, as its orthodox schools hold it, would change if the evidence changed
 - [x] 402. 71.1 That scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence
 - [x] 403. 71.2 That the numbers of the Puranas are symbols has not been shown
-- [ ] 404. 71.3 That a religion has its own means of knowing does not exempt the Hindu scriptures' claims about the world from evidence
+- [x] 404. 71.3 That a religion has its own means of knowing does not exempt the Hindu scriptures' claims about the world from evidence
 - [ ] 405. 72.1 That Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true
 - [ ] 406. 72.3 The Buddhist scriptures state at least one false proposition
 - [ ] 407. 72.4 Checked evidence is stronger than the Buddhist scriptures stating a claim about the world
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 403 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 404 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1901,3 +1901,6 @@ Sections done: 403 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ### 71.2 That the numbers of the Puranas are symbols has not been shown
 - P1 cited only P1.2; it now cites P1.1 too (Aryabhata reckoning the Kali age as a count), which supports that the numbers were taken as counts.
+
+### 71.3 That a religion has its own means of knowing does not exempt the Hindu scriptures' claims about the world from evidence
+- Reviewed; no change.
