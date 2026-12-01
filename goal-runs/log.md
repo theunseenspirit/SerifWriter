@@ -64,7 +64,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
 - [x] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
 - [x] 53. 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
-- [ ] 54. 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
+- [x] 54. 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
 - [ ] 55. 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
 - [ ] 56. 25.1 The Bible states at least one proposition about the time of Jesus that is unlikely
 - [ ] 57. 26.1 The Bible states at least one proposition about who wrote it that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 53 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
+Sections done: 54 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
 
 ## Open questions
 
@@ -808,3 +808,6 @@ Sections done: 53 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
 
 ### 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
 - Reviewed; no change. Both cases rest on population estimates by different scholars from settlement area (Broshi and Finkelstein 1992; Shiloh 1980), and both answer the reading of eleph as a small unit (as in Humphreys's and Mendenhall's readings) from the Bible's own sums of thousands and hundreds. Sources as cited were not each re-confirmed by search in this run.
+
+### 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
+- Reviewed; no change. It already answers the reading that the land was called by a later name, from the reason given for avoiding the road and from "the inhabitants of Philistia" in the song of the crossing. Sources as cited (Dothan 1982; Feldman et al. 2019) were not each re-confirmed by search in this run.
