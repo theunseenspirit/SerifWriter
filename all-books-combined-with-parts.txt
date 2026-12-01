@@ -5367,19 +5367,7 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Upanishads state two propositions about what was in the beginning, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 64.3 The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
-P1: The Laws of Manu state that injury the Veda prescribes is no injury: "the injury to moving creatures and to those destitute of motion, which the Veda has prescribed for certain occasions, is no injury at all." (Manu 5.44)
-    P1.1: Manu states that the Self-existent made animals for the sake of sacrifice, so that killing in sacrifice is not killing. (Manu 5.39)
-P2: The Laws of Manu state that injury the Veda prescribes is injury. (P2.1, P2.2)
-    P2.1: The Laws of Manu state that no meat is obtained without injury: "Meat can never be obtained without injury to living creatures." (Manu 5.48)
-    P2.2: Meat obtained by a sacrifice the Veda prescribes is obtained by the injury the Veda prescribes.
-        P2.2.1: The meat of a sacrifice the Veda prescribes is meat obtained by an injury that, by the first, is no injury, so the first requires that some meat is obtained without injury.
-        P2.2.2: That "no injury at all" means no injury that brings sin is less likely than the plain reading: both verses use the same word, himsa, with no word for sin, and Buhler held that 5.48 reworks an older verse, kept in the law book of Vasishtha, that ends: the killing for sacrifice is not killing. (Manu 5.44, 5.48; Vasishtha Dharmasutra 4.7; Buhler 1886; 7.2)
-P3: The second requires the negation of the first.
-P4: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, the Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other. (P1, P2, P3, P4)
-
-### 64.4 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
+### 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
 P1: The Mahabharata states that the armies at Kurukshetra were eighteen akshauhinis, each of 21,870 chariots, 21,870 elephants, 65,610 horse, and 109,350 foot. (Mahabharata, Adi Parva 2)
     P1.1: 18 x (21,870 + 21,870 + 65,610 + 109,350) = 3,936,600 chariots, elephants, horsemen, and foot soldiers.
 P2: The Mahabharata states that the armies at Kurukshetra were not eighteen akshauhinis, each of 21,870 chariots, 21,870 elephants, 65,610 horse, and 109,350 foot. (P2.1, P2.2)
@@ -5390,14 +5378,14 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 64.5 The Hindu scriptures state at least one false proposition
-P1: The Hindu scriptures state two propositions that cannot both be true. (any one of 64.2, 64.3, 64.4)
+### 64.4 The Hindu scriptures state at least one false proposition
+P1: The Hindu scriptures state two propositions that cannot both be true. (any one of 64.2, 64.3)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
 C: Therefore, the Hindu scriptures state at least one false proposition. (P1, P2, P3)
 
-### 64.6 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
-P1: The Hindu scriptures state at least one false proposition. (64.5)
+### 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
+P1: The Hindu scriptures state at least one false proposition. (64.4)
 P2: The Hindu scriptures do not state, of any proposition they state, that it is false.
 P3: If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false. (2.31)
 C1: So the Hindu scriptures stating a claim about the world cannot tell us whether the claim is false. (P1, P2, P3)
@@ -5416,7 +5404,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the sun
     P2.2: Evidence independent of the Hindu scriptures supports its negation: the sun is about 150 million kilometers from the earth, and the moon about 384,000 kilometers, so that the moon is nearer to the earth than the sun, and not farther. (International Astronomical Union 2012)
         P2.2.1: The moon passes between the earth and the sun in an eclipse of the sun.
         P2.2.2: If it were true, the moon would be farther than the sun, and could never pass in front of it. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (64.6; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (64.5; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Hindu scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: the distances have been measured by radar, and by lasers sent to mirrors left on the moon.
     P2.4: The Hindu scriptures state that Mount Meru, at the middle of the earth, is "eighty-four thousand Yojanas" high. (Vishnu Purana 2.2)
@@ -5424,7 +5412,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the sun
         P2.4.2: That Meru is a mountain of another plane, and not on the earth we map, is less likely than the plain reading: the same account places Bharata, the land where we live, in the same world as Meru, with the snowy mountains as its northern edge, and measures the lands between them. (P2.4.1; Vishnu Purana 2.2–2.3; 7.2)
     P2.5: Evidence independent of the Hindu scriptures supports its negation: the earth has been mapped from orbit, and its highest mountain, Everest, is about 8.8 kilometers high.
         P2.5.1: If it were true, a mountain hundreds of thousands of kilometers high would rise from the earth, and would be seen from everywhere and from space. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (64.6; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (64.5; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Hindu scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the earth has been photographed and mapped from orbit by many countries.
     P2.7: The Hindu scriptures state that the lands of the earth are ringed by seas of salt water, of sugar-cane juice, of wine, of clarified butter, of curds, of milk, and of fresh water. (Vishnu Purana 2.4)
@@ -5432,7 +5420,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the sun
         P2.7.2: That the seas are of other worlds is less likely than the plain reading: the series begins with the land where we live and the sea of salt water around it, a sea of our world, and goes outward from it in one count, with no sign of passing into another world. (P2.7.1; 7.2)
     P2.8: Evidence independent of the Hindu scriptures supports its negation: the seas of the earth are of salt water, and have been sailed and mapped all around the earth.
         P2.8.1: If it were true, ships sailing around the earth would cross seas of milk and of butter. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (64.6; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (64.5; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Hindu scriptures stating it.
         P2.9.2: The evidence for its negation is checked evidence: the oceans have been crossed, sampled, and mapped for centuries.
     P2.10: The Hindu scriptures state that the demon Rahu "to this day ... swalloweth Surya and Soma," the sun and the moon. (Mahabharata, Adi Parva 19)
@@ -5440,7 +5428,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the sun
         P2.10.2: That Rahu is a name for a shadow, and the story is a figure, is less likely than the plain reading: the Mahabharata tells how Rahu's head came to be cut off as he drank the ambrosia, and gives the quarrel that arose from it as the reason he still swallows the sun and the moon, and Indian astronomers argued against it as a belief that was held. (P2.10.1; Varahamihira, Brihat Samhita 5; 7.2)
     P2.11: Evidence independent of the Hindu scriptures supports its negation: an eclipse of the sun is the moon passing between the sun and the earth, and an eclipse of the moon is the earth's shadow falling on the moon, and both are foretold to the second from the motions of the earth and the moon. (Espenak and Meeus 2006)
         P2.11.1: If it were true, eclipses would come when Rahu chose, and could not be foretold to the second for thousands of years ahead. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (64.6; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (64.5; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the Hindu scriptures stating it.
         P2.12.2: The evidence for its negation is checked evidence: eclipses have been foretold, and seen as foretold, for centuries.
     P2.13: The Hindu scriptures state that the gods drink the ambrosia of the moon in the half of the month when it wanes. (Vishnu Purana 2.12)
@@ -5448,7 +5436,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the sun
         P2.13.2: That the drinking is a figure for the waning is less likely than the plain reading: the Purana gives it as the cause of the waning, day by day, and gives the waxing a cause of its own, the sun filling the moon again with a ray, as one cause is set against another. (P2.13.1; Vishnu Purana 2.12; 7.2)
     P2.14: Evidence independent of the Hindu scriptures supports its negation: the phases of the moon are the part of its sunlit half that faces the earth, which changes as the moon goes around the earth.
         P2.14.1: If it were true, the moon would lose substance as it wanes, and its size and mass would change through the month. (1.27)
-    P2.15: The evidence for it is weaker than the evidence for its negation. (64.6; P2.15.1, P2.15.2)
+    P2.15: The evidence for it is weaker than the evidence for its negation. (64.5; P2.15.1, P2.15.2)
         P2.15.1: The evidence for it is the Hindu scriptures stating it.
         P2.15.2: The evidence for its negation is checked evidence: the size and mass of the moon have been measured, and do not change with its phases.
 C: Therefore, the Hindu scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely. (P1, P2)
@@ -5462,7 +5450,7 @@ P2: The Hindu scriptures state at least one proposition about the past for which
         P2.1.3: That the years are not years of the sun is less likely than the plain reading: the same law book says when its years are years of the gods, and does not say it here, and these are the years of men's lives, which are lived in the years of the sun. (P2.1.2; Manu 1.83; 7.2)
     P2.2: Evidence independent of the Hindu scriptures supports its negation: the longest human life whose dates are recorded is 122 years, and the remains of people from every age show no one who lived longer than people live now. (Robine and Allard 1998)
         P2.2.1: If it were true, the remains of people of earlier ages would show lives of hundreds of years. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (64.6; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (64.5; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Hindu scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: the ages of skeletons are found by methods checked against people of known age.
     P2.4: The Hindu scriptures state that Rama ruled for eleven thousand years. (Ramayana, Bala Kanda 1; Yuddha Kanda 128)
@@ -5470,7 +5458,7 @@ P2: The Hindu scriptures state at least one proposition about the past for which
         P2.4.2: That the years are years of the gods, or a figure for a long reign, is less likely than the plain reading: years of the gods would make the reign longer, since a year of men is a day and a night of the gods, and the Ramayana gives the eleven thousand years twice, as a count. (P2.4.1; Manu 1.67; 7.2)
     P2.5: Evidence independent of the Hindu scriptures supports its negation: the longest human life whose dates are recorded is 122 years, and the remains of people from every age show no one who lived longer than people live now. (Robine and Allard 1998)
         P2.5.1: If it were true, a man would have reigned longer than all of recorded history. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (64.6; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (64.5; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Hindu scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the records of birth and death of the oldest people have been checked.
     P2.7: The Hindu scriptures state that the bridge that Rama's army built to Lanka was a hundred yojanas long and ten wide. (Ramayana, Yuddha Kanda 22)
@@ -5479,7 +5467,7 @@ P2: The Hindu scriptures state at least one proposition about the past for which
         P2.7.3: That Lanka lay far out in the sea, and is now lost, is less likely than its negation: the sea south of India is deep ocean apart from Sri Lanka and the small coral islands of the Maldives, and holds no sunken land of a size to bear a kingdom. (P2.7.1; 7.2)
     P2.8: Evidence independent of the Hindu scriptures supports its negation: the shoals between India and Sri Lanka are about 48 kilometers long, and the narrowest sea between the two is about 50 kilometers wide, while a hundred yojanas is from about 800 to about 1,500 kilometers.
         P2.8.1: If it were true, the sea between India and Lanka would be hundreds of kilometers wide where the bridge was built. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (64.6; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (64.5; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Hindu scriptures stating it.
         P2.9.2: The evidence for its negation is checked evidence: the coasts and the floor of the sea between India and Sri Lanka have been mapped.
     P2.10: The Hindu scriptures state that 1,660,020,000 men fell in the battle of Kurukshetra. (Mahabharata, Stri Parva 26)
@@ -5487,7 +5475,7 @@ P2: The Hindu scriptures state at least one proposition about the past for which
         P2.10.2: That the number is a figure for a great many is less likely than the plain reading: it is given to the ten thousand, 1,660,020,000, with a second count of those who escaped, in answer to a king's question how many fell, and a figure for a great many is not given to its last places. (P2.10.1; 7.2)
     P2.11: Evidence independent of the Hindu scriptures supports its negation: the whole human population of the world about 1000 BC is estimated at about 50 million, so that more than thirty times the people of the world would have died. (McEvedy and Jones 1978)
         P2.11.1: If it were true, more men would have died in one battle than lived on the whole earth at the time. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (64.6; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (64.5; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the Hindu scriptures stating it.
         P2.12.2: The evidence for its negation is checked evidence: the estimates of past population are made from many independent records and remains, and though they differ, all are far below a billion.
     P2.13: The Hindu scriptures state that the four classes came from the body of Purusha, and that "from his feet the Sudra was produced." (Rig Veda 10.90.12)
@@ -5495,7 +5483,7 @@ P2: The Hindu scriptures state at least one proposition about the past for which
         P2.13.2: That the hymn is a figure for the order of society, and not an account of where the classes came from, is less likely than the plain reading: the hymn is an account of creation, in which the moon, the sun, the sky, and the earth also come from Purusha's body, and the Laws of Manu read it as creation and ground the duties of the classes on it. (Rig Veda 10.90.13–14; P2.13.1; 7.2)
     P2.14: Evidence independent of the Hindu scriptures supports its negation: the genomes of the peoples of India show that their groups formed from the mixing of two ancestral peoples between about 4,200 and 1,900 years ago, after which marriage within each group became the rule. (Moorjani et al. 2013)
         P2.14.1: If it were true, the classes would have been separate from the start, and their genomes would not show a mixing that ended about 1,900 years ago. (1.27)
-    P2.15: The evidence for it is weaker than the evidence for its negation. (64.6; P2.15.1, P2.15.2)
+    P2.15: The evidence for it is weaker than the evidence for its negation. (64.5; P2.15.1, P2.15.2)
         P2.15.1: The evidence for it is the Hindu scriptures stating it.
         P2.15.2: The evidence for its negation is checked evidence: the genomes were read by different laboratories, and later studies agree. (Narasimhan et al. 2019)
 C: Therefore, the Hindu scriptures state at least one proposition about the past that is unlikely. (P1, P2)
@@ -5509,21 +5497,21 @@ P2: The Hindu scriptures state at least one proposition about wonders and who wr
         P2.1.1: That the leap was by a power the gods gave him does not make the account agree with the evidence: it grants that a body crossed hundreds of kilometers of sea in one bound, which is what the evidence of how events usually go stands against. (P2.1; 2.6, P3; 7.2)
     P2.2: Evidence independent of the Hindu scriptures supports its negation: the longest leap by a human is under 9 meters, and no animal leaps more than a small number of its own lengths, and how events usually go is supported by much evidence. (2.6, P3)
         P2.2.1: If it were true, a body would have crossed hundreds of kilometers of sea in one leap. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (64.6; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (64.5; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Hindu scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: leaping by humans and animals has been measured in many studies.
     P2.4: The Hindu scriptures state that Krishna held up the hill Govardhana on one finger for seven days, to shelter the people of Vraja from the rain. (Bhagavata Purana 10.25)
         P2.4.1: That the hill was lifted by Krishna's power as God does not make the account agree with the evidence: it grants that a ridge of rock was lifted from the earth and held up for seven days, which is what the evidence of how events usually go stands against. (P2.4; 2.6, P3; 7.2)
     P2.5: Evidence independent of the Hindu scriptures supports its negation: Govardhana is a ridge of rock about 8 kilometers long near Mathura, and no mass of rock of that size has been lifted from the earth, and how events usually go is supported by much evidence. (2.6, P3)
         P2.5.1: If it were true, the rocks of the ridge would show that they were torn from their bed and set down again. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (64.6; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (64.5; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Hindu scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the ridge is of rock in place, studied like any other ridge.
     P2.7: The Hindu scriptures state that the sage Vyasa composed the Mahabharata and taught it to his disciples. (Mahabharata, Adi Parva 1)
         P2.7.1: That Vyasa is a name for the line of those who handed it down is less likely than the plain reading: the epic gives Vyasa a birth and a family, the son of Satyavati and the father of Dhritarashtra and Pandu, and tells of him teaching the epic to named disciples, as one man does. (Mahabharata, Adi Parva; P2.7; 7.2)
     P2.8: Evidence independent of the Hindu scriptures supports its negation: the Mahabharata was composed and added to over many centuries, from about 400 BC to about AD 400, as the layers of its language and its many versions show. (Brockington 1998)
         P2.8.1: If it were true, the epic would be the work of one time and one hand, and would not show layers of language centuries apart. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (64.6; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (64.5; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Hindu scriptures stating it.
         P2.9.2: The evidence for its negation is checked evidence: the critical edition of the Mahabharata compared more than a thousand manuscripts. (Sukthankar 1933)
 C: Therefore, the Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely. (P1, P2)
@@ -5538,7 +5526,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the riv
         P2.1.2: That Shesha is a figure for what upholds the world is less likely than the plain reading: the Purana gives his yawning as the cause of earthquakes, which gives the serpent a body that moves and shakes what it holds. (P2.1.1; 7.2)
     P2.2: Evidence independent of the Hindu scriptures supports its negation: the earth is held up by no body; it moves in orbit around the sun, and has been seen from space with nothing beneath it.
         P2.2.1: If it were true, something would be seen holding up the earth. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (64.6; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (64.5; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Hindu scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: the earth has been photographed from space by many countries.
     P2.4: The Hindu scriptures state that the Ganges flows from the foot of Vishnu, falls on Mount Meru, and divides there into four rivers. (Vishnu Purana 2.2, 2.8)
@@ -5546,7 +5534,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the riv
         P2.4.2: That the account speaks of a heavenly Ganges is less likely than the plain reading: it has one of the four rivers, the Alakananda, flow south into Bharata, the land where we live, where the Alakananda is a river that joins the Ganges in the Himalaya. (P2.4.1; 7.2)
     P2.5: Evidence independent of the Hindu scriptures supports its negation: the Ganges rises from the Gangotri glacier in the Himalaya, and is fed by snow and rain.
         P2.5.1: If it were true, the source of the Ganges would be a mountain at the middle of the earth. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (64.6; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (64.5; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Hindu scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the source of the Ganges has been mapped and visited.
     P2.7: The Hindu scriptures state that a fish warned Manu, "A flood will carry away all these creatures," and that the flood swept away all creatures but Manu. (Satapatha Brahmana 1.8.1)
@@ -5554,7 +5542,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the riv
         P2.7.2: That the flood was in one region is less likely than the plain reading: the fish says the flood "will carry away all these creatures," and the account gives Manu, the one survivor, as the father of "this race of Manu," which no flood of one region would make him. (P2.7, P2.7.1; 7.2)
     P2.8: Evidence independent of the Hindu scriptures supports its negation: no layer of a flood that covered the earth is found, and the peoples of the earth go back unbroken through any time it could be set. (17.1, C)
         P2.8.1: If it were true, every people would descend from Manu, and one flood layer would cover the earth. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (64.6; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (64.5; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Hindu scriptures stating it.
         P2.9.2: The evidence for its negation is checked evidence: the layers of the earth and the genomes of its peoples have been studied around the world.
     P2.10: The Hindu scriptures state that the earth is a disc of seven island-continents ringed by seas, 500 million yojanas across. (Bhagavata Purana 5.20)
@@ -5562,7 +5550,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the riv
         P2.10.2: That the disc is a map of the heavens, and not of the earth, is less likely than the plain reading: its first island-continent is Jambudvipa, with Bharata, the land where we live, in it, and the Puranas set the sun and the moon above it at distances of their own. (P2.10.1; 65.1, P2.1; 7.2)
     P2.11: Evidence independent of the Hindu scriptures supports its negation: the earth is a ball about 12,742 kilometers across, and its lands and seas have been mapped.
         P2.11.1: If it were true, the earth would be a flat disc wider than the distance to the sun. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (64.6; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (64.5; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the Hindu scriptures stating it.
         P2.12.2: The evidence for its negation is checked evidence: the size of the earth has been measured since Eratosthenes.
     P2.13: The Hindu scriptures state that Indra slew Vritra and "let loose to flow the Seven Rivers." (Rig Veda 1.32.12)
@@ -5570,7 +5558,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the riv
         P2.13.2: That the hymn is a figure for the coming of the rains is less likely than the plain reading: it declares the slaying of Vritra as a deed, the first that Indra achieved, done by a god to whom the hymns are offered so that he will act for those who offer them. (P2.13.1; 7.2)
     P2.14: Evidence independent of the Hindu scriptures supports its negation: rivers flow from rain and melting snow by the water cycle, and their flow follows the monsoon and the seasons.
         P2.14.1: If it were true, the flow of the rivers would follow the deeds of gods, and not the weather. (1.27)
-    P2.15: The evidence for it is weaker than the evidence for its negation. (64.6; P2.15.1, P2.15.2)
+    P2.15: The evidence for it is weaker than the evidence for its negation. (64.5; P2.15.1, P2.15.2)
         P2.15.1: The evidence for it is the Hindu scriptures stating it.
         P2.15.2: The evidence for its negation is checked evidence: the flow of the rivers of India is measured every day.
 C: Therefore, the Hindu scriptures state at least one proposition about the earth, the rivers, and the flood that is unlikely. (P1, P2)
@@ -5584,7 +5572,7 @@ P2: The Hindu scriptures state at least one proposition about births and feats f
         P2.1.1: That the mountain was carried by a power the gods gave him does not make the account agree with the evidence: it grants that a mountain was lifted and carried from the Himalaya to Lanka in a night, which is what the evidence of how events usually go stands against. (P2.1; 2.6, P3; 7.2)
     P2.2: Evidence independent of the Hindu scriptures supports its negation: no body lifts and carries a mountain, and how events usually go is supported by much evidence. (2.6, P3)
         P2.2.1: If it were true, a mountain would be missing from the Himalaya and found in Lanka. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (64.6; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (64.5; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Hindu scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: the mountains of the Himalaya and of Sri Lanka have been mapped.
     P2.4: The Hindu scriptures state that Drona was born from a pot in which his father's seed was kept. (Mahabharata, Adi Parva, Sambhava Parva)
@@ -5592,7 +5580,7 @@ P2: The Hindu scriptures state at least one proposition about births and feats f
         P2.4.2: That the pot is a figure for a womb is less likely than the plain reading: the epic gives the pot as the reason for his name, Drona, "the pot," and tells that his father's seed was kept in a pot, as in a vessel, not a woman. (P2.4, P2.4.1; 7.2)
     P2.5: Evidence independent of the Hindu scriptures supports its negation: a human child grows only in a womb, and how events usually go is supported by much evidence. (2.6, P3)
         P2.5.1: If it were true, a child would grow from seed kept in a pot. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (64.6; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (64.5; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Hindu scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the growth of the human embryo has been studied in many laboratories.
     P2.7: The Hindu scriptures state that Gandhari brought forth "a hard mass of flesh like unto an iron ball," which, divided and kept in pots of clarified butter, became a hundred sons. (Mahabharata, Adi Parva 115)
@@ -5600,7 +5588,7 @@ P2: The Hindu scriptures state at least one proposition about births and feats f
         P2.7.2: That the pots are a figure for wombs is less likely than the plain reading: the account tells how the mass was divided into a hundred and one parts, set in pots of clarified butter, and kept for two years, which is said of pots, after Gandhari's own womb had borne the mass. (P2.7, P2.7.1; 7.2)
     P2.8: Evidence independent of the Hindu scriptures supports its negation: a mass of flesh cut into parts does not grow into children, and how events usually go is supported by much evidence. (2.6, P3)
         P2.8.1: If it were true, a hundred children would grow from pieces of flesh in pots. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (64.6; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (64.5; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Hindu scriptures stating it.
         P2.9.2: The evidence for its negation is checked evidence: the growth of the human embryo has been studied in many laboratories.
 C: Therefore, the Hindu scriptures state at least one proposition about births and feats that is unlikely. (P1, P2)
@@ -5779,8 +5767,8 @@ C: Therefore, what we should believe about Hinduism, as its orthodox schools hol
 ### 71.1 That scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence
 P1: The Nyaya Sutras define the testimony that is a means of knowing as "the instructive assertion of a reliable person." (Nyaya Sutras 1.1.7)
 P2: If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false. (2.31)
-P3: The Hindu scriptures state at least one false proposition, and do not state which. (64.5; 64.6, P2)
-P4: Checked evidence is stronger than the Hindu scriptures stating a claim about the world. (64.6)
+P3: The Hindu scriptures state at least one false proposition, and do not state which. (64.4; 64.5, P2)
+P4: Checked evidence is stronger than the Hindu scriptures stating a claim about the world. (64.5)
 C: Therefore, that scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence. (P1, P2, P3, P4)
 
 ### 71.2 That the numbers of the Puranas are symbols has not been shown

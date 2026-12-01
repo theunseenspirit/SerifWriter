@@ -40,8 +40,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 30. 49.6-removed The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
 - [x] 31. 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
 - [x] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
-- [ ] 33. 64.3 The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
-- [ ] 34. 64.4 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
+- [x] 33. 64.3-removed The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
+- [ ] 34. 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
 - [ ] 35. 72.2 The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
 - [ ] 36. 72.3 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
 - [ ] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
@@ -394,8 +394,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 378. 63.13 That deeds bear fruit in later lives is unlikely
 - [ ] 379. 63.14 The argument from the growth of the human population does not show that beings are not reborn
 - [ ] 380. 64.1 That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true
-- [ ] 381. 64.5 The Hindu scriptures state at least one false proposition
-- [ ] 382. 64.6 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
+- [ ] 381. 64.4 The Hindu scriptures state at least one false proposition
+- [ ] 382. 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
 - [ ] 383. 69.1 The time scales of the Puranas do not show that they came from knowledge beyond their time
 - [ ] 384. 69.2 The figure of Sayana does not show that the Vedas knew the speed of light
 - [ ] 385. 69.3 The argument that the Vedas have no author does not show that what they state is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 32 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
+Sections done: 33 of 500. Cases removed: 16. Cases added: 0. Sources added: 37.
 
 ## Open questions
 
@@ -705,3 +705,8 @@ Sections done: 32 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
 
 ### 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
 - Reviewed; no change. Commentators who defend the texts read Chandogya 6.2.1's rejected view as the Buddhist void (Madhva) or read the "non-existent" of 3.19.1 and Taittiriya 2.7 as the unmanifest (Shankara), but the same Upanishad states "In the beginning this was non-existent" as its own teaching in 3.19.1 and rejects it as what "others say" in 6.2.1, so the plain reading is not beaten. Whether the Sanskrit of 3.19.1 and 6.2.1 is word for word the same could not be confirmed here; added to the open questions.
+
+### 64.3 (old numbering) The Laws of Manu state two propositions about the meat of sacrifice: section removed
+- Before: "the injury ... which the Veda has prescribed ... is no injury at all" (Manu 5.44) against "Meat can never be obtained without injury to living creatures" (Manu 5.48).
+- Removed, with the reason: Manu's own framing makes the first a judgment about guilt, not a denial that harm is done: "killing in sacrifice is not killing" (5.39), and the verses that follow speak of what the injurer earns (5.45–47). The older form of the saying that the section itself cites ends "the killing for sacrifice is not killing" (Vasishtha 4.7, as Bühler notes), which grants the killing and denies the guilt. On that better-supported reading the two verses use "injury" in two senses and do not meet.
+- Renumbered: 64.4–64.6 are now 64.3–64.5; the "any one of" list in the new 64.4 is rebuilt (64.2, 64.3), and every citation of 64.5 and 64.6 in chapters 65–71 updated.
