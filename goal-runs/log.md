@@ -307,7 +307,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 291. 31.3 A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires
 - [x] 292. 32.1 We should not believe that Christianity is true
 - [x] 293. 32.2 Not believing that Christianity is true is neither believing nor knowing that it is false
-- [ ] 294. 32.3 What we should believe about Christianity would change if the evidence changed
+- [x] 294. 32.3 What we should believe about Christianity would change if the evidence changed
 - [ ] 295. 33.1 Not believing that God exists does not require faith
 - [ ] 296. 33.2 The method of these books does not assume that miracles cannot happen
 - [ ] 297. 33.3 The arguments of these books do not require that Jesus did not exist
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 293 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 294 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1570,4 +1570,7 @@ Sections done: 293 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 - Reviewed; no change. Each line follows from what it cites.
 
 ### 32.2 Not believing that Christianity is true is neither believing nor knowing that it is false
+- Reviewed; no change. Each line follows from what it cites.
+
+### 32.3 What we should believe about Christianity would change if the evidence changed
 - Reviewed; no change. Each line follows from what it cites.
