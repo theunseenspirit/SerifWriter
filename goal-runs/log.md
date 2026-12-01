@@ -63,7 +63,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
 - [x] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
 - [x] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
-- [ ] 53. 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
+- [x] 53. 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
 - [ ] 54. 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
 - [ ] 55. 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
 - [ ] 56. 25.1 The Bible states at least one proposition about the time of Jesus that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 52 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
+Sections done: 53 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
 
 ## Open questions
 
@@ -805,3 +805,6 @@ Sections done: 52 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
 
 ### 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
 - Reviewed; no change. Both cases (Samaria and Sennacherib eight years apart; Pekahiah and Pekah twenty-two years after Menahem's tribute) rest on Assyrian records fixed by the eponym list and its eclipse, by several independent documents, and each already answers the co-regency or rival-reign reading that defenders of the chronology use. Sources as cited were not each re-confirmed by search in this run.
+
+### 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
+- Reviewed; no change. Both cases rest on population estimates by different scholars from settlement area (Broshi and Finkelstein 1992; Shiloh 1980), and both answer the reading of eleph as a small unit (as in Humphreys's and Mendenhall's readings) from the Bible's own sums of thousands and hundreds. Sources as cited were not each re-confirmed by search in this run.
