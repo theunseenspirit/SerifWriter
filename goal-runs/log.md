@@ -14,7 +14,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 4. 7.9-removed The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
 - [x] 5. 7.9 The Bible states propositions about God and Jesus that cannot all be true
 - [x] 6. 7.10-removed The Bible states two propositions about what is possible for God, one requiring the negation of the other
-- [ ] 7. 7.11 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
+- [x] 7. 7.11 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
 - [ ] 8. 7.12 The doctrine of the Trinity states propositions that cannot all be true
 - [ ] 9. 7.14 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
 - [x] 10. 7.16-removed The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 7 of 500. Cases removed: 7. Cases added: 0. Sources added: 12.
+Sections done: 8 of 500. Cases removed: 7. Cases added: 0. Sources added: 14.
 
 ## Open questions
 
@@ -563,3 +563,8 @@ Sections done: 7 of 500. Cases removed: 7. Cases added: 0. Sources added: 12.
 - Before: "you can do all things" (Job 42:2; Matthew 19:26) against God's being unable to do otherwise than he has declared (Isaiah 46:10, with the fixed past of the foreknowledge section).
 - Removed, with the reason: Job 42:2 joins "you can do all things" to "no purpose of yours can be thwarted", so in its own words God's power is his purposes' not failing, and keeping what he has declared is that; the case also leaned on the same reading of "all things" as the removed section above.
 - Renumbered after both removals: 7.11–7.15 are now 7.10–7.14, and 7.17–7.24 are now 7.15–7.22, with every citation updated; the plan uses the new numbers. The prose mention "answered in 7.10" was in the removed section.
+
+### 7.11 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
+- Before: P5 rested on one philosopher (Kretzmann 1966), and the B-theory reply, that tenseless knowledge of every time is knowledge of what is true now, went unanswered.
+- After: P3.2 answers it with the essential indexical (Perry 1979). P5.1 adds an independent source of a different leaning: William Lane Craig, an evangelical apologist, argues that a timeless God cannot know tensed facts and so has been in time since creation ("Omniscience, Tensed Facts, and Divine Eternity", Faith and Philosophy 2000).
+- Sources added: Perry 1979 (Noûs 13); Craig 2000 (2).

@@ -2248,9 +2248,11 @@ P2: The Bible states that God does not change: "For I the LORD do not change," a
     P2.1: That "do not change" is to God's character, not to what he knows, is less likely than the plain reading: the Bible sets God's sameness against the wearing out of heaven and earth, "You will change them like a robe, and they will pass away, but you are the same," which is a change in being, not in character. (Psalm 102:26–27; 7.2)
 P3: To know everything is to know what is true now.
     P3.1: That God knows every time from outside time, without knowing which time is now, does not make the two agree: a God who does not know which time is now does not know what is true now, such as that it is now morning, and so does not know everything. (7.2)
+    P3.2: That knowing, of every time, what is true at that time is knowing what is true now does not make the two agree: one can know that it is morning at nine o'clock on a given day without knowing that it is now morning, as one can know facts about a person without knowing that one is that person. (Perry 1979; 7.2)
 P4: What is true now changes: that it is now morning is true, and later it is not.
 C1: So if God knows everything, what God knows changes. (P1, P3, P4)
 P5: A being whose knowledge changes changes. (Kretzmann 1966)
+    P5.1: A Christian philosopher who defends God's existence draws the same conclusion: a timeless God cannot know tensed facts, so God has been in time since creation. (Craig 2000)
 C2: So the Bible states that God knows everything, which requires that God changes, and that God does not change. (P2, C1, P5)
 P6: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states propositions about God's knowledge and God's changelessness that cannot both be true. (C2, P6)
