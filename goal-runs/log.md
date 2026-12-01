@@ -300,7 +300,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 284. 30.16 What Jesus taught about the Bible does not show that the Bible is true
 - [x] 285. 30.17 The argument from a revelation to a whole nation does not show that the revelation at Sinai happened
 - [x] 286. 30.18 The argument from the unity of the Bible does not show that the Bible is from God
-- [ ] 287. 30.19 Claims that the Bible foretold modern science are not evidence that it is from God
+- [x] 287. 30.19 Claims that the Bible foretold modern science are not evidence that it is from God
 - [ ] 288. 30.20 The common arguments for Christianity do not show that it is true, even together
 - [ ] 289. 31.1 On both conservative and liberal readings of the Bible, that Christianity is true is unlikely
 - [ ] 290. 31.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 286 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 287 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1549,4 +1549,7 @@ Sections done: 286 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 - Reviewed; no change. Premises follow from what they cite; counts (Guru Granth Sahib contributors, canon sizes) and the Franklin–Folger chart are already sourced.
 
 ### 30.18 The argument from the unity of the Bible does not show that the Bible is from God
+- Reviewed; no change. Premises follow from what they cite; counts (Guru Granth Sahib contributors, canon sizes) and the Franklin–Folger chart are already sourced.
+
+### 30.19 Claims that the Bible foretold modern science are not evidence that it is from God
 - Reviewed; no change. Premises follow from what they cite; counts (Guru Granth Sahib contributors, canon sizes) and the Franklin–Folger chart are already sourced.
