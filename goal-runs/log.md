@@ -18,7 +18,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 8. 7.12 The doctrine of the Trinity states propositions that cannot all be true
 - [x] 9. 7.14 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
 - [x] 10. 7.16-removed The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
-- [ ] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
+- [x] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
 - [ ] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
 - [ ] 13. 7.17 The Bible states prophecies, and states that what they foretold did not happen
 - [ ] 14. 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 10 of 500. Cases removed: 7. Cases added: 0. Sources added: 17.
+Sections done: 11 of 500. Cases removed: 7. Cases added: 0. Sources added: 18.
 
 ## Open questions
 
@@ -581,3 +581,8 @@ Sections done: 10 of 500. Cases removed: 7. Cases added: 0. Sources added: 17.
 - Before: the fixity of the past (P3) was stated without its source, and Plantinga's Ockhamist reply, counterfactual power over the past, went unanswered.
 - After: P3 cites Pike 1965 (Philosophical Review 74), where the argument was first set out. New P3.2.1 answers Plantinga 1986 ("On Ockham's Way Out", Faith and Philosophy): a power to act so that Jesus would never have said it is a power over what God did, which Isaiah 43:13, as the section already reads it, denies to anyone.
 - Sources added: Pike 1965; Plantinga 1986 (2).
+
+### 7.15 The Bible states propositions about God's will to save that cannot all be true
+- Before: the section answered the free-will reply (God wants something else more) but not the Calvinist reply that "all people" in 1 Timothy 2:4 means people of all kinds.
+- After: P1.2 adds Ezekiel 18:23, where the wish that the wicked "turn from his way and live" is stated of each wicked man, and P1.3 uses it against the "all kinds" reading. P2.1 shows that "he does all that he pleases" (Psalm 115:3, 135:6) and "Have I any pleasure in the death of the wicked" (Ezekiel 18:23) use the same Hebrew verb, chaphets (checked in the Westminster Leningrad Codex), which closes the gap between what God wants and what he does.
+- Sources added: Ezekiel 18:23 (1).

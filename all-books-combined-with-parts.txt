@@ -2317,7 +2317,10 @@ C: Therefore, the Bible states propositions about God's foreknowledge and people
 ### 7.15 The Bible states propositions about God's will to save that cannot all be true
 P1: The Bible states that God wants all people to be saved: "who desires all people to be saved," and "not wishing that any should perish." (1 Timothy 2:4; 2 Peter 3:9)
     P1.1: "All people" is to every person, since Christ "gave himself as a ransom for all." (1 Timothy 2:6)
+    P1.2: The Bible states it again of the wicked who die: "Have I any pleasure in the death of the wicked, declares the Lord GOD, and not rather that he should turn from his way and live?" (Ezekiel 18:23; 2.36)
+    P1.3: That "all people" means people of all kinds, not every person, is less likely than the plain reading: the same wish is stated of "the wicked" one by one, "that he should turn from his way and live." (Ezekiel 18:23; P1.2; 7.2)
 P2: The Bible states that God does whatever he wants: "he does all that he pleases," and "Whatever the LORD pleases, he does, in heaven and on earth." (Psalm 115:3, 135:6)
+    P2.1: "Pleases" in Psalm 115:3 and 135:6 is the Hebrew chaphets, the verb of "Have I any pleasure in the death of the wicked," so what God takes pleasure in and what he does are stated with the same word. (Ezekiel 18:23)
 P3: The Bible states that not all people are saved: "the gate is wide and the way is easy that leads to destruction, and those who enter by it are many." (Matthew 7:13)
     P3.1: "Destruction" is to those not saved, who "go away into eternal punishment." (Matthew 25:46)
 C1: So the Bible states that God does all he wants, that he wants all to be saved, and that not all are saved. (P1, P2, P3)
