@@ -239,7 +239,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 223. 4.50 The argument from final causes does not show that God exists
 - [x] 224. 4.51 The argument from the world as an interacting whole does not show that God exists
 - [x] 225. 4.52 The argument from truth does not show that God exists
-- [ ] 226. 4.53 The argument from conscience does not show that God exists
+- [x] 226. 4.53 The argument from conscience does not show that God exists
 - [ ] 227. 4.54 The argument from karma does not show that God exists
 - [ ] 228. 4.55 The common philosophical arguments for God do not show that God exists, even together
 - [ ] 229. 5.1 Suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 225 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 226 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1365,4 +1365,7 @@ Sections done: 225 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 4.52 The argument from truth does not show that God exists
+- Reviewed; no change.
+
+### 4.53 The argument from conscience does not show that God exists
 - Reviewed; no change.
