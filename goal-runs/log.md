@@ -184,7 +184,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 168. 2.35 If a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely
 - [x] 169. 2.36 A mark of plain statement is evidence that a text states a proposition, and does not say it only as a figure
 - [x] 170. 3.1 That people are inclined to see agents behind events is not evidence that a god exists
-- [ ] 171. 3.2 That people are inclined from childhood to see purpose in nature is not evidence that a god made it
+- [x] 171. 3.2 That people are inclined from childhood to see purpose in nature is not evidence that a god made it
 - [ ] 172. 3.3 That people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it
 - [ ] 173. 3.4 That people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these
 - [ ] 174. 4.1 An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 170 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 171 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1199,4 +1199,7 @@ Sections done: 170 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Each step follows from what it cites.
 
 ### 3.1 That people are inclined to see agents behind events is not evidence that a god exists
+- Reviewed; no change. The studies cited each bear on the line that cites them, and the reply that God works through natural causes is answered (it grants the causes).
+
+### 3.2 That people are inclined from childhood to see purpose in nature is not evidence that a god made it
 - Reviewed; no change. The studies cited each bear on the line that cites them, and the reply that God works through natural causes is answered (it grants the causes).
