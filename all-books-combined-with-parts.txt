@@ -6634,7 +6634,7 @@ C: Therefore, that Sikhism is true requires that beings are reborn, and that wha
 ### 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
 P1: Early copies of the Granth differ in the hymns they hold.
     P1.1: The Banno copy holds hymns that the authorized text does not. (Mann 2001)
-    P1.2: Guru Gobind Singh added the hymns of Guru Tegh Bahadur to the Adi Granth of 1604, about 1704. (Mann 2001)
+    P1.2: The hymns of Guru Tegh Bahadur, who died in 1675, are not in the Adi Granth of 1604, and are in the Guru Granth Sahib we have. (Mann 2001)
 P2: A text can tell us which hymns belong in it only by stating which belong.
 P3: The Guru Granth Sahib we have does not state which of the hymns of the early copies belong in it.
 C: Therefore, the Guru Granth Sahib we have cannot tell us which hymns belong in it. (P1, P2, P3)
