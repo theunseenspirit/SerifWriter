@@ -2694,6 +2694,7 @@ P2: The Bible states at least one proposition about the sky for which the eviden
         P2.1.4: The Bible states that these waters are still there: "you waters above the heavens!" (Psalm 148:4)
         P2.1.5: The waters above have a part in an event: in the flood "the windows of the heavens were opened," and after it "the windows of the heavens were closed." (Genesis 7:11, 8:2; 2.36)
         P2.1.6: A solid sky with waters above it was commonly held in the ancient Near East: in the Enuma Elish, Marduk sets up half of Tiamat's body as the sky and posts guards so that her waters do not escape. (Enuma Elish 4.137–140; Seely 1991; 2.36)
+            P2.1.6.1: A Mesopotamian text describes the heavens as three levels, each made of a different stone. (KAR 307; Horowitz 1998)
         P2.1.7: That "the waters above" are clouds is less likely than the plain reading: the waters are above the expanse in which the sun, moon, and stars are set, and clouds are below them, and Genesis has its own word for a cloud, as in "I have set my bow in the cloud." (Genesis 9:13; P2.1.3; 7.2)
     P2.2: Evidence independent of the Bible supports its negation: no solid layer holds back water above the sun, moon, and stars.
         P2.2.1: Spacecraft have flown past the planets and out beyond the sun's wind without meeting a solid layer. (Stone et al. 2013)

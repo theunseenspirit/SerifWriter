@@ -55,7 +55,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 - [x] 43. 7.22 The Bible states a false proposition about when the end would come
 - [x] 44. 13.1 The Bible states at least one proposition about creation that is unlikely
-- [ ] 45. 14.1 The Bible states a proposition about the sky that is unlikely
+- [x] 45. 14.1 The Bible states a proposition about the sky that is unlikely
 - [ ] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
 - [ ] 47. 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
 - [ ] 48. 17.1 The Bible states at least one proposition about the flood that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 44 of 500. Cases removed: 18. Cases added: 0. Sources added: 43.
+Sections done: 45 of 500. Cases removed: 18. Cases added: 0. Sources added: 44.
 
 ## Open questions
 
@@ -761,3 +761,8 @@ Sections done: 44 of 500. Cases removed: 18. Cases added: 0. Sources added: 43.
 - After: new P2.1.6 answers the framework reading from the numbered days and Exodus 20:11. New P2.5.1.1 adds an independent second source for the age of the earth, Patterson 1956 (Geochimica et Cosmochimica Acta 10: 4.55 ± 0.07 billion years from meteorite lead; confirmed). The existing sources were read for whether they support the line that cites them, from what they are known to report, but were not each re-confirmed by search in this run (Connelly 2012, Hublin 2017, Bengtson and Yue 1992, Chin 1998, Taylor and Southon 2007, Friis 2011, Brookfield 2020, Clack 2012, Thewissen 2007, Gingerich 2001, Rybczynski 2009, Ijdo 1991, Johnson and Coffin 1999, Ayala 1995, Hu 2023, Li and Durbin 2011, Hua 2003); the cases that rest on genetics already have independent studies by different methods.
 - No case removed: each plain reading is marked under 2.36 and its known harmonizations are answered.
 - Sources added: Patterson 1956; Exodus 20:11 at P2.1.6 (2).
+
+### 14.1 The Bible states a proposition about the sky that is unlikely
+- Before: the ancient belief in a solid sky rested on one scholar, Seely 1991 (Westminster Theological Journal 53), with the Enuma Elish.
+- After: new P2.1.6.1 adds an independent second source: Horowitz, Mesopotamian Cosmic Geography (Eisenbrauns 1998), on KAR 307, which describes the heavens as three levels of different stones (confirmed). The defender's best reading, rainwater in the clouds (Poythress, Westminster Theological Journal 77, 2015), is already answered by P2.1.7: the waters are above the expanse in which the sun, moon, and stars are set.
+- Sources added: Horowitz 1998 on KAR 307 (1).
