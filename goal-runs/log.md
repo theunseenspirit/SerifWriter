@@ -329,7 +329,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 313. 45.2 Checked evidence is stronger than the sound hadith stating a claim about the world
 - [x] 314. 46.1 The challenge to produce a sura like the Quran does not show that the Quran is from Allah
 - [x] 315. 46.2 Claims that the Quran foretold modern science are not evidence that it is from Allah
-- [ ] 316. 46.3 The prophecy of the Romans' victory does not show that the Quran is from Allah
+- [x] 316. 46.3 The prophecy of the Romans' victory does not show that the Quran is from Allah
 - [ ] 317. 46.4 The keeping of the Quran by heart and in writing is not evidence that it is from Allah
 - [ ] 318. 46.5 The argument from the unlettered prophet does not show that the Quran is from Allah
 - [ ] 319. 46.6 The argument from Muhammad's character does not show that the Quran is from Allah
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 315 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 316 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1637,3 +1637,6 @@ Sections done: 315 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ### 46.2 Claims that the Quran foretold modern science are not evidence that it is from Allah
 - Reviewed; no change.
+
+### 46.3 The prophecy of the Romans' victory does not show that the Quran is from Allah
+- P3.4 said the Romans won battles "in many of the years after 614"; they lost most battles from 614 to 621. Now: they won battles in most years from 622 to 627 (Heraclius's campaigns, Kaegi 2003), so that a victory would fall within a few years of many dates.
