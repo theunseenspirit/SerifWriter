@@ -85,7 +85,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 72. 51.1 The Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely
 - [x] 73. 52.1 The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely
 - [x] 74. 53.1 The Book of Mormon states at least one proposition about where its words came from that is unlikely
-- [ ] 75. 54.1 The Pearl of Great Price states a proposition about the Book of Abraham that is unlikely
+- [x] 75. 54.1 The Pearl of Great Price states a proposition about the Book of Abraham that is unlikely
 - [ ] 76. 55.1 The Doctrine and Covenants states a proposition about what would happen that is unlikely
 - [ ] 77. 56.1 The scriptures of the Latter-day Saints state at least one proposition about the past that is unlikely
 - [ ] 78. 57.1 The Book of Mormon states at least one proposition about wonders and the past that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 74 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
+Sections done: 75 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -888,3 +888,8 @@ Sections done: 74 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
 
 ### 53.1 The Book of Mormon states at least one proposition about where its words came from that is unlikely
 - Reviewed; no change. Isaiah 48–49 on brass plates of about 597 BC, against the dating of Isaiah 40–55 to the exile, held across religious lines; the reply that Isaiah wrote to the exiles before the exile is answered from the chapters' address to hearers already in Babylon and their naming of Cyrus.
+
+### 54.1 The Pearl of Great Price states a proposition about the Book of Abraham that is unlikely
+- Before: answered the "missing papyrus" view but not the "catalyst" view, the other one the church's essay sets out.
+- After: new P2.1.2 answers it from the book's own heading ("written by his own hand, upon papyrus"), which the catalyst view denies. P2.3.2 now quotes the church's essay granting that Latter-day Saint and other Egyptologists agree the characters do not match the translation (confirmed). The essay's dating of the fragments could not be confirmed here, so it is not quoted.
+- Sources added: the Gospel Topics essay on the Book of Abraham (1).

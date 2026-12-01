@@ -4895,11 +4895,12 @@ P1: A proposition is unlikely when the evidence for its negation is stronger tha
 P2: The Pearl of Great Price states at least one proposition about the Book of Abraham for which the evidence for its negation is stronger than the evidence for it. (P2.1–P2.3)
     P2.1: The Pearl of Great Price states that the Book of Abraham is a translation of Abraham's own writing on papyrus: "The writings of Abraham while he was in Egypt, called the Book of Abraham, written by his own hand, upon papyrus." (Book of Abraham, heading)
         P2.1.1: That the book came from a part of the papyri now lost is less likely than its negation: Facsimile 1, which the book gives as part of the same record, is the start of the surviving papyrus of Hor, and the notebooks of Smith's scribes set the text of the Book of Abraham beside characters copied from that same papyrus. (Ritner 2013; 7.2)
+        P2.1.2: That the papyri were only a catalyst for a revelation about Abraham, as one of the two views the church's essay sets out, does not make the two agree: the book's own heading calls it "The writings of Abraham ... written by his own hand, upon papyrus," and the catalyst view denies that the book is a translation of any papyrus. (Book of Abraham, heading; Gospel Topics, "Translation and Historicity of the Book of Abraham"; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the papyri, found again in the 20th century, are Egyptian funeral texts from between the 3rd century BC and the 1st century AD, and do not name Abraham. (Ritner 2013)
         P2.2.1: If it were true, the papyri would hold writing of Abraham's time that tells of him. (1.27)
     P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
-        P2.3.2: The evidence for its negation is checked evidence: Egyptologists who are Latter-day Saints and those who are not read the fragments alike.
+        P2.3.2: The evidence for its negation is checked evidence: Egyptologists who are Latter-day Saints and those who are not read the fragments alike, as the church's own essay grants: they "agree that the characters on these fragments do not match the translation given in the book of Abraham." (Gospel Topics, "Translation and Historicity of the Book of Abraham")
 C: Therefore, the Pearl of Great Price states a proposition about the Book of Abraham that is unlikely. (P1, P2)
 
 ## What the Doctrine and Covenants foretold
