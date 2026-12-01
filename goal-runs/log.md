@@ -108,7 +108,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 95. 89.1 The Guru Granth Sahib states a proposition about a wonder that is unlikely
 - [x] 96. 93.5 The Daoist scriptures state a proposition about long life that is unlikely
 - [x] 97. 98.1-removed The Confucian texts state a proposition about what things are made of that is unlikely
-- [ ] 98. 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
+- [x] 98. 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
 - [ ] 99. 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
 - [ ] 100. 105.1 The Kojiki states at least one proposition about the early emperors that is unlikely
 - [ ] 101. 106.1 The Kojiki states at least one proposition about wonders that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 97 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 98 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -973,3 +973,6 @@ Sections done: 97 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Before: the Great Plan's five, "water ... fire ... wood ... metal ... earth," read as the elements of which things are made, against chemistry's elements.
 - Removed, with the reason: the Great Plan lists the five xing with what each does and the taste it makes, but does not state that things are made of them; "elements" is Legge's English for xing. The reading of the passage as a list of five materials or agents, not a theory of what all matter is made of, is better supported by the text itself, and on it the chemistry does not touch the passage.
 - With its one case gone, the section and its heading ("The Confucian texts and the evidence") were removed; nothing cited 98.1, and chapter 98 is left empty, as chapter 10 is.
+
+### 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
+- Reviewed; no change. Mencius's true king every five hundred years (which Mencius himself found past due, "Judging numerically, the date is past") and the Yue Ling's unseasonable rain from wrong ordinances, each answered against the round-number and "teaching to keep the seasons" readings.
