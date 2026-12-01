@@ -4174,40 +4174,32 @@ C: Therefore, the Quran states at least one proposition about Noah and the flood
 
 ### 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
 P1: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)
-P2: The Quran states at least one proposition about people and places of the past for which the evidence for its negation is stronger than the evidence for it. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9, P2.10–P2.12)
-    P2.1: The Quran states that Mary, the mother of Jesus, was the sister of Aaron and the daughter of Imran: "O sister of Aaron!" and "Mary, daughter of 'Imran." (Quran 19:28; 66:12)
-        P2.1.1: The Bible names Amram as the father of Aaron, Moses, and Miriam, which is Maryam in Arabic. (Numbers 26:59)
-        P2.1.2: That Mary had a brother named after Aaron, as Muhammad is reported to have said of such names, is less likely than the plain reading: the Quran gives her both the brother and the father of Miriam, whose name is hers, and the earliest account that names Mary's father, from the 2nd century, names him Joachim. (P2.1.1; Muslim 2135; Protevangelium of James 1–4; 7.2)
-    P2.2: Evidence independent of the Quran supports its negation: Aaron lived at the Exodus, about 1446 BC by the dates of the Bible, and the mother of Jesus about fourteen centuries later. (12.1, C)
-        P2.2.1: If it were true, Mary, the mother of Jesus, would have been born before Aaron died. (1.27)
+P2: The Quran states at least one proposition about people and places of the past for which the evidence for its negation is stronger than the evidence for it. (any one of P2.1–P2.3, P2.1–P2.3, P2.4–P2.6)
+    P2.1: The Quran states that a Samaritan led the Israelites to make the golden calf while Moses was away: "As-Samiri hath misled them." (Quran 20:85–88)
+        P2.1.1: "As-Samiri" is the Arabic al-samiri, "the Samaritan." (Quran 20:85)
+        P2.1.2: That "al-Samiri" names a man or a tribe, and not someone from Samaria, is less likely than the plain reading: al-samiri has the form of an Arabic name of origin, as al-Makki names one from Mecca, and the Bible links a golden calf with Samaria, "I have spurned your calf, O Samaria," centuries after Moses. (P2.1.1; Hosea 8:5–6; 7.2)
+    P2.2: Evidence independent of the Quran supports its negation: Samaria was founded by Omri, king of Israel, about 880 BC, more than five centuries after the Exodus by the dates of the Bible, and the Samaritans are named for it. (1 Kings 16:24; 12.1, C; Tappy 1992)
+        P2.2.1: If it were true, someone would have been called by the name of Samaria before there was a Samaria. (1.27)
     P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
-        P2.3.2: The evidence for its negation is checked evidence: the dates of the Bible, which give Aaron's time, are worked out in 12.1, and the time of Jesus from Roman records.
-    P2.4: The Quran states that a Samaritan led the Israelites to make the golden calf while Moses was away: "As-Samiri hath misled them." (Quran 20:85–88)
-        P2.4.1: "As-Samiri" is the Arabic al-samiri, "the Samaritan." (Quran 20:85)
-        P2.4.2: That "al-Samiri" names a man or a tribe, and not someone from Samaria, is less likely than the plain reading: al-samiri has the form of an Arabic name of origin, as al-Makki names one from Mecca, and the Bible links a golden calf with Samaria, "I have spurned your calf, O Samaria," centuries after Moses. (P2.4.1; Hosea 8:5–6; 7.2)
-    P2.5: Evidence independent of the Quran supports its negation: Samaria was founded by Omri, king of Israel, about 880 BC, more than five centuries after the Exodus by the dates of the Bible, and the Samaritans are named for it. (1 Kings 16:24; 12.1, C; Tappy 1992)
-        P2.5.1: If it were true, someone would have been called by the name of Samaria before there was a Samaria. (1.27)
+        P2.3.2: The evidence for its negation is checked evidence: Samaria has been excavated, and its first buildings date to the 9th century BC. (Tappy 1992)
+    P2.4: The Quran states that Pharaoh had a minister named Haman, whom he told to bake bricks and build a tower to heaven: "kindle for me (a fire), O Haman, to bake the mud; and set up for me a lofty tower." (Quran 28:38; 40:36–37)
+        P2.4.1: That an Egyptian official had a name like Haman does not make the two agree: the Quran's Haman bakes bricks to build a tower to reach heaven, as the builders of Babel did, and baked brick was rare in Egypt before Roman times, so a like name leaves the rest of the account as it was. (Genesis 11:3–4; Spencer 1979; 7.2)
+    P2.5: Evidence independent of the Quran supports its negation: Haman is known as a minister of the king of Persia in the 5th century BC, and a tower of baked brick to reach heaven is the tower of Babel. (Esther 3:1; Genesis 11:3–4)
+        P2.5.1: Builders in Egypt in the time of the pharaohs used mud brick dried in the sun, and baked brick was rare there before Roman times. (Spencer 1979)
+        P2.5.2: If it were true, an Egyptian record would name a minister Haman, and fired brick would be found in the building of that time. (1.27)
     P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
-        P2.6.2: The evidence for its negation is checked evidence: Samaria has been excavated, and its first buildings date to the 9th century BC. (Tappy 1992)
-    P2.7: The Quran states that Pharaoh had a minister named Haman, whom he told to bake bricks and build a tower to heaven: "kindle for me (a fire), O Haman, to bake the mud; and set up for me a lofty tower." (Quran 28:38; 40:36–37)
-        P2.7.1: That an Egyptian official had a name like Haman does not make the two agree: the Quran's Haman bakes bricks to build a tower to reach heaven, as the builders of Babel did, and baked brick was rare in Egypt before Roman times, so a like name leaves the rest of the account as it was. (Genesis 11:3–4; Spencer 1979; 7.2)
-    P2.8: Evidence independent of the Quran supports its negation: Haman is known as a minister of the king of Persia in the 5th century BC, and a tower of baked brick to reach heaven is the tower of Babel. (Esther 3:1; Genesis 11:3–4)
-        P2.8.1: Builders in Egypt in the time of the pharaohs used mud brick dried in the sun, and baked brick was rare there before Roman times. (Spencer 1979)
-        P2.8.2: If it were true, an Egyptian record would name a minister Haman, and fired brick would be found in the building of that time. (1.27)
+        P2.6.2: The evidence for its negation is checked evidence: the officials of Egypt are known from many monuments and papyri, and its buildings from many excavations.
+    P2.7: The Quran states that the people of al-Hijr, Thamud, hewed dwellings out of the rock there: "the dwellers in Al-Hijr ... used to hew out dwellings from the hills." (Quran 15:80–82; 7:74)
+        P2.7.1: The hadith Sunni Islam holds sound name the site: Muhammad passed "the land of Thamud called Al-Hijr" and told his men not to enter "the dwelling places" there. (Bukhari 3379, 4419)
+        P2.7.2: That the dwellings of Thamud were elsewhere at al-Hijr, and are lost, is less likely than the plain reading: the Quran states that they hewed their dwellings "from the hills," and the dwelling places Muhammad told his men not to enter were there to be seen when he passed, as the rock-cut tombs are. (P2.7, P2.7.1; 7.2)
+    P2.8: Evidence independent of the Quran supports its negation: the rock-cut buildings of al-Hijr, ancient Hegra, are tombs, not dwellings, carved by the Nabataeans in the 1st century BC and the 1st century AD. (UNESCO 2008)
+        P2.8.1: About thirty of the tombs bear inscriptions in Nabataean that date their making. (UNESCO 2008)
+        P2.8.2: If it were true, the rock-cut buildings of al-Hijr would be dwellings, older than the Nabataeans. (1.27)
     P2.9: The evidence for it is weaker than the evidence for its negation. (34.12; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Quran stating it.
-        P2.9.2: The evidence for its negation is checked evidence: the officials of Egypt are known from many monuments and papyri, and its buildings from many excavations.
-    P2.10: The Quran states that the people of al-Hijr, Thamud, hewed dwellings out of the rock there: "the dwellers in Al-Hijr ... used to hew out dwellings from the hills." (Quran 15:80–82; 7:74)
-        P2.10.1: The hadith Sunni Islam holds sound name the site: Muhammad passed "the land of Thamud called Al-Hijr" and told his men not to enter "the dwelling places" there. (Bukhari 3379, 4419)
-        P2.10.2: That the dwellings of Thamud were elsewhere at al-Hijr, and are lost, is less likely than the plain reading: the Quran states that they hewed their dwellings "from the hills," and the dwelling places Muhammad told his men not to enter were there to be seen when he passed, as the rock-cut tombs are. (P2.10, P2.10.1; 7.2)
-    P2.11: Evidence independent of the Quran supports its negation: the rock-cut buildings of al-Hijr, ancient Hegra, are tombs, not dwellings, carved by the Nabataeans in the 1st century BC and the 1st century AD. (UNESCO 2008)
-        P2.11.1: About thirty of the tombs bear inscriptions in Nabataean that date their making. (UNESCO 2008)
-        P2.11.2: If it were true, the rock-cut buildings of al-Hijr would be dwellings, older than the Nabataeans. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (34.12; P2.12.1, P2.12.2)
-        P2.12.1: The evidence for it is the Quran stating it.
-        P2.12.2: The evidence for its negation is checked evidence: the tombs have been excavated, with burials inside, and their inscriptions read.
+        P2.9.2: The evidence for its negation is checked evidence: the tombs have been excavated, with burials inside, and their inscriptions read.
 C: Therefore, the Quran states at least one proposition about people and places of the past that is unlikely. (P1, P2)
 
 ## The Quran and what Jews and Christians believed

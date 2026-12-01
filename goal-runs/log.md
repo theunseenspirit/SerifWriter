@@ -73,7 +73,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
 - [x] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
 - [x] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
-- [ ] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
+- [x] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
 - [ ] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
 - [ ] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
 - [ ] 66. 41.1 The Quran we have states a proposition about its own keeping that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 62 of 500. Cases removed: 20. Cases added: 0. Sources added: 56.
+Sections done: 63 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
 
 ## Open questions
 
@@ -844,3 +844,9 @@ Sections done: 62 of 500. Cases removed: 20. Cases added: 0. Sources added: 56.
 
 ### 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
 - Reviewed; no change. Two cases (Noah among his people 950 years; a pair of every kind on the ark), each the counterpart of the Bible's flood cases in 17.1 and answered the same way.
+
+### 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
+- Before: 4 cases (Mary as the sister of Aaron and daughter of Imran; the Samaritan at the golden calf; Haman in Egypt; the dwellings of Thamud at al-Hijr).
+- After: 3 cases.
+- Removed: Mary, "sister of Aaron." The Quran itself uses "brother" for a man of a people, "unto (the tribe of) A'ad (We sent) their brother, Hud," and "to (the tribe of) Thamud ... their brother Salih" (7:65, 7:73), so "sister of Aaron" read as a woman of Aaron's line has the Quran's own usage behind it; a sound hadith gives Muhammad's explanation that people were named after earlier prophets and the pious (Muslim 2135, confirmed on sunnah.com; also Tirmidhi 3155). The case's evidence, that Aaron lived fourteen centuries before Mary, tells only against the literal-sibling reading, which is not the better supported one. "Daughter of Imran" on its own names her father, and no early record outside the Quran is strong enough to set against it.
+- Kept: al-Samiri, Haman (Spencer 1979 on brick in Egypt), and Hegra (UNESCO 2008). P2.4–P2.12 renumbered to P2.1–P2.9; no other section cited them.
