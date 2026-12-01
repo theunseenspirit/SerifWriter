@@ -21,8 +21,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
 - [x] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
 - [x] 13. 7.17 The Bible states prophecies, and states that what they foretold did not happen
-- [x] 14. 8.1-removed The Bible states two propositions about the food laws, one requiring the negation of the other
-- [x] 15. 8.1 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
+- [x] 14. 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
+- [x] 15. 8.2 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
 - [x] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
 - [x] 17. 9.2 The Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other
 - [x] 18. 10.1-removed The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 18 of 500. Cases removed: 11. Cases added: 0. Sources added: 20.
+Sections done: 18 of 500. Cases removed: 10. Cases added: 0. Sources added: 22.
 
 ## Open questions
 
@@ -623,3 +623,11 @@ Sections done: 18 of 500. Cases removed: 11. Cases added: 0. Sources added: 20.
 - Removed, Huldah case: the Bible states its own rule that a promised good is withdrawn when the one it was promised to "does evil in my sight, not listening to my voice" (Jeremiah 18:9–10), and states that Josiah went to the battle in which he died without listening to Neco's words "from the mouth of God," mippi Elohim (2 Chronicles 35:22, checked in the Hebrew). The conditional reading rests on these texts, not only on making the two agree.
 - Removed, Zedekiah case: the same oracle foretells his capture and his going to Babylon (Jeremiah 34:3), so "You shall die in peace" cannot mean a free or easy end; read as the parallel line to "You shall not die by the sword," it is met by his dying in prison, which Jeremiah 52:11 states. The section's reply that "in peace" adds to "not by the sword" does not clearly beat that.
 - With no cases left, the section and its heading ("The Bible's test of a prophet") were removed. Nothing cited 10.1.
+
+### Re-review of removals against the bar of step (4)
+- Step (4) removes a case only when another reading is better supported. Four removals above were justified only by "the plain reading does not clearly beat" the other reading, which is the bar of step (5) for adding a case. They were judged again:
+- Seeing God (7.6): stays removed. John's own words make the unseen God the Father (John 6:46), and John says Isaiah saw Jesus's glory (John 12:41), so the other reading is better supported.
+- Forgiveness without blood (old 7.9): stays removed. Hebrews 10:4 and 9:15, in the same letter, make it better supported.
+- Zedekiah (10.1): stays removed. The same oracle foretells his capture (Jeremiah 34:3), so the reading of "in peace" as dying without violence is better supported.
+- Food laws (old 8.1): restored. The reading of Mark 7:19c as Jesus's words about digestion (Williams, New Testament Studies 70, 2024) is a recent, minority proposal; most readings, and the ESV, take it as declaring foods clean. It is not better supported, so the case stays, with a new reply, P2.2.3: on Williams's reading too, Jesus states that "whatever goes into a person from outside cannot defile him," against Leviticus 11:43, "you shall not defile yourselves with them" (ESV wording confirmed; Hebrew checked in the Westminster Leningrad Codex). The yearly-atonement section is 8.2 again.
+- Totals adjusted: cases removed 11 → 10; sources added +2 (Leviticus 11:43; Williams 2024).
