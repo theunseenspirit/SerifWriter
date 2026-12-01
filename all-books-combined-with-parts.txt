@@ -6652,7 +6652,8 @@ P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other. (P1, P2, P3, P4)
 
 ### 87.4 The Guru Granth Sahib states at least one false proposition
-P1: The Guru Granth Sahib states two propositions that cannot both be true. (any one of 87.3)
+P1: The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other. (87.3)
+    P1.1: A proposition and its negation cannot both be true. (1.0, A2)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
 C: Therefore, the Guru Granth Sahib states at least one false proposition. (P1, P2, P3)
@@ -6822,7 +6823,8 @@ P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other. (P1, P2, P3, P4)
 
 ### 93.3 The Daoist scriptures state at least one false proposition
-P1: The Daoist scriptures state two propositions that cannot both be true. (any one of 93.2)
+P1: The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other. (93.2)
+    P1.1: A proposition and its negation cannot both be true. (1.0, A2)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
 C: Therefore, the Daoist scriptures state at least one false proposition. (P1, P2, P3)
@@ -7113,7 +7115,8 @@ P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other. (P1, P2, P3, P4)
 
 ### 103.3 The Kojiki and the Nihongi state at least one false proposition
-P1: The Kojiki and the Nihongi state two propositions that cannot both be true. (any one of 103.2)
+P1: The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other. (103.2)
+    P1.1: A proposition and its negation cannot both be true. (1.0, A2)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
 C: Therefore, the Kojiki and the Nihongi state at least one false proposition. (P1, P2, P3)

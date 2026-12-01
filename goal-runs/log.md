@@ -448,7 +448,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 432. 86.1 The Jain teaching of many-sidedness does not make the Jain claims about the world true
 - [ ] 433. 87.1 That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true
 - [ ] 434. 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
-- [ ] 435. 87.4 The Guru Granth Sahib states at least one false proposition
+- [x] 435. 87.4 The Guru Granth Sahib states at least one false proposition
 - [ ] 436. 87.5 Checked evidence is stronger than the Guru Granth Sahib stating a claim about the world
 - [ ] 437. 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
 - [ ] 438. 90.2 The count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 424 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 425 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1964,3 +1964,6 @@ Sections done: 424 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ### 80.5 Checked evidence is stronger than the Jain scriptures stating a claim about the world
 - Reviewed; no change.
+
+### 87.4 The Guru Granth Sahib states at least one false proposition
+- P1 cited "any one of" a list of one section, with wording unlike that section's title. It now restates the cited section word for word, with P1.1 (a proposition and its negation cannot both be true), as 72.3 and 80.4 do.
