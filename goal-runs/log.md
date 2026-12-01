@@ -372,7 +372,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 356. 60.10 The common arguments for the religion of the Latter-day Saints do not show that it is true, even together
 - [x] 357. 61.1 That the religion of the Latter-day Saints is true is unlikely
 - [x] 358. 61.2 A reading of the Book of Mormon as a history of a small part of the Americas holds the same unlikely propositions
-- [ ] 359. 61.3 A reading of the Book of Mormon as inspired fiction does not hold what the religion of the Latter-day Saints requires
+- [x] 359. 61.3 A reading of the Book of Mormon as inspired fiction does not hold what the religion of the Latter-day Saints requires
 - [ ] 360. 61.4 We should not believe that the religion of the Latter-day Saints is true
 - [ ] 361. 61.5 Not believing that the religion of the Latter-day Saints is true is neither believing nor knowing that it is false
 - [ ] 362. 61.6 What we should believe about the religion of the Latter-day Saints would change if the evidence changed
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 358 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 359 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1765,4 +1765,7 @@ Sections done: 358 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 - Reviewed; no change.
 
 ### 61.2 A reading of the Book of Mormon as a history of a small part of the Americas holds the same unlikely propositions
+- Reviewed; no change.
+
+### 61.3 A reading of the Book of Mormon as inspired fiction does not hold what the religion of the Latter-day Saints requires
 - Reviewed; no change.
