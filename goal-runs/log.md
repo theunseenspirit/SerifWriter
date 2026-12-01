@@ -441,7 +441,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 425. 84.1 The Jain teaching of atoms does not show knowledge beyond its time
 - [x] 426. 84.2 That Mahavira was called omniscient does not show that what he taught is true
 - [x] 427. 84.3 The common arguments for Jainism do not show that it is true, even together
-- [ ] 428. 85.1 That Jainism is true is unlikely
+- [x] 428. 85.1 That Jainism is true is unlikely
 - [ ] 429. 85.2 We should not believe that Jainism is true
 - [ ] 430. 85.3 Not believing that Jainism is true is neither believing nor knowing that it is false
 - [ ] 431. 85.4 What we should believe about Jainism would change if the evidence changed
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 430 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 431 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1981,4 +1981,7 @@ Sections done: 430 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 84.3 The common arguments for Jainism do not show that it is true, even together
+- Reviewed; no change.
+
+### 85.1 That Jainism is true is unlikely
 - Reviewed; no change.
