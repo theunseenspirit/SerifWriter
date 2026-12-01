@@ -110,7 +110,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 97. 98.1-removed The Confucian texts state a proposition about what things are made of that is unlikely
 - [x] 98. 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
 - [x] 99. 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
-- [ ] 100. 105.1 The Kojiki states at least one proposition about the early emperors that is unlikely
+- [x] 100. 105.1 The Kojiki states at least one proposition about the early emperors that is unlikely
 - [ ] 101. 106.1 The Kojiki states at least one proposition about wonders that is unlikely
 - [ ] 102. 110.1 Reports of miracles since the Bible state at least one proposition about the world that is unlikely
 
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 99 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 100 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -979,3 +979,6 @@ Sections done: 99 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
 - Reviewed; no change. Onogoro from the brine of the spear, against the geology of Japan; Jimmu's accession in 660 BC, kept as a national founding day from 1873 (Ruoff 2010), against the archaeology of the Kofun period (Kidder 2007). Each answers the figurative and counted-back readings.
+
+### 105.1 The Kojiki states at least one proposition about the early emperors that is unlikely
+- Reviewed; no change. The ages of Sujin, Suinin, and Ojin (168, 153, 130) given with their tombs; the half-year reading is answered from the Kojiki's use of the same years for later emperors.
