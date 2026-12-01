@@ -42,8 +42,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
 - [x] 33. 64.3-removed The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
 - [x] 34. 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
-- [ ] 35. 72.2 The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
-- [ ] 36. 72.3 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
+- [x] 35. 72.2-removed The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
+- [ ] 36. 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
 - [ ] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
 - [ ] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
 - [ ] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
@@ -419,8 +419,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 403. 71.2 That the numbers of the Puranas are symbols has not been shown
 - [ ] 404. 71.3 That a religion has its own means of knowing does not exempt the Hindu scriptures' claims about the world from evidence
 - [ ] 405. 72.1 That Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true
-- [ ] 406. 72.4 The Buddhist scriptures state at least one false proposition
-- [ ] 407. 72.5 Checked evidence is stronger than the Buddhist scriptures stating a claim about the world
+- [ ] 406. 72.3 The Buddhist scriptures state at least one false proposition
+- [ ] 407. 72.4 Checked evidence is stronger than the Buddhist scriptures stating a claim about the world
 - [ ] 408. 77.1 That meditation helps the mind is not evidence that the Buddha's teaching about rebirth is true
 - [ ] 409. 77.2 The recognition of reborn teachers is not evidence that beings are reborn
 - [ ] 410. 77.3 That parts of the Buddha's teaching agree with science does not show that Buddhism is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 34 of 500. Cases removed: 16. Cases added: 0. Sources added: 37.
+Sections done: 35 of 500. Cases removed: 17. Cases added: 0. Sources added: 37.
 
 ## Open questions
 
@@ -713,3 +713,8 @@ Sections done: 34 of 500. Cases removed: 16. Cases added: 0. Sources added: 37.
 
 ### 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
 - Reviewed; no change. The count of the fallen, 1,660,020,000 with 24,165 missing, given by Yudhishthira in the Stri Parva, is confirmed; the eighteen akshauhinis and their make-up are the standard figures of the Adi Parva. The reply that the count covers other wars is answered by its being given in answer to how many fell in this battle.
+
+### 72.2 (old numbering) The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds: section removed
+- Before: "some feelings stem from bile disorders," and not all from past deeds (Samyutta Nikaya 36.21), against "sickly" as the fruit of harming creatures (Majjhima Nikaya 135).
+- Removed, with the reason: the second text says that harming makes one sickly, not that every feeling from bile comes from past deeds; the first denies only that "everything" is from past deeds. The tradition reads them together so: the Milindapañha quotes the same list of causes and concludes that "it is not all pain that is the result of Karma" (Rhys Davids 1890), which leaves room for past deeds as one cause of a sickly body. The bridge in the old P2.2 was the book's inference, and the reading on which the two do not meet is better supported.
+- Renumbered: 72.3–72.5 are now 72.2–72.4. The new 72.3 had "any one of 72.2, 72.3", which left one item; its P1 now matches 72.2's conclusion word for word, with a new P1.1 (1.0, A2) to carry it to "cannot both be true." Every citation of 72.5 in chapters 73–76 updated.

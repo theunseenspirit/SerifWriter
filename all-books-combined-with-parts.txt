@@ -5800,17 +5800,7 @@ P2: Buddhism, as the early discourses teach it, is a religion.
 P3: If a religion is true, then what it requires is true.
 C: Therefore, that Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true. (P1, P2, P3)
 
-### 72.2 The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
-P1: The Buddhist scriptures state that some feelings come from causes other than past deeds: "some feelings stem from bile disorders," and those who hold that "everything an individual person experiences is because of past deeds" go "beyond what is generally deemed to be true." (Samyutta Nikaya 36.21)
-P2: The Buddhist scriptures state that feelings from disorders of the body come from past deeds. (P2.1, P2.2)
-    P2.1: The Buddhist scriptures state that being sickly is the fruit of past deeds: one who hurts living creatures, if reborn as a human, is "sickly," and "It is deeds that divide beings into inferior and superior." (Majjhima Nikaya 135)
-    P2.2: The pains of a sickly person are feelings from bile and other disorders of the body.
-        P2.2.1: That past deeds give the sickly body, and the body gives the feelings, is less likely than the plain reading: the discourse counts the result of past deeds as one cause of feeling among eight, apart from bile and the others, and says that those who hold all feeling to come from past deeds go beyond what is known. (Samyutta Nikaya 36.21; 7.2)
-P3: The second requires the negation of the first.
-P4: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, the Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other. (P1, P2, P3, P4)
-
-### 72.3 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
+### 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
 P1: The early discourses state that the Buddha was unawakened until he left home and sought awakening at Uruvela: "before my awakening—when I was still unawakened," he sought, and found, "that which is free of rebirth." (Majjhima Nikaya 26)
 P2: The Lotus Sutra states that the Buddha was awakened before he left home and sought awakening at Uruvela. (P2.1, P2.2)
     P2.1: The Lotus Sutra states that the Buddha was awakened countless ages before: the world thinks he arrived at enlightenment "at the town of Gaya. But ... the truth is that many hundred thousand myriads of kotis of Æons ago I have arrived at supreme, perfect enlightenment." (Lotus Sutra 15, Kern 1884)
@@ -5821,14 +5811,15 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 72.4 The Buddhist scriptures state at least one false proposition
-P1: The Buddhist scriptures state two propositions that cannot both be true. (any one of 72.2, 72.3)
+### 72.3 The Buddhist scriptures state at least one false proposition
+P1: The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other. (72.2)
+    P1.1: A proposition and its negation cannot both be true. (1.0, A2)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
 C: Therefore, the Buddhist scriptures state at least one false proposition. (P1, P2, P3)
 
-### 72.5 Checked evidence is stronger than the Buddhist scriptures stating a claim about the world
-P1: The Buddhist scriptures state at least one false proposition. (72.4)
+### 72.4 Checked evidence is stronger than the Buddhist scriptures stating a claim about the world
+P1: The Buddhist scriptures state at least one false proposition. (72.3)
 P2: The Buddhist scriptures do not state, of any proposition they state, that it is false.
 P3: If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false. (2.31)
 C1: So the Buddhist scriptures stating a claim about the world cannot tell us whether the claim is false. (P1, P2, P3)
@@ -5845,7 +5836,7 @@ P2: The Buddhist scriptures state at least one proposition about the earth, the 
         P2.1.2: That Sineru is a mountain of another world, and not on the earth we map, is less likely than the plain reading: the same discourse tells of this great earth and Sineru burning together when the seventh sun arises, as parts of one world. (P2.1.1; Anguttara Nikaya 7.66; 7.2)
     P2.2: Evidence independent of the Buddhist scriptures supports its negation: the earth has been mapped from orbit, and its highest mountain, Everest, is about 8.8 kilometers high.
         P2.2.1: If it were true, a mountain far higher than the earth is wide would rise from it, and would be seen from everywhere and from space. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (72.5; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (72.4; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Buddhist scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: the earth has been photographed and mapped from orbit by many countries.
     P2.4: The Buddhist scriptures state that "this great earth is established on water, the water is established on air," and that "when a great wind blows, it stirs the water, and the water stirs the earth." (Digha Nikaya 16)
@@ -5854,7 +5845,7 @@ P2: The Buddhist scriptures state at least one proposition about the earth, the 
         P2.4.3: That the Buddha spoke of earthquakes in the terms of his day does not make the two agree: speaking in the terms of his day is stating what was held in his day, and the discourse gives it as his answer to Ananda's question what causes a great earthquake. (P2.4.2; 7.2)
     P2.5: Evidence independent of the Buddhist scriptures supports its negation: the earth is a ball of rock with a core of iron, resting on no water, and earthquakes come from the sudden slip of rock along faults as the plates of the earth's crust move. (Kanamori and Brodsky 2004)
         P2.5.1: If it were true, earthquakes would follow great winds under the earth, and the inside of the earth would be water and air. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (72.5; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (72.4; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Buddhist scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the inside of the earth has been mapped by the waves of earthquakes recorded around the world.
     P2.7: The Buddhist scriptures state that at the start of a new world beings shone with their own light, and that "with the vanishing of their radiance the moon and sun appeared." (Digha Nikaya 27)
@@ -5863,7 +5854,7 @@ P2: The Buddhist scriptures state at least one proposition about the earth, the 
         P2.7.3: That the discourse is a parable against the pride of the brahmins, and not an account of the sun and the moon, is less likely than the plain reading: its answer to the brahmins is an account of how the world and the classes came to be, which it marks off from its likenesses, and Buddhaghosa and Vasubandhu set it out as the history of the world. (P2.7.2; Buddhaghosa, Visuddhimagga 13; Vasubandhu, Abhidharmakosa 3; 7.2)
     P2.8: Evidence independent of the Buddhist scriptures supports its negation: the sun formed about 4.6 billion years ago, before the earth, and the moon soon after the earth, hundreds of millions of years before there was life on it. (Bouvier and Wadhwa 2010)
         P2.8.1: If it were true, the sun and the moon would be younger than the first living beings. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (72.5; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (72.4; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Buddhist scriptures stating it.
         P2.9.2: The evidence for its negation is checked evidence: the ages of the sun, the moon, and the oldest life are found by different methods that agree.
 C: Therefore, the Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely. (P1, P2)
@@ -5876,7 +5867,7 @@ P2: The Buddhist scriptures state at least one proposition about lifespans and w
         P2.1.2: That the years of past ages were not years of the sun is less likely than the plain reading: the discourse gives, in the same list, the lifespan of the Buddha's own time, about a hundred years, which is in years of the sun, and gives no sign that the word changes its sense along the list. (Digha Nikaya 14; P2.1.1; 7.2)
     P2.2: Evidence independent of the Buddhist scriptures supports its negation: people have existed for about 300,000 years, and in all that time no one whose remains or records are known lived beyond about 122 years. (Hublin et al. 2017; Robine and Allard 1998)
         P2.2.1: If it were true, people would have lived for tens of thousands of years. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (72.5; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (72.4; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Buddhist scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: the ages of human remains are found by dating methods checked against each other.
     P2.4: The Buddhist scriptures state that lifespans were once 80,000 years and fell as people grew wicked, and that they will fall to ten years. (Digha Nikaya 26)
@@ -5884,7 +5875,7 @@ P2: The Buddhist scriptures state at least one proposition about lifespans and w
         P2.4.2: That the fall happens over spans of time longer than recorded history is less likely than the plain reading: the discourse tells each fall as one from parents to their children, the children of those who lived 80,000 years living 40,000, and so as a change seen within a generation. (Digha Nikaya 26; P2.4.1; 7.2)
     P2.5: Evidence independent of the Buddhist scriptures supports its negation: lifespans have grown longer over recorded history, and the expected length of life has risen in nearly every country since 1800. (Riley 2001)
         P2.5.1: If it were true, lifespans would have fallen, and not risen, over recorded history. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (72.5; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (72.4; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Buddhist scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the expected length of life is computed from records of birth and death kept in many countries.
     P2.7: The Buddhist scriptures state that because women had gone forth, "the true teaching will remain only five hundred years." (Anguttara Nikaya 8.51)
@@ -5893,7 +5884,7 @@ P2: The Buddhist scriptures state at least one proposition about lifespans and w
         P2.7.3: That "the true teaching" means a purer teaching that did end after five hundred years is less likely than the plain reading: the discourse sets the five hundred years against the thousand that the same teaching would have lasted without the nuns, and Buddhaghosa's reading, which stretches it to five thousand years, was made when more than five hundred years had passed. (P2.7.1, P2.7.2; 7.2)
     P2.8: Evidence independent of the Buddhist scriptures supports its negation: the Buddha's teaching, with orders of monks and nuns, has been taught for about 2,400 years since his death.
         P2.8.1: If it were true, the teaching would have ended within five hundred years after the order of nuns began. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (72.5; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (72.4; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Buddhist scriptures stating it.
         P2.9.2: The evidence for its negation is checked evidence: the history of Buddhism is recorded in inscriptions, texts, and monasteries from every century since.
 C: Therefore, the Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely. (P1, P2)
@@ -5907,14 +5898,14 @@ P2: The Buddhist scriptures state at least one proposition about wonders and who
         P2.1.1: That the one intent on awakening is a being unlike other newborns does not make the account agree with the evidence: it grants that a newborn stood, walked, and spoke, which is what the evidence of how events usually go stands against. (P2.1; 2.6, P3; 7.2)
     P2.2: Evidence independent of the Buddhist scriptures supports its negation: newborn humans cannot stand, walk, or speak, and children learn to walk alone at about a year old. (WHO Multicentre Growth Reference Study Group 2006)
         P2.2.1: If it were true, a newborn child would walk and speak at birth. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (72.5; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (72.4; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Buddhist scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: the growth of infants has been measured in many countries.
     P2.4: The Buddhist scriptures state that the Lotus Sutra was spoken by the Buddha himself, on the Vulture Peak at Rajagriha. (Lotus Sutra 1, Kern 1884)
         P2.4.1: That the Buddha spoke it, and it was kept hidden until later, is less likely than its negation: it was taught as the Buddha's words in the centuries when it was composed, in their language and their teaching, and its own story of five thousand hearers walking out before it was spoken explains why the older collections lack it, as a later writer would. (Lotus Sutra 2; Williams 2009; 7.2)
     P2.5: Evidence independent of the Buddhist scriptures supports its negation: the Lotus Sutra was composed in stages from about the 1st century BC to the 2nd century AD, centuries after the Buddha's death. (Williams 2009)
         P2.5.1: If it were true, it would be in the oldest collections of the Buddha's words, and its language would be of his time. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (72.5; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (72.4; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Buddhist scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the dates are drawn from its languages, its manuscripts, and its Chinese translation of AD 286.
 C: Therefore, the Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely. (P1, P2)
@@ -5929,7 +5920,7 @@ P2: The Buddhist scriptures state at least one proposition about the beginning o
         P2.1.2: That the discourse is a parable against the pride of the brahmins is less likely than the plain reading: it tells of the rice in the same account as the appearing of the sun and the moon, as what happened next, and its readers set that account out as the history of the world. (P2.1.1; 73.1, P2.7.3; 7.2)
     P2.2: Evidence independent of the Buddhist scriptures supports its negation: rice was made a crop from wild grasses, which have husks, by people who farmed it in China from about 9,000 years ago. (Fuller et al. 2009)
         P2.2.1: If it were true, rice without husks would be found before any farming. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (72.5; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (72.4; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Buddhist scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: the remains of early rice are dated by radiocarbon at many sites.
     P2.4: The Buddhist scriptures state that the first beings had no sex, and that as they ate the rice, "female characteristics appeared on women, while male characteristics appeared on men." (Digha Nikaya 27)
@@ -5937,7 +5928,7 @@ P2: The Buddhist scriptures state at least one proposition about the beginning o
         P2.4.2: That the discourse speaks of beings of another world is less likely than the plain reading: it gives the appearing of the sexes as the reason for a custom of this world, the throwing of dirt at a bride, and its account ends in the classes of people the Buddha's hearers knew. (P2.4.1; Digha Nikaya 27; 7.2)
     P2.5: Evidence independent of the Buddhist scriptures supports its negation: sex arose in living things more than a billion years ago, long before there were humans, and the ancestors of humans were male and female. (Butterfield 2000)
         P2.5.1: If it were true, the ancestors of humans would have had no sexes until they ate rice. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (72.5; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (72.4; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Buddhist scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: the fossils of early sexual life are dated by the rocks they are found in.
 C: Therefore, the Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely. (P1, P2)
@@ -5952,7 +5943,7 @@ P2: The Buddhist scriptures state at least one proposition about powers, the sun
         P2.1.2: That the powers are of a mind in meditation, and not of the body, is less likely than the plain reading: the rule against showing them was given after Pindola rose into the air before lay people to take down a bowl, which they saw, as no one sees a mind in meditation. (P2.1.1; 7.2)
     P2.2: Evidence independent of the Buddhist scriptures supports its negation: no one has been shown under test to pass through walls or walk on water, and a prize of a million dollars offered for any such power was never won. (James Randi Educational Foundation 2015)
         P2.2.1: If it were true, those with the powers would pass the tests offered. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (72.5; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (72.4; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Buddhist scriptures stating it.
         P2.3.2: The evidence for its negation is checked evidence: tests of such powers were offered for decades.
     P2.4: The Buddhist scriptures state that at the birth of the one intent on awakening "this ten-thousandfold galaxy shakes and rocks and trembles." (Majjhima Nikaya 123)
@@ -5960,7 +5951,7 @@ P2: The Buddhist scriptures state at least one proposition about powers, the sun
         P2.4.2: That the shaking is a figure for the greatness of the event is less likely than the plain reading: it is told among the other events of the birth, and the discourses give the birth of a Buddha as a cause of a great earthquake, beside the wind that stirs the waters under the earth. (P2.4.1; 73.1, P2.4.1; 7.2)
     P2.5: Evidence independent of the Buddhist scriptures supports its negation: earthquakes come from the slip of faults, and shake one region and not the whole earth, still less a thousand worlds. (Kanamori and Brodsky 2004)
         P2.5.1: If it were true, the whole earth would shake at once. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (72.5; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (72.4; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Buddhist scriptures stating it.
         P2.6.2: The evidence for its negation is checked evidence: earthquakes are recorded around the world by many stations.
     P2.7: The Buddhist scriptures state that a world system holds "a thousand moons, a thousand suns, a thousand Sinerus," and that each sun and moon revolves within its world around its Sineru. (Anguttara Nikaya 3.80)
@@ -5968,7 +5959,7 @@ P2: The Buddhist scriptures state at least one proposition about powers, the sun
         P2.7.2: That the system is of other planes, and not of space, is less likely than the plain reading: each world in it is a world like ours, with its own sun and moon and its own Jambudipa, the land where we live, and ours is one of them. (P2.7.1; Anguttara Nikaya 3.80; 7.2)
     P2.8: Evidence independent of the Buddhist scriptures supports its negation: the sun does not go around a mountain; the earth turns, and goes around the sun.
         P2.8.1: If it were true, the sun's path would circle a mountain. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (72.5; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (72.4; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Buddhist scriptures stating it.
         P2.9.2: The evidence for its negation is checked evidence: the motions of the earth and the sun have been measured for centuries.
     P2.10: The Buddhist scriptures state that people will come to live 80,000 years, when "girls will be marriageable at five hundred," and the Buddha Metteyya will arise. (Digha Nikaya 26)
@@ -5976,7 +5967,7 @@ P2: The Buddhist scriptures state at least one proposition about powers, the sun
         P2.10.2: That the years are of another reckoning is less likely than the plain reading: the discourse counts up to them from lives of ten years, doubling with each generation that does good, in the same years throughout, and sets the time at Benares. (Digha Nikaya 26; P2.10.1; 7.2)
     P2.11: Evidence independent of the Buddhist scriptures supports its negation: the human body ages and dies within about 122 years, and studies of the oldest people find a limit to human life near that age. (Dong, Milholland, and Vijg 2016)
         P2.11.1: If it were true, the limits of human ageing would be far greater than all measurement shows. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (72.5; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (72.4; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the Buddhist scriptures stating it.
         P2.12.2: The evidence for its negation is checked evidence: the ages of the oldest people have been checked in many countries.
 C: Therefore, the Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely. (P1, P2)
