@@ -493,7 +493,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 477. 103.3 The Kojiki and the Nihongi state at least one false proposition
 - [x] 478. 103.4 Checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world
 - [x] 479. 107.1 A sense of the kami in nature is not evidence that the kami exist
-- [ ] 480. 107.2 The length of the line of emperors does not show that it descends from the goddess of the sun
+- [x] 480. 107.2 The length of the line of emperors does not show that it descends from the goddess of the sun
 - [ ] 481. 107.3 The common arguments for Shinto do not show that it is true, even together
 - [ ] 482. 108.1 That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely
 - [ ] 483. 108.2 A practice of Shinto that holds no proposition about the world is not judged by these arguments
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 479 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 480 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2128,4 +2128,7 @@ Sections done: 479 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 107.1 A sense of the kami in nature is not evidence that the kami exist
+- Reviewed; no change.
+
+### 107.2 The length of the line of emperors does not show that it descends from the goddess of the sun
 - Reviewed; no change.
