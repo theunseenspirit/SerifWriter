@@ -279,7 +279,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 263. 12.2 By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier
 - [x] 264. 12.3 By the dates of the Bible, the flood came between about 2593 and 2243 BC
 - [x] 265. 26.2 The writers of Matthew and Luke copied from Mark
-- [ ] 266. 29.1 The resurrection that Christianity requires is a bodily resurrection
+- [x] 266. 29.1 The resurrection that Christianity requires is a bodily resurrection
 - [ ] 267. 29.2 That the resurrection happened is unlikely
 - [ ] 268. 29.3 That Christianity is true is unlikely
 - [ ] 269. 30.1 The minimal facts argument does not show that the resurrection happened
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 265 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 266 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1486,4 +1486,7 @@ Sections done: 265 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 - Reviewed; no change. Added to the open questions: the Greek translation (Septuagint), the Old Testament of the Orthodox churches, gives larger ages at fathering in Genesis 11 and an added generation (Cainan), which would put the flood several centuries earlier; the cases that rest on 12.3 (17.1 on Egypt, 18.1 on Babel, 57.1 on the tower) should be checked against that chronology too, so that Orthodox readers are held to their own Bible.
 
 ### 26.2 The writers of Matthew and Luke copied from Mark
+- Reviewed; no change. 26.2 answers the lost-source reading and, through the harder readings (C2), the reading that Mark abridged Matthew and Luke.
+
+### 29.1 The resurrection that Christianity requires is a bodily resurrection
 - Reviewed; no change. 26.2 answers the lost-source reading and, through the harder readings (C2), the reading that Mark abridged Matthew and Luke.
