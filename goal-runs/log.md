@@ -314,7 +314,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 298. 33.4 That the Bible is not a science book does not change whether what it states about the world is true
 - [x] 299. 33.5 That science has been wrong before does not make the Bible stating a claim stronger evidence than checked evidence
 - [x] 300. 33.6 Who makes an argument does not change whether it is valid or whether its premises are true
-- [ ] 301. 33.7 The arguments of these books do not require that Christianity copied other religions
+- [x] 301. 33.7 The arguments of these books do not require that Christianity copied other religions
 - [ ] 302. 33.8 That we may not question God does not answer the moral arguments of these books
 - [ ] 303. 33.9 The argument from suffering does not require that the one who makes it hold that morality is objective
 - [ ] 304. 33.10 That unbelievers know God and hold back the truth has not been shown
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 300 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 301 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1591,4 +1591,7 @@ Sections done: 300 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 - Reviewed; no change.
 
 ### 33.6 Who makes an argument does not change whether it is valid or whether its premises are true
+- Reviewed; no change.
+
+### 33.7 The arguments of these books do not require that Christianity copied other religions
 - Reviewed; no change.
