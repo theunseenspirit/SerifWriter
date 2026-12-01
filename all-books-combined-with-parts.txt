@@ -2427,6 +2427,7 @@ P2: The Bible states that the yearly atonement for Israel is not a statute forev
         P2.1.1: Hebrews speaks of the priests of the first covenant, who "offer gifts according to the law." (Hebrews 8:4)
     P2.2: A statute that is obsolete, and for which there is no longer any offering, is not a statute forever.
         P2.2.1: That "forever" means for as long as the first covenant lasts is less likely than the plain reading: on that reading, "a statute forever" is a statute that ends, which is what "forever" denies. (Leviticus 16:34; 7.2)
+        P2.2.2: That olam lasts only as long as what it is said of, as the slave who serves le'olam serves for his life, does not make the two agree: the statute is "for the people of Israel," and the Bible states that Israel lasts as long as the order of the sky: "If this fixed order departs from before me, declares the LORD, then shall the offspring of Israel cease from being a nation before me forever." (Exodus 21:6; Leviticus 16:34; Jeremiah 31:35–36; 7.2)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states two propositions about the yearly atonement, one requiring the negation of the other. (P1, P2, P3, P4)

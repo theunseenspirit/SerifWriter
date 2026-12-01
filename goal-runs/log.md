@@ -22,7 +22,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
 - [x] 13. 7.17 The Bible states prophecies, and states that what they foretold did not happen
 - [x] 14. 8.1-removed The Bible states two propositions about the food laws, one requiring the negation of the other
-- [ ] 15. 8.1 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
+- [x] 15. 8.1 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
 - [ ] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
 - [ ] 17. 9.2 The Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other
 - [ ] 18. 10.1 The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 14 of 500. Cases removed: 9. Cases added: 0. Sources added: 18.
+Sections done: 15 of 500. Cases removed: 9. Cases added: 0. Sources added: 20.
 
 ## Open questions
 
@@ -602,3 +602,8 @@ Sections done: 14 of 500. Cases removed: 9. Cases added: 0. Sources added: 18.
 - Before: "not an iota, not a dot, will pass from the Law" (Matthew 5:18) against "Thus he declared all foods clean" (Mark 7:19, ESV).
 - Removed, with the reason: the second proposition rests on one rendering of the participle katharizōn panta ta brōmata, "cleansing all foods." The setting of Mark 7 is eating with unwashed hands (Mark 7:1–5), and a peer-reviewed study reads the clause as part of Jesus's argument that digestion purifies food of the impurity it picks up, not as a verdict on the food laws (Williams, "The Stomach Purifies All Foods", New Testament Studies 70, 2024). With the setting on its side, that reading is not clearly beaten by the ESV's. Metzger's note that the masculine katharizōn is best attested (Textual Commentary on Mark 7:19) was seen only as quoted secondhand, so it is not cited.
 - Renumbered: 8.2 is now 8.1. No other section cited either.
+
+### 8.1 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
+- Before: answered the reply that "forever" lasts as long as the first covenant, but not the lexical reply that olam is bounded by what it is said of, as the slave serves le'olam, for life (Exodus 21:6).
+- After: new P2.2.2 answers it: the statute is "for the people of Israel," and Jeremiah 31:35–36 ties Israel's being a nation to the fixed order of the sky. Hebrew of Leviticus 16:34, Exodus 21:6, and Jeremiah 31:36 checked in the Westminster Leningrad Codex; ESV wording of Jeremiah 31:36 confirmed.
+- Sources added: Exodus 21:6; Jeremiah 31:35–36 (2).
