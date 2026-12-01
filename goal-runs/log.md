@@ -444,7 +444,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 428. 85.1 That Jainism is true is unlikely
 - [x] 429. 85.2 We should not believe that Jainism is true
 - [x] 430. 85.3 Not believing that Jainism is true is neither believing nor knowing that it is false
-- [ ] 431. 85.4 What we should believe about Jainism would change if the evidence changed
+- [x] 431. 85.4 What we should believe about Jainism would change if the evidence changed
 - [ ] 432. 86.1 The Jain teaching of many-sidedness does not make the Jain claims about the world true
 - [ ] 433. 87.1 That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true
 - [ ] 434. 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 433 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 434 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1990,4 +1990,7 @@ Sections done: 433 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 85.3 Not believing that Jainism is true is neither believing nor knowing that it is false
+- Reviewed; no change.
+
+### 85.4 What we should believe about Jainism would change if the evidence changed
 - Reviewed; no change.
