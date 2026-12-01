@@ -513,11 +513,11 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 497. 113.1 We should not believe that a god exists
 - [x] 498. 113.2 We should not believe we know whether a god exists
 - [x] 499. 113.3 We should be agnostic atheists
-- [ ] 500. 113.4 What we should believe about whether a god exists would change if the evidence changed
+- [x] 500. 113.4 What we should believe about whether a god exists would change if the evidence changed
 
 ## Totals
 
-Sections done: 499 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 500 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2188,4 +2188,7 @@ Sections done: 499 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 113.3 We should be agnostic atheists
+- Reviewed; no change.
+
+### 113.4 What we should believe about whether a god exists would change if the evidence changed
 - Reviewed; no change.
