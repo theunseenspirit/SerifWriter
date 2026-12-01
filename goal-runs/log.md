@@ -146,7 +146,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 130. 1.27 Finding what a proposition rules out is evidence for its negation
 - [x] 131. 1.28 To test what a text states is to test the text as we have it
 - [x] 132. 1.29 Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is
-- [ ] 133. 1.30 If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is
+- [x] 133. 1.30 If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is
 - [ ] 134. 2.1 That a religion is true is a proposition about the world
 - [ ] 135. 2.2 A religious text saying a proposition is true does not guarantee that it is true
 - [ ] 136. 2.3 A religious text saying that it is true is not evidence that it is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 132 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 133 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1085,4 +1085,7 @@ Sections done: 132 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
 
 ### 1.29 Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is
+- Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
+
+### 1.30 If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is
 - Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
