@@ -446,7 +446,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 430. 85.3 Not believing that Jainism is true is neither believing nor knowing that it is false
 - [x] 431. 85.4 What we should believe about Jainism would change if the evidence changed
 - [x] 432. 86.1 The Jain teaching of many-sidedness does not make the Jain claims about the world true
-- [ ] 433. 87.1 That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true
+- [x] 433. 87.1 That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true
 - [ ] 434. 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
 - [x] 435. 87.4 The Guru Granth Sahib states at least one false proposition
 - [ ] 436. 87.5 Checked evidence is stronger than the Guru Granth Sahib stating a claim about the world
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 435 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 436 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1996,4 +1996,7 @@ Sections done: 435 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 86.1 The Jain teaching of many-sidedness does not make the Jain claims about the world true
+- Reviewed; no change.
+
+### 87.1 That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true
 - Reviewed; no change.
