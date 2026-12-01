@@ -2578,6 +2578,7 @@ P2: The Bible states at least one proposition about creation for which the evide
         P2.1.3: The account gives the making of the lights a day of its own, closed as every day's work is: "And there was evening and there was morning, the fourth day." (Genesis 1:19; 2.36)
         P2.1.4: Theophilus of Antioch, in the 2nd century, reads it as stating that the lights were made on the fourth day, after the plants. (Theophilus, To Autolycus 2.15; 2.36)
         P2.1.5: That the sun was made earlier and only appeared on the fourth day is less likely than the plain reading: the account has a word for appearing, which it uses of the dry land, "let the dry land appear," and for the lights it uses instead "let there be" and "made." (Genesis 1:9, 1:14, 1:16; P2.1.2; 7.2)
+        P2.1.6: That the days are a literary frame, ordered by topic and not by time, is less likely than the plain reading: the account numbers the days and closes each with evening and morning, and the law makes them the pattern of the days of a week, "in six days the LORD made heaven and earth, ... and rested on the seventh day." (Genesis 1:5–31; Exodus 20:11; 2.36; 7.2)
     P2.2: Evidence independent of the Bible supports its negation: the sun formed before the earth.
         P2.2.1: The oldest solids in meteorites, which formed in the disk around the young sun, are about 4.567 billion years old. (Connelly et al. 2012)
         P2.2.2: The earth formed from that disk about 4.54 billion years ago. (Dalrymple 1991)
@@ -2593,6 +2594,7 @@ P2: The Bible states at least one proposition about creation for which the evide
         P2.4.5: That the earth was made long before the first day is less likely than the plain reading: the Bible puts the making of "heaven and earth, the sea, and all that is in them" within the six days, and closes the first day, after "In the beginning," with "there was evening and there was morning, the first day." (Exodus 20:11; Genesis 1:1–5; P2.4.2; 7.2)
     P2.5: Evidence independent of the Bible supports its negation: the earth is billions of years older than man.
         P2.5.1: The earth is about 4.54 billion years old. (Dalrymple 1991)
+            P2.5.1.1: The first measurement of it from the lead of meteorites gave 4.55 billion years, within experimental error of the present figure. (Patterson 1956)
         P2.5.2: The oldest known remains of our species are about 300,000 years old. (Hublin et al. 2017)
         P2.5.3: If it were true, the earth would not be billions of years older than the oldest remains of man. (1.27)
     P2.6: The evidence for it is weaker than the evidence for its negation. (11.2; P2.6.1, P2.6.2)

@@ -54,7 +54,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 ### Phase B: cases where outside evidence counts against what a text states
 
 - [x] 43. 7.22 The Bible states a false proposition about when the end would come
-- [ ] 44. 13.1 The Bible states at least one proposition about creation that is unlikely
+- [x] 44. 13.1 The Bible states at least one proposition about creation that is unlikely
 - [ ] 45. 14.1 The Bible states a proposition about the sky that is unlikely
 - [ ] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
 - [ ] 47. 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 43 of 500. Cases removed: 18. Cases added: 0. Sources added: 41.
+Sections done: 44 of 500. Cases removed: 18. Cases added: 0. Sources added: 43.
 
 ## Open questions
 
@@ -755,3 +755,9 @@ Sections done: 43 of 500. Cases removed: 18. Cases added: 0. Sources added: 41.
 - Before: answered the "race" and AD 70 readings, but not the reading that "all these things" (Mark 13:30) are only the signs before the coming.
 - After: new P2.6 answers it from Mark 13:24 ("in those days, after that tribulation," checked in SBLGNT) and Mark 14:62, said to the high priest ("you will see," ESV wording confirmed). New P2.7 adds a scholar of a different leaning from the book's: Dale Allison, a Christian, in Jesus of Nazareth: Millenarian Prophet (Fortress 1998), holds that Jesus expected the end soon and was wrong (quotation confirmed in reviews).
 - Sources added: Mark 13:24, 14:62; Allison 1998 (2).
+
+### 13.1 The Bible states at least one proposition about creation that is unlikely
+- Before: 8 cases (sun after earth; earth less than a week older than man; fruit trees before sea creatures; birds before land animals; every sea creature before land animals; the first man from the ground; all people from one pair; animals given only plants). The day-age and overlap readings were answered; the framework reading (the days ordered by topic, not time) was not; the age of the earth rested on one source.
+- After: new P2.1.6 answers the framework reading from the numbered days and Exodus 20:11. New P2.5.1.1 adds an independent second source for the age of the earth, Patterson 1956 (Geochimica et Cosmochimica Acta 10: 4.55 ± 0.07 billion years from meteorite lead; confirmed). The existing sources were checked as cited (Connelly 2012, Hublin 2017, Bengtson and Yue 1992, Chin 1998, Taylor and Southon 2007, Friis 2011, Brookfield 2020, Clack 2012, Thewissen 2007, Gingerich 2001, Rybczynski 2009, Ijdo 1991, Johnson and Coffin 1999, Ayala 1995, Hu 2023, Li and Durbin 2011, Hua 2003); the cases that rest on genetics already have independent studies by different methods.
+- No case removed: each plain reading is marked under 2.36 and its known harmonizations are answered.
+- Sources added: Patterson 1956; Exodus 20:11 at P2.1.6 (2).
