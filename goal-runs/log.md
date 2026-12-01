@@ -95,7 +95,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 82. 65.2 The Hindu scriptures state at least one proposition about the past that is unlikely
 - [x] 83. 66.1 The Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely
 - [x] 84. 67.1 The Hindu scriptures state at least one proposition about the earth, the rivers, and the flood that is unlikely
-- [ ] 85. 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
+- [x] 85. 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
 - [ ] 86. 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
 - [ ] 87. 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
 - [ ] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 84 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 85 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -924,3 +924,6 @@ Sections done: 84 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 ### 67.1 The Hindu scriptures state at least one proposition about the earth, the rivers, and the flood that is unlikely
 - Before: P2.8 (no flood over the whole earth) cited 17.1's conclusion alone, whose wording is about what the Bible states, not about the evidence.
 - After: P2.8 cites the lines of 17.1 that give the evidence: the rock record (P2.2.1), Egypt's unbroken line (P2.8.1), and the Y chromosome (P2.11.2). The other four cases (Shesha; the Ganges from Meru; the earth a disc of seven island-continents; Indra freeing the rivers) kept as they were.
+
+### 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
+- Reviewed; no change. Hanuman carrying the mountain, Drona from the pot, and Gandhari's hundred sons, each weighed under 2.6 and each answering the figurative reading from the text's own measures or the reason it gives for a name (2.36).
