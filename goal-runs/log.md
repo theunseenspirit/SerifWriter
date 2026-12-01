@@ -433,7 +433,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 417. 78.5 What we should believe about Buddhism, as the early discourses teach it, would change if the evidence changed
 - [x] 418. 79.1 That the Buddha taught not to go by scripture does not make the propositions of the discourses likely
 - [x] 419. 79.2 That what is reborn is not a self does not answer the evidence against rebirth
-- [ ] 420. 79.3 That the Buddha spoke in the terms of his day does not tell us which of his words are true
+- [x] 420. 79.3 That the Buddha spoke in the terms of his day does not tell us which of his words are true
 - [ ] 421. 80.1 That Jainism is true requires that beings are reborn by their karma, and that what Mahavira taught is true
 - [ ] 422. 80.2 The Jain scriptures we have cannot tell us which of their teachings are Mahavira's
 - [ ] 423. 80.4 The Jain scriptures state at least one false proposition
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 419 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 420 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1948,4 +1948,7 @@ Sections done: 419 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 79.2 That what is reborn is not a self does not answer the evidence against rebirth
+- Reviewed; no change.
+
+### 79.3 That the Buddha spoke in the terms of his day does not tell us which of his words are true
 - Reviewed; no change.
