@@ -30,9 +30,9 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 20. 34.6 The Quran states two propositions about Allah's justice, one requiring the negation of the other
 - [x] 21. 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
 - [x] 22. 34.8 The Quran states propositions about Allah's decree and people's choices that cannot all be true
-- [ ] 23. 34.9 The Quran states two propositions about changing Allah's words, one requiring the negation of the other
-- [ ] 24. 34.10 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
-- [ ] 25. 34.11 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
+- [x] 23. 34.9-removed The Quran states two propositions about changing Allah's words, one requiring the negation of the other
+- [ ] 24. 34.9 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
+- [ ] 25. 34.10 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
 - [ ] 26. 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
 - [ ] 27. 49.3 The scriptures of the Latter-day Saints state two propositions about the many wives of David and Solomon, one requiring the negation of the other
 - [ ] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
@@ -324,8 +324,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 308. 34.2 That Islam is true requires that every proposition the Quran states is true
 - [ ] 309. 34.3 The Quran we have cannot tell us which of its differing readings are original
 - [ ] 310. 34.4 The Quran cannot tell us which suras belong in it
-- [ ] 311. 34.12 The Quran stating a claim about the world cannot tell us whether the claim is false
-- [ ] 312. 34.13 Checked evidence is stronger than the Quran stating a claim about the world
+- [ ] 311. 34.11 The Quran stating a claim about the world cannot tell us whether the claim is false
+- [ ] 312. 34.12 Checked evidence is stronger than the Quran stating a claim about the world
 - [ ] 313. 45.2 Checked evidence is stronger than the sound hadith stating a claim about the world
 - [ ] 314. 46.1 The challenge to produce a sura like the Quran does not show that the Quran is from Allah
 - [ ] 315. 46.2 Claims that the Quran foretold modern science are not evidence that it is from Allah
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 22 of 500. Cases removed: 13. Cases added: 0. Sources added: 30.
+Sections done: 23 of 500. Cases removed: 14. Cases added: 0. Sources added: 30.
 
 ## Open questions
 
@@ -655,3 +655,8 @@ Sections done: 22 of 500. Cases removed: 13. Cases added: 0. Sources added: 30.
 - Before: the Quran's counterpart of 7.14, without the reply to the counterfactual-power reading that 7.14 now has.
 - After: new P3.1 gives that reply from the Quran's own words, "There is naught that can change His words" (6:115; "There is no changing the Words of Allah," 10:64), as 7.14 does from Isaiah 43:13. Quotations checked against Pickthall.
 - Sources added: Quran 6:115, 10:64 (2).
+
+### 34.9 (old numbering) The Quran states two propositions about changing Allah's words: section removed
+- Before: "There is naught that can change His words" and "There is no changing the Words of Allah" (6:115, 10:64) against "When We put a revelation in place of (another) revelation" (16:101; 2:106).
+- Removed, with the reason: the other reading is better supported by the Quran's own words. The verses that forbid change use kalimat, which the Quran uses for Allah's decree ("Thus is the Word of thy Lord justified concerning those who do wrong: that they believe not," 10:33; "those for whom the word of thy Lord hath effect," 10:96), while the verses of exchange use aya, a verse. "Naught that can change," la mubaddila, names an agent other than the one who speaks, and Allah exchanging His own verse is not another's changing it; 10:64's impersonal "no changing" stands in a promise of "good tidings." All checked against Pickthall and the Arabic of Hafs.
+- Renumbered: 34.10–34.13 are now 34.9–34.12, with every citation updated (the many "(34.13; ...)" lines in chapters 35–44 and 47 now read "(34.12; ...)").

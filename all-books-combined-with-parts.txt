@@ -4016,20 +4016,7 @@ C2: So the Quran states that those to whom the truth comes are able to believe, 
 P7: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Quran states propositions about Allah's decree and people's choices that cannot all be true. (C2, P7)
 
-### 34.9 The Quran states two propositions about changing Allah's words, one requiring the negation of the other
-P1: The Quran states that no one can change Allah's words: "There is naught that can change His words," and "There is no changing the Words of Allah." (Quran 6:115; 10:64)
-    P1.1: "Naught that can change" is the Arabic la mubaddila, from the root b-d-l, "to exchange." (Quran 6:115)
-P2: The Quran states that Allah's words can be changed. (P2.1, P2.2)
-    P2.1: The Quran states that Allah exchanges one verse for another: "When We put a revelation in place of (another) revelation," and "Nothing of our revelation (even a single verse) do we abrogate or cause be forgotten, but we bring (in place) one better or the like thereof." (Quran 16:101; 2:106)
-        P2.1.1: "Put in place of" is the Arabic baddalna, from the same root, b-d-l. (Quran 16:101)
-    P2.2: To put one revelation in place of another is to change Allah's words.
-        P2.2.1: That "none can change His words" is of creatures, and not of Allah, is less likely than the plain reading: the Quran states it also with no changer named, "There is no changing the Words of Allah," la tabdila, from the same root as baddalna. (Quran 10:64, 16:101; 7.2)
-        P2.2.2: That "revelation," aya, in 2:106 and 16:101 is an earlier scripture or a sign, and not a verse of the Quran, is less likely than the plain reading: in 16:101 those who hear of the change answer, "Lo! thou art but inventing," which is said of what Muhammad recited, and the teaching of abrogation, naskh, read these verses as of verses of the Quran from its earliest commentators. (Quran 16:101, 2:106; Burton 1990; 7.2)
-P3: The second requires the negation of the first.
-P4: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, the Quran states two propositions about changing Allah's words, one requiring the negation of the other. (P1, P2, P3, P4)
-
-### 34.10 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
+### 34.9 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
 P1: The Quran states that the Torah and the Gospel that the Jews and Christians had in Muhammad's day held Allah's revelation, and should be judged by: "they have the Torah, wherein Allah hath delivered judgment," and "Let the People of the Gospel judge by that which Allah hath revealed therein." (Quran 5:43, 5:47)
     P1.1: The Quran tells Muhammad, if he is in doubt, to "question those who read the Scripture (that was) before thee." (Quran 10:94)
     P1.2: The Quran states that the Prophet is described "in the Torah and the Gospel (which are) with them." (Quran 7:157)
@@ -4043,7 +4030,7 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 34.11 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
+### 34.10 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
 P1: The Quran we have states that Allah keeps the Quran: "Lo! We, even We, reveal the Reminder, and lo! We verily are its Guardian." (Quran 15:9)
     P1.1: "Its Guardian" is the Arabic lahu la-hafizun, "We are its keepers." (Quran 15:9)
 P2: The collections of hadith that Sunni Islam holds sound state that the Quran was not kept. (P2.1, P2.2)
@@ -4058,15 +4045,15 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 34.12 The Quran stating a claim about the world cannot tell us whether the claim is false
+### 34.11 The Quran stating a claim about the world cannot tell us whether the claim is false
 P1: The Quran states at least one false proposition. (34.5, C2)
 P2: The Quran does not state, of any proposition it states, that it is false.
     P2.1: That a verse is abrogated is that its ruling is replaced, not that the verse states that it is false. (Quran 2:106)
 P3: If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false. (2.31)
 C: Therefore, the Quran stating a claim about the world cannot tell us whether the claim is false. (P1, P2, P3)
 
-### 34.13 Checked evidence is stronger than the Quran stating a claim about the world
-P1: The Quran stating a claim about the world cannot tell us whether the claim is false. (34.12)
+### 34.12 Checked evidence is stronger than the Quran stating a claim about the world
+P1: The Quran stating a claim about the world cannot tell us whether the claim is false. (34.11)
 P2: If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it. (2.32)
 C: Therefore, checked evidence is stronger than the Quran stating a claim about the world. (P1, P2)
 
@@ -4081,7 +4068,7 @@ P2: The Quran states at least one proposition about creation for which the evide
         P2.1.3: That "a single soul" is a kind, and not one man, is less likely than the plain reading: the verse says that from it was created "its mate," and from "them twain" men and women spread, which is said of two, and the Quran names the first man and his wife: "O Adam! Dwell thou and thy wife in the Garden." (Quran 2:35; P2.1.1; 7.2)
     P2.2: Evidence independent of the Quran supports its negation: the people of the earth descend from a population that was never as small as two. (13.1, P2.20)
         P2.2.1: If it were true, the genomes of living people would show descent from a single couple. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: the same evidence is checked in 13.1. (13.1, P2.21.2)
     P2.4: The Quran states that the first man was made directly from clay: "He created him of dust, then He said unto him: Be! and he is," and "We created man of potter's clay of black mud altered." (Quran 3:59; 15:26)
@@ -4089,7 +4076,7 @@ P2: The Quran states at least one proposition about creation for which the evide
         P2.4.2: That this is said of the matter of which man is made, through other kinds, is less likely than the plain reading: the Quran likens it to the making of Jesus with no father, by a word, "Be! and he is," and tells of Iblis refusing to bow to the mortal made "out of potter's clay," as to one man made then. (Quran 15:28–33; P2.4.1; 7.2)
     P2.5: Evidence independent of the Quran supports its negation: humans descend, with other apes, from earlier animals. (13.1, P2.17)
         P2.5.1: If it were true, humans would share no ancestry with other animals. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (34.13; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
         P2.6.2: The evidence for its negation is checked evidence: the same evidence is checked in 13.1. (13.1, P2.18.2)
     P2.7: The Quran states that the earth was made before the heaven was fashioned and decked with lamps: the earth "in two Days," and "Then turned He to the heaven when it was smoke ... and We decked the nether heaven with lamps." (Quran 41:9–12)
@@ -4100,7 +4087,7 @@ P2: The Quran states at least one proposition about creation for which the evide
         P2.8.1: The age of the earth is measured by the decay of uranium in its oldest rocks and in meteorites. (Dalrymple 2001)
         P2.8.2: The ages of the oldest stars are measured from their light and their place in the galaxy. (Bond et al. 2013)
         P2.8.3: If it were true, the earth would be older than the stars. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (34.13; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (34.12; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Quran stating it.
         P2.9.2: The evidence for its negation is checked evidence: the ages come from different methods that agree, and the sun itself formed with the earth.
     P2.10: The Quran states that the fluid man is made from issues from between the backbone and the ribs: "He is created from a gushing fluid that issued from between the loins and ribs." (Quran 86:6–7)
@@ -4111,7 +4098,7 @@ P2: The Quran states at least one proposition about creation for which the evide
         P2.10.5: That al-sulb is the backbone of the man, and al-tara'ib the ribs of the woman, does not make the two agree: neither the man's backbone nor the woman's ribs is where any fluid of conception is made. (P2.10.1; Moore, Persaud, and Torchia 2020; 7.2)
     P2.11: Evidence independent of the Quran supports its negation: semen is made in the testes, in the scrotum, and in the seminal vesicles and prostate, in the pelvis below the ribs. (Moore, Persaud, and Torchia 2020)
         P2.11.1: If it were true, the fluid would come from between the backbone and the ribs when it comes out. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (34.13; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (34.12; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the Quran stating it.
         P2.12.2: The evidence for its negation is checked evidence: the anatomy is seen in every dissection and every scan.
 C: Therefore, the Quran states at least one proposition about creation that is unlikely. (P1, P2)
@@ -4128,7 +4115,7 @@ P2: The Quran states at least one proposition about the heavens and the earth fo
         P2.1.4: That the heaven is the rain, or the stones that fall from the sky, is less likely than the plain reading: the Quran says of the same heaven that Allah "built" it and "raised the height thereof," which is not said of rain or stones. (Quran 79:27–28; 7.2)
     P2.2: Evidence independent of the Quran supports its negation: the sky is not a body that could fall on the earth: past the air there is space, which spacecraft have crossed to the edge of the sun's reach. (Stone et al. 2013)
         P2.2.1: If it were true, something above the air would have to be held up, and spacecraft would meet it. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: spacecraft have been tracked through the space beyond the air for more than sixty years.
     P2.4: The Quran states that shooting stars are missiles thrown at devils who listen at the heaven: "We have made them missiles for the devils," and "he who listeneth now findeth a flame in wait for him." (Quran 67:5; 72:9)
@@ -4138,7 +4125,7 @@ P2: The Quran states at least one proposition about the heavens and the earth fo
     P2.5: Evidence independent of the Quran supports its negation: shooting stars are bits of rock and dust burning up in the air, many of them shed by comets, and they come in showers on the same dates each year, when the earth crosses a comet's path. (Jenniskens 2006)
         P2.5.1: The Perseids, each August, come from the path of the comet Swift–Tuttle. (Jenniskens 2006)
         P2.5.2: If it were true, shooting stars would come when devils listen, and not on the dates when the earth crosses the paths of comets. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (34.13; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
         P2.6.2: The evidence for its negation is checked evidence: the showers are foretold each year from the orbits of comets, and come when foretold.
     P2.7: The Quran states that mountains were set in the earth so that it would not shake: "He hath cast into the earth firm hills that it quake not with you." (Quran 16:15; 21:31; 31:10)
@@ -4149,7 +4136,7 @@ P2: The Quran states at least one proposition about the heavens and the earth fo
     P2.8: Evidence independent of the Quran supports its negation: the earth shakes most where its great mountains are, since mountains are raised by the same movements of the plates that cause earthquakes. (USGS 2024)
         P2.8.1: Most of the largest earthquakes happen along the mountain belts around the Pacific and from the Mediterranean through the Himalaya. (USGS 2024)
         P2.8.2: If it were true, earthquakes would be fewer where the mountains are. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (34.13; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (34.12; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Quran stating it.
         P2.9.2: The evidence for its negation is checked evidence: earthquakes are recorded by instruments around the world, and their places are mapped.
     P2.10: The Quran states that Dhu'l-Qarneyn found the sun setting in a muddy spring: "he found it setting in a muddy spring, and found a people thereabout." (Quran 18:86)
@@ -4161,7 +4148,7 @@ P2: The Quran states at least one proposition about the heavens and the earth fo
         P2.10.6: That the verse states only how it looked to him is less likely than the plain reading: the sun sets at the edge of the sea for anyone who looks west from a shore, which needs no journey to "the setting-place of the sun," and Muhammad, asked where it sets, said "in a spring of warm water," as of where it is. (P2.10.3, P2.10.5; 7.2)
     P2.11: Evidence independent of the Quran supports its negation: the sun is about 150 million kilometers away and more than a million times the volume of the earth, and its setting is the earth's turning, so it sets in no place. (NASA 2024)
         P2.11.1: If it were true, the sun would set into a place on the earth. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (34.13; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (34.12; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the Quran stating it.
         P2.12.2: The evidence for its negation is checked evidence: the sun's distance and size have been measured by many methods that agree.
 C: Therefore, the Quran states at least one proposition about the heavens and the earth that is unlikely. (P1, P2)
@@ -4176,7 +4163,7 @@ P2: The Quran states at least one proposition about Noah and the flood for which
         P2.1.2: That the years were shorter years is less likely than the plain reading: the Quran counts them with the two words for a year, sanah and 'am, and the Bible, which gives the same count, gives the flood's month and day within one of the same years: "In the six hundredth year of Noah's life, in the second month, on the seventeenth day." (Genesis 7:11; P2.1.1; 7.2)
     P2.2: Evidence independent of the Quran supports its negation: no human life has been shown to last more than about 122 years. (Robine and Allard 1998)
         P2.2.1: If it were true, human lives could last near a thousand years. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: ages at death are checked against records of birth, and the bones of ancient people show lives no longer than ours.
     P2.4: The Quran states that a pair of every kind was loaded on the ark: "Load therein two of every kind, a pair (the male and female)." (Quran 11:40)
@@ -4184,7 +4171,7 @@ P2: The Quran states at least one proposition about Noah and the flood for which
         P2.4.2: That "every kind" is every kind of the animals Noah kept is less likely than the plain reading: the Quran states that Noah's seed alone survived, "And made his seed the survivors," and so that the flood reached all the people of the earth and the animals among them. (Quran 37:77; P2.4.1; 7.2)
     P2.5: Evidence independent of the Quran supports its negation: the animals of the earth did not come from pairs saved on one boat. (17.1, P2.5)
         P2.5.1: If it were true, the animals of each land would descend from pairs that came from the place where the ark landed. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (34.13; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
         P2.6.2: The evidence for its negation is checked evidence: the same evidence is checked in 17.1. (17.1, P2.6.2)
 C: Therefore, the Quran states at least one proposition about Noah and the flood that is unlikely. (P1, P2)
@@ -4199,7 +4186,7 @@ P2: The Quran states at least one proposition about people and places of the pas
         P2.1.2: That Mary had a brother named after Aaron, as Muhammad is reported to have said of such names, is less likely than the plain reading: the Quran gives her both the brother and the father of Miriam, whose name is hers, and the earliest account that names Mary's father, from the 2nd century, names him Joachim. (P2.1.1; Muslim 2135; Protevangelium of James 1–4; 7.2)
     P2.2: Evidence independent of the Quran supports its negation: Aaron lived at the Exodus, about 1446 BC by the dates of the Bible, and the mother of Jesus about fourteen centuries later. (12.1, C)
         P2.2.1: If it were true, Mary, the mother of Jesus, would have been born before Aaron died. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: the dates of the Bible, which give Aaron's time, are worked out in 12.1, and the time of Jesus from Roman records.
     P2.4: The Quran states that a Samaritan led the Israelites to make the golden calf while Moses was away: "As-Samiri hath misled them." (Quran 20:85–88)
@@ -4207,7 +4194,7 @@ P2: The Quran states at least one proposition about people and places of the pas
         P2.4.2: That "al-Samiri" names a man or a tribe, and not someone from Samaria, is less likely than the plain reading: al-samiri has the form of an Arabic name of origin, as al-Makki names one from Mecca, and the Bible links a golden calf with Samaria, "I have spurned your calf, O Samaria," centuries after Moses. (P2.4.1; Hosea 8:5–6; 7.2)
     P2.5: Evidence independent of the Quran supports its negation: Samaria was founded by Omri, king of Israel, about 880 BC, more than five centuries after the Exodus by the dates of the Bible, and the Samaritans are named for it. (1 Kings 16:24; 12.1, C; Tappy 1992)
         P2.5.1: If it were true, someone would have been called by the name of Samaria before there was a Samaria. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (34.13; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
         P2.6.2: The evidence for its negation is checked evidence: Samaria has been excavated, and its first buildings date to the 9th century BC. (Tappy 1992)
     P2.7: The Quran states that Pharaoh had a minister named Haman, whom he told to bake bricks and build a tower to heaven: "kindle for me (a fire), O Haman, to bake the mud; and set up for me a lofty tower." (Quran 28:38; 40:36–37)
@@ -4215,7 +4202,7 @@ P2: The Quran states at least one proposition about people and places of the pas
     P2.8: Evidence independent of the Quran supports its negation: Haman is known as a minister of the king of Persia in the 5th century BC, and a tower of baked brick to reach heaven is the tower of Babel. (Esther 3:1; Genesis 11:3–4)
         P2.8.1: Builders in Egypt in the time of the pharaohs used mud brick dried in the sun, and baked brick was rare there before Roman times. (Spencer 1979)
         P2.8.2: If it were true, an Egyptian record would name a minister Haman, and fired brick would be found in the building of that time. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (34.13; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (34.12; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Quran stating it.
         P2.9.2: The evidence for its negation is checked evidence: the officials of Egypt are known from many monuments and papyri, and its buildings from many excavations.
     P2.10: The Quran states that the people of al-Hijr, Thamud, hewed dwellings out of the rock there: "the dwellers in Al-Hijr ... used to hew out dwellings from the hills." (Quran 15:80–82; 7:74)
@@ -4224,7 +4211,7 @@ P2: The Quran states at least one proposition about people and places of the pas
     P2.11: Evidence independent of the Quran supports its negation: the rock-cut buildings of al-Hijr, ancient Hegra, are tombs, not dwellings, carved by the Nabataeans in the 1st century BC and the 1st century AD. (UNESCO 2008)
         P2.11.1: About thirty of the tombs bear inscriptions in Nabataean that date their making. (UNESCO 2008)
         P2.11.2: If it were true, the rock-cut buildings of al-Hijr would be dwellings, older than the Nabataeans. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (34.13; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (34.12; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the Quran stating it.
         P2.12.2: The evidence for its negation is checked evidence: the tombs have been excavated, with burials inside, and their inscriptions read.
 C: Therefore, the Quran states at least one proposition about people and places of the past that is unlikely. (P1, P2)
@@ -4238,7 +4225,7 @@ P2: The Quran states at least one proposition about what Jews and Christians bel
         P2.1.1: That a small group of Jews in Arabia said it is less likely than the plain reading: the verse sets "the Jews say" beside "the Christians say: The Messiah is the son of Allah," which is said of Christians in general, and no report from Arabia or elsewhere names such a group. (Quran 9:30; 7.2)
     P2.2: Evidence independent of the Quran supports its negation: no Jewish writing, and no other report of what Jews held, calls Ezra the son of God; Jewish writings honor him as a scribe. (Babylonian Talmud, Sanhedrin 21b)
         P2.2.1: If it were true, some Jewish writing, or some report from outside the Quran, would say that Jews held it. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: the writings of the Jews of antiquity, the Mishnah and the Talmuds, have come down in full.
     P2.4: The Quran states that Christians take Jesus and his mother as two gods besides Allah, and that they say Allah is "the third of three": "Didst thou say unto mankind: Take me and my mother for two gods beside Allah?" (Quran 5:116, 5:73)
@@ -4246,7 +4233,7 @@ P2: The Quran states at least one proposition about what Jews and Christians bel
     P2.5: Evidence independent of the Quran supports its negation: the creeds of the churches name the three of the Trinity as the Father, the Son, and the Holy Spirit, not Mary. (Nicene Creed, 381)
         P2.5.1: Epiphanius reports a group in Arabia that offered cakes to Mary, and the churches condemned it. (Epiphanius, Panarion 79)
         P2.5.2: If it were true, the creeds of the churches would name Mary among the three. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (34.13; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
         P2.6.2: The evidence for its negation is checked evidence: the creeds of the churches survive in many copies and languages.
 C: Therefore, the Quran states at least one proposition about what Jews and Christians believed that is unlikely. (P1, P2)
@@ -4265,7 +4252,7 @@ P2: The Quran states at least one proposition about Jesus for which the evidence
         P2.2.2: The core of Josephus's passage on Jesus, held by most scholars to be his own, reports that Pilate condemned him to the cross. (Josephus, Antiquities 18.64; Meier 1991)
         P2.2.3: Paul, writing in the 50s, speaks of "Jesus Christ and him crucified." (1 Corinthians 2:2)
         P2.2.4: If it were true, the reports nearest the event would not state that he was crucified. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: a Roman historian, a Jewish historian, and Christian letters report the crucifixion alike, and none of them depends on another.
     P2.4: The Quran states that Jesus spoke as an infant in the cradle, and made birds of clay that came to life: "How can we talk to one who is in the cradle ... He spake: Lo! I am the slave of Allah," and "I fashion for you out of clay the likeness of a bird, and I breathe into it and it is a bird." (Quran 19:29–30; 3:49)
@@ -4273,7 +4260,7 @@ P2: The Quran states at least one proposition about Jesus for which the evidence
     P2.5: Evidence independent of the Quran supports its negation: the earliest accounts of Jesus record no sign before his ministry, and state that his first sign was at Cana; the clay birds first appear in a gospel of the 2nd century, and the speech in the cradle in a later one, which scholars hold to be legends. (John 2:11; Infancy Gospel of Thomas 2; Arabic Infancy Gospel 1; Burke 2010)
         P2.5.1: The Gospel of John states of the wine at Cana: "This, the first of his signs, Jesus did." (John 2:11)
         P2.5.2: If it were true, the earliest accounts would record signs from his childhood, and not call Cana the first. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (34.13; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
         P2.6.2: The evidence for its negation is checked evidence: the dates of the infancy gospels are fixed by their manuscripts and by the writers who first cite them.
 C: Therefore, the Quran states at least one proposition about Jesus that is unlikely. (P1, P2)
@@ -4291,7 +4278,7 @@ P2: The Quran we have states at least one proposition about its own keeping for 
         P2.2.2: The readings of the Quran that Muslims recite differ in their letters, and not only in their vowels. (34.3, P1)
         P2.2.3: Uthman had all copies but his own burnt. (Bukhari 4987)
         P2.2.4: If it were true, no early copy of the Quran would differ from the Quran we have in its words. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran we have stating it.
         P2.3.2: The evidence for its negation is checked evidence: the Sana'a manuscript has been dated by radiocarbon and its lower text read with ultraviolet light, and its readings have been checked by scholars who hold differing views of the Quran.
 C: Therefore, the Quran we have states a proposition about its own keeping that is unlikely. (P1, P2)
@@ -4308,7 +4295,7 @@ P2: The Quran states at least one proposition about a wonder for which the evide
     P2.2: Evidence independent of the Quran supports its negation: no record from any land where the moon was up reports that it split, and no trace of a split is found on the moon. (NASA 2010)
         P2.2.1: Astronomers in China kept records of the sky through the 7th century, and record no such thing. (Needham 1959)
         P2.2.2: If it were true, it would have been seen wherever the moon was up, and recorded by those who kept records of the sky. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: the moon's surface has been mapped by spacecraft, and its long rilles are faults like those on the earth. (NASA 2010)
 C: Therefore, the Quran states a proposition about a wonder that is unlikely. (P1, P2)
@@ -4325,7 +4312,7 @@ P2: The Quran states at least one proposition about the living world for which t
         P2.1.4: That the apes are a figure for their shame is less likely than the plain reading: the hadith states that those turned into apes and swine left no offspring, and that apes and swine were there before them, which is said of animals, and the Quran makes the punishment "an example to their own and to succeeding generations." (Quran 2:66; P2.1.3; 7.2)
     P2.2: Evidence independent of the Quran supports its negation: apes and humans have been separate lines for millions of years, and the genomes of living apes show no descent from people of the last few thousand years. (Scally et al. 2012)
         P2.2.1: If it were true, some apes would carry human genomes from people of historical times. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: the genomes of the apes have been read by many laboratories.
     P2.4: The Quran states that "an ant exclaimed: O ants! Enter your dwellings lest Solomon and his armies crush you." (Quran 27:18)
@@ -4333,7 +4320,7 @@ P2: The Quran states at least one proposition about the living world for which t
         P2.4.2: That Solomon understood the signals of the ants as speech does not make the two agree: the ant's words name Solomon and his armies and give a reason, "lest Solomon and his armies crush you," which no signal of scent or touch carries, whoever reads it. (P2.4.1; Hölldobler and Wilson 1990; 7.2)
     P2.5: Evidence independent of the Quran supports its negation: ants signal by scent and touch and have no words, and no ant can know the name of a king. (Hölldobler and Wilson 1990)
         P2.5.1: If it were true, ants would speak in words, and know who passes by them. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (34.13; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
         P2.6.2: The evidence for its negation is checked evidence: the signals of ants have been studied in many laboratories.
 C: Therefore, the Quran states at least one proposition about the living world that is unlikely. (P1, P2)
@@ -4349,7 +4336,7 @@ P2: The Quran states at least one proposition about wonders and the sky for whic
         P2.1.3: That they were kept alive by a wonder does not make the account agree with the evidence: it grants that they lived three centuries without eating, which is what the evidence of how events usually go stands against. (P2.1.2; 2.6, P3; 7.2)
     P2.2: Evidence independent of the Quran supports its negation: no one lives for more than some weeks without food and water, and how events usually go is supported by much evidence. (2.6, P3)
         P2.2.1: If it were true, people would have lived for three centuries without eating. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (34.13; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran stating it.
         P2.3.2: The evidence for its negation is checked evidence: how long people live without food is recorded from many famines and fasts.
     P2.4: The Quran states that Dhul-Qarnayn built a wall between two cliffs to shut out Gog and Magog until the last day: "Give me pieces of iron ... Bring me molten copper to pour thereon." (Quran 18:96)
@@ -4358,7 +4345,7 @@ P2: The Quran states at least one proposition about wonders and the sky for whic
         P2.4.3: That the wall is hidden, or lies where no one has searched, is less likely than its negation: the whole earth has been mapped from orbit, and every people on it is known and in reach of the others, so that no people is shut off behind any wall. (P2.4.2; 7.2)
     P2.5: Evidence independent of the Quran supports its negation: the earth has been mapped from orbit, and no wall of iron and copper shuts off any people between two mountains.
         P2.5.1: If it were true, a great wall of iron and copper would stand between two mountains. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (34.13; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (34.12; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Quran stating it.
         P2.6.2: The evidence for its negation is checked evidence: the mountains and passes of the earth have been mapped and travelled.
     P2.7: The Quran states that the army of the elephant was destroyed by "swarms of flying creatures Which pelted them with stones of baked clay." (Quran 105:3–4)
@@ -4367,7 +4354,7 @@ P2: The Quran states at least one proposition about wonders and the sky for whic
         P2.7.3: That the stones were a plague, and the birds a figure, does not make the two agree: a plague that destroyed a royal army would still be a disaster to it, which Abraha's inscriptions do not record. (P2.7.2; Robin 2012; 7.2)
     P2.8: Evidence independent of the Quran supports its negation: the inscriptions of Abraha, the king said to have led the army, record his wars and say nothing of such a defeat. (Robin 2012)
         P2.8.1: If it were true, a disaster to a royal army would be recorded by the kingdom it struck. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (34.13; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (34.12; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Quran stating it.
         P2.9.2: The evidence for its negation is checked evidence: the inscriptions of Abraha have been read by scholars of South Arabia.
     P2.10: The Quran states that the stars are lamps decking "the nether heaven," the lowest of seven heavens. (Quran 41:12)
@@ -4376,7 +4363,7 @@ P2: The Quran states at least one proposition about wonders and the sky for whic
         P2.10.3: That the heavens are not places in space is less likely than the plain reading: the hadith tells of Muhammad going up through them one after another, with a gate at each, and the Quran makes the lamps of the lowest heaven missiles for devils who climb to listen, which is said of places reached by going up. (P2.10.1, P2.10.2; 7.2)
     P2.11: Evidence independent of the Quran supports its negation: the stars are suns at distances from about 4 to billions of light years, far beyond the moon and the planets, and not in a lowest layer.
         P2.11.1: If it were true, the stars would be nearer than the other bodies of the sky. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (34.13; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (34.12; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the Quran stating it.
         P2.12.2: The evidence for its negation is checked evidence: the distances of the nearer stars are measured by parallax.
 C: Therefore, the Quran states at least one proposition about wonders and the sky that is unlikely. (P1, P2)
@@ -4700,7 +4687,7 @@ P2: How the hadith are judged does not change what the Quran states.
 C: Therefore, that the hadith are not the Quran does not change what the Quran states. (P1, P2)
 
 ### 48.4 That the scriptures before the Quran were changed does not make the Quran stating a claim stronger evidence than checked evidence
-P1: Checked evidence is stronger than the Quran stating a claim about the world. (34.13)
+P1: Checked evidence is stronger than the Quran stating a claim about the world. (34.12)
 P2: That another text was changed does not change what the Quran states, or the evidence for and against it.
     P2.1: The Quran states that Allah revealed the Torah and the Gospel before it, as guidance. (Quran 3:3–4)
     P2.2: The Quran tells the Christians of Muhammad's day to judge by their Gospel: "Let the People of the Gospel judge by that which Allah hath revealed therein." (Quran 5:47)
