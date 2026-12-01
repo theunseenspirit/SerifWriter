@@ -288,7 +288,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 272. 30.4 Fulfilled prophecy does not show that Christianity is true
 - [x] 273. 30.5 The argument from the women at the tomb does not show that the resurrection happened
 - [x] 274. 30.6 Undesigned coincidences do not show that the miracles of the Gospels happened
-- [ ] 275. 30.7 The argument from the apostles' deaths does not show that the resurrection happened
+- [x] 275. 30.7 The argument from the apostles' deaths does not show that the resurrection happened
 - [ ] 276. 30.8 The Shroud of Turin does not show that the resurrection happened
 - [ ] 277. 30.9 The founding of the state of Israel in 1948 does not show that the Bible's prophecies came from knowledge of the future
 - [ ] 278. 30.10 The argument that the Gospels are eyewitness testimony does not show that the resurrection happened
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 274 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 275 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1513,4 +1513,7 @@ Sections done: 274 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 - Reviewed; no change. Each premise follows from what it cites; the copied-from-Mark changes (donkey and colt, thirty pieces of silver, gall) are already cited to the Gospel texts.
 
 ### 30.6 Undesigned coincidences do not show that the miracles of the Gospels happened
+- Reviewed; no change. Each premise follows from what it cites; the copied-from-Mark changes (donkey and colt, thirty pieces of silver, gall) are already cited to the Gospel texts.
+
+### 30.7 The argument from the apostles' deaths does not show that the resurrection happened
 - Reviewed; no change. Each premise follows from what it cites; the copied-from-Mark changes (donkey and colt, thirty pieces of silver, gall) are already cited to the Gospel texts.
