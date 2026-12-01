@@ -74,7 +74,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
 - [x] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
 - [x] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
-- [ ] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
+- [x] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
 - [ ] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
 - [ ] 66. 41.1 The Quran we have states a proposition about its own keeping that is unlikely
 - [ ] 67. 42.1 The Quran states a proposition about a wonder that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 63 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
+Sections done: 64 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
 
 ## Open questions
 
@@ -532,6 +532,7 @@ Sections done: 63 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
 - 80.4 (Jain scriptures state at least one false proposition): it rests only on 80.3, whose two accounts belong to different branches. When 80.4 is reached, consider saying "the scriptures of the two branches of Jainism" so that a Svetambara or Digambara reader is not told that his own canon contradicts itself. The same holds for 72.3 (Buddhist), which rests only on the Lotus Sutra against the Pali discourses, held together only by Mahayana Buddhists.
 - Analects citations use the common modern chapter numbers (7.21, 11.12) while quoting Legge, whose own chapter numbers differ by one in places (7.20, 11.11). Decide on one scheme and say so in the note on translations before Part XII.
 - 103.2: confirm the Nihongi's age of 127 for Jimmu in Aston's translation (Book III), which could not be reached here; reference works give 127.
+- 39.1, the Mary case (now P2.4–P2.6): weigh it against the reading of the Quran's charges as deliberate polemical exaggeration (as some scholars of the Quran and the Bible argue), on which 5:116 would not report what Christians held; not checked in this run.
 
 ## Section notes
 
@@ -850,3 +851,6 @@ Sections done: 63 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
 - After: 3 cases.
 - Removed: Mary, "sister of Aaron." The Quran itself uses "brother" for a man of a people, "unto (the tribe of) A'ad (We sent) their brother, Hud," and "to (the tribe of) Thamud ... their brother Salih" (7:65, 7:73), so "sister of Aaron" read as a woman of Aaron's line has the Quran's own usage behind it; a sound hadith gives Muhammad's explanation that people were named after earlier prophets and the pious (Muslim 2135, confirmed on sunnah.com; also Tirmidhi 3155). The case's evidence, that Aaron lived fourteen centuries before Mary, tells only against the literal-sibling reading, which is not the better supported one. "Daughter of Imran" on its own names her father, and no early record outside the Quran is strong enough to set against it.
 - Kept: al-Samiri, Haman (Spencer 1979 on brick in Egypt), and Hegra (UNESCO 2008). P2.4–P2.12 renumbered to P2.1–P2.9; no other section cited them.
+
+### 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
+- Reviewed; no change. Kept both cases (Ezra as son of Allah; Jesus and his mother as two gods). The strongest reply to the second is that the Quran's charge is rhetorical polemic against Marian devotion, not a report of the creed; the section answers it from 5:75, where the Quran argues against the divinity of Jesus and his mother alike ("they both used to eat food"), which assumes both were held divine. Added to the open questions, since scholars who read the Quran's polemic as deliberate hyperbole would weigh this differently.
