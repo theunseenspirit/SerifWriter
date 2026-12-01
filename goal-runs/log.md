@@ -77,7 +77,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
 - [x] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
 - [x] 66. 41.1 The Quran we have states a proposition about its own keeping that is unlikely
-- [ ] 67. 42.1 The Quran states a proposition about a wonder that is unlikely
+- [x] 67. 42.1 The Quran states a proposition about a wonder that is unlikely
 - [ ] 68. 43.1 The Quran states at least one proposition about the living world that is unlikely
 - [ ] 69. 44.1 The Quran states at least one proposition about wonders and the sky that is unlikely
 - [ ] 70. 45.3 The sound hadith state at least one proposition about the world that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 66 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
+Sections done: 67 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
 
 ## Open questions
 
@@ -862,3 +862,6 @@ Sections done: 66 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
 - Before: answered the reading that "keeps" means "keeps from being lost," but not the reply from the hadith that the Quran was revealed "to be recited in seven different ways," so that early differences were revealed variants.
 - After: new P2.2.3.1 answers it: on that reading revealed forms were burnt at Uthman's order (Bukhari 4987) and are known now only in part, which is not their being kept. Bukhari 4992 confirmed on sunnah.com. Kept: the Sana'a palimpsest evidence (Sadeghi and Bergmann 2010; Sadeghi and Goudarzi 2012). Note: Sadeghi himself argues that the Uthmanic text is an accurate record of one early form; the section uses his work only for the differences in words, which he documents.
 - Sources added: Bukhari 4992 (1).
+
+### 42.1 The Quran states a proposition about a wonder that is unlikely
+- Reviewed; no change. The split moon (54:1, with Bukhari 3637) is set against the silence of those who kept records of the sky and the moon's surface (Needham 1959; NASA 2010). The reply that only Mecca saw it is answered. The reading of 54:1 as of the future is not the reading of the sound hadith the section cites, which report it as an event Muhammad showed.
