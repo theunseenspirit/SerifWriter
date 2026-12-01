@@ -3737,7 +3737,7 @@ P3: That the Gospels are based closely on the testimony of eyewitnesses has not 
         P3.4.1: Mark is dated about AD 70, Matthew and Luke about 80 to 90, and John about 90 to 110. (Brown 1997)
         P3.4.2: The Bible states that Peter and John were "uneducated, common men." (Acts 4:13)
             P3.4.2.1: "Uneducated" is the Greek agrammatoi, "unlettered." (Acts 4:13)
-        P3.4.3: About three in a hundred Jews of Roman Palestine could read and write. (Hezser 2001)
+        P3.4.3: Fewer than one in ten Jews of Roman Palestine could read and write. (Bar-Ilan 1992; Hezser 2001; Wise 2015)
     P3.5: The Gospels report scenes that no disciple saw.
         P3.5.1: Mark gives the words of Jesus's prayer in Gethsemane while the disciples slept. (Mark 14:35–41)
         P3.5.2: John gives the words of Pilate and Jesus inside the governor's headquarters, which the accusers would not enter. (John 18:28–38)
