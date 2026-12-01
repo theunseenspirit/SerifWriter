@@ -345,7 +345,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 329. 46.16 The exchange of burned skins does not show that the Quran knew where pain is felt
 - [x] 330. 46.17 The stages of the embryo in the Quran do not show that it came from knowledge beyond its time
 - [x] 331. 46.18 The common arguments for Islam do not show that it is true, even together
-- [ ] 332. 47.1 That Islam is true is unlikely
+- [x] 332. 47.1 That Islam is true is unlikely
 - [ ] 333. 47.2 A literal reading of the Quran holds unlikely propositions that Islam requires to be true
 - [ ] 334. 47.3 A figurative reading of the Quran either holds an unlikely proposition or does not hold what Islam requires
 - [ ] 335. 47.4 We should not believe that Islam is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 331 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
+Sections done: 332 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 
 ## Open questions
 
@@ -1684,4 +1684,7 @@ Sections done: 331 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 - Reviewed; no change.
 
 ### 46.18 The common arguments for Islam do not show that it is true, even together
+- Reviewed; no change.
+
+### 47.1 That Islam is true is unlikely
 - Reviewed; no change.
