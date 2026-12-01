@@ -1,0 +1,1441 @@
+Part 1. Foundations.
+
+Chapter 1. Epistemology.
+
+Section 1 point 0. Axioms.
+
+Axiom 1. A proposition is identical to itself.
+
+Axiom 2. A proposition and its negation cannot both be true.
+
+Axiom 3. Either a proposition or its negation is true.
+
+Rule 1. If we should do something, then we should do what it requires.
+
+Definition 1. A definition states both what is required for something and what is enough for it.
+
+Definition 2. A proposition is false when it is not true.
+
+Section 1 point 1. Truth exists.
+
+Premise 1. Either a proposition or its negation is true.
+
+Conclusion 1. So either "truth exists" or its negation is true.
+
+Premise 2. If "truth exists" is true, then truth exists.
+
+Premise 3. If the negation of "truth exists" is true, then truth exists.
+
+For the negation of "truth exists" to be true is for there to be one truth, that there is no truth.
+
+The reply that truth is only what seems true to each person, so that there is no truth for all, is offered as true for all, and grants that those who think it false are right.
+
+The reply that no one can know any truth claims to know one, and is about knowing, not about whether truth exists.
+
+Final conclusion. Therefore, truth exists.
+
+Section 1 point 2. Anyone who argues believes that believing what is true is good.
+
+Premise 1. To argue is to offer a conclusion as true.
+
+Premise 2. To offer a conclusion as true is to ask others to believe it because it is true.
+
+Premise 3. Anyone who asks others to believe a conclusion because it is true believes that believing what is true is good.
+
+Final conclusion. Therefore, anyone who argues believes that believing what is true is good.
+
+Section 1 point 3. We should believe what is true.
+
+Premise 1. If we argue, then we should do what is possible and what anyone who argues believes is good.
+
+The reply that we should believe what is useful or comforting, and not what is true, is offered as true, and so asks us to believe it because it is true.
+
+Premise 2. Anyone who argues believes that believing what is true is good.
+
+Premise 3. We argue.
+
+To deny that we argue is to offer the denial as true, which is to argue.
+
+Premise 4. Truth exists.
+
+Premise 5. If truth exists, then believing what is true is possible.
+
+If truth exists, some proposition is true, and to believe that proposition is to believe what is true.
+
+Final conclusion. Therefore, we should believe what is true.
+
+Section 1 point 4. Believing a proposition does not depend on whether it is true.
+
+Premise 1. Some people believe a proposition, and others believe its negation, alike.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So believing a proposition is alike whether it is true or false.
+
+Premise 3. Something depends on whether a proposition is true when, and only when, it is more likely if the proposition is true than if it is false.
+
+Premise 4. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, believing a proposition does not depend on whether it is true.
+
+Section 1 point 5. We should determine what is true by something other than believing.
+
+Premise 1. We should believe what is true.
+
+Premise 2. Believing what is true requires determining what is true.
+
+Premise 3. If we should do something, then we should do what it requires.
+
+Premise 4. We can determine what is true only by what depends on what is true.
+
+Premise 5. Believing a proposition does not depend on whether it is true.
+
+Final conclusion. Therefore, we should determine what is true by something other than believing.
+
+Section 1 point 6. We should determine what is true about the world by evidence.
+
+Premise 1. We should determine what is true by something other than believing.
+
+Premise 2. We can determine what is true only by what depends on what is true.
+
+The reply that revelation is a way to determine what is true apart from evidence meets the question of which claimed revelation to trust, since religions that contradict each other each claim one, and a true revelation could be told apart from a false one only by what depends on which is true.
+
+Premise 3. A proposition about the world is a proposition that could be true and could be false.
+
+Premise 4. Evidence is whatever depends on what is true about the world.
+
+Final conclusion. Therefore, we should determine what is true about the world by evidence.
+
+Section 1 point 7. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Premise 1. Evidence is whatever depends on what is true about the world.
+
+Conclusion 1. So evidence for a proposition about the world is whatever depends on whether it is true.
+
+Premise 2. Something depends on whether a proposition is true when, and only when, it is more likely if the proposition is true than if it is false.
+
+A fingerprint on a glass is evidence that a man touched it, since it is more likely to be there if he touched it than if he did not; a mark that would be there either way is not.
+
+Final conclusion. Therefore, something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Section 1 point 8. Certainty is not evidence.
+
+Premise 1. Certainty is alike whether a proposition about the world is true or false.
+
+People who are certain of opposite propositions are certain alike, and at most one of them is right.
+
+In tests of general knowledge, answers people were certain of were wrong 15 to 30 percent of the time, and answers they gave odds of 10,000 to 1 or more were wrong 10 to 15 percent of the time.
+
+Hearing a statement again makes people more sure that it is true, whether it is true or false.
+
+The reply that some things we are certain of cannot be false, as that we exist, rests on something other than the certainty: to doubt that we exist, we must exist.
+
+Premise 2. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 1. So certainty is no more likely if a proposition about the world is true than if it is false.
+
+Premise 3. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, certainty is not evidence.
+
+Section 1 point 9. Faith is not evidence.
+
+Premise 1. Faith is alike whether a proposition about the world is true or false.
+
+Faith, as the Bible states it, is "the conviction of things not seen."
+
+People of religions that contradict each other have faith in them alike, and at most one of them is right.
+
+The reply that faith is trust that rests on evidence, "a commitment based on evidence," makes the evidence what shows the proposition true, so that the faith adds nothing to it as evidence.
+
+The reply that we all live by faith, trusting that the sun will rise, calls faith a belief that rests on evidence: the sun has risen on every day on record.
+
+Premise 2. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 1. So faith is no more likely if a proposition about the world is true than if it is false.
+
+Premise 3. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, faith is not evidence.
+
+Section 1 point 10. The comfort of believing is not evidence.
+
+Premise 1. The comfort of believing is alike whether a proposition about the world is true or false.
+
+Christians take comfort in believing that the dead are raised to life with God, Buddhists in believing that suffering can end in nirvana, and Hindus in believing that the self does not die but is born again, and these cannot all be true.
+
+A false belief comforts as much as a true one, for as long as it is believed.
+
+The reply that a comforting belief is good to hold is a reason to want it to be true, not a reason to think it is.
+
+Premise 2. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 1. So the comfort of believing is no more likely if a proposition about the world is true than if it is false.
+
+Premise 3. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, the comfort of believing is not evidence.
+
+Section 1 point 11. Not knowing what explains an event is not evidence.
+
+Premise 1. Not knowing what explains an event is no more likely if any explanation of it is true than if it is false.
+
+Every event that was once not explained went unexplained before its explanation was found, whatever that explanation turned out to be.
+
+Newton held that the planets' pulls on one another would disturb their orbits "till this System wants a Reformation" by God; Lagrange and Laplace later showed that the disturbances stay within bounds by gravity alone.
+
+The reply that a god is the best explanation of what has not been explained is a claim that the god explains it, which needs evidence of its own, and not knowing another explanation is not that evidence.
+
+Premise 2. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, not knowing what explains an event is not evidence.
+
+Section 1 point 12. We should not believe dogmas.
+
+Premise 1. We should determine what is true about the world by evidence.
+
+Premise 2. Determining what is true about the world by evidence requires not believing propositions about the world that are not determined by evidence.
+
+Premise 3. If we should do something, then we should do what it requires.
+
+Premise 4. A dogma is a proposition about the world that we would believe whatever the evidence shows.
+
+Answers in Genesis requires those who work for it to affirm that no evidence in any field "can be valid if it contradicts the clear teaching of Scripture."
+
+The First Vatican Council forbade Christians to defend, as conclusions of science, opinions "known to be contrary to the doctrine of faith."
+
+The Laws of Manu state of the Veda and the sacred law: "those two must not be called into question in any matter."
+
+The reply that a dogma is held because the evidence for it is strong is met by its own words, which hold it whatever the evidence shows.
+
+Premise 5. A proposition that we would believe whatever the evidence shows is not determined by evidence.
+
+Final conclusion. Therefore, we should not believe dogmas.
+
+Section 1 point 13. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Premise 1. We should determine what is true about the world by evidence.
+
+Premise 2. Determining what is true about the world by evidence requires determining by evidence how strongly to believe it.
+
+Premise 3. If we should do something, then we should do what it requires.
+
+Premise 4. To determine by evidence how strongly to believe a proposition is to match how strongly we believe it to the strength of the evidence for it.
+
+The strength of evidence for a proposition is how much more likely it is if the proposition is true than if it is false.
+
+Premise 5. Our confidence in a proposition is how strongly we believe it.
+
+Final conclusion. Therefore, our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Section 1 point 14. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Premise 1. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+The reply that we believe much without checking it, from teachers and books, is met by this: testimony is evidence when it is more likely if what it states is true than if it is false, as testimony that others have checked is.
+
+The reply that belief in God, like the belief that there are other minds, is basic and needs no evidence holds alike for the beliefs of religions that contradict each other, which are held as basic alike, and gives no way to tell which is true.
+
+Premise 2. We believe a proposition only if we are more confident in it than in its negation.
+
+Premise 3. The negation of a proposition about the world is also a proposition about the world.
+
+Final conclusion. Therefore, we should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Section 1 point 15. The more unlikely a proposition about the world is, the more evidence for it we need before we should believe it.
+
+Premise 1. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Premise 2. A proposition is more unlikely the more evidence supports its negation.
+
+A newspaper report that a man won a lottery is enough for us to believe it; a report that the same man won it every week for a year is not, since the evidence that lotteries are not won so is far greater.
+
+The reply that this rule would keep us from believing new discoveries is met by how they came to be believed: the drift of the continents, first rejected, was believed once the evidence for it, as the magnetic stripes of the sea floor, grew stronger than the evidence against it.
+
+Final conclusion. Therefore, the more unlikely a proposition about the world is, the more evidence for it we need before we should believe it.
+
+Section 1 point 16. We should not believe an unlikely proposition about the world.
+
+Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+The reply that we believe unlikely things every day, as that a given lottery ticket won, mistakes what was unlikely before the evidence for what is unlikely after it: once the winning number is reported, that the ticket won is likely.
+
+Premise 2. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Final conclusion. Therefore, we should not believe an unlikely proposition about the world.
+
+Section 1 point 17. That a proposition about the world is possible is not evidence that it is true.
+
+Premise 1. A proposition about the world is a proposition that could be true and could be false.
+
+Premise 2. That a proposition is possible is that it could be true.
+
+Premise 3. That a proposition could be false is that its negation could be true.
+
+Conclusion 1. So a proposition about the world and its negation are possible alike.
+
+Premise 4. A proposition and its negation cannot both be true.
+
+Conclusion 2. So that a proposition about the world is possible is alike whether it is true or false.
+
+Premise 5. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 3. So that a proposition about the world is possible is no more likely if it is true than if it is false.
+
+Premise 6. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that a proposition about the world is possible is not evidence that it is true.
+
+Section 1 point 18. We should not believe a proposition about the world unless it is likely, not merely possible.
+
+Premise 1. A proposition is likely when the evidence for it is stronger than the evidence for its negation.
+
+Premise 2. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Premise 3. That a proposition about the world is possible is not evidence that it is true.
+
+Final conclusion. Therefore, we should not believe a proposition about the world unless it is likely, not merely possible.
+
+Section 1 point 19. If a proposition requires another that is unlikely, it is unlikely too.
+
+Premise 1. If a proposition requires another, then it cannot be true unless the other is true.
+
+Premise 2. If a proposition cannot be true unless another is true, then whatever supports it also supports the other.
+
+Premise 3. If a proposition cannot be true unless another is true, then whatever supports the negation of the other also supports its negation.
+
+Premise 4. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Final conclusion. Therefore, if a proposition requires another that is unlikely, it is unlikely too.
+
+Section 1 point 20. Not believing a proposition is not the same as believing it is false.
+
+Premise 1. To believe a proposition is false is to believe its negation.
+
+Premise 2. We can believe neither a proposition nor its negation.
+
+Before the coins in a jar are counted, we can believe neither that their number is even nor that it is odd.
+
+A jury that finds a man not guilty has not found him innocent: it has found the evidence of guilt not strong enough.
+
+Final conclusion. Therefore, not believing a proposition is not the same as believing it is false.
+
+Section 1 point 21. Not believing a proposition is not the same as knowing it is false.
+
+Premise 1. To know a proposition is false, we must believe it is false.
+
+To know that the number of coins in a jar is odd, we must believe that it is odd, which one who has not counted them does not.
+
+Premise 2. Not believing a proposition is not the same as believing it is false.
+
+Final conclusion. Therefore, not believing a proposition is not the same as knowing it is false.
+
+Section 1 point 22. We should not believe an unfalsifiable proposition.
+
+Premise 1. An unfalsifiable proposition is a proposition about the world where nothing would be different if it were false.
+
+A dragon in a garage that is invisible, floats so that it leaves no footprints, and breathes heatless fire could be found by no test, and nothing would be different if there were no dragon.
+
+A theory saved from every failed prediction by changing what it predicts becomes unfalsifiable.
+
+Premise 2. If nothing would be different if a proposition were false, then nothing is more likely if it is true than if it is false.
+
+Premise 3. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Conclusion 1. So we have no evidence for an unfalsifiable proposition.
+
+Premise 4. If we have no evidence for a proposition, the evidence for it is not stronger than the evidence for its negation.
+
+That an unfalsifiable proposition is true is possible.
+
+That a proposition about the world is possible is not evidence that it is true.
+
+Premise 5. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Final conclusion. Therefore, we should not believe an unfalsifiable proposition.
+
+Section 1 point 23. If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true.
+
+Premise 1. We can determine what is true only by what depends on what is true.
+
+Premise 2. Whatever is true is either about the world or not about the world.
+
+Premise 3. Evidence is whatever depends on what is true about the world.
+
+Premise 4. Reason is whatever depends on what is true that is not about the world.
+
+Conclusion 1. So we can determine what is true only by evidence or reason.
+
+Premise 5. To know whether a proposition is true is to have determined whether it is true.
+
+Final conclusion. Therefore, if neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true.
+
+Section 1 point 24. If we cannot know whether a proposition is true, we should not believe we know whether it is true.
+
+Premise 1. We should believe what is true.
+
+Premise 2. If we cannot know whether a proposition is true, then it is true that we do not know whether it is true.
+
+Premise 3. We believe a proposition only if we are more confident in it than in its negation.
+
+Conclusion 1. So believing a proposition requires not believing its negation.
+
+Premise 4. If we should do something, then we should do what it requires.
+
+Final conclusion. Therefore, if we cannot know whether a proposition is true, we should not believe we know whether it is true.
+
+Section 1 point 25. An argument shows its conclusion is true only if it is valid and its premises are true.
+
+Premise 1. An argument is valid when there is no way for its conclusion to be false if its premises are true.
+
+Premise 2. If an argument's premises are not all true, there is a way for its conclusion to be false.
+
+Premise 3. An argument shows its conclusion is true only if it leaves no way for its conclusion to be false.
+
+Final conclusion. Therefore, an argument shows its conclusion is true only if it is valid and its premises are true.
+
+Section 1 point 26. We should question our beliefs about the world.
+
+Premise 1. We should determine what is true about the world by evidence.
+
+Premise 2. Determining what is true about the world by evidence requires determining whether our beliefs about the world are true.
+
+Beliefs held by nearly everyone have been found false when they were questioned: for more than 2,000 years doctors let blood to treat illness, until Louis counted the outcomes in pneumonia and found that it did not help.
+
+The reply that questioning a belief may weaken it is a reason to question it if it is false, and costs nothing if it is true, since a true belief survives the question.
+
+Premise 3. Determining whether a belief is true requires asking whether it is true.
+
+Premise 4. To question a belief is to ask whether it is true.
+
+Premise 5. If we should do something, then we should do what it requires.
+
+Final conclusion. Therefore, we should question our beliefs about the world.
+
+Section 1 point 27. Finding what a proposition rules out is evidence for its negation.
+
+Premise 1. A proposition rules something out when that thing would not be so if the proposition were true.
+
+Premise 2. What a proposition rules out is less likely if the proposition is true than if it is false.
+
+Premise 3. Something is evidence for a proposition's negation when it is less likely if the proposition is true than if it is false.
+
+A proposition's negation is true exactly when the proposition is false.
+
+Final conclusion. Therefore, finding what a proposition rules out is evidence for its negation.
+
+Section 1 point 28. To test what a text states is to test the text as we have it.
+
+Premise 1. We should determine what is true about the world by evidence.
+
+Premise 2. What a text states is a proposition about the world, since it could be true and could be false.
+
+Premise 3. The evidence of what a text states is what can be read of it: its manuscripts, and the editions and translations made from them.
+
+Where the first copy of a text is lost, what it stated is known only through the copies made from it.
+
+A text that cannot be read cannot be shown to state anything.
+
+Premise 4. Where the copies differ, which reading the first copy had is shown only by the copies.
+
+Final conclusion. Therefore, to test what a text states is to test the text as we have it.
+
+Section 1 point 29. Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is.
+
+Premise 1. If evidence fits a proposition only if a further proposition is true, then, if the proposition is true, the evidence is found only where the further proposition is also true.
+
+Premise 2. What is found only where something else is true is no more likely than that other thing.
+
+If a lamp is lit only when its switch is on, its being lit is no more likely than its switch being on.
+
+Final conclusion. Therefore, evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is.
+
+Section 1 point 30. If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is.
+
+Premise 1. If a cause produces something alike whether or not a proposition is true, then, given the cause, the thing is alike whether the proposition is true or false.
+
+Premise 2. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 1. So, given the cause, the thing is no more likely if the proposition is true than if it is false.
+
+Premise 3. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Conclusion 2. So, given the cause, the thing is not evidence for the proposition.
+
+Premise 4. What is not evidence for a proposition, given its cause, adds nothing to the evidence that its cause gives.
+
+To buy a second copy of the morning paper, to make sure that what it says is true, adds nothing to the first, since the same press printed both.
+
+Final conclusion. Therefore, if a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is.
+
+Chapter 2. Religion.
+
+Section 2 point 1. That a religion is true is a proposition about the world.
+
+Premise 1. A proposition about the world is a proposition that could be true and could be false.
+
+Premise 2. That a religion is true could be true and could be false.
+
+Paul states that the truth of Christianity turns on whether an event happened: "if Christ has not been raised, then our preaching is in vain and your faith is in vain."
+
+The reply that a religion is a way of life, and not a set of claims, holds of a practice that claims nothing about the world, which these arguments do not judge, and not of a religion that states that its god exists or that events happened.
+
+Final conclusion. Therefore, that a religion is true is a proposition about the world.
+
+Section 2 point 2. A religious text saying a proposition is true does not guarantee that it is true.
+
+Premise 1. Some religious texts say a proposition is true, and others say its negation is true.
+
+The Bible states that Jesus was crucified: "And they crucified him."
+
+The Quran states that he was not: "they slew him not nor crucified him."
+
+The Bible states that God has a Son: "he gave his only Son."
+
+The Quran states that God has none: "He begetteth not nor was begotten."
+
+The Bible states that each man dies once and is then judged: "it is appointed for man to die once, and after that comes judgment."
+
+The Upanishads state that each is born again by his deeds: those whose conduct has been good "will quickly attain some good birth."
+
+The reply that some of these texts were changed, and do not now say what they first said, grants that a text we have can say a proposition is true that is not true.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Final conclusion. Therefore, a religious text saying a proposition is true does not guarantee that it is true.
+
+Section 2 point 3. A religious text saying that it is true is not evidence that it is true.
+
+Premise 1. Religious texts that contradict each other say that they are true alike.
+
+The Bible states of God's word that it is true: "your word is truth."
+
+The Quran states of itself that it is beyond doubt: "This is the Scripture whereof there is no doubt."
+
+Joseph Smith said that the Book of Mormon is "the most correct of any book on earth."
+
+These texts state propositions that cannot all be true, as that Jesus was crucified and that he was not.
+
+The reply that only one's own text says so truly takes as settled which text is true, which is the question the saying was offered to settle.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religious text saying that it is true is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religious text saying that it is true is no more likely if it is true than if it is false.
+
+Premise 4. That a religious text is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religious text saying that it is true is not evidence that it is true.
+
+Section 2 point 4. Holding that a religion can be judged only by its own standards does not exempt its claims about the world from evidence.
+
+Premise 1. Some hold that a religion is a form of life, to be judged only by the standards inside it.
+
+Premise 2. If each religion could be judged only by its own standards, religions that contradict each other would pass alike.
+
+Premise 3. A proposition and its negation cannot both be true.
+
+Conclusion 1. So passing by its own standards is alike whether a religion is true or false.
+
+Premise 4. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So passing by its own standards is no more likely if a religion is true than if it is false.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Conclusion 3. So passing by its own standards is not evidence that a religion is true.
+
+Premise 6. That a religion is true is a proposition about the world.
+
+Premise 7. We should determine what is true about the world by evidence.
+
+Final conclusion. Therefore, holding that a religion can be judged only by its own standards does not exempt its claims about the world from evidence.
+
+Section 2 point 5. A religious experience is not evidence that a religion is true.
+
+Premise 1. People of religions that contradict each other have religious experiences alike.
+
+Teresa of Avila wrote that in prayer she was shown the hands of Christ, and some days later his face.
+
+Ramakrishna, a priest of the goddess Kali, told of seeing Kali, and later of seeing Christ and a figure he took to be Muhammad, and held that each religion he practiced led to the same God.
+
+Al-Ghazali wrote that the practice of the Sufis gave him a knowledge beyond reasoning, by taste, that confirmed to him the prophethood of Muhammad.
+
+Christianity holds that Christ is God, Ramakrishna's worship of Kali holds that the goddess is to be worshipped, and Islam holds that neither is God and that to worship either is the gravest sin.
+
+The reply that things are as they seem to us unless we have reason to doubt them, so that a religious experience is evidence, meets its own reason to doubt here: experiences that seem to show religions that cannot all be true cannot all be as they seem.
+
+The reply that forming beliefs about God from Christian experience is a practice that is long established and checks itself holds alike for the practices of other religions.
+
+Religious experiences come from causes that act alike whatever religion is true: given psilocybin in a trial, most volunteers had experiences that met the measures of a complete mystical experience, and about two thirds rated them among the five most meaningful of their lives.
+
+Some people with epilepsy of the temporal lobe have had sudden religious conversions after their seizures.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religious experience is alike whether a religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religious experience is no more likely if a religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religious experience is not evidence that a religion is true.
+
+Section 2 point 6. The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it.
+
+Premise 1. A miracle is an event that goes against how events usually go.
+
+Premise 2. A miracle claim is a proposition about the world that a miracle happened.
+
+Premise 3. The more evidence supports how events usually go, the more evidence supports the negation of a miracle claim.
+
+That the dead stay dead has held in every death that has been recorded and checked.
+
+The reply that God can do what he wills, so that a miracle is not unlikely if God exists, needs that God exists and that he willed this event, which is what the miracle claim was offered to show.
+
+Premise 4. A proposition is more unlikely the more evidence supports its negation.
+
+Premise 5. The more unlikely a proposition about the world is, the more evidence for it we need before we should believe it.
+
+Final conclusion. Therefore, the more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it.
+
+Section 2 point 7. A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
+
+Premise 1. That a prophecy came from knowledge of the future is a proposition about the world.
+
+Premise 2. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Premise 3. A prophecy that is not specific is as likely to match some event whether or not it came from knowledge of the future.
+
+The verses of Nostradamus name no dates, and have been matched by his readers to many events of their own times.
+
+Premise 4. A prophecy written after the event is as likely to match it whether or not it came from knowledge of the future.
+
+A prophecy written after the events it tells shows itself by where it stops being right: Daniel 11 tells the wars of the kings of Syria and Egypt rightly until the death of Antiochus IV in 164 BC, which it tells wrongly.
+
+Premise 5. A prophecy brought about by people who knew of it is as likely to match the event whether or not it came from knowledge of the future.
+
+The Bible states that Jesus had a donkey brought for his entry into Jerusalem, and that "this took place to fulfill what was spoken by the prophet."
+
+Premise 6. A prophecy shown to match only by those who report it fulfilled is as likely to match the event whether or not it came from knowledge of the future.
+
+Those who report a prophecy fulfilled know the prophecy, and can tell the event so that it matches.
+
+Matthew's account of the entry into Jerusalem has two animals where Mark's has one, and so matches both lines of "mounted on a donkey, on a colt, the foal of a donkey."
+
+Evidence independent of those who report a prophecy fulfilled does not depend on how they tell the event.
+
+Final conclusion. Therefore, a prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
+
+Section 2 point 8. A changed life is not evidence that a religion is true.
+
+Premise 1. People of religions that contradict each other have their lives changed by their religion alike.
+
+Augustine told that he gave up his former life after reading a verse of Paul's letter to the Romans.
+
+Malcolm X, in prison, joined the Nation of Islam, which taught that God had come in the person of its founder, and gave up crime and drugs; he later left it for Sunni Islam, which holds that no man is God.
+
+The emperor Ashoka, after his war in Kalinga, declared his remorse for the killing and turned to the teaching of the Buddha.
+
+People who leave a religion also tell of their lives changed for the better by leaving it.
+
+The reply that a life changed by one's own religion was changed by God, and lives changed by others by human effort, takes as settled which religion is true, which is the question the change was offered to settle.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a changed life is alike whether a religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a changed life is no more likely if a religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a changed life is not evidence that a religion is true.
+
+Section 2 point 9. Testimony that a miracle happened is not evidence that a religion is true.
+
+Premise 1. People of religions that contradict each other testify that miracles of their religion happened alike.
+
+Catholics report that on 13 October 1917 a crowd at Fatima, put at 30,000 to 100,000 people, saw the sun spin and plunge toward the earth, as three children had foretold.
+
+Hindus reported that on 21 September 1995 images of Ganesha drank the milk offered to them, in temples in India and abroad.
+
+Three witnesses of the Book of Mormon signed that "an angel of God came down from heaven" and showed them the plates.
+
+Muslims hold that the moon was split in two as a sign: "the moon was rent in twain."
+
+The reply that the miracles of other religions are the work of demons, or of illusion, is made alike by people of each religion about the miracles of the others.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So testimony that a miracle happened is alike whether a religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So testimony that a miracle happened is no more likely if a religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, testimony that a miracle happened is not evidence that a religion is true.
+
+Section 2 point 10. Dying for a religion is not evidence that it is true.
+
+Premise 1. People of religions that contradict each other die for their religion alike.
+
+Polycarp, bishop of Smyrna, was burned about AD 155 for refusing to curse Christ.
+
+Guru Arjan, the fifth Sikh guru, died in Mughal custody in 1606, and Guru Tegh Bahadur, the ninth, was beheaded at Delhi in 1675.
+
+The Bab, who taught that he brought a new revelation after the Quran, was shot by a firing squad at Tabriz in 1850, and thousands of his followers were killed.
+
+The monk Thich Quang Duc burned himself to death in Saigon in 1963 in protest against the treatment of Buddhists.
+
+More than 900 followers of Jim Jones died at Jonestown in 1978, most by poison he had them take.
+
+The reply that some died for what they said they saw themselves, and not for what others taught them, is met alike: Joseph Smith, who said that he saw God and an angel, was killed by a mob at Carthage in 1844.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So dying for a religion is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So dying for a religion is no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, dying for a religion is not evidence that it is true.
+
+Section 2 point 11. A religion's popularity is not evidence that it is true.
+
+Premise 1. Religions that contradict each other are popular alike.
+
+In 2020 about 2.3 billion people were Christians, about 2.0 billion Muslims, 1.2 billion Hindus, and 324 million Buddhists, and about 1.9 billion held no religion.
+
+No religion is held by most people: the largest, Christianity, was held by about 29 percent.
+
+Religions grow most by births: Muslims grew fastest from 2010 to 2020 because more of them were young and they had more children.
+
+The gods of Egypt, Greece, and Rome were once held by whole nations, and are now held by almost no one.
+
+The reply that most people believe in some god, and so that some god exists, rests on their agreeing, and they do not agree on any one god: the gods they believe in cannot all exist as they are believed in.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religion's popularity is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religion's popularity is no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religion's popularity is not evidence that it is true.
+
+Section 2 point 12. That admired scientists believed a religion is not evidence that it is true.
+
+Premise 1. Admired scientists have believed religions that contradict each other alike.
+
+Isaac Newton held that the doctrine of the Trinity is false.
+
+Abdus Salam, who shared the Nobel Prize in physics in 1979, was a Muslim.
+
+Admired scientists have also not believed in God: about 7 percent of the members of the National Academy of Sciences who answered a survey in 1998 said they believed in a personal God.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So that admired scientists believed a religion is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So that admired scientists believed a religion is no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that admired scientists believed a religion is not evidence that it is true.
+
+Section 2 point 13. A religious text's being unlike other books is not evidence that it is true.
+
+Premise 1. People of religions that contradict each other hold their texts to be unlike any other book alike.
+
+The Bible is held to be unlike any other book for being written over about 1,500 years by about 40 writers.
+
+The Quran is held to be unlike any other book for being beyond any human to match, as it challenges its hearers to "produce a surah the like thereof."
+
+Every book is unlike every other book in some way.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religious text's being unlike other books is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religious text's being unlike other books is no more likely if it is true than if it is false.
+
+Premise 4. That a religious text is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religious text's being unlike other books is not evidence that it is true.
+
+Section 2 point 14. A religion's age is not evidence that it is true.
+
+Premise 1. Religions that contradict each other are old alike.
+
+The hymns of the Rig Veda were composed more than 3,000 years ago, and Hindus call their teaching the eternal dharma.
+
+Islam, founded in the 7th century, holds itself the last revelation, and Muhammad "the Seal of the Prophets."
+
+So both that a religion is old and that it is new are offered as signs that it is true, by religions that cannot both be true.
+
+The religion of ancient Egypt was held for more than 3,000 years, and its last temple, of Isis at Philae, was closed between 535 and 537.
+
+The reply that a religion that has lasted must be true would hold alike of the religion of Egypt, which lasted longer than Christianity or Islam has, and which both hold false.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religion's age is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religion's age is no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religion's age is not evidence that it is true.
+
+Section 2 point 15. A prayer coming true is not evidence that prayers are answered.
+
+Premise 1. Some people pray that a proposition is true, and others pray that its negation is true.
+
+In the American Civil War, Lincoln said of the North and the South, "Both read the same Bible and pray to the same God, and each invokes His aid against the other."
+
+The reply that God answers every prayer, by yes, by no, or by wait, fits any outcome, so that nothing would be different if prayers were not answered.
+
+Premise 2. Either a proposition or its negation is true.
+
+Conclusion 1. So a prayer coming true is alike whether prayers are answered or not.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a prayer coming true is no more likely if prayers are answered than if they are not.
+
+Premise 4. That prayers are answered is a proposition about the world.
+
+It has been tested: in a trial of 1,802 heart surgery patients, those prayed for by strangers did no better than those who were not, 52 percent against 51 percent with complications, and those told they would be prayed for did worse, 59 percent.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a prayer coming true is not evidence that prayers are answered.
+
+Section 2 point 16. A religion's warning against not believing it is not evidence that it is true.
+
+Premise 1. Religions that contradict each other warn alike against not believing them.
+
+The Bible states: "whoever does not believe is condemned already."
+
+The Quran states that whoever seeks a religion other than Islam, "it will not be accepted from him, and he will be a loser in the Hereafter."
+
+The Book of Mormon states that those who will not believe in Christ's name and be baptized "must be damned."
+
+So the Bible's warning falls on Muslims, and the Quran's on Christians.
+
+The reply that the warning is given out of love, to save, is made alike for each warning.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religion's warning against not believing it is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religion's warning against not believing it is no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religion's warning against not believing it is not evidence that it is true.
+
+Section 2 point 17. Holding a religious belief as needing no argument is not evidence that a religion is true.
+
+Premise 1. People of religions that contradict each other hold beliefs of their religion as needing no argument alike.
+
+Some Christians hold that belief in God can be warranted without argument, if a sense God made in us produced it.
+
+Some Muslims hold that belief in God is fitra, the nature God made all people with.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So holding a religious belief as needing no argument is alike whether a religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So holding a religious belief as needing no argument is no more likely if a religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, holding a religious belief as needing no argument is not evidence that a religion is true.
+
+Section 2 point 18. A near-death experience is not evidence that a religion is true.
+
+Premise 1. People of religions that contradict each other have near-death experiences alike.
+
+Some Christians in the West who came near death report a being of light that they take to be Christ.
+
+Some Hindus in India who came near death report messengers of Yama, the god of death, who find they have taken the wrong person and send them back.
+
+What is met in a near-death experience follows the religion of the one who has it.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a near-death experience is alike whether a religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a near-death experience is no more likely if a religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a near-death experience is not evidence that a religion is true.
+
+Section 2 point 19. A religious text naming real places is not evidence that it is true.
+
+Premise 1. Religious texts that contradict each other name real places alike.
+
+The Iliad, in which Zeus and Athena take part in the war, names Troy, whose ruins are at Hisarlik in Turkey.
+
+The Quran names Mecca, a real city.
+
+The Bhagavad Gita, in which Krishna speaks as God, names Kurukshetra, a real place in India.
+
+A text can name real places and state what did not happen in them, as novels do.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religious text naming real places is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religious text naming real places is no more likely if it is true than if it is false.
+
+Premise 4. That a religious text is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religious text naming real places is not evidence that it is true.
+
+Section 2 point 20. A religious text surviving in many early manuscripts is not evidence that what it states is true.
+
+Premise 1. Religious texts that contradict each other survive in many early manuscripts alike.
+
+The New Testament survives in more than 5,000 Greek manuscripts.
+
+The Quran survives in more than 60 manuscripts from before 800 CE, one of them dated by radiocarbon to between 568 and 645 CE.
+
+Manuscripts show what a text stated, not whether what it stated is true.
+
+A copyist copies a false statement as faithfully as a true one.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religious text surviving in many early manuscripts is alike whether what it states is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religious text surviving in many early manuscripts is no more likely if what it states is true than if it is false.
+
+Premise 4. That what a religious text states is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religious text surviving in many early manuscripts is not evidence that what it states is true.
+
+Section 2 point 21. A religion's rapid spread is not evidence that it is true.
+
+Premise 1. Religions that contradict each other spread rapidly alike.
+
+The Church of Jesus Christ of Latter-day Saints grew from six members in 1830 to more than 17 million.
+
+Islam spread from Arabia to Spain and to the Indus within about a century of Muhammad's death in 632.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religion's rapid spread is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religion's rapid spread is no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religion's rapid spread is not evidence that it is true.
+
+Section 2 point 22. A religious text's claimed fulfilled prophecies are not evidence that it is true.
+
+Premise 1. Religious texts that contradict each other are claimed to have fulfilled prophecies alike.
+
+Muslims hold that the Quran foretold that the defeated Romans would win again within a few years: "The Romans have been defeated, and they, after their defeat, will overcome."
+
+Latter-day Saints hold that Joseph Smith foretold in 1832 the war "beginning at the rebellion of South Carolina."
+
+Christians hold that the prophets foretold the birth of Jesus.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religious text's claimed fulfilled prophecies are alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religious text's claimed fulfilled prophecies are no more likely if it is true than if it is false.
+
+Premise 4. That a religious text is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religious text's claimed fulfilled prophecies are not evidence that it is true.
+
+Section 2 point 23. A religious text's claimed scientific foreknowledge is not evidence that it is true.
+
+Premise 1. Religious texts that contradict each other are claimed to know beforehand what science later found, alike.
+
+Christians hold that "he who sits above the circle of the earth" foreknew that the earth is round.
+
+Muslims hold that the Quran's "clinging clot" and "lump of flesh" foreknew how the embryo grows.
+
+Words vague enough can be read to fit what was found after them.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religious text's claimed scientific foreknowledge is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religious text's claimed scientific foreknowledge is no more likely if it is true than if it is false.
+
+Premise 4. That a religious text is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religious text's claimed scientific foreknowledge is not evidence that it is true.
+
+Section 2 point 24. A reported healing is not evidence that a religion is true.
+
+Premise 1. People of religions that contradict each other report healings by their religion alike.
+
+The shrine of Lourdes has recorded more than 7,000 claimed cures, of which the Catholic Church recognizes 72 as miracles.
+
+Followers of Sathya Sai Baba, whom they held to be God come as a man, reported that he healed the sick and raised a man named Walter Cowan from the dead in 1971.
+
+Haraldsson, who asked the doctors and the hospital that treated Cowan, found that Cowan had been seriously ill but had not died.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a reported healing is alike whether a religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a reported healing is no more likely if a religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a reported healing is not evidence that a religion is true.
+
+Section 2 point 25. A religion's moral teaching is not evidence that it is true.
+
+Premise 1. Religions that contradict each other teach the same rule for how to treat others, alike.
+
+Jesus taught, "whatever you wish that others would do to you, do also to them."
+
+Confucius taught, "What you do not want done to yourself, do not do to others."
+
+Hillel taught, "What is hateful to you, do not do to your fellow."
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religion's moral teaching is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religion's moral teaching is no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religion's moral teaching is not evidence that it is true.
+
+Section 2 point 26. A religion's good works in history are not evidence that it is true.
+
+Premise 1. Religions that contradict each other have done good works in history alike.
+
+Christians point to the hospitals and universities founded by the medieval church.
+
+The Buddhist king Ashoka set up medical treatment for people and for animals across his kingdom.
+
+Muslims point to the science of the Islamic golden age, such as the algebra of al-Khwarizmi.
+
+Religions that contradict each other have also done harm in history alike, as the Southern Baptist Convention, founded in 1845 by defenders of slavery, later confessed.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religion's good works in history are alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a religion's good works in history are no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religion's good works in history are not evidence that it is true.
+
+Section 2 point 27. An inner witness of the Spirit is not evidence that a religion is true.
+
+Premise 1. People of religions that contradict each other report an inner witness of the Spirit to their religion alike.
+
+Some Christians hold that "the Spirit himself bears witness with our spirit," and that this witness is self-authenticating.
+
+Latter-day Saints hold that God will "manifest the truth" of the Book of Mormon "by the power of the Holy Ghost," and that "your bosom shall burn within you."
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So an inner witness of the Spirit is alike whether a religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So an inner witness of the Spirit is no more likely if a religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, an inner witness of the Spirit is not evidence that a religion is true.
+
+Section 2 point 28. A religion's account of human wrongdoing is not evidence that it is true.
+
+Premise 1. Religions that contradict each other give accounts of why people do wrong that fit human wrongdoing alike.
+
+Christianity holds that people do wrong because of sin inherited from Adam.
+
+Buddhism holds that people do wrong and suffer because of craving.
+
+Islam holds no inherited sin, and holds that people do wrong because they forget God and are tempted by Satan.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So that a religion's account of human wrongdoing fits it is alike whether the religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So that it fits is no more likely if the religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religion's account of human wrongdoing is not evidence that it is true.
+
+Section 2 point 29. A religion's teaching that salvation is by grace is not evidence that it is true.
+
+Premise 1. Religions that contradict each other teach alike that salvation is a gift received, not earned.
+
+Christianity teaches that salvation is "by grace" and "not a result of works."
+
+The True Pure Land school of Buddhism teaches that birth in the Pure Land comes by the vow of Amida Buddha, received in faith, and not by one's own works.
+
+That the teaching of grace is found only in Christianity has been claimed, and the True Pure Land school shows it is not.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a religion's teaching that salvation is by grace is alike whether it is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So it is no more likely if the religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a religion's teaching that salvation is by grace is not evidence that it is true.
+
+Section 2 point 30. The common arguments for a religion are not evidence that it is true, even together.
+
+Premise 1. The common arguments for a religion appeal to its text saying that it is true, religious experiences, changed lives, testimony that miracles happened, dying for it, its popularity, the admired scientists who believed it, its age, its text being unlike other books, its warning against not believing it, holding its beliefs as needing no argument, near-death experiences, its text naming real places, its text surviving in many early manuscripts, its rapid spread, its text's claimed fulfilled prophecies, its text's claimed scientific foreknowledge, reported healings, its moral teaching, its good works in history, an inner witness of the Spirit, its account of human wrongdoing, and its teaching that salvation is by grace.
+
+Premise 2. Each of these is no more likely if the religion is true than if it is false.
+
+Premise 3. Religions that contradict each other have all of these together alike.
+
+Premise 4. A proposition and its negation cannot both be true.
+
+Conclusion 1. So all of these together are alike whether a religion is true or false.
+
+Premise 5. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So all of these together are no more likely if a religion is true than if it is false.
+
+Premise 6. That a religion is true is a proposition about the world.
+
+Premise 7. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, the common arguments for a religion are not evidence that it is true, even together.
+
+Section 2 point 31. If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false.
+
+Premise 1. If a text states a false proposition, its stating a claim does not guarantee that the claim is true.
+
+Premise 2. A text can tell us which of its propositions are false only by stating that they are false.
+
+Conclusion 1. So if a religious text states at least one false proposition, its stating a claim does not guarantee that the claim is true.
+
+Conclusion 2. So if it also does not state of any proposition it states that it is false, it cannot tell us which of its propositions are false.
+
+Final conclusion. Therefore, if a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false.
+
+Section 2 point 32. If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it.
+
+Premise 1. Checked evidence is evidence that others have examined again, or that evidence independent of it agrees with, and that has not been shown to be mistaken.
+
+Premise 2. Checked evidence is stronger than a statement that cannot tell us whether the claim it states is false.
+
+Final conclusion. Therefore, if a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it.
+
+Section 2 point 33. We should determine whether what a religious text states is true by evidence or reason.
+
+Premise 1. We should believe what is true.
+
+Premise 2. Believing what is true requires determining what is true.
+
+Premise 3. If we should do something, then we should do what it requires.
+
+Conclusion 1. So we should determine whether what a religious text states is true.
+
+Premise 4. We can determine what is true only by evidence or reason.
+
+Final conclusion. Therefore, we should determine whether what a religious text states is true by evidence or reason.
+
+Section 2 point 34. We should believe what a religious text states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence.
+
+Premise 1. We should determine whether what a religious text states is true by evidence or reason.
+
+Premise 2. We should determine what is true about the world by evidence.
+
+Premise 3. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Premise 4. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Final conclusion. Therefore, we should believe what a religious text states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence.
+
+Section 2 point 35. If a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely.
+
+Premise 1. If a religion requires that every proposition a text states is true, then it requires that each proposition the text states is true.
+
+Premise 2. If a proposition requires another that is unlikely, it is unlikely too.
+
+Final conclusion. Therefore, if a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely.
+
+Section 2 point 36. A mark of plain statement is evidence that a text states a proposition, and does not say it only as a figure.
+
+Premise 1. A text bears a mark of plain statement for a proposition when it does any one of the following.
+
+It tells the proposition as it tells events, among named people, places, and times.
+
+It gives the proposition with a count, a measure, or a date.
+
+It gives the proposition as the reason for a law, a practice, a name, a conclusion, or another event.
+
+It states the proposition again, elsewhere, in the same plain terms.
+
+It draws a likeness or a sign from the proposition, as from a fact its hearers could see.
+
+It answers those who doubt the proposition by affirming it.
+
+It was written where and when the proposition was commonly held.
+
+Its early hearers or readers whose words survive took it as stating the proposition.
+
+Premise 2. That a text states a proposition, and does not say it only as a figure, is a proposition about the world.
+
+What a text states depends on what its writers meant by its words, and what they meant is a fact about the world.
+
+Premise 3. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Premise 4. Each mark of plain statement is more likely if a text states a proposition than if it says it only as a figure.
+
+Writers tell events among named people, places, and times when they report what they hold to have happened.
+
+Writers give counts, measures, and dates when they report what they hold to be so.
+
+A reason supports a law, a practice, a name, a conclusion, or an event only for those who hold the reason true.
+
+A figure fitted to one passage is less likely than a plain statement to be stated again, in the same terms, in another.
+
+A likeness or a sign moves its hearers only if they hold true what it is drawn from.
+
+A writer who means a figure has no reason to answer doubt of it as a fact by affirming it.
+
+Writers state plainly what they and their hearers hold true.
+
+The hearers and readers nearest a text in time, tongue, and teaching are the ones most likely to know what its writers meant.
+
+Final conclusion. Therefore, a mark of plain statement is evidence that a text states a proposition, and does not say it only as a figure.
+
+Chapter 3. Why people believe.
+
+Section 3 point 1. That people are inclined to see agents behind events is not evidence that a god exists.
+
+Premise 1. People are inclined to see agents behind events alike where there are agents and where there are none.
+
+People see faces in clouds, and take a noise in the dark for someone moving.
+
+The inclination is held to have been favored by natural selection, since taking a rustle for a predator costs little when wrong and saves a life when right.
+
+People of religions that contradict each other take events to be the work of their own gods and spirits alike.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So that people are inclined to see agents behind events is alike whether or not a god exists.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So that people are inclined to see agents behind events is no more likely if a god exists than if not.
+
+Premise 4. That a god exists is a proposition about the world, since it could be true and could be false.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that people are inclined to see agents behind events is not evidence that a god exists.
+
+Section 3 point 2. That people are inclined from childhood to see purpose in nature is not evidence that a god made it.
+
+Premise 1. People are inclined to see purpose in nature alike where there is purpose and where there is none.
+
+Young children prefer to say that rocks are pointy so that animals can scratch on them, rather than because of how the rocks formed.
+
+That rocks are pointy so that animals can scratch on them is held false alike by those who believe that a god made nature and by those who do not.
+
+Physical scientists accept more claims of purpose in nature when made to answer quickly than when given time, such as that trees make oxygen so that animals can breathe.
+
+People of religions that contradict each other see in nature the purposes of their own gods alike.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So that people are inclined to see purpose in nature is alike whether or not a god made it.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So that people are inclined to see purpose in nature is no more likely if a god made it than if not.
+
+Premise 4. That a god made nature is a proposition about the world, since it could be true and could be false.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that people are inclined from childhood to see purpose in nature is not evidence that a god made it.
+
+Section 3 point 3. That people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it.
+
+Premise 1. The moral sense is the sense that some acts are right and others wrong, with the conscience that urges and accuses, and the urge to act for others.
+
+Premise 2. The moral sense is produced by causes that are observed to act: natural selection, the growth of the brain, and upbringing.
+
+Natural selection favors helping kin, those who help in return, and those who are seen to help.
+
+Other animals show its parts: capuchin monkeys refuse a slice of cucumber for a task when they see a partner given a grape for the same task.
+
+Rats free a trapped cagemate, even when chocolate is there for them to eat instead, and share the chocolate with it.
+
+Chimpanzees go to the loser of a fight and embrace it.
+
+Infants of six and ten months, before they are taught any religion, reach for a figure that helped another up a hill over one that pushed it down.
+
+Children of eighteen months help an adult they do not know reach a dropped object, with no reward and no praise.
+
+Conscience grows in young children within their bond with those who raise them: children whose bond with their mothers was close and mutually responsive went on to show more conscience.
+
+Premise 3. The moral sense varies as these causes vary.
+
+Two people whose brains were damaged at the front before sixteen months of age grew up without guilt or remorse, and with defective moral reasoning.
+
+Adults with damage to the ventromedial prefrontal cortex more often judge it permissible to kill one person with their own hands to save several.
+
+What people judge wrong where no one is harmed, as eating the family dog after it was killed by a car, differs with culture and with social class.
+
+Children differ in how much they help others in part because their genes differ, as a study of more than nine thousand pairs of twins found.
+
+People say they would help kin before others, and the more so the closer the kin and the more the help matters for survival.
+
+Oxytocin, a hormone of bonding, given to men, increased their favor toward their own group.
+
+Rats free strangers of the strain they were raised among, and not strangers of another strain, unless they were raised among that one.
+
+People who gave a kidney to a stranger have a larger right amygdala, which responds more to fear in the faces of others, than other people do.
+
+Conclusion 1. So these causes produce the moral sense, even at its furthest reach, the giving of oneself to strangers.
+
+Premise 4. These causes would produce the moral sense whether or not God exists.
+
+The reply that God works through these causes grants that the causes produce it.
+
+Premise 5. If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is.
+
+Final conclusion. Therefore, that people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it.
+
+Section 3 point 4. That people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these.
+
+Premise 1. Love, the sense of beauty, longing, and play are produced by causes that are observed to act: natural selection, the brain and its hormones, and upbringing.
+
+In prairie voles, the bond between mates depends on the hormones oxytocin and vasopressin.
+
+Infant monkeys raised apart from their mothers clung to a soft cloth figure, and not to a wire one that fed them, and ran to it when afraid.
+
+In people newly and intensely in love, a picture of the one they love sets off the reward system of the brain.
+
+Infants of two to eight months look longer at faces that adults find beautiful.
+
+Peahens mate more with peacocks whose trains have more eyespots.
+
+Oystercatchers choose to brood a painted egg far larger than any egg of their kind over their own eggs.
+
+People grow used to what they have, so that lottery winners were found, some time after, to be no happier than others.
+
+Many animals play, and young rats chirp when tickled and come back to the hand that tickles them.
+
+Premise 2. These causes would produce love, the sense of beauty, longing, and play whether or not God exists.
+
+The reply that God works through these causes grants that the causes produce them.
+
+Premise 3. If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is.
+
+Final conclusion. Therefore, that people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these.

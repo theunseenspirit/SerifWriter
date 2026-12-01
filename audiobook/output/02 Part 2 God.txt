@@ -1,0 +1,1609 @@
+Part 2. God.
+
+Chapter 4. Arguments for God.
+
+Section 4 point 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 1. An argument shows its conclusion is true only if it is valid and its premises are true.
+
+Premise 2. An argument shows us that its conclusion is true only if we can determine that it is valid and that its premises are true.
+
+Premise 3. We can determine what is true only by evidence or reason.
+
+Final conclusion. Therefore, an argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Section 4 point 2. The cosmological argument does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The cosmological argument is that whatever begins to exist has a cause, that the universe began to exist, and so that the universe has a cause.
+
+Premise 3. That the universe has a cause is not that God exists.
+
+That the cause is one, has a mind, is timeless, or is a god is not among the argument's premises.
+
+That we know of no cause of a universe other than a mind is not knowing what explains it.
+
+Not knowing what explains an event is not evidence.
+
+Conclusion 1. So the cosmological argument does not conclude that God exists.
+
+Premise 4. That whatever begins to exist has a cause has not been shown for the universe.
+
+Every beginning we have observed is something coming to be from what already existed.
+
+That the universe began, if it did, is not something coming to be from what already existed.
+
+On the standard account of quantum physics, when a given atom decays has no cause that fixes it.
+
+Premise 5. That the universe began to exist has not been shown.
+
+The evidence of the big bang shows that the universe expanded from a hot, dense state about 13.8 billion years ago.
+
+That evidence does not show that nothing came before that state.
+
+The theorem offered for an absolute beginning applies only to a classical spacetime.
+
+The puzzles offered against an infinite series, such as a hotel with infinitely many rooms, are strange but not contradictory.
+
+Conclusion 2. So neither premise of the cosmological argument has been shown to be true of the universe.
+
+Final conclusion. Therefore, the cosmological argument does not show that God exists.
+
+Section 4 point 3. The contingency argument does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The contingency argument is that everything that exists has an explanation, in itself or in something else; that the universe has no explanation in itself; and so that it is explained by something else that exists necessarily.
+
+Premise 3. That everything that exists has an explanation has not been shown.
+
+That the things we have explained have explanations does not show that everything has one.
+
+Premise 4. That the universe has no explanation in itself has not been shown.
+
+That each part of the universe could have failed to exist does not show that the universe could have failed to exist.
+
+That each brick of a wall is small does not show that the wall is small.
+
+When each part of a collection has been explained, the collection has no further part to explain.
+
+Premise 5. That something exists necessarily is not that God exists.
+
+That what exists necessarily has a mind is not among the argument's premises.
+
+Conclusion 1. So the premises of the contingency argument have not been shown to be true.
+
+Conclusion 2. So the contingency argument does not conclude that God exists.
+
+Final conclusion. Therefore, the contingency argument does not show that God exists.
+
+Section 4 point 4. The fine-tuning argument does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The fine-tuning argument is that the constants of physics allow life only within narrow ranges, that this is improbable unless the universe was designed, and so that the universe was designed.
+
+Premise 3. That the constants are improbable without design has not been shown.
+
+We have observed one universe, with one set of constants.
+
+That the constants could have had other values has not been shown.
+
+A probability for the values of a constant needs a measure of how likely each possible value is.
+
+Over an unlimited range of possible values, an even measure gives no probabilities at all.
+
+Which measure is right cannot be found from one observed set of values.
+
+Premise 4. That the ranges that allow life are narrow has not been shown for every constant cited.
+
+Stars that run on nuclear fusion can exist across about a fourth of the range of values studied for the strength of gravity, the strength of electromagnetism, and a constant of nuclear reactions.
+
+Premise 5. That design makes these constants probable has not been shown.
+
+That design makes these constants probable requires that the designer wanted life that depends on them.
+
+An all-powerful designer could make life with any constants.
+
+An all-powerful designer could also make no life.
+
+What such a designer wanted has not been shown by evidence or reason.
+
+Premise 6. That the only explanations are chance and design has not been shown.
+
+That the constants are as they are by necessity, or by a process not yet known, is not ruled out by the argument.
+
+Not knowing what explains an event is not evidence.
+
+Premise 7. That we observe constants that allow life is no more likely if they were designed than if they were not, since we could observe no others.
+
+The reply that a man who survives a firing squad still needs an explanation rests on knowing how likely the squad was to miss.
+
+How likely the constants were to allow life has not been shown.
+
+Conclusion 1. So the premises of the fine-tuning argument have not been shown to be true.
+
+Premise 8. That the universe was designed is not that God exists.
+
+That the designer is one, all-powerful, good, or the god of a religion is not among the argument's premises.
+
+Final conclusion. Therefore, the fine-tuning argument does not show that God exists.
+
+Section 4 point 5. The design argument from living things does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The design argument from living things is that living things are complex and fitted to their ways of life, that such things come only from a designer, and so that a designer made them.
+
+Premise 3. That such things come only from a designer has been shown to be false.
+
+Natural selection makes living things fitted to their ways of life without a designer.
+
+A population of bacteria in a laboratory evolved a new ability, to feed on citrate, through a series of mutations.
+
+Structures offered as unable to evolve step by step, such as the bacterial flagellum, have been given step-by-step evolutionary accounts.
+
+Not knowing what explains an event is not evidence.
+
+The banana offered as made to fit the human hand is the cultivated banana, bred by people from wild bananas full of hard seeds.
+
+Premise 4. Living things show marks of descent.
+
+Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C, in the same place, with shared disabling mutations.
+
+Descent from a common ancestor in which the gene broke explains the same breaks in each.
+
+That a designer put the same broken gene in each is less likely than descent: guinea pigs, which also cannot make vitamin C, carry the gene broken by other mutations, so that the breaks are shared where descent is shared and differ where it is not, as descent predicts.
+
+Premise 5. That living things had a designer is not that God exists.
+
+Premise 6. That a part of a living thing looks like a religion's sign is not evidence of a designer.
+
+The protein laminin, offered as shaped like a cross, is seen under the electron microscope as a cross-shaped molecule.
+
+That a shape looks like a sign is a fact about the one who looks at it, and would be alike whether or not anyone made it so.
+
+Final conclusion. Therefore, the design argument from living things does not show that God exists.
+
+Section 4 point 6. The argument from the laws of nature does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the laws of nature is that the laws of nature are laws, that every law has a lawgiver, and so that God gave them.
+
+Premise 3. That the laws of nature are laws in the sense that has a lawgiver has not been shown.
+
+A law of a state commands, and can be broken.
+
+A law of nature describes how things do behave, and if anything behaved otherwise, the law would be found to be mistaken, not broken.
+
+That the same word is used for both does not show that both have the same kind of source.
+
+Premise 4. Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from the laws of nature does not show that God exists.
+
+Section 4 point 7. The ontological argument does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The ontological argument is that a maximally great being is possible, that a maximally great being exists necessarily if it exists in any possible world, and so that it exists.
+
+Premise 3. In the logic the argument uses, "a maximally great being is possible" is equivalent to "a maximally great being exists."
+
+Conclusion 1. So the first premise has been shown to be true only if the conclusion already has.
+
+Premise 4. That a maximally great being can be conceived does not show that it is possible.
+
+Both Goldbach's conjecture and its negation can be conceived, and one of them is impossible.
+
+Premise 5. The same steps, starting from "a maximally great being is possibly absent," conclude that no maximally great being exists.
+
+Premise 6. A proposition and its negation cannot both be true.
+
+Conclusion 2. So at most one of the two starting premises is true, and the argument cannot tell us which.
+
+Premise 7. The older form of the argument, that existing in reality is greater than existing only in the mind, would show by the same steps that the greatest conceivable island exists.
+
+Existing is not a quality that makes a thing greater, since a hundred real coins are no more coins than a hundred possible ones.
+
+Final conclusion. Therefore, the ontological argument does not show that God exists.
+
+Section 4 point 8. Gödel's ontological argument does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. Gödel's ontological argument is that some properties are positive, that whatever a positive property requires is positive, that being God-like is positive, that a positive property can be had, and so that a God-like being exists necessarily.
+
+Premise 3. That these axioms about positive properties are true has not been shown.
+
+"Positive" is given no meaning outside the axioms by which anyone could check which properties are positive.
+
+Premise 4. From Gödel's axioms it follows that every true proposition is necessarily true.
+
+If every true proposition were necessarily true, nothing could have been otherwise, and no one, God included, could have chosen otherwise than he did.
+
+So anyone who holds that some choice could have been otherwise must reject at least one of Gödel's axioms.
+
+Final conclusion. Therefore, Gödel's ontological argument does not show that God exists.
+
+Section 4 point 9. The moral argument does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The moral argument is that if God does not exist, objective moral values do not exist; that objective moral values do exist; and so that God exists.
+
+Premise 3. That objective moral values depend on God has not been shown.
+
+Either God commands what is good because it is good, or it is good because God commands it.
+
+If God commands what is good because it is good, it is good apart from God's command.
+
+If it is good because God commands it, cruelty would be good if God commanded it.
+
+That goodness is God's nature leaves the same question about God's nature: is it good by a standard, or good because it is God's?
+
+If a standard of goodness can hold of necessity in God's nature, with nothing further to ground it, a standard of goodness can hold of necessity with no God to ground it, as the truths of logic are held to.
+
+Premise 4. That objective moral values exist has not been shown by the evidence the argument gives for it.
+
+The argument's evidence that objective moral values exist is moral experience: that we seem to see that some acts are wrong.
+
+Moral experience comes from the moral sense, which natural selection, the growth of the brain, and upbringing produce.
+
+These causes would produce the same moral experience whether or not objective moral values exist.
+
+Natural selection favors what helps survival and offspring, and would favor the sense that it is wrong to neglect one's children whether or not it is wrong in itself.
+
+Upbringing teaches a child what those who raise it hold, as children of different cultures learn to judge wrong what their own culture judges wrong.
+
+If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is.
+
+Moral experiences contradict each other: some held slavery to be right as a moral truth, as the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator."
+
+Final conclusion. Therefore, the moral argument does not show that God exists.
+
+Section 4 point 10. The argument from consciousness does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from consciousness is that consciousness cannot be explained by physical things, and so is explained by God.
+
+Premise 3. That consciousness cannot be explained by physical things has not been shown.
+
+That we do not yet know how the brain makes consciousness does not show that it cannot.
+
+Changes to the brain, by injury, drugs, or anesthesia, change or stop consciousness.
+
+Premise 4. Not knowing what explains an event is not evidence.
+
+Conclusion 1. So that consciousness is not yet explained by physical things is not evidence that God explains it.
+
+Final conclusion. Therefore, the argument from consciousness does not show that God exists.
+
+Section 4 point 11. The argument from logic does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from logic is that the laws of logic hold everywhere and always, that only a mind that is everywhere and always could make them hold, and so that God exists.
+
+Premise 3. That only a mind could make the laws of logic hold has not been shown.
+
+The laws of logic are axioms, which are used, not derived.
+
+That a truth needs a mind to make it true is not one of the laws of logic.
+
+The laws of logic do not mention God.
+
+Final conclusion. Therefore, the argument from logic does not show that God exists.
+
+Section 4 point 12. The argument from reason does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from reason is that if our minds came about by natural causes alone, we would have no reason to trust our reasoning; that we can trust our reasoning; and so that our minds did not come about by natural causes alone.
+
+Premise 3. That minds formed by natural causes alone would be unreliable has not been shown.
+
+Animals whose beliefs about food and danger are more often true survive more often.
+
+Natural selection keeps what helps animals survive.
+
+Premise 4. That we can trust our reasoning rests on checking it, not on where it came from.
+
+Our reasoning about the world is trusted as far as its predictions have been checked and come true.
+
+Our reasoning is often mistaken in ways that checking finds.
+
+Premise 5. That our minds did not come about by natural causes alone is not that God exists.
+
+Final conclusion. Therefore, the argument from reason does not show that God exists.
+
+Section 4 point 13. The argument from desire does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from desire is that every natural desire has an object that can satisfy it, that people desire something nothing in this world satisfies, and so that something beyond this world exists.
+
+Premise 3. That every natural desire has an object that can satisfy it has been shown false.
+
+That hunger has food does not show that every desire has its object.
+
+People desire that the dead come back as they were, and desiring it does not bring them back.
+
+A desire that natural selection made reaches past anything in the world it was made for: oystercatchers choose to brood a painted egg far larger than any egg of their kind over their own eggs.
+
+Premise 4. That nothing in this world satisfies for long is what natural causes produce.
+
+People grow used to what they have, so that lottery winners were found, some time after, to be no happier than others.
+
+That people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these.
+
+Premise 5. People of religions that contradict each other desire their own heavens alike.
+
+Premise 6. A proposition and its negation cannot both be true.
+
+Conclusion 1. So desiring a world beyond this one is alike whether a religion is true or false.
+
+Premise 7. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So desiring a world beyond this one is no more likely if a religion is true than if it is false.
+
+Premise 8. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Conclusion 3. So desiring a world beyond this one is not evidence that a religion is true.
+
+Final conclusion. Therefore, the argument from desire does not show that God exists.
+
+Section 4 point 14. The argument from beauty does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from beauty is that the world is beautiful, that a beautiful world is more likely if God made it, and so that God probably made it.
+
+Premise 3. That a beautiful world is more likely if God made it has not been shown.
+
+What we find beautiful is shaped by our senses, which fit the world we live in.
+
+Creatures whose senses fit their world would find much of it beautiful whether or not God made it.
+
+That God wanted a beautiful world has not been shown by evidence or reason.
+
+Infants of two to eight months look longer at faces that adults find beautiful.
+
+Peahens mate more with peacocks whose trains have more eyespots.
+
+That people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these.
+
+Premise 4. The world also holds what we find ugly and cruel, such as wasps whose young eat living caterpillars from the inside.
+
+Final conclusion. Therefore, the argument from beauty does not show that God exists.
+
+Section 4 point 15. The argument from the idea of God does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the idea of God is that we have the idea of an infinite and perfect being, that the cause of an idea must have at least as much reality as what the idea is of, and so that an infinite and perfect being caused the idea.
+
+Premise 3. That the cause of an idea must have as much reality as what the idea is of has not been shown.
+
+We have ideas of things that do not exist, such as a winged horse, made by joining ideas of things that do.
+
+The idea of the infinite can be made from the idea of the finite and the idea of "not," as "not ending."
+
+The idea of the perfect can be made from the idea of better and the idea of "no better."
+
+Final conclusion. Therefore, the argument from the idea of God does not show that God exists.
+
+Section 4 point 16. The argument from immaterialism does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from immaterialism is that things exist only as they are perceived, that things go on existing when no person perceives them, and so that a mind always perceives them, which is God.
+
+Premise 3. That things exist only as they are perceived has not been shown.
+
+That we know things only by perceiving them does not show that they exist only by being perceived.
+
+The light now seen from far galaxies left them before there were any people to perceive it.
+
+Premise 4. That things go on existing when no one perceives them is explained as well by their existing unperceived.
+
+Final conclusion. Therefore, the argument from immaterialism does not show that God exists.
+
+Section 4 point 17. The argument from change does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from change is that whatever is changed is changed by something else, that the chain of changers cannot go on without end, and so that there is a first changer that nothing changes, which is God.
+
+Premise 3. That whatever is changed is changed by something else has not been shown.
+
+A body moving at a steady speed in a straight line goes on moving with nothing moving it.
+
+On the standard account of quantum physics, when a given atom decays has no cause that fixes it.
+
+If steady motion is not change in the argument's sense, then change in that sense is not just what we observe, and the premise has not been shown from observation.
+
+Premise 4. That the chain of changers cannot go on without end has not been shown.
+
+The puzzles offered against an infinite series, such as a hotel with infinitely many rooms, are strange but not contradictory.
+
+Premise 5. That a first changer is one, has a mind, or is God is not among the argument's premises.
+
+Final conclusion. Therefore, the argument from change does not show that God exists.
+
+Section 4 point 18. The argument from degrees of goodness does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from degrees is that things are more and less good, true, and noble, that "more" and "less" are said as things come near to a maximum, that the maximum of a kind is the cause of all of that kind, and so that there is a most good being, which is God.
+
+Premise 3. That "more" and "less" require a maximum that exists has not been shown.
+
+To compare things needs a scale, not a thing at the top of it.
+
+Things are more and less foul-smelling, and by the same steps the argument would show a most foul-smelling being.
+
+Premise 4. That the maximum of a kind is the cause of all of that kind has not been shown.
+
+The argument's own example is that fire, "the maximum heat," is "the cause of all hot things."
+
+Fire is not the hottest thing, and it is not the cause of all hot things, since the sun is far hotter and heats what fire never touches.
+
+Final conclusion. Therefore, the argument from degrees of goodness does not show that God exists.
+
+Section 4 point 19. The argument from the information in DNA does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from information is that DNA carries a code, that every code whose source we know came from a mind, and so that DNA came from a mind.
+
+Premise 3. That every code came from a mind has not been shown.
+
+That every code whose source we know came from a mind does not show that a code whose source is in question did.
+
+To count DNA among the codes that came from a mind is to assume what the argument is to show.
+
+In strands of RNA that bind amino acids, the codons and anticodons of those amino acids are found far more often than chance would give, which fits a code that began from chemical binding.
+
+Premise 4. New genetic information arises by mutation and selection, which need no mind.
+
+A population of bacteria in a laboratory evolved a new ability, to feed on citrate, through a series of mutations.
+
+A gene can be copied by mistake, and the copy can then change to do something new.
+
+Premise 5. Not knowing what explains an event is not evidence.
+
+Conclusion 1. So the premises of the argument from information have not been shown to be true.
+
+Premise 6. That DNA came from a mind is not that God exists.
+
+Final conclusion. Therefore, the argument from the information in DNA does not show that God exists.
+
+Section 4 point 20. The argument from the origin of life does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the origin of life is that life could not have begun from chemistry alone, and so that God made it.
+
+Premise 3. That life could not have begun from chemistry alone has not been shown.
+
+Amino acids, the building blocks of proteins, form from simple gases and an electric spark.
+
+Ribonucleotides, building blocks of RNA, form from simple molecules in conditions thought to fit the early earth.
+
+That no one yet knows every step from chemistry to life is not knowing what explains it.
+
+Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from the origin of life does not show that God exists.
+
+Section 4 point 21. The argument from the fit of mathematics to the world does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from mathematics is that mathematics fits the world too well to be explained except by a mind behind both.
+
+Premise 3. That only a mind behind both explains the fit has not been shown.
+
+Much of mathematics was first made to describe the world, as geometry was made to measure land.
+
+Mathematics that does not fit the world is kept as mathematics but not used in physics, so the mathematics used in physics is the part that fits.
+
+A world with any order at all would be described by some mathematics.
+
+Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from the fit of mathematics to the world does not show that God exists.
+
+Section 4 point 22. The argument from meaning does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from meaning is that life has meaning only if God exists, that life has meaning, and so that God exists.
+
+Premise 3. That life has meaning only if God exists has not been shown.
+
+People of no religion find meaning in love, in work, and in the good of others: in a survey of seventeen countries, family was named as a source of meaning more than anything else in fourteen, and outside the United States no more than 5% in any country named religion.
+
+If God's purpose gives life its meaning, the same question can be asked of God's purpose: what gives it meaning?
+
+That a life ends does not show that it had no meaning, as a song that ends was still a song.
+
+Premise 4. The comfort of believing is not evidence.
+
+Final conclusion. Therefore, the argument from meaning does not show that God exists.
+
+Section 4 point 23. The claim that belief in God is properly basic does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The claim that belief in God is properly basic is that belief in God can be warranted without argument, if a sense God made in us produced it, as the belief that other minds exist is warranted without argument.
+
+Premise 3. That belief in God is like the belief that other minds exist has not been shown.
+
+People of every religion and of none believe that other minds exist.
+
+Jains, many Buddhists, and people of no religion do not believe that God exists.
+
+The inclinations offered as a sense of God, to see agents behind events and purpose in nature, come alike where there are agents and purposes and where there are none, and give the gods of religions that contradict each other alike.
+
+Premise 4. A sense God made in us produced a belief only if God exists.
+
+Conclusion 1. So, on the claim, belief in God is warranted only if God exists.
+
+Conclusion 2. So the claim cannot show that belief in God is warranted unless it is first shown that God exists.
+
+Premise 5. Plantinga writes that on whether Christian belief is true, "we pass beyond the competence of philosophy."
+
+Conclusion 3. So the claim does not conclude that God exists.
+
+Premise 6. People of religions that contradict each other hold beliefs of their religion as needing no argument alike.
+
+Conclusion 4. So the claim can be made alike for religions that contradict each other, and cannot tell us which to believe.
+
+Final conclusion. Therefore, the claim that belief in God is properly basic does not show that God exists.
+
+Section 4 point 24. The will to believe does not show that God exists.
+
+Premise 1. The will to believe is that when a choice between beliefs is live, forced, and momentous, and evidence cannot decide it, we may believe by our will and passion.
+
+Premise 2. The will to believe does not conclude that God exists.
+
+Premise 3. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Premise 4. The choice is not forced, since we can believe neither a proposition nor its negation.
+
+Premise 5. The choice is live, forced, and momentous alike for people of religions that contradict each other, and cannot tell us which to believe.
+
+Final conclusion. Therefore, the will to believe does not show that God exists.
+
+Section 4 point 25. Pascal's wager is not evidence that God exists.
+
+Premise 1. Pascal's wager is that believing in God gains infinitely if God exists and loses little if God does not, and so that we should believe.
+
+Premise 2. The wager does not conclude that God exists.
+
+Premise 3. That the wager can be made is no more likely if God exists than if God does not.
+
+Premise 4. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Conclusion 1. So the wager is not evidence that God exists.
+
+Premise 5. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Conclusion 2. So the wager does not show that we should believe that God exists.
+
+Premise 6. Religions that contradict each other warn alike against not believing them.
+
+Conclusion 3. So the wager can be made alike for gods that contradict each other, and cannot tell us which to believe.
+
+Final conclusion. Therefore, Pascal's wager is not evidence that God exists.
+
+Section 4 point 26. That a creator exists would not be evidence that a religion is true.
+
+Premise 1. Religions that contradict each other claim a creator as their god alike.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So that a creator exists is alike whether a religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So that a creator exists is no more likely if a religion is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that a creator exists would not be evidence that a religion is true.
+
+Section 4 point 27. The argument from cosmic coincidences does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from cosmic coincidences is that some facts of the sky fit together too well to be chance, as the moon and the sun look the same size from the earth, so that the moon just covers the sun in a total eclipse; that they move us to awe; and so that God arranged them.
+
+Premise 3. That such fits are more likely if God arranged them than if not has not been shown.
+
+Among the many sizes and distances in the sky, some will match by chance, and a match is picked out after it is found.
+
+That a match was picked out after it was found is alike whether or not anyone arranged it.
+
+The moon moves about 3.8 centimeters farther from the earth each year, so the match holds only for part of the earth's history.
+
+That a fit moves us to awe is a fact about us, and it would be alike whether or not anyone arranged it.
+
+Premise 4. Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from cosmic coincidences does not show that God exists.
+
+Section 4 point 28. The argument from personal coincidences does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from personal coincidences is that some coincidences in a person's life are too unlikely to be chance, and so that God arranged them.
+
+Premise 3. That such coincidences are more likely if God arranged them than if not has not been shown.
+
+If a person notices about one event each second for eight hours a day, he meets about a million events in 35 days: 8 times 3,600 times 35 equals 1,008,000.
+
+So an event with one chance in a million comes to a person about once a month.
+
+A person notices the coincidences that happen, and not the ones that could have happened and did not.
+
+People of religions that contradict each other report coincidences in their lives alike.
+
+A proposition and its negation cannot both be true.
+
+Premise 4. Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from personal coincidences does not show that God exists.
+
+Section 4 point 29. The argument from the improbable self does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the improbable self is that I am this particular person and not another, that the laws of nature are general and cannot explain why I am this one, and so that something outside the world that cares about me explains it, which is God.
+
+Premise 3. That why I am this person needs something outside the world to explain it has not been shown.
+
+Every outcome of a process with many possible outcomes is particular and unlikely beforehand, and yet some outcome happens.
+
+Any one hand of 13 cards from a deck of 52 has a chance of 1 in 635,013,559,600 of being dealt, and every deal deals one.
+
+Whoever asks why he is this person is the person he is, so the question is asked alike whether or not anyone meant him.
+
+Premise 4. Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from the improbable self does not show that God exists.
+
+Section 4 point 30. The argument from altruism does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from altruism is that people act for others against their own good, even for strangers, that natural selection cannot favor this, and so that God put the moral law in us.
+
+Premise 3. That natural selection cannot favor acting for others against one's own good has been shown false.
+
+Natural selection favors helping kin, who share one's genes.
+
+Natural selection favors helping those who help in return.
+
+Natural selection favors helping where others can see it, since those known to help are helped in turn.
+
+Vampire bats feed blood to roost-mates that would otherwise starve, and more to those that have fed them.
+
+Premise 4. Acting for others varies as natural causes vary, even when it is for strangers.
+
+People say they would help kin before others, and the more so the closer the kin and the more the help matters for survival.
+
+Rats free strangers of the strain they were raised among, and not strangers of another strain, unless they were raised among that one.
+
+People who gave a kidney to a stranger have a larger right amygdala, which responds more to fear in the faces of others, than other people do.
+
+Premise 5. That people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it.
+
+Premise 6. Not knowing what explains an event is not evidence.
+
+The reply that some acts of love for strangers and enemies are not yet explained is a reply from not knowing.
+
+Final conclusion. Therefore, the argument from altruism does not show that God exists.
+
+Section 4 point 31. The argument from free will does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from free will is that we are moral agents, that as moral agents we are not subject to the natural laws of brain events, and so that only God can explain our agency.
+
+Premise 3. That our choices are not subject to the natural laws of brain events has not been shown.
+
+A man whose tumor grew in the front of his brain began to have sexual urges toward children that he could not hold back, though he knew they were wrong, and they went away when the tumor was removed.
+
+If his choices were not subject to brain events, removing a tumor would not change them.
+
+That a soul chooses through the brain, as a hand writes with a pen, is less likely than its negation: a broken pen changes what is written, not what the writer wants to write, while the tumor changed what the man wanted, though he knew it was wrong.
+
+That a choice has no cause would make it happen by chance, and what happens by chance is not more the chooser's own.
+
+Premise 4. That something outside natural law explains our agency, if it did, would not show that the something is God.
+
+Final conclusion. Therefore, the argument from free will does not show that God exists.
+
+Section 4 point 32. The argument from perfect justice does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from perfect justice is that justice in this world is imperfect, that this goes against our sense of justice, and so that there is a realm of perfect justice with a perfect judge, who is God.
+
+Premise 3. That what goes against our sense of justice cannot be so has not been shown.
+
+That we want justice to be done does not make it done.
+
+That many wrongs go unpunished in this world is what would be expected if no God gives justice in this world.
+
+Infants of nineteen and twenty-one months look longer when goods are shared unequally between two, or when one who did no work is rewarded like one who did.
+
+That people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it.
+
+Premise 4. The comfort of believing is not evidence.
+
+Final conclusion. Therefore, the argument from perfect justice does not show that God exists.
+
+Section 4 point 33. The argument from the survival of the Jewish people does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the survival of the Jews is that the Jewish people have lasted for thousands of years without a homeland and against many enemies, that no natural explanation accounts for this, and so that God gave them a purpose.
+
+Premise 3. That their lasting is more likely if God exists than if not has not been shown.
+
+Peoples of religions that contradict each other have lasted through exile and persecution alike.
+
+The Samaritans, who hold that Mount Gerizim, not Jerusalem, is the place God chose, have lasted since ancient times and still keep Passover on Mount Gerizim.
+
+The Zoroastrians who fled Iran for India more than a thousand years ago have lasted there as the Parsis.
+
+A proposition and its negation cannot both be true.
+
+Premise 4. Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from the survival of the Jewish people does not show that God exists.
+
+Section 4 point 34. The argument from the upward curve of history does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the upward curve of history is that history moves toward more justice, that a species shaped by natural selection to be selfish could not rise on its own, and so that God lifts it.
+
+Premise 3. That a species shaped by natural selection could not rise on its own has not been shown.
+
+Natural selection favors acting for others as well as for oneself.
+
+Gains in justice can be traced to what people did, as slavery was ended by laws that people wrote and fought for.
+
+The curve does not rise steadily: about six million Jews were killed in the Holocaust in the twentieth century.
+
+A curve that rises in some times and falls in others is alike whether or not anyone lifts it.
+
+Final conclusion. Therefore, the argument from the upward curve of history does not show that God exists.
+
+Section 4 point 35. The argument from genius does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from prodigious genius is that genius cannot be explained by natural processes, and so that God makes geniuses to move humanity forward.
+
+Premise 3. That genius cannot come from natural processes has not been shown.
+
+Not knowing what explains an event is not evidence.
+
+Geniuses come from religions that contradict each other alike: Bach was a Lutheran, and Ramanujan said that the Hindu goddess Namagiri gave him his formulas.
+
+A proposition and its negation cannot both be true.
+
+Final conclusion. Therefore, the argument from genius does not show that God exists.
+
+Section 4 point 36. The argument from the unreasonableness of reason does not show that faith in God is justified.
+
+Premise 1. The argument from the unreasonableness of reason is that reason cannot be shown to be reliable without using reason, so that trusting reason is faith, and so that faith in God is as justified as trusting reason.
+
+Premise 2. Anyone who argues, for or against anything, uses reason, including the one who makes this argument.
+
+Conclusion 1. So trusting reason is not chosen over other beliefs, since no argument can go without it.
+
+Premise 3. Arguments are made without faith in God, so faith in God is not needed for argument.
+
+Conclusion 2. So trusting reason and faith in God are not alike in being needed.
+
+Premise 4. Faith is not evidence.
+
+Premise 5. If faith justified believing in God, it would justify believing religions that contradict each other alike.
+
+Premise 6. A proposition and its negation cannot both be true.
+
+Final conclusion. Therefore, the argument from the unreasonableness of reason does not show that faith in God is justified.
+
+Section 4 point 37. The argument from abstract objects does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from abstract objects is that propositions, sets, numbers, and the truths of what would have happened and of what is possible depend on a mind, that there are more of them than any human mind could think, and so that an unlimited mind thinks them, which is God.
+
+Premise 3. That propositions, sets, numbers, and such truths depend on a mind has not been shown.
+
+That a truth needs a mind to make it true is not one of the laws of logic.
+
+A proof in mathematics shows what follows from its axioms, and no proof in mathematics has as a premise that a mind thinks the axioms.
+
+Premise 4. That there are more of them than human minds could think shows, if they depend on a mind, that the mind is unlimited, and does not show that they depend on a mind.
+
+Final conclusion. Therefore, the argument from abstract objects does not show that God exists.
+
+Section 4 point 38. The argument from proper function does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from proper function is that a belief is warranted only if it is made by faculties working properly according to a design plan, that a design plan needs a designer, and so that God designed our faculties.
+
+Premise 3. That a design plan needs a designer has not been shown.
+
+A part's function can be what it was selected for: the heart's function is to pump blood because hearts that pumped blood were kept by natural selection.
+
+So a part can work properly, as it was selected to work, with no one having designed it.
+
+Premise 4. That our faculties were designed, if they were, would not show that the designer is God.
+
+Final conclusion. Therefore, the argument from proper function does not show that God exists.
+
+Section 4 point 39. The argument from simplicity does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from simplicity is that we take simpler theories to be likelier true, and that simplicity would point to truth only if God made our preferences and the world to fit each other.
+
+Premise 3. That simplicity would point to truth only if God made it so has not been shown.
+
+A theory with fewer adjustable parts spreads its predictions over fewer outcomes, so when its prediction comes true, that is more likely on it than on a theory that could have fit anything.
+
+That simpler theories have been likelier true has been checked by how their predictions came out, which is evidence.
+
+Final conclusion. Therefore, the argument from simplicity does not show that God exists.
+
+Section 4 point 40. The argument from induction does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from induction is that we have reason to expect the future to be like the past only if God made our minds and the world to fit each other, and so that God exists.
+
+Premise 3. That God would give us reason to expect the future to be like the past has not been shown.
+
+That God will keep the world as it has been is a proposition about the future.
+
+To expect it because God has kept the world so until now is to expect the future to be like the past, which is what the argument says needs a reason.
+
+The Bible states that God will not keep the world as it has been: "the heavens will pass away with a roar."
+
+Premise 4. That a way of reasoning cannot be justified without using it does not show that God exists.
+
+Final conclusion. Therefore, the argument from induction does not show that God exists.
+
+Section 4 point 41. The arguments from reference and meaning do not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The arguments from reference and meaning are that our thoughts are about the world, and our words mean what they mean, only if God sees to it, and so that God exists.
+
+Premise 3. That only God could make our thoughts be about the world, and our words mean what they mean, has not been shown.
+
+Words come to refer to things by their causal ties to them, as "water" refers to the stuff that our use of the word is tied to.
+
+Putnam argued from those causal ties, not from God, that we cannot be brains in a vat.
+
+Kripke's own answer to the puzzle of whether "plus" means plus or something else appeals to a community of speakers who use and correct the word, not to God.
+
+Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the arguments from reference and meaning do not show that God exists.
+
+Section 4 point 42. The argument from intuition does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from intuition is that our logical, mathematical, and moral intuitions are reliable, and that theism explains this better than naturalism does.
+
+Premise 3. That our intuitions are reliable apart from checking has not been shown.
+
+The intuition that every property picks out a set was shown false: the set of all sets that are not members of themselves would be a member of itself if, and only if, it is not.
+
+Some held slavery to be right as a moral truth: the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator."
+
+Our intuitions are trusted as far as proof or checking confirms them.
+
+Our moral intuitions come from the moral sense, which natural causes produce, and these causes would produce the same intuitions whether or not they are true.
+
+Final conclusion. Therefore, the argument from intuition does not show that God exists.
+
+Section 4 point 43. The argument from love does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from love is that love has a depth and significance that evolution does not explain, and that this is best explained if God is love.
+
+Premise 3. That love's depth and significance are less likely without God has not been shown.
+
+Other animals form lasting bonds, and in prairie voles the bond depends on the hormones oxytocin and vasopressin.
+
+Infant monkeys raised apart from their mothers clung to a soft cloth figure, and not to a wire one that fed them, and ran to it when afraid.
+
+In people newly and intensely in love, a picture of the one they love sets off the reward system of the brain.
+
+That people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these.
+
+Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from love does not show that God exists.
+
+Section 4 point 44. The argument from play and enjoyment does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from play and enjoyment is that play, humor, and enjoyment have a significance beyond what helps survival, and that this points to God.
+
+Premise 3. That play and enjoyment are less likely without God has not been shown.
+
+Many animals play, and young animals' play trains skills they later need.
+
+Young rats make high-pitched chirps when tickled, and approach the hand that tickles them.
+
+That people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these.
+
+Not knowing what explains an event is not evidence.
+
+Final conclusion. Therefore, the argument from play and enjoyment does not show that God exists.
+
+Section 4 point 45. The argument from the incompleteness of nature does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the incompleteness of nature is that some events, such as the outcomes of quantum measurements, have no sufficient physical cause, and so that God determines them.
+
+Premise 3. That such events need a cause outside nature has not been shown.
+
+That an event has no sufficient physical cause shows that it has no sufficient cause or that its cause is not known, not that its cause is outside nature.
+
+Not knowing what explains an event is not evidence.
+
+The outcomes of quantum measurements fall in the proportions quantum theory gives, which is alike whether or not anyone chooses each one.
+
+Final conclusion. Therefore, the argument from the incompleteness of nature does not show that God exists.
+
+Section 4 point 46. The argument from composition does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from composition is that whatever is made of parts depends on something that holds its parts together, that this cannot go on without end, and so that there is something with no parts at all, which is God.
+
+Premise 3. That whatever is made of parts depends on something outside it to hold its parts together has not been shown.
+
+The parts of an atom are held together by the forces between them, the nucleus by the strong force and the electrons by the electric force.
+
+That the forces are themselves held by something outside them is the premise said again of the forces, and so assumes what is to be shown.
+
+Premise 4. That something has no parts does not show that it is God.
+
+Electrons have no parts that any experiment has found, and electrons are not God.
+
+Final conclusion. Therefore, the argument from composition does not show that God exists.
+
+Section 4 point 47. The argument from essence and existence does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from essence and existence is that what a thing is differs from that it is, that whatever differs so needs a cause of its existing, that this cannot go on without end, and so that there is something whose very nature is to exist, which is God.
+
+Premise 3. That a thing's existing is something added to what it is, which needs a cause, has not been shown.
+
+Existing is not a quality that a thing has in addition to what it is, since a hundred real coins are no more coins than a hundred possible ones.
+
+That a thing's existing needs a cause at every moment, and not only at its start, is less likely than its negation: what nothing acts on goes on as it is, as a body moving at a steady speed goes on moving with nothing moving it.
+
+Premise 4. That something exists whose nature is to exist does not show that it is all-good or that it knows anything.
+
+Final conclusion. Therefore, the argument from essence and existence does not show that God exists.
+
+Section 4 point 48. The argument from efficient causes does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from efficient causes is that nothing causes itself; that in a series of causes, the first causes the middle and the middle the last, so that without a first there would be no middle and no last; that a series of causes therefore cannot go on without end; and so that there is a first cause, which is God.
+
+Premise 3. That a series of causes cannot go on without end has not been shown.
+
+In a series without a first cause, each cause still has a cause before it.
+
+That taking away the first cause takes away the rest is true only of a series that has a first cause, which is what is to be shown.
+
+The puzzles offered against an infinite series, such as a hotel with infinitely many rooms, are strange but not contradictory.
+
+Premise 4. That a first cause is one, has a mind, or is God is not among the argument's premises.
+
+Final conclusion. Therefore, the argument from efficient causes does not show that God exists.
+
+Section 4 point 49. The argument from time and contingency does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from time and contingency is that some things can fail to exist; that what can fail to exist, at some time does not exist; that if everything could fail to exist, then at some time nothing existed, and nothing would exist now; that something exists now; and so that something exists that cannot fail to exist, which is God.
+
+Premise 3. That if everything could fail to exist, then at some time nothing existed, has not been shown.
+
+That each thing fails to exist at some time does not show that all things fail to exist at the same time.
+
+That each person in a city sleeps at some time does not show that there is a time when everyone in the city is asleep.
+
+Things that each fail to exist at some time can each be followed by others, so that something exists at every time.
+
+Premise 4. That what cannot fail to exist is one, has a mind, or is God is not among the argument's premises.
+
+Final conclusion. Therefore, the argument from time and contingency does not show that God exists.
+
+Section 4 point 50. The argument from final causes does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from final causes is that things without knowledge, such as natural bodies, act for an end, since they act always, or nearly always, in the same way; that what lacks knowledge cannot move toward an end unless a being with knowledge directs it; and so that a being with knowledge directs all natural things to their end, which is God.
+
+Premise 3. That natural bodies act for an end has not been shown.
+
+That a body acts always in the same way shows that it acts by a regularity, and does not show that it acts for an end.
+
+That people are inclined from childhood to see purpose in nature is not evidence that a god made it.
+
+Natural selection makes living things fitted to their ways of life without a designer.
+
+Premise 4. That what acts by a regularity must be directed by a mind has not been shown.
+
+That the laws of nature are laws in the sense that has a lawgiver has not been shown.
+
+Premise 5. That the one who directs is all-good, or the God of a religion, is not among the argument's premises.
+
+Final conclusion. Therefore, the argument from final causes does not show that God exists.
+
+Section 4 point 51. The argument from the world as an interacting whole does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the world as an interacting whole is that the world is a system of parts whose natures are fitted to act on each other by stable laws; that no part explains itself, and the whole is nothing apart from its parts; that the system therefore needs a cause that brings it into being as one whole; and that only a mind can unite many things as one, so that the cause is a mind beyond the world.
+
+Premise 3. That a whole of interacting parts needs a cause beyond itself has not been shown.
+
+When each part of a collection has been explained, the collection has no further part to explain.
+
+That parts act on each other by stable laws is what the laws of nature describe, and that the laws of nature have a lawgiver has not been shown.
+
+Premise 4. That only a mind can unite many things as one has not been shown.
+
+A crystal grows as one ordered whole of many atoms, by the forces between them.
+
+Premise 5. That the mind is all-good, or the God of a religion, is not among the argument's premises.
+
+Final conclusion. Therefore, the argument from the world as an interacting whole does not show that God exists.
+
+Section 4 point 52. The argument from truth does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from truth is that our minds discover truths that are eternal and unchanging, such as that seven and three are ten; that truth resides in a mind; that no human mind is eternal; and so that an eternal mind exists in which these truths reside.
+
+Premise 3. That truth resides only in a mind has not been shown.
+
+That a truth needs a mind to make it true is not one of the laws of logic.
+
+A proof in mathematics shows what follows from its axioms, and no proof in mathematics has as a premise that a mind thinks the axioms.
+
+Kreeft and Tacelli grant that the argument depends on a Platonic theory of knowledge, which they do not defend there.
+
+Premise 4. That an eternal mind made the world, is good, or is the God of a religion, is not among the argument's premises.
+
+Final conclusion. Therefore, the argument from truth does not show that God exists.
+
+Section 4 point 53. The argument from conscience does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from conscience is that it is never right to knowingly disobey one's conscience, so that conscience binds absolutely; that absolute authority cannot come from nature, from oneself, or from society; and so that it comes from something above oneself, "God, or something like God."
+
+Premise 3. That what conscience commands binds absolutely has not been shown.
+
+That it is wrong to knowingly disobey one's conscience is not that what one's conscience commands is right.
+
+Consciences command opposite acts: the Bible states that Paul was convinced he ought to do many things against the name of Jesus, and that he had lived "in all good conscience."
+
+Aquinas held that heretics deserve "to be severed from the world by death," and the same church later taught that no one is to be forced to act against his own beliefs in religion.
+
+The reply that conscience is God's voice, dimmed by sin, grants that what conscience commands is not always God's command, and so that it does not bind absolutely.
+
+That a command feels absolute is certainty, and certainty is not evidence.
+
+Premise 4. That the authority conscience feels cannot come from nature, from oneself, or from society has been shown false.
+
+Conscience grows in young children within their bond with those who raise them: children whose bond with their mothers was close and mutually responsive went on to show more conscience.
+
+Two people whose brains were damaged at the front before sixteen months of age grew up without guilt or remorse, and with defective moral reasoning.
+
+That people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it.
+
+Premise 5. That what is above oneself is all-good, or the God of a religion, is not among the argument's premises.
+
+The argument concludes only to God or something like God.
+
+Final conclusion. Therefore, the argument from conscience does not show that God exists.
+
+Section 4 point 54. The argument from karma does not show that God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from karma is that each person's acts bear their fruits later, in this life or in a later one; that karma, having no mind, cannot allot its own fruits; and so that a being with a mind, Ishvara, allots them.
+
+Premise 3. That acts bear their fruits in later lives has not been shown.
+
+That acts are repaid in later lives is the doctrine of karma itself, which the argument offers a god to explain.
+
+A religious text saying a proposition is true does not guarantee that it is true.
+
+Premise 4. That what has no mind cannot act by a regular pattern unless a mind directs it has not been shown.
+
+That the laws of nature are laws in the sense that has a lawgiver has not been shown.
+
+The Mimamsa school of Hindu thought holds that acts bring about their own fruits, with no Lord to allot them.
+
+Final conclusion. Therefore, the argument from karma does not show that God exists.
+
+Section 4 point 55. The common philosophical arguments for God do not show that God exists, even together.
+
+Premise 1. The common philosophical arguments for God are the cosmological argument, the contingency argument, the fine-tuning argument, the design argument from living things, the argument from the laws of nature, the ontological argument, Gödel's ontological argument, the moral argument, the argument from consciousness, the argument from logic, the argument from reason, the argument from desire, the argument from beauty, the argument from the idea of God, the argument from immaterialism, the argument from change, the argument from composition, the argument from essence and existence, the argument from degrees of goodness, the argument from the information in DNA, the argument from the origin of life, the argument from the fit of mathematics to the world, the argument from meaning, the claim that belief in God is properly basic, the will to believe, Pascal's wager, the arguments from cosmic coincidences, personal coincidences, the improbable self, altruism, free will, perfect justice, the survival of the Jewish people, the upward curve of history, and genius, the argument from the unreasonableness of reason, and the arguments from abstract objects, proper function, simplicity, induction, reference and meaning, intuition, love, play and enjoyment, and the incompleteness of nature, and the arguments from efficient causes, time and contingency, final causes, the world as an interacting whole, truth, conscience, and karma.
+
+Premise 2. Each either rests on a premise that has not been shown to be true, or does not conclude that God exists.
+
+Premise 3. Joining arguments together does not show a premise that none of them shows.
+
+Premise 4. Joining arguments that do not conclude that God exists makes them conclude it only if what they conclude, together, requires that God exists.
+
+Those that do not conclude that God exists conclude at most that a maker, a designer, a necessary being, or something outside natural law exists, or that we may or should believe.
+
+That a maker, a designer, a necessary being, and something outside natural law exist, together, does not require that any of them is all-good, since an evil maker would make, design, and exist necessarily as well.
+
+That we may or should believe a proposition does not require that it is true.
+
+Premise 5. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Final conclusion. Therefore, the common philosophical arguments for God do not show that God exists, even together.
+
+Chapter 5. Arguments against God.
+
+Section 5 point 1. Suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists.
+
+Premise 1. A God who is all-good would prevent any suffering that serves no purpose, if he could.
+
+Premise 2. A God who is all-powerful could prevent any suffering.
+
+Conclusion 1. So if a God who is all-good and all-powerful exists, every suffering serves a purpose.
+
+Premise 3. Animals suffered for hundreds of millions of years before humans existed.
+
+Shells drilled by predators are found in rocks about 550 million years old.
+
+Dinosaur bones show cancer and infection.
+
+Premise 4. No purpose has been found for that suffering.
+
+That suffering comes from human free choices does not apply to suffering before humans existed.
+
+That suffering builds character does not apply to animals that suffered and died before humans existed.
+
+That suffering came from the fall of man does not apply to suffering before man existed.
+
+Premise 5. Suffering for which no purpose can be found is less likely if such a God exists than if none does.
+
+If no such God exists, nothing gives suffering a purpose.
+
+If such a God exists, every suffering serves a purpose, so we would find none only if every purpose were hidden from us.
+
+That every purpose would be hidden from us is not certain if such a God exists: those who believe in him offer purposes for suffering that can be found, in free choice, in growth, and in the fall.
+
+Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is.
+
+That God's purposes are hidden from us would fit any suffering whatever, so nothing would be different if it were false.
+
+We should not believe an unfalsifiable proposition.
+
+Premise 6. Something is evidence for a proposition's negation when it is less likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists.
+
+Section 5 point 2. That some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists.
+
+Premise 1. A God who wants all people to believe in him, and is all-powerful, could give evidence of himself as strong as checked evidence.
+
+Premise 2. Some who seek God and are open to believing do not believe.
+
+Some who believed in God, and wanted to go on believing, stopped believing after seeking evidence for him.
+
+Premise 3. That some who seek God and are open to believing do not believe is less likely if such a God exists than if none does.
+
+If such a God exists, he wants them to believe, and could give them evidence.
+
+If no such God exists, there is no evidence of him to find.
+
+That evidence of God would take away people's freedom has not been shown.
+
+Believing that someone exists does not force anyone to love or obey them.
+
+That such a God would have a reason to hide from those who seek him is not certain if he exists: he wants them to believe, and the reason most often given, their freedom, has not been shown.
+
+Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is.
+
+Premise 4. Something is evidence for a proposition's negation when it is less likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists.
+
+Section 5 point 3. Holding the religion of the place where one was raised is not evidence that it is true, and that people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists.
+
+Premise 1. People of religions that contradict each other mostly hold the religion of the place where they were raised, alike.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So holding the religion of the place where one was raised is alike whether that religion is true or false.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So holding the religion of the place where one was raised is no more likely if it is true than if it is false.
+
+Premise 4. That a religion is true is a proposition about the world.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Conclusion 3. So holding the religion of the place where one was raised is not evidence that it is true.
+
+Premise 6. That people mostly hold the religion of the place where they were raised is less likely if a God who wants all people to believe in him exists than if none does.
+
+If such a God exists, he wants all people to believe in him, wherever they were raised.
+
+If no such God exists, religions pass from parents to children, as languages and customs do.
+
+That such a God would have a reason to leave belief to birthplace is not certain if he exists: he wants all people to believe in him, and, whichever religion is true, leaving belief to birthplace leaves most people in every generation holding another.
+
+Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is.
+
+Premise 7. Something is evidence for a proposition's negation when it is less likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, holding the religion of the place where one was raised is not evidence that it is true, and that people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists.
+
+Section 5 point 4. That a God who is all-good, all-powerful, and wants all people to believe in him exists is unlikely.
+
+Premise 1. The common arguments for a religion are not evidence that it is true, even together.
+
+Premise 2. The common philosophical arguments for God do not show that God exists, even together.
+
+Premise 3. The evidence offered that God exists is given in these arguments.
+
+Conclusion 1. So no evidence has been shown that such a God exists.
+
+Premise 4. Suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists.
+
+Premise 5. That some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists.
+
+Premise 6. That people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists.
+
+Premise 7. Evidence that no God who is all-good and all-powerful exists is evidence that no God who is all-good, all-powerful, and more exists.
+
+Conclusion 2. So the evidence for the negation of that such a God exists is stronger than the evidence shown for it.
+
+Premise 8. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Final conclusion. Therefore, that a God who is all-good, all-powerful, and wants all people to believe in him exists is unlikely.
+
+Section 5 point 5. That the mind depends on the brain is evidence that the mind does not survive death.
+
+Premise 1. The mind depends on the brain in all we have observed.
+
+Damage to the front of the brain can change a person's character, as it changed Phineas Gage's.
+
+Alzheimer's disease takes away memory as it destroys the tissue of the brain.
+
+Drugs acting on the brain stop consciousness in general anesthesia.
+
+Premise 2. That the mind depends on the brain in all we have observed is less likely if the mind survives the death of the brain than if it does not.
+
+If the mind survives the death of the brain, it can work without the brain, and damage to the brain need not take away memory and character.
+
+If the mind does not survive the death of the brain, damage to the brain must change the mind.
+
+That the brain only receives the mind, as a radio receives a signal, is less likely than its negation: damage to a radio makes noise or silence, and does not make it play another program, while damage to the brain made Gage a different man, and takes away memories that the mind, if it worked without the brain, would keep.
+
+Premise 3. Something is evidence for a proposition's negation when it is less likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that the mind depends on the brain is evidence that the mind does not survive death.
+
+Section 5 point 6. The argument from the inconceivability of one's own annihilation does not show that the mind survives death.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the inconceivability of personal annihilation is that a person cannot conceive of his own annihilation, since conceiving it needs him to be thinking, that what cannot be conceived cannot be, and so that he survives death.
+
+Premise 3. That what a person cannot conceive cannot be has not been shown.
+
+What a person can or cannot conceive is a fact about his conceiving, and it would be alike whether or not he survives death.
+
+Every person did not exist for all the time before he was conceived, so not existing has been true of every person.
+
+Premise 4. That conceiving his annihilation needs him to be thinking shows only that he is thinking while he conceives it, not that he is thinking after it.
+
+Premise 5. That the mind depends on the brain is evidence that the mind does not survive death.
+
+Final conclusion. Therefore, the argument from the inconceivability of one's own annihilation does not show that the mind survives death.
+
+Section 5 point 7. The design argument, if it showed a designer, would show one unlike God.
+
+Premise 1. The design argument reasons from things we know to be designed, such as houses and ships, to the world.
+
+Premise 2. The designers of the things we know have bodies, are limited, make mistakes, learn by trial and error, and work in groups.
+
+Premise 3. By the same reasoning, a designer of the world would be like them.
+
+Premise 4. A designer with a body, limits, and mistakes, working in a group, is not the God of theism.
+
+Final conclusion. Therefore, the design argument, if it showed a designer, would show one unlike God.
+
+Section 5 point 8. The contrast theodicy does not explain the suffering in the world.
+
+Premise 1. The contrast theodicy is that we could not know or value good without evil to contrast it with.
+
+Premise 2. A contrast needs only a little evil, not all that there is.
+
+We know health without having every disease, and light without total darkness.
+
+Premise 3. The suffering in the world is far more than a little.
+
+Shells drilled by predators are found in rocks about 550 million years old.
+
+Dinosaur bones show cancer and infection.
+
+Premise 4. Christians hold that heaven will have good without evil: "neither shall there be mourning, nor crying, nor pain anymore."
+
+Final conclusion. Therefore, the contrast theodicy does not explain the suffering in the world.
+
+Section 5 point 9. The arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God.
+
+Premise 1. The cosmological, contingency, and fine-tuning arguments, if they showed anything, would show a maker, not that the maker is good.
+
+Premise 2. For each answer offered for why a good God allows evil, a like answer can be given for why an evil God allows good.
+
+That an evil God gives free will so that people may choose evil, and suffer the more, is as possible as that a good God gives it so that people may choose good.
+
+That an evil God allows beauty so that its loss hurts more is as possible as that a good God allows ugliness so that beauty is seen.
+
+That a proposition about the world is possible is not evidence that it is true.
+
+Premise 3. Most people reject an evil God because of the good in the world.
+
+Premise 4. If the good in the world is evidence against an evil God, the suffering in the world is evidence against a good God, by the same reasoning.
+
+Final conclusion. Therefore, the arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God.
+
+Section 5 point 10. The soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die.
+
+Premise 1. The soul-making theodicy is that suffering is needed for people to grow into goodness by their own free struggle.
+
+Premise 2. Some suffering falls on those it cannot make grow.
+
+Animals suffered for hundreds of millions of years before humans existed.
+
+About 4.8 million children died before the age of five in 2023, about 2.3 million of them in their first month.
+
+An infant who suffers and dies in infancy does not live to grow by it.
+
+Premise 3. Suffering that falls on those it cannot make grow is not needed for their own growth.
+
+Premise 4. That such suffering is needed for others to grow, who see it, has not been shown: others also see the suffering of those who can grow by it, which would serve their growth without the suffering of infants.
+
+Premise 5. No human existed to see the suffering of animals before humans existed, so no human grew by seeing it.
+
+Premise 6. The Westminster Confession states that infants who die can be saved: "Elect infants, dying in infancy, are regenerated and saved by Christ."
+
+An infant who dies in infancy has not grown into goodness by its own struggle.
+
+So, if what the Confession states is true, goodness fit for heaven does not need growth by struggle.
+
+Conclusion 1. So the soul-making theodicy does not explain the suffering of animals before humans existed.
+
+Conclusion 2. So it has not been shown that the soul-making theodicy explains the suffering of infants who die.
+
+Final conclusion. Therefore, the soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die.
+
+Section 5 point 11. That living things are built in ways that descent explains and no engineer would choose is evidence that an all-wise designer did not make each kind as it is.
+
+Premise 1. Living things have parts laid out in ways that no engineer making each kind from nothing would choose, and that descent from earlier forms explains.
+
+In mammals, the nerve to the voice box runs down from the brain into the chest, loops around the great vessels by the heart, and runs back up the neck, so that in the largest giraffes its path approaches 5 meters, though the voice box is near the brain.
+
+The same path is shared by all living four-limbed animals.
+
+In the eyes of animals with backbones, the nerve fibers run in front of the light-sensing cells and leave through a hole in the retina, which makes a blind spot; in the eyes of octopuses and squid, which evolved apart, the fibers run behind, and there is no blind spot.
+
+Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C.
+
+Premise 2. These are more likely if living things came by descent with change than if an all-wise designer made each kind as it is.
+
+Descent from a common ancestor in which the nerve already passed behind these vessels explains the same path in each, lengthened as necks grew longer.
+
+That an all-wise designer had reasons for them that we do not know is less likely than descent: the layouts follow the lines of descent, the nerve's path shared by all four-limbed animals and the blind spot absent from the octopus, whose eye evolved apart, as descent predicts and reasons unknown to us do not.
+
+That cells in the retina guide light through it does not explain the blind spot, which the eyes of octopuses lack.
+
+Premise 3. That an all-wise designer made each kind of living thing as it is is a proposition about the world, since it could be true and could be false.
+
+Premise 4. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that living things are built in ways that descent explains and no engineer would choose is evidence that an all-wise designer did not make each kind as it is.
+
+Section 5 point 12. That events once explained by gods have been explained by natural causes, and none the other way, is evidence that the events of the world have natural causes.
+
+Premise 1. Many events once explained by gods have since been explained by natural causes.
+
+Lightning, which the Greeks credited to Zeus, is an electric discharge.
+
+Tuberculosis, among the illnesses once held to be sent by gods or caused by spirits, is caused by a bacterium.
+
+The motions of the planets, which Aquinas held to be caused by spiritual beings, follow from gravity.
+
+Earthquakes, which the Greeks credited to Poseidon, are the slipping of the plates of the earth's crust.
+
+Premise 2. No event, once explained by natural causes that have been checked, has since been explained instead by a god.
+
+Premise 3. If some events of the world had no natural cause, it would be more likely than if every event had one that looking for natural causes would fail for some events, and that some explanations by gods would remain after checking.
+
+That some events have not yet been explained is not evidence that a god caused them.
+
+That the record is evidence does not make its conclusion certain.
+
+Conclusion 1. So the record in P1 and P2 is more likely if the events of the world have natural causes than if some do not.
+
+Premise 4. That the events of the world have natural causes is a proposition about the world, since it could be true and could be false.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, that events once explained by gods have been explained by natural causes, and none the other way, is evidence that the events of the world have natural causes.
+
+Chapter 6. Arguments against God that do not succeed.
+
+Section 6 point 1. The argument that a designer would be more improbable than what it designs does not show that no God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument is that any God able to design a universe must be at least as complex, and so at least as improbable, as what it designs, and so that God most likely does not exist.
+
+Premise 3. That a designer must be at least as improbable as what it designs has not been shown.
+
+Some theists hold that God has no parts, and so is not complex.
+
+That a being with no parts exists has not been shown either.
+
+How likely a being is that would, if it exists, exist necessarily has not been measured by how complex it is.
+
+Premise 4. That a designer as complex as what it designs would not lessen what needs explaining is not that no designer exists.
+
+Final conclusion. Therefore, the argument that a designer would be more improbable than what it designs does not show that no God exists.
+
+Section 6 point 2. Asking what made God does not show that no God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument is that if everything needs a maker, then God needs one too, so that God cannot be the first cause, and so that no God made the world.
+
+Premise 3. That everything needs a maker has not been shown.
+
+That everything that exists has an explanation has not been shown.
+
+Premise 4. The cosmological argument's premise is that whatever begins to exist has a cause, which applies to God only if God began to exist, and that God, if God exists, began to exist has not been shown.
+
+The question does show that, if every existing thing needed a maker, God would need one alike.
+
+Final conclusion. Therefore, asking what made God does not show that no God exists.
+
+Section 6 point 3. The transcendental argument for the nonexistence of God does not show that no God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The transcendental argument for the nonexistence of God is that logic, science, and morality each require something that a God would rule out, such as a nature that miracles do not interrupt and standards not set by a will, and so that no God exists.
+
+Premise 3. That logic, science, or morality requires that no God exists has not been shown.
+
+The laws of logic are axioms, which are used, not derived, and do not mention God.
+
+Science checks how events usually go, and a God who acted rarely would leave how events usually go to be checked.
+
+That goodness does not depend on God's command answers the moral argument, and does not show that no God exists.
+
+Final conclusion. Therefore, the transcendental argument for the nonexistence of God does not show that no God exists.
+
+Section 6 point 4. The argument that talk of God is meaningless does not show that "God exists" is neither true nor false.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument is that a sentence about the world has meaning only if some observation could count for or against it; that no observation could count for or against "God exists"; and so that "God exists" is neither true nor false.
+
+Premise 3. That a sentence has meaning only if some observation could count for or against it has not been shown.
+
+That principle is itself a sentence that no observation could count for or against, so by its own standard it is neither true nor false.
+
+Premise 4. That no observation could count for or against "God exists" has not been shown for the gods of religions, which are said to act in the world.
+
+A miracle claim is a proposition about the world that a miracle happened.
+
+That a proposition cannot be checked is a reason not to believe it, not a reason to hold that it has no meaning.
+
+Final conclusion. Therefore, the argument that talk of God is meaningless does not show that "God exists" is neither true nor false.
+
+Section 6 point 5. The argument that human life is absurd does not show that no God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument is that human existence is absurd, with no purpose given to it, that a God who existed would have given it one, and so that no God exists.
+
+Premise 3. That human existence has no purpose given to it has not been shown.
+
+Not knowing of a purpose is not knowing that there is none.
+
+Premise 4. That a God who existed would have given human existence a purpose that people would know has not been shown.
+
+Final conclusion. Therefore, the argument that human life is absurd does not show that no God exists.
+
+Section 6 point 6. The argument that a God who needs nothing would have no reason to act does not show that no God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument is that to act is to seek to remove some unease; that a perfect God would feel no unease, and so would not act; that the world was made, if a God exists, by that God's act; and so that no perfect God exists.
+
+Premise 3. That to act is always to seek to remove some unease has not been shown.
+
+People act to give others what they themselves do not need.
+
+It is stated as an axiom of human action, and that it holds of a God's acting has not been shown.
+
+Final conclusion. Therefore, the argument that a God who needs nothing would have no reason to act does not show that no God exists.
+
+Section 6 point 7. That many people testify that they do not believe in God does not show that no God exists.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument is that the testimony of people, past and present, who doubt or do not believe that God exists gives credibility to atheism.
+
+Premise 3. That such testimony is more likely if no God exists than if one does has not been shown, except for a God who wants all people to believe in him.
+
+Not believing a proposition is not the same as believing it is false.
+
+That some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists.
+
+So the testimony is evidence only against a God who wants all people to believe in him.
+
+Final conclusion. Therefore, that many people testify that they do not believe in God does not show that no God exists.
+
+Section 6 point 8. That most religions of the past came to be held false does not show that the religions of today are false.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument is that most theistic religions of the past, and their gods, came to be held untrue, and so that the theistic religions of today are likely untrue too.
+
+Premise 3. That a religion came to be held untrue is evidence that it is untrue has not been shown.
+
+Believing a proposition does not depend on whether it is true.
+
+The worship of the gods of Rome lost its believers after the emperors made Christianity the religion of the state and banned sacrifice to the gods.
+
+Premise 4. What weighs against a religion of today is the evidence against what it states, not that other religions came to be held untrue.
+
+Final conclusion. Therefore, that most religions of the past came to be held false does not show that the religions of today are false.

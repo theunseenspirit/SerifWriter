@@ -1,0 +1,313 @@
+Part 13. Shinto.
+
+Chapter 103. Shinto.
+
+Quotations of the Kojiki are from the translation of Basil Hall Chamberlain; and of the Nihongi, W. G. Aston.
+
+Section 103 point 1. That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun.
+
+Premise 1. Shinto, as the Kojiki and the Nihongi teach it, requires that the gods Izanagi and Izanami made the islands of Japan, "the brine that dripped down from the end of the spear was piled up and became an island," and that the emperors descend from Amaterasu, the goddess of the sun.
+
+Shinto has no creed, and many who take part in its rites hold no doctrine about the Kojiki; this section is about Shinto as the Kojiki and the Nihongi teach it.
+
+In 1946 the emperor's rescript called it "the false conception that the Emperor is divine," and the emperor held that his descent from the gods was not to be called a myth.
+
+Premise 2. Shinto, as the Kojiki and the Nihongi teach it, is a religion.
+
+Premise 3. If a religion is true, then what it requires is true.
+
+Final conclusion. Therefore, that Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun.
+
+Section 103 point 2. The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other.
+
+Premise 1. The Kojiki states that Jimmu, the first emperor, lived 137 years: "The august years of this Heavenly Sovereign, were one hundred and thirty-seven."
+
+Premise 2. The Nihongi states that Jimmu did not live 137 years.
+
+The Nihongi states that Jimmu died at the age of 127.
+
+A man who died at the age of 127 did not live 137 years.
+
+That the two count years in different ways is less likely than the plain reading: neither states another way of counting, and both were made at the same court within eight years of each other, the Kojiki in 712 and the Nihongi in 720.
+
+Premise 3. The second requires the negation of the first.
+
+Premise 4. A proposition and its negation cannot both be true.
+
+Final conclusion. Therefore, the Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other.
+
+Section 103 point 3. The Kojiki and the Nihongi state at least one false proposition.
+
+Premise 1. The Kojiki and the Nihongi state two propositions that cannot both be true.
+
+Premise 2. If two propositions cannot both be true, at least one of them is not true.
+
+Premise 3. A proposition is false when it is not true.
+
+Final conclusion. Therefore, the Kojiki and the Nihongi state at least one false proposition.
+
+Section 103 point 4. Checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world.
+
+Premise 1. The Kojiki and the Nihongi state at least one false proposition.
+
+Premise 2. The Kojiki and the Nihongi do not state, of any proposition they state, that it is false.
+
+Premise 3. If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false.
+
+Conclusion 1. So the Kojiki and the Nihongi stating a claim about the world cannot tell us whether the claim is false.
+
+Premise 4. If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it.
+
+Final conclusion. Therefore, checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world.
+
+Chapter 104. The Kojiki and the Nihongi and the evidence.
+
+Section 104 point 1. The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely.
+
+Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Premise 2. The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan for which the evidence for its negation is stronger than the evidence for it.
+
+The Kojiki and the Nihongi state that the first island was made when the gods stirred the sea with a spear, and "the brine that dripped down from the end of the spear was piled up and became an island," and that the gods then gave birth to the other islands.
+
+It is given as the reason for the island's name, Onogoro, "self-curdling."
+
+The Nihongi, the history presented to the throne in 720, states it again.
+
+That the story is a figure for the making of the land is less likely than the plain reading: it gives the island's name as from how it was made, and the Nihongi, a history presented to the throne, sets it at the head of the history it dates.
+
+Evidence independent of the Kojiki and the Nihongi supports its negation: the islands of Japan were formed over tens of millions of years by the movement of the plates of the earth's crust and by volcanoes, and their rocks are of many ages.
+
+If it were true, the islands would have been formed at once from the sea, and their rocks would not be of many ages, laid down over millions of years.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Kojiki and the Nihongi stating it.
+
+The evidence for its negation is checked evidence: the rocks of Japan have been dated by many methods that agree.
+
+The Kojiki and the Nihongi state that Jimmu became the first emperor in 660 BC, and that the emperors since descend from him.
+
+It is given with a day, the first day of the first month of the year Kanoto Tori, and Japan kept that day as its founding day, Kigensetsu, from 1873.
+
+That the dates were counted back from a later calendar, and only the line is meant, does not make the two agree: dates counted back are still the dates the Nihongi states, to the day, and the line it states runs back to 660 BC, when there was no state in Japan.
+
+Evidence independent of the Kojiki and the Nihongi supports its negation: there was no state in Japan in 660 BC, and the first states and great tombs date from the 3rd century AD.
+
+If it were true, a state with an emperor would have left its remains from the 7th century BC.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Kojiki and the Nihongi stating it.
+
+The evidence for its negation is checked evidence: the archaeology of Japan's early centuries is known from many dug sites dated by radiocarbon.
+
+Final conclusion. Therefore, the Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely.
+
+Chapter 105. The Kojiki and the early emperors.
+
+Section 105 point 1. The Kojiki states at least one proposition about the early emperors that is unlikely.
+
+Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Premise 2. The Kojiki states at least one proposition about the early emperors for which the evidence for its negation is stronger than the evidence for it.
+
+The Kojiki states that early emperors lived to great ages: Sujin's "august years were one hundred and sixty-eight," Suinin's "one hundred and fifty-three," and Ojin's "one hundred and thirty."
+
+It gives each emperor's age together with the place of his tomb, as it does for later emperors.
+
+That the years were counted as half-years does not make the two agree: the Kojiki, written in 712, gives these ages in the same years as the ages of later emperors, so a source that counted half-years would explain how the ages came to be stated, and not change what is stated.
+
+Evidence independent of the Kojiki and the Nihongi supports its negation: the longest human life whose dates are recorded is 122 years.
+
+If it were true, several kings in a row would have lived longer than anyone whose dates are recorded.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Kojiki and the Nihongi stating it.
+
+The evidence for its negation is checked evidence: the records of birth and death of the oldest people have been checked.
+
+Final conclusion. Therefore, the Kojiki states at least one proposition about the early emperors that is unlikely.
+
+Chapter 106. The Kojiki and wonders.
+
+Section 106 point 1. The Kojiki states at least one proposition about wonders that is unlikely.
+
+Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Premise 2. The Kojiki states at least one proposition about wonders for which the evidence for its negation is stronger than the evidence for it.
+
+The Kojiki states that when Amaterasu hid in the Rock-Dwelling of Heaven, "the whole Plain of High Heaven was obscured and all the Central Land of Reed-Plains darkened."
+
+It is given as the origin of the mirror that the goddess later gives her grandson, telling him to look on it as on her.
+
+That the story is a figure for an eclipse or for winter is less likely than the plain reading: it gives the hiding as the origin of the mirror that the goddess later gives her grandson, a mirror kept as one of the regalia of the throne.
+
+Evidence independent of the Kojiki and the Nihongi supports its negation: the sun does not hide, and no record of any people tells of the sun's light lost from the whole world.
+
+If it were true, the records of the peoples of that age would tell of the sun gone from the world.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Kojiki and the Nihongi stating it.
+
+The evidence for its negation is checked evidence: the records of eclipses and of the sky kept by many peoples have been compared.
+
+The Kojiki states that the grandmother of the first emperor, giving birth, "had turned into a crocodile eight fathoms long."
+
+It is given as the reason for another event: ashamed that he had looked, she closed the way between the sea and the land and went back to the sea.
+
+That the story is a figure for her nature as a goddess of the sea is less likely than the plain reading: it tells that her husband looked and saw her as a crocodile, and that, ashamed that he had looked, she closed the way between the sea and the land, which is said of a change he saw.
+
+Evidence independent of the Kojiki and the Nihongi supports its negation: a woman does not turn into a crocodile, and how events usually go is supported by much evidence.
+
+If it were true, a woman would have changed into a beast and back.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Kojiki and the Nihongi stating it.
+
+The evidence for its negation is checked evidence: the bodies of humans and of crocodiles have been studied, and do not change into each other.
+
+The Kojiki states that when the empress Jingu sailed against Silla, "the fishes of the sea, both great and small, bore the august vessel across on their backs."
+
+It is told as part of a campaign, with the king of Silla submitting and a yearly tribute set.
+
+That the fish are a figure for a fair sea does not make the two agree: with the fish as a figure, the account still states a crossing that ended in Silla's submission and a yearly tribute, which the histories of Silla do not record.
+
+Evidence independent of the Kojiki and the Nihongi supports its negation: the histories of the kingdoms of Korea tell of raids by the people of Wa, and of no conquest of Silla by Japan in that age.
+
+If it were true, the histories of Silla would tell of its conquest.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Kojiki and the Nihongi stating it.
+
+The evidence for its negation is checked evidence: the histories of the kingdoms of Korea survive and have been studied.
+
+Final conclusion. Therefore, the Kojiki states at least one proposition about wonders that is unlikely.
+
+Chapter 107. Arguments for Shinto.
+
+Section 107 point 1. A sense of the kami in nature is not evidence that the kami exist.
+
+Premise 1. A sense of holy beings in nature is reported alike for religions that contradict each other.
+
+Followers of Shinto report the presence of kami in mountains, trees, and waterfalls.
+
+Hindus report the presence of gods in rivers, as the Ganges is held to be a goddess.
+
+Many peoples of the Americas and of Africa report spirits of the land that are not the kami or the Hindu gods.
+
+A religious experience is not evidence that a religion is true.
+
+Premise 2. A proposition and its negation cannot both be true.
+
+Conclusion 1. So a sense of holy beings in nature is alike whether the kami exist or not.
+
+Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
+
+Conclusion 2. So a sense of holy beings in nature is no more likely if the kami exist than if not.
+
+Premise 4. That the kami exist is a proposition about the world, since it could be true and could be false.
+
+Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Final conclusion. Therefore, a sense of the kami in nature is not evidence that the kami exist.
+
+Section 107 point 2. The length of the line of emperors does not show that it descends from the goddess of the sun.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the line is that the line of the emperors is "unbroken for ages eternal," and so that it is of divine descent.
+
+Premise 3. That a long line of rulers comes from a god has not been shown.
+
+The first emperors of the line are not known from any record of their own times.
+
+A long line of rulers is alike whether its first ancestor was a god or a man.
+
+Final conclusion. Therefore, the length of the line of emperors does not show that it descends from the goddess of the sun.
+
+Section 107 point 3. The common arguments for Shinto do not show that it is true, even together.
+
+Premise 1. The common arguments for Shinto are the common arguments for a religion, the sense of the kami in nature and the length of the line of emperors.
+
+Premise 2. The common arguments for a religion are not evidence that it is true, even together.
+
+Premise 3. The arguments from the sense of the kami and from the line each do not show what they conclude.
+
+Premise 4. Joining arguments together does not show a premise that none of them shows.
+
+Premise 5. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 6. That Jimmu began the line of emperors in 660 BC, which Shinto as the Kojiki and the Nihongi teach it requires, is unlikely.
+
+Final conclusion. Therefore, the common arguments for Shinto do not show that it is true, even together.
+
+Chapter 108. Is Shinto true?.
+
+Section 108 point 1. That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely.
+
+Premise 1. That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan.
+
+Premise 2. That the gods made the islands of Japan is unlikely.
+
+Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
+
+Final conclusion. Therefore, that Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely.
+
+Section 108 point 2. A practice of Shinto that holds no proposition about the world is not judged by these arguments.
+
+Premise 1. The arguments about Shinto judge propositions about the world: how the islands were made, and where the emperors came from.
+
+Premise 2. A practice of rites and festivals held as custom, holding no proposition about the world, holds nothing that these arguments judge.
+
+Final conclusion. Therefore, a practice of Shinto that holds no proposition about the world is not judged by these arguments.
+
+Section 108 point 3. We should not believe that Shinto, as the Kojiki and the Nihongi teach it, is true.
+
+Premise 1. Shinto, as the Kojiki and the Nihongi teach it, is a religion.
+
+Premise 2. That a religion is true is a proposition about the world.
+
+Conclusion 1. So that Shinto, as the Kojiki and the Nihongi teach it, is true is a proposition about the world.
+
+Premise 3. That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely.
+
+Premise 4. We should not believe an unlikely proposition about the world.
+
+Final conclusion. Therefore, we should not believe that Shinto, as the Kojiki and the Nihongi teach it, is true.
+
+Section 108 point 4. Not believing that Shinto, as the Kojiki and the Nihongi teach it, is true is neither believing nor knowing that it is false.
+
+Premise 1. Not believing a proposition is not the same as believing it is false.
+
+Premise 2. Not believing a proposition is not the same as knowing it is false.
+
+Final conclusion. Therefore, not believing that Shinto, as the Kojiki and the Nihongi teach it, is true is neither believing nor knowing that it is false.
+
+Section 108 point 5. What we should believe about Shinto, as the Kojiki and the Nihongi teach it, would change if the evidence changed.
+
+Premise 1. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Premise 2. We should question our beliefs about the world.
+
+Premise 3. That Shinto, as the Kojiki and the Nihongi teach it, is true is a proposition about the world.
+
+Premise 4. If the strength of the evidence for a proposition changes, the confidence that matches it changes.
+
+Final conclusion. Therefore, what we should believe about Shinto, as the Kojiki and the Nihongi teach it, would change if the evidence changed.
+
+Chapter 109. Objections about Shinto.
+
+Section 109 point 1. A reading of the Kojiki as myth does not hold what Shinto, as the Kojiki and the Nihongi teach it, requires.
+
+Premise 1. A reading of the Kojiki as myth holds that the gods did not make the islands of Japan, and that the line of the emperors did not begin from the sun.
+
+Premise 2. That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun.
+
+In 1937 the Ministry of Education of Japan taught, in the Cardinal Principles of the National Entity, that the emperors descend in an unbroken line from the sun goddess.
+
+Final conclusion. Therefore, a reading of the Kojiki as myth does not hold what Shinto, as the Kojiki and the Nihongi teach it, requires.

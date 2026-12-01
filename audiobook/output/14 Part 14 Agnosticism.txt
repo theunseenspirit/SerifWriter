@@ -1,0 +1,315 @@
+Part 14. Agnosticism.
+
+Chapter 110. The religions examined.
+
+Section 110 point 1. Reports of miracles since the Bible state at least one proposition about the world that is unlikely.
+
+Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Premise 2. Checked evidence is stronger than a statement that cannot tell us whether the claim it states is false.
+
+Premise 3. Reports of miracles since the Bible state at least one proposition about the world for which the evidence for its negation is stronger than the evidence for it.
+
+Reports of the miracle of the sun state that on 13 October 1917, before a crowd at Fatima, the sun spun, changed color, and came toward the earth.
+
+The bishop of Leiria declared the apparitions at Fatima worthy of belief in 1930.
+
+That the sun moved and was seen to move only at Fatima does not make the two agree: the sun is one, and if it moved, it moved for all who saw it, and was seen to stand still from the rest of the half of the earth that faced it.
+
+Evidence independent of the reports supports its negation: no observatory recorded any change in the sun that day, and the sun shone that day on the whole half of the earth that faced it.
+
+The bishop who declared the apparitions worthy of belief wrote that "no astronomical observatory has recorded" it.
+
+If it were true, the sun's motion would have been seen and recorded wherever it was day.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the reports of a crowd that had gathered because a miracle had been foretold for that day.
+
+The evidence for its negation is checked evidence: the bishop who approved the apparitions grants it.
+
+Reports of the milk miracle state that on 21 September 1995, statues of Ganesha in temples around the world drank milk offered to them.
+
+Evidence independent of the reports supports its negation: scientists added red dye to the milk, and showed the dyed milk drawn from the spoon by capillary action and running down the statue's body.
+
+If it were true, the milk would go into the statue, and would not be found on its body and at its base.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the reports of worshippers who saw the milk leave the spoon.
+
+The evidence for its negation is checked evidence: the dyed milk could be seen on the statue by anyone, and the milk ran from the statues into the drains of the temples.
+
+Final conclusion. Therefore, reports of miracles since the Bible state at least one proposition about the world that is unlikely.
+
+Section 110 point 2. Each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe.
+
+Premise 1. That Christianity is true is unlikely.
+
+Premise 2. That Islam is true is unlikely.
+
+Premise 3. That the religion of the Latter-day Saints is true is unlikely.
+
+Premise 4. That Hinduism, as its orthodox schools hold it, is true is unlikely.
+
+Premise 5. That Buddhism, as the early discourses teach it, is true is unlikely.
+
+Premise 6. That Jainism is true is unlikely.
+
+Premise 7. That Sikhism is true is unlikely.
+
+Premise 8. That Daoism, as its religious schools hold it, is true is unlikely.
+
+Premise 9. We should not believe that Confucianism, as the classics teach it, is true.
+
+Premise 10. That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely.
+
+Final conclusion. Therefore, each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe.
+
+Section 110 point 3. The arguments for the religions examined are of the same kinds, and fail for the same reasons.
+
+Premise 1. Each religion examined is argued for from inner experience, and a religious experience is not evidence that a religion is true.
+
+Premise 2. Each is argued for from prophecy, and a prophecy matching an event is evidence only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
+
+Premise 3. Each is argued for from the careful keeping of its text, and a text's surviving is not evidence that what it states is true.
+
+Premise 4. Each is argued for from science it is said to have known before its time, and such claims are not evidence that a religion is true.
+
+Premise 5. Each is argued for from miracles or powers reported by its followers, and such testimony is not evidence that a religion is true.
+
+Premise 6. The common arguments for each do not show that it is true, even together.
+
+Final conclusion. Therefore, the arguments for the religions examined are of the same kinds, and fail for the same reasons.
+
+Section 110 point 4. We should not believe that any religion examined is true.
+
+Premise 1. Each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe.
+
+Premise 2. We should not believe an unlikely proposition about the world.
+
+Premise 3. If we should not believe a proposition, we should not believe another that requires it, since the evidence for the second can be no stronger than the evidence for the first.
+
+Final conclusion. Therefore, we should not believe that any religion examined is true.
+
+Section 110 point 5. That the religions examined are unlikely does not show that no religion is true.
+
+Premise 1. The arguments of these books judge the religions examined, and not every religion that is or could be held.
+
+The religions not examined include Zoroastrianism, the Baha'i faith, the religion of the Yoruba, and many others, each of which the same reasoning would judge by the propositions it holds.
+
+That a religion not examined is true is not ruled out by these arguments.
+
+Premise 2. Not believing a proposition is not the same as believing it is false.
+
+Premise 3. Not believing a proposition is not the same as knowing it is false.
+
+Final conclusion. Therefore, that the religions examined are unlikely does not show that no religion is true.
+
+Chapter 111. God.
+
+Section 111 point 1. We should not believe that God exists.
+
+Premise 1. The common philosophical arguments for God do not show that God exists, even together.
+
+Premise 2. The common arguments for a religion are not evidence that it is true, even together.
+
+Premise 3. The evidence offered that God exists is given in these arguments.
+
+Conclusion 1. So no evidence has been shown that God exists.
+
+Premise 4. That God exists is a proposition about the world, since it could be true and could be false.
+
+Premise 5. If no evidence has been shown for a proposition, the evidence for it has not been shown to be stronger than the evidence for its negation.
+
+Premise 6. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Final conclusion. Therefore, we should not believe that God exists.
+
+Section 111 point 2. A god whose existence makes a difference in the world can be judged by evidence, and one whose existence makes none cannot.
+
+Premise 1. A god's existence makes a difference in the world when something in the world is more likely if the god exists than if it does not.
+
+Premise 2. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Conclusion 1. So there can be evidence for or against that a god whose existence makes a difference in the world exists.
+
+Premise 3. If a god's existence makes no difference in the world, nothing in the world would be different if it did not exist.
+
+Premise 4. An unfalsifiable proposition is a proposition about the world where nothing would be different if it were false.
+
+Conclusion 2. So that a god whose existence makes no difference in the world exists is unfalsifiable.
+
+Premise 5. We have no evidence for an unfalsifiable proposition.
+
+Final conclusion. Therefore, a god whose existence makes a difference in the world can be judged by evidence, and one whose existence makes none cannot.
+
+Section 111 point 3. That a god whose existence makes a difference in the world exists is unlikely.
+
+Premise 1. A god's existence makes a difference in the world when something in the world is more likely if the god exists than if it does not.
+
+Premise 2. No event has been shown to have been caused by a god.
+
+Testimony that a miracle happened is not evidence that a religion is true.
+
+A reported healing is not evidence that a religion is true.
+
+A prayer coming true is not evidence that prayers are answered.
+
+That the resurrection happened is unlikely.
+
+Reports of miracles since the Bible state at least one proposition about the world that is unlikely.
+
+Not knowing what explains an event is not evidence.
+
+Premise 3. If a god's existence makes a difference in the world, that no event has been shown to have been caused by a god is less likely than if no such god exists.
+
+Premise 4. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Conclusion 1. So that no event has been shown to have been caused by a god is evidence that no god whose existence makes a difference in the world exists.
+
+Premise 5. That events once explained by gods have been explained by natural causes, and none the other way, is evidence that the events of the world have natural causes.
+
+Premise 6. No evidence has been shown that a god whose existence makes a difference in the world exists.
+
+No evidence has been shown that God exists.
+
+Each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe.
+
+Conclusion 2. So the evidence for the negation of that such a god exists is stronger than the evidence shown for it.
+
+Premise 7. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Final conclusion. Therefore, that a god whose existence makes a difference in the world exists is unlikely.
+
+Chapter 112. What cannot be known.
+
+Section 112 point 1. We cannot know whether a god whose existence makes no difference in the world exists.
+
+Premise 1. That a god whose existence makes no difference in the world exists is unfalsifiable.
+
+Premise 2. If nothing would be different if a proposition were false, nothing would be different if its negation were false.
+
+A god whose existence makes no difference leaves the world the same whether it exists or not.
+
+Conclusion 1. So that no god whose existence makes no difference in the world exists is unfalsifiable too.
+
+Premise 3. We have no evidence for an unfalsifiable proposition.
+
+Conclusion 2. So we have no evidence for or against that such a god exists.
+
+Premise 4. Reason alone cannot determine whether a proposition that could be true and could be false is true.
+
+Premise 5. That such a god exists is a proposition about the world, since it could be true and could be false.
+
+Conclusion 3. So neither evidence nor reason can determine whether such a god exists.
+
+Premise 6. If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true.
+
+Final conclusion. Therefore, we cannot know whether a god whose existence makes no difference in the world exists.
+
+Section 112 point 2. We do not know why anything exists.
+
+Premise 1. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+Premise 2. No answer to why anything exists, whether a god, a necessary being, or no reason at all, has been shown to make anything in the world more likely than another answer does.
+
+The cosmological argument and the contingency argument, which answer it with God, do not show that God exists.
+
+The fine-tuning argument does not show that God exists.
+
+Conclusion 1. So we have no evidence for one answer to why anything exists over another.
+
+Premise 3. Reason alone cannot determine whether a proposition that could be true and could be false is true.
+
+Premise 4. Each answer to why anything exists could be true and could be false.
+
+Conclusion 2. So neither evidence nor reason has determined why anything exists.
+
+Premise 5. To know whether a proposition is true is to have determined whether it is true.
+
+Final conclusion. Therefore, we do not know why anything exists.
+
+Chapter 113. Agnostic atheism.
+
+Section 113 point 1. We should not believe that a god exists.
+
+Premise 1. Either a god's existence makes a difference in the world or it does not.
+
+Premise 2. No evidence has been shown that a god whose existence makes a difference in the world exists.
+
+Premise 3. We have no evidence that a god whose existence makes no difference in the world exists.
+
+Conclusion 1. So no evidence has been shown that a god exists.
+
+Premise 4. That a god exists is a proposition about the world, since it could be true and could be false.
+
+Premise 5. If no evidence has been shown for a proposition, the evidence for it has not been shown to be stronger than the evidence for its negation.
+
+Premise 6. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+
+Final conclusion. Therefore, we should not believe that a god exists.
+
+Section 113 point 2. We should not believe we know whether a god exists.
+
+Premise 1. We cannot know whether a god whose existence makes no difference in the world exists.
+
+Premise 2. That no god exists requires that no god whose existence makes no difference in the world exists.
+
+Conclusion 1. So we do not know that no god exists.
+
+Premise 3. No evidence has been shown that a god exists.
+
+Premise 4. We can determine what is true only by evidence or reason.
+
+Premise 5. Reason alone cannot determine whether a proposition that could be true and could be false is true.
+
+Premise 6. That a god exists is a proposition about the world, since it could be true and could be false.
+
+Premise 7. To know whether a proposition is true is to have determined whether it is true.
+
+Conclusion 2. So we do not know that a god exists.
+
+Conclusion 3. So we do not know whether a god exists.
+
+Premise 8. We should believe what is true.
+
+Premise 9. To believe we know whether a proposition is true, when we do not, is to believe what is false.
+
+Final conclusion. Therefore, we should not believe we know whether a god exists.
+
+Section 113 point 3. We should be agnostic atheists.
+
+Premise 1. An atheist is one who does not believe that a god exists.
+
+Not believing a proposition is not the same as believing it is false.
+
+Not believing that God exists does not require faith.
+
+Premise 2. An agnostic is one who does not believe he knows whether a god exists.
+
+Not believing a proposition is not the same as knowing it is false.
+
+Premise 3. We should not believe that a god exists.
+
+Premise 4. We should not believe we know whether a god exists.
+
+Final conclusion. Therefore, we should be agnostic atheists.
+
+Section 113 point 4. What we should believe about whether a god exists would change if the evidence changed.
+
+Premise 1. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Premise 2. We should question our beliefs about the world.
+
+Premise 3. That a god exists is a proposition about the world, since it could be true and could be false.
+
+Premise 4. There can be evidence for or against that a god whose existence makes a difference in the world exists.
+
+A prophecy that is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled would be such evidence.
+
+A miracle claim for which the evidence is stronger than the evidence for how events usually go would be such evidence.
+
+Premise 5. If the strength of the evidence for a proposition changes, the confidence that matches it changes.
+
+Final conclusion. Therefore, what we should believe about whether a god exists would change if the evidence changed.
