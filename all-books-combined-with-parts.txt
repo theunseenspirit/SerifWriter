@@ -1295,8 +1295,7 @@ P1: An argument shows us that its conclusion is true only if it is valid and its
 P2: The argument from simplicity is that we take simpler theories to be likelier true, and that simplicity would point to truth only if God made our preferences and the world to fit each other. (Plantinga 2007)
 P3: That simplicity would point to truth only if God made it so has not been shown.
     P3.1: A theory with fewer adjustable parts spreads its predictions over fewer outcomes, so when its prediction comes true, that is more likely on it than on a theory that could have fit anything. (MacKay 2003)
-    P3.2: That simpler theories have been likelier true has been checked by how their predictions came out, which is evidence. (P3.2.1)
-        P3.2.1: We should determine what is true about the world by evidence. (1.6)
+    P3.2: That simpler theories have been likelier true has been checked by how their predictions came out, which is evidence.
 C: Therefore, the argument from simplicity does not show that God exists. (P1, P2, P3)
 
 ### 4.40 The argument from induction does not show that God exists

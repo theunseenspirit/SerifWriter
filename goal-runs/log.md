@@ -220,7 +220,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 204. 4.31 The argument from free will does not show that God exists
 - [x] 205. 4.32 The argument from perfect justice does not show that God exists
 - [x] 206. 4.33 The argument from the survival of the Jewish people does not show that God exists
-- [ ] 207. 4.34 The argument from the upward curve of history does not show that God exists
+- [x] 207. 4.34 The argument from the upward curve of history does not show that God exists
 - [ ] 208. 4.35 The argument from genius does not show that God exists
 - [ ] 209. 4.36 The argument from the unreasonableness of reason does not show that faith in God is justified
 - [ ] 210. 4.37 The argument from abstract objects does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 206 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 207 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1308,4 +1308,7 @@ Sections done: 206 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - P3.1 (that wanting justice done does not make it done) had been given, by the cross-cutting fix, a support line restating 1.10 (the comfort of believing is not evidence), which does not support it; P3.1 is self-evident and now stands without a citation, and 1.10 is still cited at P4, where it belongs.
 
 ### 4.33 The argument from the survival of the Jewish people does not show that God exists
+- Reviewed; no change.
+
+### 4.34 The argument from the upward curve of history does not show that God exists
 - Reviewed; no change.
