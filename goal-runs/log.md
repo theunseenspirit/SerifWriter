@@ -80,7 +80,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 67. 42.1 The Quran states a proposition about a wonder that is unlikely
 - [x] 68. 43.1 The Quran states at least one proposition about the living world that is unlikely
 - [x] 69. 44.1 The Quran states at least one proposition about wonders and the sky that is unlikely
-- [ ] 70. 45.3 The sound hadith state at least one proposition about the world that is unlikely
+- [x] 70. 45.3 The sound hadith state at least one proposition about the world that is unlikely
 - [ ] 71. 50.1 The Book of Mormon states at least one proposition about the animals and plants of the Americas that is unlikely
 - [ ] 72. 51.1 The Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely
 - [ ] 73. 52.1 The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 69 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
+Sections done: 70 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
 
 ## Open questions
 
@@ -871,3 +871,6 @@ Sections done: 69 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
 
 ### 44.1 The Quran states at least one proposition about wonders and the sky that is unlikely
 - Reviewed; no change. Four cases (the sleepers of the cave for 309 years; the wall against Gog and Magog, with Bukhari 3346; the army of the elephant, against Abraha's inscriptions, Robin 2012; the stars as lamps of the lowest heaven). The first rests on 2.6 (miracle claims against how events usually go), as the Bible's wonder cases in 27.1 rest on the silence of records; both are within the method, and the standard is the same.
+
+### 45.3 The sound hadith state at least one proposition about the world that is unlikely
+- Reviewed; no change. Four cases (the sun prostrating beneath the Throne at sunset, Bukhari 3199; the seasons from the Fire's two breaths, given as the reason to delay the noon prayer; resemblance by order of discharge, Bukhari 3329; black cumin healing all but death, Bukhari 5687–5688). Each is given as an answer to a question or the reason for a practice, marks of plain statement under 2.36, and each answers the likeness reading.
