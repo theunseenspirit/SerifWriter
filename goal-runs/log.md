@@ -126,7 +126,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 110. 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
 - [x] 111. 1.8 Certainty is not evidence
 - [x] 112. 1.9 Faith is not evidence
-- [ ] 113. 1.10 The comfort of believing is not evidence
+- [x] 113. 1.10 The comfort of believing is not evidence
 - [ ] 114. 1.11 Not knowing what explains an event is not evidence
 - [ ] 115. 1.12 We should not believe dogmas
 - [ ] 116. 1.13 Our confidence in a proposition about the world should match the strength of the evidence for it
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 112 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 113 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1021,4 +1021,7 @@ Sections done: 112 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - P1.2's own figures (Fischhoff, Slovic, and Lichtenstein 1977: answers given as certain wrong 15 to 30 percent of the time, and at odds of 10,000 to 1 or more, 10 to 15 percent; confirmed from accounts of the study) show certainty right more often than chance, which a reader could turn against P1. New P1.5 meets it: what goes with being right is the knowledge the certainty rests on, since the same certainty comes, with nothing behind it, from repetition (P1.3).
 
 ### 1.9 Faith is not evidence
+- Reviewed; no change. Hebrews 11:1 matches the ESV; Newton's Query 31 and Laplace are cited as known.
+
+### 1.10 The comfort of believing is not evidence
 - Reviewed; no change. Hebrews 11:1 matches the ESV; Newton's Query 31 and Laplace are cited as known.
