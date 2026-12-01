@@ -26,7 +26,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
 - [x] 17. 9.2 The Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other
 - [x] 18. 10.1-removed The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
-- [ ] 19. 34.5 The Quran is not free of contradiction
+- [x] 19. 34.5 The Quran is not free of contradiction
 - [ ] 20. 34.6 The Quran states two propositions about Allah's justice, one requiring the negation of the other
 - [ ] 21. 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
 - [ ] 22. 34.8 The Quran states propositions about Allah's decree and people's choices that cannot all be true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 18 of 500. Cases removed: 10. Cases added: 0. Sources added: 22.
+Sections done: 19 of 500. Cases removed: 13. Cases added: 0. Sources added: 24.
 
 ## Open questions
 
@@ -631,3 +631,12 @@ Sections done: 18 of 500. Cases removed: 10. Cases added: 0. Sources added: 22.
 - Zedekiah (10.1): stays removed. The same oracle foretells his capture (Jeremiah 34:3), so the reading of "in peace" as dying without violence is better supported.
 - Food laws (old 8.1): restored. The reading of Mark 7:19c as Jesus's words about digestion (Williams, New Testament Studies 70, 2024) is a recent, minority proposal; most readings, and the ESV, take it as declaring foods clean. It is not better supported, so the case stays, with a new reply, P2.2.3: on Williams's reading too, Jesus states that "whatever goes into a person from outside cannot defile him," against Leviticus 11:43, "you shall not defile yourselves with them" (ESV wording confirmed; Hebrew checked in the Westminster Leningrad Codex). The yearly-atonement section is 8.2 again.
 - Totals adjusted: cases removed 11 → 10; sources added +2 (Leviticus 11:43; Williams 2024).
+
+### 34.5 The Quran is not free of contradiction
+- Before: 7 cases. The text and translation are now checked against Pickthall (1930) and the Arabic of the reading of Hafs, both downloaded from the quran-api data set on GitHub.
+- After: 4 cases (six days against eight; the earth's contents before or after the heaven; the food of the fire; Lot's people's only answer). The cases were judged by the strict bar of step (4), the same one applied to the Bible in the re-review above.
+- Removed: the thousand against the fifty thousand years (32:5 against 70:4). What ascends differs, "the ordinance" in 32:5 and "the angels and the Spirit" in 70:4, and 70:1 sets 70:4's Day at "the doom about to fall," so the two-days reading rests on the texts.
+- Removed: Iblis among the angels against angels never disobeying (2:34 against 66:6). 18:50 tells the same scene and says in the same verse, "all save Iblis. He was of the jinn," and the Quran uses "save" for what is outside the group elsewhere ("no knowledge thereof save pursuit of a conjecture," 4:157).
+- Removed: no intercession against intercession by leave (2:254 against 20:109). The next verse limits it: "Who is he that intercedeth with Him save by His leave?" (2:255).
+- Kept, with a new reply: the earth's contents before the heaven (2:29 against 79:30). The Quran does use thumma for the order of telling ("Again, We gave the Scripture unto Moses," 6:154), but it tells the same works as steps in days in 41:9–11, so the temporal reading is not beaten. New P2.5.2.2. P2.2.1.2 (thumma in 41:11) was dropped as not needed for the count of days. The citation in the section on the Arabic of the Quran (P2) now points to the Lot case's Arabic, P2.11.1.1.
+- Sources added: Quran 2:255, 6:154, 18:50, 70:1, 4:157, as the grounds for the removals; 41:9–11 for the reply (counted as 2: the Pickthall and Hafs texts).

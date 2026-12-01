@@ -3938,12 +3938,11 @@ C: Therefore, the Quran cannot tell us which suras belong in it. (P1, P2, P3)
 
 ### 34.5 The Quran is not free of contradiction
 P1: A text is free of contradiction when it states no two propositions, one requiring the negation of the other.
-P2: The Quran states two propositions, one requiring the negation of the other. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9, P2.10–P2.12, P2.13–P2.15, P2.16–P2.18, P2.19–P2.21)
+P2: The Quran states two propositions, one requiring the negation of the other. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9, P2.10–P2.12)
     P2.1: The Quran states that the heavens and the earth were created in six days: "Who created the heavens and the earth in six Days." (Quran 7:54)
     P2.2: The Quran states that the heavens and the earth were not created in six days. (P2.2.1, P2.2.2)
         P2.2.1: The Quran states that they were created in eight days: the earth "in two Days," its hills and sustenance "in four Days," and then the seven heavens "in two Days." (Quran 41:9–12)
             P2.2.1.1: 2 + 4 + 2 = 8.
-            P2.2.1.2: The heavens come after the earth and its sustenance: "Then turned He to the heaven," "then" being the Arabic thumma. (Quran 41:11)
         P2.2.2: Eight days are not six days.
             P2.2.2.1: That the four days include the first two is less likely than the plain reading: the same words count the days of each work, the earth "in two Days" and the seven heavens "in two Days," and the earliest reading of the four as including the two, Ibn Abbas's, is given in answer to a man who asked how such verses can agree. (Quran 41:9–12; Bukhari, Tafsir of Surah 41; 7.2)
     P2.3: The second requires the negation of the first.
@@ -3953,39 +3952,22 @@ P2: The Quran states two propositions, one requiring the negation of the other. 
             P2.5.1.1: "After that" is the Arabic ba'da dhalika. (Quran 79:30)
         P2.5.2: The water and pasture of the earth are among all that is in the earth.
             P2.5.2.1: That "after that" means "moreover," and not later in time, is less likely than the plain reading: the Quran uses ba'da dhalika of what comes later in time, as in "Then, even after that, We pardoned you." (Quran 79:30, 2:52; 7.2)
+            P2.5.2.2: That thumma in 2:29 joins in the order of telling and not of time, as in "Again, We gave the Scripture unto Moses," is less likely than the plain reading: the Quran tells the same two works elsewhere as steps in time, counted in days, the earth "in two Days" and its sustenance "in four Days," and then "Then turned He to the heaven." (Quran 2:29, 6:154, 41:9–11; 7.2)
     P2.6: The second requires the negation of the first.
-    P2.7: The Quran states that the affair ascends to Allah "in a Day, whereof the measure is a thousand years." (Quran 32:5)
-    P2.8: The Quran states that the Day of ascending to Allah is not one "whereof the measure is a thousand years." (P2.8.1, P2.8.2)
-        P2.8.1: The Quran states that the angels and the Spirit ascend to Allah "in a Day whereof the span is fifty thousand years." (Quran 70:4)
-            P2.8.1.1: "Ascends unto Him in a day whose measure is" is the same Arabic in both: ya'ruju ilayhi and ta'ruju ilayhi, fi yawmin kana miqdaruhu. (Quran 32:5; 70:4)
-        P2.8.2: Fifty thousand years are not a thousand years.
-            P2.8.2.1: That the two verses are about two different days is less likely than the plain reading: both tell of the same thing, a going up to Allah, in the same words, and neither names a second day. (Quran 32:5; 70:4; 7.2)
+    P2.7: The Quran states that they have no food but bitter thorn-fruit: "No food for them save bitter thorn-fruit." (Quran 88:6)
+        P2.7.1: "No food for them save" is the Arabic laysa lahum ta'amun illa, which leaves out every other food. (Quran 88:6)
+    P2.8: The Quran states that they have food other than bitter thorn-fruit. (P2.8.1, P2.8.2)
+        P2.8.1: The Quran states that they have no food but filth, and that they eat of the tree of Zaqqum: "Nor any food save filth," and "they verily must eat thereof, and fill (their) bellies therewith." (Quran 69:36; 37:62–66)
+        P2.8.2: Filth and the fruit of the tree of Zaqqum are not bitter thorn-fruit.
+            P2.8.2.1: That different people of the fire are given different food is less likely than the plain reading: each verse says "no food save" of the people of the fire as such, those whose faces are downcast on that day, with no group named apart. (Quran 88:2–6, 69:36; 7.2)
     P2.9: The second requires the negation of the first.
-    P2.10: The Quran states that Iblis was among the angels commanded to prostrate, and disobeyed: "We said unto the angels: Prostrate yourselves before Adam, they fell prostrate, all save Iblis," and Allah says to him, "What hindered thee that thou didst not fall prostrate when I bade thee?" (Quran 2:34; 7:12)
-    P2.11: The Quran states that no angel disobeys. (P2.11.1)
-        P2.11.1: The Quran states that the angels do not disobey: they "resist not Allah in that which He commandeth them, but do that which they are commanded." (Quran 66:6)
-            P2.11.1.1: The Quran states that Iblis "was of the jinn, so he rebelled against his Lord's command." (Quran 18:50)
-        P2.11.2: "All save Iblis" is the Arabic illa iblisa, which excepts Iblis from those who prostrated, "the angels." (Quran 2:34)
-        P2.11.3: That Iblis was with the angels and commanded with them, but was not an angel, is less likely than the plain reading: the Quran states the command as given "unto the angels" alone, and holds Iblis to it, "What hindered thee that thou didst not fall prostrate when I bade thee?", so that he was bound by a command given only to angels. (Quran 2:34, 7:11–12; 7.2)
+    P2.10: The Quran states that the only answer of Lot's people was to say, "Turn them out of your township." (Quran 7:82; 27:56)
+    P2.11: The Quran states that the only answer of Lot's people was not to say, "Turn them out of your township." (P2.11.1, P2.11.2)
+        P2.11.1: The Quran states that the only answer of Lot's people was to say, "Bring Allah's doom upon us if thou art a truthteller." (Quran 29:29)
+            P2.11.1.1: "The answer of his people was only that they said" is the same Arabic in all three: ma kana jawaba qawmihi illa an qalu. (Quran 7:82; 27:56; 29:29)
+        P2.11.2: "Bring Allah's doom upon us" is not "Turn them out of your township."
+            P2.11.2.1: That they gave each answer at a different time is less likely than the plain reading: each is their answer to Lot's rebuke of their lewdness, in the same words, "the answer of his people was only that they said," and "only" leaves no second answer. (Quran 7:80–82; 27:54–56; 29:28–29; 7.2)
     P2.12: The second requires the negation of the first.
-    P2.13: The Quran states that they have no food but bitter thorn-fruit: "No food for them save bitter thorn-fruit." (Quran 88:6)
-        P2.13.1: "No food for them save" is the Arabic laysa lahum ta'amun illa, which leaves out every other food. (Quran 88:6)
-    P2.14: The Quran states that they have food other than bitter thorn-fruit. (P2.14.1, P2.14.2)
-        P2.14.1: The Quran states that they have no food but filth, and that they eat of the tree of Zaqqum: "Nor any food save filth," and "they verily must eat thereof, and fill (their) bellies therewith." (Quran 69:36; 37:62–66)
-        P2.14.2: Filth and the fruit of the tree of Zaqqum are not bitter thorn-fruit.
-            P2.14.2.1: That different people of the fire are given different food is less likely than the plain reading: each verse says "no food save" of the people of the fire as such, those whose faces are downcast on that day, with no group named apart. (Quran 88:2–6, 69:36; 7.2)
-    P2.15: The second requires the negation of the first.
-    P2.16: The Quran states that the only answer of Lot's people was to say, "Turn them out of your township." (Quran 7:82; 27:56)
-    P2.17: The Quran states that the only answer of Lot's people was not to say, "Turn them out of your township." (P2.17.1, P2.17.2)
-        P2.17.1: The Quran states that the only answer of Lot's people was to say, "Bring Allah's doom upon us if thou art a truthteller." (Quran 29:29)
-            P2.17.1.1: "The answer of his people was only that they said" is the same Arabic in all three: ma kana jawaba qawmihi illa an qalu. (Quran 7:82; 27:56; 29:29)
-        P2.17.2: "Bring Allah's doom upon us" is not "Turn them out of your township."
-            P2.17.2.1: That they gave each answer at a different time is less likely than the plain reading: each is their answer to Lot's rebuke of their lewdness, in the same words, "the answer of his people was only that they said," and "only" leaves no second answer. (Quran 7:80–82; 27:54–56; 29:28–29; 7.2)
-    P2.18: The second requires the negation of the first.
-    P2.19: The Quran states that on that day there will be no intercession: "a day ... when there will be no trafficking, nor friendship, nor intercession." (Quran 2:254)
-    P2.20: The Quran states that on that day some intercession will avail: "On that day no intercession availeth save (that of) him unto whom the Beneficent hath given leave." (Quran 20:109)
-        P2.20.1: That 2:254 is only of intercession for those who disbelieve is less likely than the plain reading: the verse is spoken to believers, "O ye who believe!", as a warning to them of the day "when there will be no trafficking, nor friendship, nor intercession." (Quran 2:254; 7.2)
-    P2.21: The second requires the negation of the first.
 P3: A proposition and its negation cannot both be true. (1.0, A2)
 C1: So the Quran states two propositions that cannot both be true. (P2, P3)
 P4: If two propositions cannot both be true, at least one of them is not true.
@@ -4696,7 +4678,7 @@ C: Therefore, what we should believe about Islam would change if the evidence ch
 P1: Whether a proposition is true does not depend on the language in which it is stated.
     P1.1: The Quran states that it was sent in Arabic so that it would be understood: "Lo! We have revealed it, a Lecture in Arabic, that ye may understand." (Quran 12:2)
     P1.2: The reply that the Arabic cannot be put into other words grants that the Arabic states something, and what it states is true or false in whatever language it is put.
-P2: The sections that test the Quran give the Arabic of the words on which they turn. (34.5, P2.2.1.2; 36.1, P2.10.1)
+P2: The sections that test the Quran give the Arabic of the words on which they turn. (34.5, P2.11.1.1; 36.1, P2.10.1)
 C: Therefore, that the Quran must be read in Arabic does not change what it states about the world. (P1, P2)
 
 ### 48.2 That some verses are abrogated does not answer the propositions the Quran states about what happened
