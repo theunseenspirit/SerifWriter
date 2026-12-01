@@ -230,7 +230,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 214. 4.41 The arguments from reference and meaning do not show that God exists
 - [x] 215. 4.42 The argument from intuition does not show that God exists
 - [x] 216. 4.43 The argument from love does not show that God exists
-- [ ] 217. 4.44 The argument from play and enjoyment does not show that God exists
+- [x] 217. 4.44 The argument from play and enjoyment does not show that God exists
 - [ ] 218. 4.45 The argument from the incompleteness of nature does not show that God exists
 - [ ] 219. 4.46 The argument from composition does not show that God exists
 - [ ] 220. 4.47 The argument from essence and existence does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 216 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 217 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1338,4 +1338,7 @@ Sections done: 216 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 4.43 The argument from love does not show that God exists
+- Reviewed; no change.
+
+### 4.44 The argument from play and enjoyment does not show that God exists
 - Reviewed; no change.
