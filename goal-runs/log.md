@@ -190,7 +190,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 174. 4.1 An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason
 - [x] 175. 4.2 The cosmological argument does not show that God exists
 - [x] 176. 4.3 The contingency argument does not show that God exists
-- [ ] 177. 4.4 The fine-tuning argument does not show that God exists
+- [x] 177. 4.4 The fine-tuning argument does not show that God exists
 - [ ] 178. 4.5 The design argument from living things does not show that God exists
 - [ ] 179. 4.6 The argument from the laws of nature does not show that God exists
 - [ ] 180. 4.7 The ontological argument does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 176 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 177 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1217,4 +1217,7 @@ Sections done: 176 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Added P3.4: the defender's second stage, that the cause must be personal because only a free choice could give a temporal effect a timeless cause (Craig 1979), is answered: it needs a timeless cause, which the premises do not give, and that nothing but a choice could start change from a changeless state, which has not been shown.
 
 ### 4.3 The contingency argument does not show that God exists
+- Reviewed; no change. The section answers the defenders' main replies (the composition of explanations, Hume; Leslie's firing squad; the normalization problem, McGrew, McGrew, and Vestrup 2001).
+
+### 4.4 The fine-tuning argument does not show that God exists
 - Reviewed; no change. The section answers the defenders' main replies (the composition of explanations, Hume; Leslie's firing squad; the normalization problem, McGrew, McGrew, and Vestrup 2001).
