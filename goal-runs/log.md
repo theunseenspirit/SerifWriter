@@ -316,7 +316,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 300. 33.6 Who makes an argument does not change whether it is valid or whether its premises are true
 - [x] 301. 33.7 The arguments of these books do not require that Christianity copied other religions
 - [x] 302. 33.8 That we may not question God does not answer the moral arguments of these books
-- [ ] 303. 33.9 The argument from suffering does not require that the one who makes it hold that morality is objective
+- [x] 303. 33.9 The argument from suffering does not require that the one who makes it hold that morality is objective
 - [ ] 304. 33.10 That unbelievers know God and hold back the truth has not been shown
 - [ ] 305. 33.11 That a belief has good or bad consequences is not evidence that it is true
 - [ ] 306. 33.12 That some who did not believe in God did great wrongs is not evidence that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 302 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 303 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1598,3 +1598,6 @@ Sections done: 302 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ### 33.8 That we may not question God does not answer the moral arguments of these books
 - Reviewed; no change.
+
+### 33.9 The argument from suffering does not require that the one who makes it hold that morality is objective
+- P2.1 cited Euclid, Elements 9.20, for a proof that "begins by supposing that there is" a largest prime; Euclid's proof starts from any given primes and shows another, not from a largest one. Now a general statement without the citation: a proof by contradiction supposes what it sets out to refute.
