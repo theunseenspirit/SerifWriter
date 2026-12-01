@@ -451,7 +451,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 435. 87.4 The Guru Granth Sahib states at least one false proposition
 - [x] 436. 87.5 Checked evidence is stronger than the Guru Granth Sahib stating a claim about the world
 - [x] 437. 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
-- [ ] 438. 90.2 The count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time
+- [x] 438. 90.2 The count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time
 - [ ] 439. 90.3 The stories of Guru Nanak's wonders do not show that Sikhism is true
 - [ ] 440. 90.4 The common arguments for Sikhism do not show that it is true, even together
 - [ ] 441. 91.1 That Sikhism is true is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 439 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 440 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -2008,4 +2008,7 @@ Sections done: 439 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
+- Reviewed; no change.
+
+### 90.2 The count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time
 - Reviewed; no change.
