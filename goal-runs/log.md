@@ -45,7 +45,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 35. 72.2-removed The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
 - [x] 36. 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
 - [x] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
-- [ ] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
+- [x] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
 - [ ] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
 - [ ] 40. 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
 - [ ] 41. 97.3 The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 37 of 500. Cases removed: 17. Cases added: 0. Sources added: 38.
+Sections done: 38 of 500. Cases removed: 17. Cases added: 0. Sources added: 38.
 
 ## Open questions
 
@@ -728,3 +728,6 @@ Sections done: 37 of 500. Cases removed: 17. Cases added: 0. Sources added: 38.
 - After: new P2.1.1 says so: each branch holds its own scriptures. The case stands as stated, a contradiction between the scriptures of Jainism's two branches about the same man; the Svetambara account (Yaśodā of the Kaundinya gotra) and the Digambara denial are confirmed (Jainpedia; Mahavira, standard reference works).
 - Sources added: Jainpedia, "Yaśodā" (1).
 - Added to the open questions: since no one Jain holds both accounts, the aggregate section built on this one (now 80.4, "The Jain scriptures state at least one false proposition") should be read as about the tradition as a whole, not about either branch's canon; its wording may need to say so when it is reached.
+
+### 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
+- Reviewed; no change. Both lines are confirmed in Sant Singh Khalsa's translation: Guru Nanak's "What is called meat, and what is called green vegetables? What leads to sin?" (Ang 1289) and Kabir's "Who would cut his throat, to have meat with his bread?" (Ang 1374). Sikh readers differ on Ang 1289 (a mockery of ritual vegetarianism, or a warning against wrangling over diet), and on either reading it denies that meat as such is what leads to sin, which Kabir's line affirms; the plain reading is not beaten.
