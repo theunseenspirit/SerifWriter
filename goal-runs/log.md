@@ -333,7 +333,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 317. 46.4 The keeping of the Quran by heart and in writing is not evidence that it is from Allah
 - [x] 318. 46.5 The argument from the unlettered prophet does not show that the Quran is from Allah
 - [x] 319. 46.6 The argument from Muhammad's character does not show that the Quran is from Allah
-- [ ] 320. 46.7 The rapid spread of Islam is not evidence that the Quran is from Allah
+- [x] 320. 46.7 The rapid spread of Islam is not evidence that the Quran is from Allah
 - [ ] 321. 46.8 The argument that the Bible foretold Muhammad does not show that the Quran is from Allah
 - [ ] 322. 46.9 The number nineteen in the Quran is not evidence that it is from Allah
 - [ ] 323. 46.10 The sayings of the hadith said to have come true do not show that the Quran is from Allah
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 319 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 320 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1648,4 +1648,7 @@ Sections done: 319 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 - Reviewed; no change.
 
 ### 46.6 The argument from Muhammad's character does not show that the Quran is from Allah
+- Reviewed; no change.
+
+### 46.7 The rapid spread of Islam is not evidence that the Quran is from Allah
 - Reviewed; no change.
