@@ -106,7 +106,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 93. 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
 - [x] 94. 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
 - [x] 95. 89.1 The Guru Granth Sahib states a proposition about a wonder that is unlikely
-- [ ] 96. 93.5 The Daoist scriptures state a proposition about long life that is unlikely
+- [x] 96. 93.5 The Daoist scriptures state a proposition about long life that is unlikely
 - [ ] 97. 98.1 The Confucian texts state a proposition about what things are made of that is unlikely
 - [ ] 98. 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
 - [ ] 99. 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 95 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
+Sections done: 96 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -965,3 +965,6 @@ Sections done: 95 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ### 89.1 The Guru Granth Sahib states a proposition about a wonder that is unlikely
 - Reviewed; no change. The dead cow brought back to life at the Sultan's order in Namdev's hymn, weighed under 2.6 like the other religions' wonders; P2.2 matches 29.2, P6.1 in its evidence clause.
+
+### 93.5 The Daoist scriptures state a proposition about long life that is unlikely
+- Reviewed; no change. Ge Hong's cinnabar elixir, kept in the Daoist canon and taken by Tang emperors who died of it (Needham 1976); the 'pure heart' reply is answered from the poison in the elixir.
