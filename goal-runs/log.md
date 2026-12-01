@@ -134,7 +134,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 118. 1.15 The more unlikely a proposition about the world is, the more evidence for it we need before we should believe it
 - [x] 119. 1.16 We should not believe an unlikely proposition about the world
 - [x] 120. 1.17 That a proposition about the world is possible is not evidence that it is true
-- [ ] 121. 1.18 We should not believe a proposition about the world unless it is likely, not merely possible
+- [x] 121. 1.18 We should not believe a proposition about the world unless it is likely, not merely possible
 - [ ] 122. 1.19 If a proposition requires another that is unlikely, it is unlikely too
 - [ ] 123. 1.20 Not believing a proposition is not the same as believing it is false
 - [ ] 124. 1.21 Not believing a proposition is not the same as knowing it is false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 120 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 121 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1045,4 +1045,7 @@ Sections done: 120 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 1.17 That a proposition about the world is possible is not evidence that it is true
+- Reviewed; no change. Each line citing an earlier label matches its wording.
+
+### 1.18 We should not believe a proposition about the world unless it is likely, not merely possible
 - Reviewed; no change. Each line citing an earlier label matches its wording.
