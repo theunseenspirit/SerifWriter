@@ -322,7 +322,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 306. 33.12 That some who did not believe in God did great wrongs is not evidence that God exists
 - [x] 307. 34.1 That Islam is true requires that the Quran is the word of Allah
 - [x] 308. 34.2 That Islam is true requires that every proposition the Quran states is true
-- [ ] 309. 34.3 The Quran we have cannot tell us which of its differing readings are original
+- [x] 309. 34.3 The Quran we have cannot tell us which of its differing readings are original
 - [ ] 310. 34.4 The Quran cannot tell us which suras belong in it
 - [ ] 311. 34.11 The Quran stating a claim about the world cannot tell us whether the claim is false
 - [ ] 312. 34.12 Checked evidence is stronger than the Quran stating a claim about the world
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 308 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 309 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1616,3 +1616,6 @@ Sections done: 308 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ### 34.2 That Islam is true requires that every proposition the Quran states is true
 - Reviewed; no change.
+
+### 34.3 The Quran we have cannot tell us which of its differing readings are original
+- Reviewed; no change. Re-confirmed by search the four Hafs/Warsh differences (2:132 wassa/awsa, 3:133 waw, 5:54 yartadda/yartadid, 57:24 huwa); each is a difference of letters in the printed text, not only of vowels.
