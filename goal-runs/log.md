@@ -156,7 +156,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 140. 2.7 A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled
 - [x] 141. 2.8 A changed life is not evidence that a religion is true
 - [x] 142. 2.9 Testimony that a miracle happened is not evidence that a religion is true
-- [ ] 143. 2.10 Dying for a religion is not evidence that it is true
+- [x] 143. 2.10 Dying for a religion is not evidence that it is true
 - [ ] 144. 2.11 A religion's popularity is not evidence that it is true
 - [ ] 145. 2.12 That admired scientists believed a religion is not evidence that it is true
 - [ ] 146. 2.13 A religious text's being unlike other books is not evidence that it is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 142 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 143 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1115,4 +1115,7 @@ Sections done: 142 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Examples drawn from several religions alike, and each section answers the reply that one's own religion's case is the true one.
 
 ### 2.9 Testimony that a miracle happened is not evidence that a religion is true
+- Reviewed; no change. Examples drawn from several religions alike, and each section answers the reply that one's own religion's case is the true one.
+
+### 2.10 Dying for a religion is not evidence that it is true
 - Reviewed; no change. Examples drawn from several religions alike, and each section answers the reply that one's own religion's case is the true one.
