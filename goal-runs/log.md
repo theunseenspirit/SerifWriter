@@ -389,7 +389,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 373. 63.8 The argument from phobias does not show that beings are reborn
 - [x] 374. 63.9 The argument from xenoglossy does not show that beings are reborn
 - [x] 375. 63.10 That beings are reborn is unlikely
-- [ ] 376. 63.11 That every suffering is the fruit of the sufferer's own past deeds is unfalsifiable
+- [x] 376. 63.11 That every suffering is the fruit of the sufferer's own past deeds is unfalsifiable
 - [ ] 377. 63.12 We should not believe that every suffering is the fruit of the sufferer's own past deeds
 - [ ] 378. 63.13 That deeds bear fruit in later lives is unlikely
 - [ ] 379. 63.14 The argument from the growth of the human population does not show that beings are not reborn
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 375 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
+Sections done: 376 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ## Open questions
 
@@ -1817,3 +1817,6 @@ Sections done: 375 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ### 63.10 That beings are reborn is unlikely
 - P1 cited only P1.2; it now cites P1.1 too (the Buddha remembering past lives), which is what shows memories are among what rebirth carries.
+
+### 63.11 That every suffering is the fruit of the sufferer's own past deeds is unfalsifiable
+- Reviewed; no change.
