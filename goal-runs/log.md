@@ -35,7 +35,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 25. 34.10 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
 - [x] 26. 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
 - [x] 27. 49.3 The scriptures of the Latter-day Saints state two propositions about the many wives of David and Solomon, one requiring the negation of the other
-- [ ] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
+- [x] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
 - [ ] 29. 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
 - [ ] 30. 49.6 The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
 - [ ] 31. 49.7 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 27 of 500. Cases removed: 14. Cases added: 0. Sources added: 36.
+Sections done: 28 of 500. Cases removed: 14. Cases added: 0. Sources added: 36.
 
 ## Open questions
 
@@ -680,3 +680,8 @@ Sections done: 27 of 500. Cases removed: 14. Cases added: 0. Sources added: 36.
 - Before: answered the reading that "abominable" covers only wives the Lord did not give, but not the reply from Jacob 2:30, that the Lord may command plural wives to "raise up seed unto me."
 - After: new P2.2.2: Jacob 2:30 speaks of what the Lord may command, and 2:24 calls what David and Solomon did abominable. Kept; Doctrine and Covenants 132:38–39 states the opposite of the same men.
 - Sources added: Jacob 2:30 (1).
+
+### 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
+- Before: answered "one God in purpose" but not the usual Latter-day Saint reply that there are many gods while only the Father is worshipped.
+- After: new P2.3: Amulek's question, "Is there more than one God?", counts Gods; it does not ask whom to worship. Kept: Abraham 4:1 ("the Gods") and Doctrine and Covenants 132:20 ("Then shall they be gods") count more than one.
+- Sources added: none.
