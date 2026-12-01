@@ -12,15 +12,15 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 2. 7.7 The Bible is not infallible
 - [x] 3. 7.8 The Bible states two propositions about God's ways, one requiring the negation of the other
 - [x] 4. 7.9-removed The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
-- [ ] 5. 7.9 The Bible states propositions about God and Jesus that cannot all be true
-- [ ] 6. 7.10 The Bible states two propositions about what is possible for God, one requiring the negation of the other
-- [ ] 7. 7.12 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
-- [ ] 8. 7.13 The doctrine of the Trinity states propositions that cannot all be true
-- [ ] 9. 7.15 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
-- [ ] 10. 7.16 The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
-- [ ] 11. 7.17 The Bible states propositions about God's will to save that cannot all be true
-- [ ] 12. 7.18 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
-- [ ] 13. 7.19 The Bible states prophecies, and states that what they foretold did not happen
+- [x] 5. 7.9 The Bible states propositions about God and Jesus that cannot all be true
+- [x] 6. 7.10-removed The Bible states two propositions about what is possible for God, one requiring the negation of the other
+- [ ] 7. 7.11 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
+- [ ] 8. 7.12 The doctrine of the Trinity states propositions that cannot all be true
+- [ ] 9. 7.14 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
+- [x] 10. 7.16-removed The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
+- [ ] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
+- [ ] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
+- [ ] 13. 7.17 The Bible states prophecies, and states that what they foretold did not happen
 - [ ] 14. 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
 - [ ] 15. 8.2 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
 - [ ] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
@@ -53,7 +53,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ### Phase B: cases where outside evidence counts against what a text states
 
-- [ ] 43. 7.24 The Bible states a false proposition about when the end would come
+- [ ] 43. 7.22 The Bible states a false proposition about when the end would come
 - [ ] 44. 13.1 The Bible states at least one proposition about creation that is unlikely
 - [ ] 45. 14.1 The Bible states a proposition about the sky that is unlikely
 - [ ] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
@@ -267,12 +267,12 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 251. 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
 - [ ] 252. 7.4 The Bible we have cannot tell us which of its differing readings are original
 - [ ] 253. 7.5 The Bible cannot tell us which books belong in it
-- [ ] 254. 7.11 If the Bible is true, the free will defense does not explain why there is evil
-- [ ] 255. 7.14 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
-- [ ] 256. 7.20 The Bible stating a claim about the world does not guarantee that it is true
-- [ ] 257. 7.21 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
-- [ ] 258. 7.22 We should determine whether what the Bible states is true from outside the Bible
-- [ ] 259. 7.23 We should determine whether what the Bible states is true by evidence or reason
+- [ ] 254. 7.10 If the Bible is true, the free will defense does not explain why there is evil
+- [ ] 255. 7.13 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
+- [ ] 256. 7.18 The Bible stating a claim about the world does not guarantee that it is true
+- [ ] 257. 7.19 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
+- [ ] 258. 7.20 We should determine whether what the Bible states is true from outside the Bible
+- [ ] 259. 7.21 We should determine whether what the Bible states is true by evidence or reason
 - [ ] 260. 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
 - [ ] 261. 11.2 Checked evidence is stronger than the Bible stating a claim about the world
 - [ ] 262. 12.1 By the dates of the Bible, the Exodus was about 1446 BC
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 4 of 500. Cases removed: 4. Cases added: 0. Sources added: 11.
+Sections done: 7 of 500. Cases removed: 7. Cases added: 0. Sources added: 12.
 
 ## Open questions
 
@@ -548,3 +548,18 @@ Sections done: 4 of 500. Cases removed: 4. Cases added: 0. Sources added: 11.
 - Before: a contradiction between Hebrews 9:22, "without the shedding of blood there is no forgiveness of sins," and the flour sin offering of Leviticus 5:11–13 (with Isaiah 6:7).
 - Removed, with the reason: Hebrews itself states that "it is impossible for the blood of bulls and goats to take away sins" (Hebrews 10:4) and that Christ's death redeems "the transgressions committed under the first covenant" (Hebrews 9:15). On Hebrews' own terms, then, the blood without which there is no forgiveness is finally Christ's, and the sins forgiven under the flour offering are not forgiven without it. That reading rests on Hebrews' own words, not only on making the texts agree, and the plain reading does not clearly beat it.
 - Renumbered: sections 7.10–7.25 are now 7.9–7.24, with every citation of them across the book updated (citations in parentheses and the one mention in prose, "answered in 7.10"). The plan above uses the new numbers.
+
+### 7.9 The Bible states propositions about God and Jesus that cannot all be true
+- Before: 5 cases (temptation, knowledge, manhood, weariness, death), answered only by the general reply to the two-natures reading.
+- After: 4 cases. New P2.3 answers the reply that "God" in these verses means the Father alone: each grounds its claim in being God, and Isaiah 40's "everlasting God" who does not grow weary is the LORD whose way Mark 1:2–3 says was prepared for Jesus (Isaiah 40:3). New P3.5.3: Mark 13:32 states the ignorance of "the Son" beside "the Father", not of "the Son of Man". Greek and Hebrew checked in SBLGNT and the Westminster Leningrad Codex.
+- Sources added: Isaiah 40:3 with Mark 1:2–3 (1).
+- Removed: the death case (1 Timothy 6:16 against 1 Corinthians 15:3). The Bible itself qualifies Christ's death, "being put to death in the flesh" (1 Peter 3:18), so the section's own reply to the two-natures reading, that the Bible states these "with no 'as man'", fails for this case; and 1 Timothy 6:14–16 distinguishes the one "who alone has immortality" from "our Lord Jesus Christ", whose appearing he will display.
+
+### 7.10 (numbering after the first removal) The Bible states two propositions about what is possible for God: section removed
+- Before: "with God all things are possible" (Matthew 19:26; Luke 1:37) against "it is impossible for God to lie" (Hebrews 6:18; James 1:13).
+- Removed, with the reason: the Bible's own idiom does not use "all things are possible" for logical omnipotence. Jesus says the same of believers, "All things are possible for one who believes" (Mark 9:23), and Matthew 19:26 answers what is "impossible with man", the saving of the rich. Reading "all things" within its context is supported by the Bible's own usage, not only by making the texts agree.
+
+### 7.16 (numbering after the first removal) The Bible states two propositions about whether God can do otherwise than he has declared: section removed
+- Before: "you can do all things" (Job 42:2; Matthew 19:26) against God's being unable to do otherwise than he has declared (Isaiah 46:10, with the fixed past of the foreknowledge section).
+- Removed, with the reason: Job 42:2 joins "you can do all things" to "no purpose of yours can be thwarted", so in its own words God's power is his purposes' not failing, and keeping what he has declared is that; the case also leaned on the same reading of "all things" as the removed section above.
+- Renumbered after both removals: 7.11–7.15 are now 7.10–7.14, and 7.17–7.24 are now 7.15–7.22, with every citation updated; the plan uses the new numbers. The prose mention "answered in 7.10" was in the removed section.
