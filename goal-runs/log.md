@@ -205,7 +205,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 189. 4.16 The argument from immaterialism does not show that God exists
 - [x] 190. 4.17 The argument from change does not show that God exists
 - [x] 191. 4.18 The argument from degrees of goodness does not show that God exists
-- [ ] 192. 4.19 The argument from the information in DNA does not show that God exists
+- [x] 192. 4.19 The argument from the information in DNA does not show that God exists
 - [ ] 193. 4.20 The argument from the origin of life does not show that God exists
 - [ ] 194. 4.21 The argument from the fit of mathematics to the world does not show that God exists
 - [ ] 195. 4.22 The argument from meaning does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 191 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 192 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1263,4 +1263,7 @@ Sections done: 191 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Added P4.2, answering the Thomist reply that the regress in question is one of changers acting at once (an essentially ordered series, like hand, stick, and stone), not through time: such a series needs a first only if each thing in the world has no power of its own to change another, which has not been shown.
 
 ### 4.18 The argument from degrees of goodness does not show that God exists
+- Reviewed; no change.
+
+### 4.19 The argument from the information in DNA does not show that God exists
 - Reviewed; no change.
