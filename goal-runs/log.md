@@ -188,7 +188,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 172. 3.3 That people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it
 - [x] 173. 3.4 That people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these
 - [x] 174. 4.1 An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason
-- [ ] 175. 4.2 The cosmological argument does not show that God exists
+- [x] 175. 4.2 The cosmological argument does not show that God exists
 - [ ] 176. 4.3 The contingency argument does not show that God exists
 - [ ] 177. 4.4 The fine-tuning argument does not show that God exists
 - [ ] 178. 4.5 The design argument from living things does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 174 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 175 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1212,3 +1212,6 @@ Sections done: 174 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 4.1 An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason
 - Reviewed; no change.
+
+### 4.2 The cosmological argument does not show that God exists
+- Added P3.4: the defender's second stage, that the cause must be personal because only a free choice could give a temporal effect a timeless cause (Craig 1979), is answered: it needs a timeless cause, which the premises do not give, and that nothing but a choice could start change from a changeless state, which has not been shown.
