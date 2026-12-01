@@ -47,7 +47,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
 - [x] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
 - [x] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
-- [ ] 40. 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
+- [x] 40. 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
 - [ ] 41. 97.3 The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other
 - [ ] 42. 103.2 The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other
 
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 39 of 500. Cases removed: 17. Cases added: 0. Sources added: 39.
+Sections done: 40 of 500. Cases removed: 17. Cases added: 0. Sources added: 39.
 
 ## Open questions
 
@@ -530,6 +530,7 @@ Sections done: 39 of 500. Cases removed: 17. Cases added: 0. Sources added: 39.
 - 49.5: the Latter-day Saint reading of "the Father" in Mosiah 15 as a title of Christ (the First Presidency's exposition of 1916, and 3 Nephi 19, where Jesus prays to the Father) needs weighing against the plain reading; neither the 1916 text nor 3 Nephi 19 was checked in this run.
 - 64.2: confirm that Chandogya 3.19.1 and 6.2.1 use the same Sanskrit (asad evedam agra asit); if they do, add it to the section as a mark of plain statement.
 - 80.4 (Jain scriptures state at least one false proposition): it rests only on 80.3, whose two accounts belong to different branches. When 80.4 is reached, consider saying "the scriptures of the two branches of Jainism" so that a Svetambara or Digambara reader is not told that his own canon contradicts itself. The same holds for 72.3 (Buddhist), which rests only on the Lotus Sutra against the Pali discourses, held together only by Mahayana Buddhists.
+- Analects citations use the common modern chapter numbers (7.21, 11.12) while quoting Legge, whose own chapter numbers differ by one in places (7.20, 11.11). Decide on one scheme and say so in the note on translations before Part XII.
 
 ## Section notes
 
@@ -736,3 +737,6 @@ Sections done: 39 of 500. Cases removed: 17. Cases added: 0. Sources added: 39.
 - Before: the case rested on the Daodejing's own words and the Shiji.
 - After: new P2.4 adds an early reader who took chapter 56 as the plain reading does: the Tang poet Bai Juyi (772–846), in "Reading Laozi," asks why, if Laozi knew, he wrote five thousand words (poem and its sense confirmed; translations differ in wording, so only the confirmed line is quoted). A mark of plain statement under 2.36 (early readers).
 - Sources added: Bai Juyi, "Reading Laozi" (1).
+
+### 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
+- Reviewed; no change. Legge's wording of the Analects line is confirmed. The defender's best ground, that the Analects itself records brief words of Confucius on spirits (so "did not talk" means "did not teach on them"), is met by the Doctrine of the Mean, where he teaches on their powers at length. Note: the book cites the Analects by the common modern numbering (7.21, 11.12); Legge's own chapters are 7.20 and 11.11. Added to the open questions.
