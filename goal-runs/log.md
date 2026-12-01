@@ -467,7 +467,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 451. 93.7 We should not believe that the Dao produced all things, as the Daodejing describes it
 - [x] 452. 93.8 That people can become immortals by the arts of the Dao is unlikely
 - [x] 453. 94.1 The effects of acupuncture do not show that qi flows in channels in the body
-- [ ] 454. 94.2 That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time
+- [x] 454. 94.2 That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time
 - [ ] 455. 94.3 The common arguments for Daoism do not show that it is true, even together
 - [ ] 456. 95.1 That Daoism, as its religious schools hold it, is true is unlikely
 - [ ] 457. 95.2 A practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 454 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 455 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2054,3 +2054,6 @@ Sections done: 454 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ### 94.1 The effects of acupuncture do not show that qi flows in channels in the body
 - P3 rested on one review (Madsen et al. 2009). A defender cites Vickers et al. 2018 (39 trials, 20,827 patients), which finds acupuncture beats sham. Added it as P3.2: the gap over sham is about 0.2 SD against 0.5 over no needling, and smaller where the sham also pierces the skin; P3 now says "by more than a small amount," which both reviews support. Old P3.2 is P3.3.
+
+### 94.2 That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time
+- Reviewed; no change.
