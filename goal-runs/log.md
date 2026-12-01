@@ -296,7 +296,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 280. 30.12 The servant of Isaiah 53 does not show that the Bible's prophecies came from knowledge of the future
 - [x] 281. 30.13 The Bayesian case for the resurrection does not show that the resurrection happened
 - [x] 282. 30.14 Mentions of Jesus outside the Bible do not show that the resurrection happened
-- [ ] 283. 30.15 Embarrassing details in the Gospels do not show that their miracles happened
+- [x] 283. 30.15 Embarrassing details in the Gospels do not show that their miracles happened
 - [ ] 284. 30.16 What Jesus taught about the Bible does not show that the Bible is true
 - [ ] 285. 30.17 The argument from a revelation to a whole nation does not show that the revelation at Sinai happened
 - [ ] 286. 30.18 The argument from the unity of the Bible does not show that the Bible is from God
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 282 of 500. Cases removed: 23. Cases added: 0. Sources added: 62.
+Sections done: 283 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1538,3 +1538,6 @@ Sections done: 282 of 500. Cases removed: 23. Cases added: 0. Sources added: 62.
 
 ### 30.14 Mentions of Jesus outside the Bible do not show that the resurrection happened
 - Reviewed; no change. The 10^44 factor and the authors' refusal to set a prior (McGrew and McGrew 2009), and Origen on Josephus (Against Celsus 1.47), are cited as known.
+
+### 30.15 Embarrassing details in the Gospels do not show that their miracles happened
+- P4.1 (the satanic verses) rested on al-Tabari alone. Added Ahmed 2017 (Before Orthodoxy, Harvard), who studies about fifty early reports and finds that Muslims of 632–800 widely accepted the incident, so it is not a report of one historian alone.
