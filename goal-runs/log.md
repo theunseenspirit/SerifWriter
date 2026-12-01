@@ -33,7 +33,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 23. 34.9-removed The Quran states two propositions about changing Allah's words, one requiring the negation of the other
 - [x] 24. 34.9 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
 - [x] 25. 34.10 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
-- [ ] 26. 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
+- [x] 26. 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
 - [ ] 27. 49.3 The scriptures of the Latter-day Saints state two propositions about the many wives of David and Solomon, one requiring the negation of the other
 - [ ] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
 - [ ] 29. 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 25 of 500. Cases removed: 14. Cases added: 0. Sources added: 34.
+Sections done: 26 of 500. Cases removed: 14. Cases added: 0. Sources added: 35.
 
 ## Open questions
 
@@ -670,3 +670,8 @@ Sections done: 25 of 500. Cases removed: 14. Cases added: 0. Sources added: 34.
 - Before: answered "abrogated in recitation, kept in ruling" only with the timing of Aisha's report.
 - After: new P2.2.2 meets the defender's Quranic grounds for that teaching, "abrogate or cause be forgotten" (2:106) and "save that which Allah willeth" (87:6–7): Aisha has the verse recited as Quran at Muhammad's death, after which nothing could be abrogated, and Umar speaks of the stoning verse as revealed and liable to be missed, not withdrawn. Wording of Sahih Muslim 1452 and Bukhari 6829 confirmed on sunnah.com; Quran checked against Pickthall.
 - Sources added: Quran 2:106 and 87:6–7 (2).
+
+### 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
+- Before: cited "Muslim 2353", which on sunnah.com is a chapter of lettered variants, and P2.2.1 said the questioner asked because people "differed", which could not be confirmed.
+- After: the age report is cited as Muslim 2353a; new P2.1.2 adds the second report of fifteen years in Mecca, Muslim 2353e (both confirmed on sunnah.com). The unconfirmed "differed" clause is removed. The thirteen-year report at Bukhari 3902 ("lived as an Emigrant for ten years and then died at the age of sixty-three") is confirmed; some numberings give it as 3905.
+- Sources added: Muslim 2353e (1).

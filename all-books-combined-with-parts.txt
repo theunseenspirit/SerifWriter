@@ -4375,10 +4375,11 @@ C: Therefore, the Quran states at least one proposition about wonders and the sk
 ### 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
 P1: The hadith Sunni Islam holds sound state that Muhammad died at sixty-three: he received revelation "at the age of forty," stayed "in Mecca for thirteen years," lived "as an Emigrant for ten years and then died at the age of sixty-three." (Bukhari 3902)
 P2: The hadith Sunni Islam holds sound state that Muhammad did not die at sixty-three. (P2.1, P2.2)
-    P2.1: The hadith Sunni Islam holds sound state that Muhammad died at sixty-five: Ibn Abbas, asked how old he was at his death, said that he was sent "at the age of forty," "stayed in Mecca for fifteen years," and lived "for ten years after his migration to Medina." (Muslim 2353)
+    P2.1: The hadith Sunni Islam holds sound state that Muhammad died at sixty-five: Ibn Abbas, asked how old he was at his death, said that he was sent "at the age of forty," "stayed in Mecca for fifteen years," and lived "for ten years after his migration to Medina." (Muslim 2353a)
         P2.1.1: 40 + 13 + 10 = 63, and 40 + 15 + 10 = 65.
+        P2.1.2: Muslim's collection gives the fifteen years again, from Ibn Abbas: fifteen years in Mecca and ten in Medina. (Muslim 2353e; 2.36)
     P2.2: A man dies at one age.
-        P2.2.1: That sixty-five counts the year of his birth and the year of his death as whole years is less likely than the plain reading: the two counts, both from Ibn Abbas, differ in the years in Mecca, thirteen and fifteen, and not in how the ends are counted, and the one who asked had asked because people "differed" about it. (Bukhari 3902; Muslim 2353; 7.2)
+        P2.2.1: That sixty-five counts the year of his birth and the year of his death as whole years is less likely than the plain reading: the two counts, both from Ibn Abbas, differ in the years in Mecca, thirteen and fifteen, and not in how the ends are counted. (Bukhari 3902; Muslim 2353a; 7.2)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other. (P1, P2, P3, P4)
