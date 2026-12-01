@@ -985,3 +985,7 @@ Sections done: 101 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 106.1 The Kojiki states at least one proposition about wonders that is unlikely
 - Reviewed; no change. Amaterasu's hiding (given as the origin of the mirror), the crocodile-mother (given as the reason the way to the sea was closed), and Jingu's fleet borne by fish, with the conquest of Silla it ends in set against the Samguk Sagi. Weighed under 2.6 and the silence of other records, as the other religions' wonders are.
+
+### Cross-cutting change: "is unlikely," with the reasons beneath
+- At your request, every reply to a harmonization or rival reading that read "That X is less likely than the plain reading: [reasons]" or "That X is less likely than its negation: [reasons]" now reads "That X is unlikely." The reasons follow as a sub-premise beneath it, which carries the verse and source citations; the line itself cites the sub-premise and, where it had it, 7.2. 236 lines were changed. Where the line already had sub-premises, the new one takes the next number. Labels and all citations of them are unchanged, and the checker's counts are unchanged.
+- Two indentation slips from earlier edits (7.14, P3.2.1; 27.1, P2.4.1.1) and the order of the lines under 34.9, P2.3 were fixed at the same time.
