@@ -59,7 +59,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
 - [x] 47. 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
 - [x] 48. 17.1 The Bible states at least one proposition about the flood that is unlikely
-- [ ] 49. 18.1 The Bible states at least one proposition about Babel that is unlikely
+- [x] 49. 18.1 The Bible states at least one proposition about Babel that is unlikely
 - [ ] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
 - [ ] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
 - [ ] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 48 of 500. Cases removed: 20. Cases added: 0. Sources added: 47.
+Sections done: 49 of 500. Cases removed: 20. Cases added: 0. Sources added: 48.
 
 ## Open questions
 
@@ -786,3 +786,8 @@ Sections done: 48 of 500. Cases removed: 20. Cases added: 0. Sources added: 47.
 - After: new P2.1.6 answers that reply: the account gives the depth above the mountains and keeps it for months (Genesis 7:19–24, 8:5). New P2.2.1.1 adds a second source of a different leaning: Young and Stearley, The Bible, Rocks and Time (IVP Academic 2008), two Christian geologists at Calvin College arguing from the rock record against a recent global flood (confirmed in reviews).
 - Kept as they were: the animals' distribution (Beck 2008), Egypt (Shaw 2000; Bronk Ramsey 2010), the Y chromosome (Poznik 2013; Karmin 2015; Fu 2014), the ark (the schooner Wyoming).
 - Sources added: Young and Stearley 2008; Deuteronomy 2:25 (2).
+
+### 18.1 The Bible states at least one proposition about Babel that is unlikely
+- Before: 2 cases (one language until Babel, against Egyptian and Sumerian; all peoples from Babel, against Australia). The reply that "all the earth" can mean the nearby lands (as in Genesis 41:57) was not answered.
+- After: new P2.4.5 answers it: the people dispersed from Babel are the descendants of the eight who left the ark, "from these the people of the whole earth were dispersed" (Genesis 9:19, 10:32). Sources as cited (Allen 2013; Michalowski 2004; Bowler 2003; Tobler 2017; Malaspinas 2016; Fu 2014) were not each re-confirmed by search in this run.
+- Sources added: Genesis 41:57, 9:19 at P2.4.5 (1).
