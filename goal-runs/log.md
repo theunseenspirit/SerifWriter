@@ -276,7 +276,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 260. 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
 - [x] 261. 11.2 Checked evidence is stronger than the Bible stating a claim about the world
 - [x] 262. 12.1 By the dates of the Bible, the Exodus was about 1446 BC
-- [ ] 263. 12.2 By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier
+- [x] 263. 12.2 By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier
 - [ ] 264. 12.3 By the dates of the Bible, the flood came between about 2593 and 2243 BC
 - [ ] 265. 26.2 The writers of Matthew and Luke copied from Mark
 - [ ] 266. 29.1 The resurrection that Christianity requires is a bodily resurrection
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 262 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 263 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1476,4 +1476,7 @@ Sections done: 262 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 - Reviewed; no change.
 
 ### 12.1 By the dates of the Bible, the Exodus was about 1446 BC
+- Reviewed; no change.
+
+### 12.2 By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier
 - Reviewed; no change.
