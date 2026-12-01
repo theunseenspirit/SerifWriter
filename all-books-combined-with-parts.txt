@@ -4263,6 +4263,7 @@ P2: The Quran we have states at least one proposition about its own keeping for 
         P2.2.1: The lower text of the Sana'a palimpsest, written before AD 671, differs from the Quran we have in its words, as in 2:87, where it reads 'ala atharihi and the Quran we have reads min ba'dihi. (Sadeghi and Bergmann 2010; Sadeghi and Goudarzi 2012)
         P2.2.2: The readings of the Quran that Muslims recite differ in their letters, and not only in their vowels. (34.3, P1)
         P2.2.3: Uthman had all copies but his own burnt. (Bukhari 4987)
+            P2.2.3.1: That the forms that differed were among the seven ways in which the Quran was revealed does not make the two agree: on that reading, revealed forms of it were burnt at Uthman's order, and their words are now known only in part, which is not their being kept. (Bukhari 4992, 4987; 7.2)
         P2.2.4: If it were true, no early copy of the Quran would differ from the Quran we have in its words. (1.27)
     P2.3: The evidence for it is weaker than the evidence for its negation. (34.12; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Quran we have stating it.

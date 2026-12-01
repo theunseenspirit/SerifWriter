@@ -76,7 +76,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
 - [x] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
 - [x] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
-- [ ] 66. 41.1 The Quran we have states a proposition about its own keeping that is unlikely
+- [x] 66. 41.1 The Quran we have states a proposition about its own keeping that is unlikely
 - [ ] 67. 42.1 The Quran states a proposition about a wonder that is unlikely
 - [ ] 68. 43.1 The Quran states at least one proposition about the living world that is unlikely
 - [ ] 69. 44.1 The Quran states at least one proposition about wonders and the sky that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 65 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
+Sections done: 66 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
 
 ## Open questions
 
@@ -857,3 +857,8 @@ Sections done: 65 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
 
 ### 40.1 The Quran states at least one proposition about Jesus that is unlikely
 - Reviewed; no change. The crucifixion case rests on three independent witnesses (Tacitus, the core of Josephus's passage as most scholars hold it, Meier 1991, and Paul's letters) and answers the substitution reading; the infancy case sets the cradle speech and the clay birds against John 2:11, "the first of his signs," and their first appearance in 2nd-century and later infancy gospels.
+
+### 41.1 The Quran we have states a proposition about its own keeping that is unlikely
+- Before: answered the reading that "keeps" means "keeps from being lost," but not the reply from the hadith that the Quran was revealed "to be recited in seven different ways," so that early differences were revealed variants.
+- After: new P2.2.3.1 answers it: on that reading revealed forms were burnt at Uthman's order (Bukhari 4987) and are known now only in part, which is not their being kept. Bukhari 4992 confirmed on sunnah.com. Kept: the Sana'a palimpsest evidence (Sadeghi and Bergmann 2010; Sadeghi and Goudarzi 2012). Note: Sadeghi himself argues that the Uthmanic text is an accurate record of one early form; the section uses his work only for the differences in words, which he documents.
+- Sources added: Bukhari 4992 (1).
