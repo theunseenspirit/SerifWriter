@@ -955,3 +955,7 @@ Sections done: 93 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ### 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
 - Reviewed; no change. Jambudvipa round, 100,000 yojanas across, with Meru at its middle (Tattvartha Sutra, held by both branches), and the moving of Mahavira's embryo by Harinegamesi (a Svetambara account; the Digambaras reject it, which leaves the case standing for the Svetambara scriptures). Weighed as the other religions' cosmologies and wonders are.
+
+### Cross-cutting change: the warrant of 1.27
+- Before: 159 lines of the form "If it were true, ... would ... (1.27)" each cited 1.27 alone, though their wording is not 1.27's, against the rule that a line citing a single label matches it word for word.
+- After: each such line is now a plain premise with no citation, and the evidence line it stands under ("Evidence independent of ... supports its negation: ...") cites its own supporting lines and 1.27, keeping any sources it already cited (for example "(Dothan 1982; Feldman et al. 2019; P2.2.1; 1.27)"). The argument is unchanged; the warrant now sits on the line it warrants. The checker's wording diagnostic fell from 296 to 137.
