@@ -6884,9 +6884,10 @@ C: Therefore, that people can become immortals by the arts of the Dao is unlikel
 ### 94.1 The effects of acupuncture do not show that qi flows in channels in the body
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
 P2: The argument from acupuncture is that needling the body at points on the channels of qi eases pain, and so that qi flows in those channels, as Daoist teaching holds. (Huangdi Neijing)
-P3: That needling at the points of the channels works better than needling elsewhere, or than pretending to needle, has not been shown.
+P3: That needling at the points of the channels works better than needling elsewhere, or than pretending to needle, by more than a small amount, has not been shown.
     P3.1: A review of trials found that acupuncture had a small effect on pain that could not be told apart from bias, and that pretended needling did nearly as well. (Madsen et al. 2009)
-    P3.2: No structure that carries qi has been found in the body.
+    P3.2: A larger review, by researchers who hold acupuncture effective, found real needling better than pretended needling by about a fifth of a standard deviation, against about half of one over no needling, and the gap smaller still where the pretended needling also pierced the skin. (Vickers et al. 2018)
+    P3.3: No structure that carries qi has been found in the body.
 C: Therefore, the effects of acupuncture do not show that qi flows in channels in the body. (P1, P2, P3)
 
 ### 94.2 That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time
