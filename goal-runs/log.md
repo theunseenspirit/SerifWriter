@@ -8,7 +8,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ### Phase A: contradiction sections (A in one passage, not-A in another), every Part
 
-- [ ] 1. 7.6 The Bible is not inerrant
+- [x] 1. 7.6 The Bible is not inerrant
 - [ ] 2. 7.7 The Bible is not infallible
 - [ ] 3. 7.8 The Bible states two propositions about God's ways, one requiring the negation of the other
 - [ ] 4. 7.9 The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
@@ -517,11 +517,18 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 0 of 500. Cases removed: 0. Cases added: 0. Sources added: 0.
+Sections done: 1 of 500. Cases removed: 2. Cases added: 0. Sources added: 4.
 
 ## Open questions
 
-- The rule "a line that cites a single label matches that label's wording word for word" is applied to lines that restate an earlier result. Lines that cite a section only as the warrant for a step (as "(1.27)" after "If it were true, ...", or "(7.2)" after a reply to a harmonization) are given their local or textual citations as well, so that they no longer cite a single label. The checker's wording count is a diagnostic for this.
-- The memory note that finished work is always merged into the default branch is overridden here by this run's instruction: never merge or push.
+- The rule "a line that cites a single label matches that label's wording word for word" is applied to lines that restate an earlier result. Lines that cite a section only as the warrant for a step (as "(1.27)" after "If it were true, ...", or "(7.2)" after a reply to a harmonization) are given their local or textual citations as well, so that they no longer cite a single label. The checker's wording count (a diagnostic, not one of the three required counts) flags lines whose whole citation is one earlier label and whose wording differs from it.
 
 ## Section notes
+
+### 7.6 The Bible is not inerrant
+- Before: 34 contradiction cases, several of whose stated harmonizations went unanswered; three quotations did not match the ESV, which the book names as its edition (Genesis 2:19 "had formed", Acts 22:9 "did not understand", 2 Samuel 21:8 "Merab").
+- After: 32 cases. Replies under 7.2 added for the chagigah reading of John 18:28, the purchase in Judas's name, Matthew's compression of the ruler's words, three-hour blocks of time, the pluperfect reading of Genesis 2:19, "did not seek" as unfaithfulness in 1 Chronicles 10:14, Matthew's "acquire" for the staff, the agent reading of the centurion, the Mark 1:44 idiom for "said nothing to anyone", and Africanus's levirate solution for Jacob and Heli. The ESV's own wording and notes are now quoted where they differ from the Hebrew or Greek, and "(Hebrew text)" marks quotations of the Hebrew where the ESV follows other witnesses. P2.55.2 now matches 7.4, P1.1 word for word.
+- Sources added: Eusebius, Church History 1.7 (Africanus's letter to Aristides); Codex Bezae and Codex Washingtonianus at Mark 2:26; the ESV's textual notes at Genesis 2:19, Acts 22:9, and 2 Samuel 21:8; 1 Chronicles 20:5 (the defender's text for Elhanan).
+- Removed: the Galilee case (Matthew 28:10, 16 against Luke 24:49). Luke's own second volume spreads the appearances over forty days and puts the command "not to depart from Jerusalem" in that period (Acts 1:3–4), so the reading that Luke 24 compresses weeks is supported by more than its making the texts agree.
+- Removed: the seeing-God case (John 1:18 against Genesis 32:30 and Exodus 24:10). John's own usage makes "God" in 1:18 the Father ("not that anyone has seen the Father", John 6:46), Exodus 33:20–23 forbids seeing God's face while allowing his back, and Hosea 12:4 calls Jacob's opponent "the angel"; the plain reading does not clearly beat this.
+- Labels P2.73–P2.102 renumbered to P2.67–P2.96, and the "any one of" list rebuilt. No other section cited the renumbered labels (3569 cites P2.55–P2.57, unchanged).

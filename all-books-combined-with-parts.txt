@@ -1754,41 +1754,47 @@ C: Therefore, the Bible cannot tell us which books belong in it. (P1, P2, P3)
 
 ### 7.6 The Bible is not inerrant
 P1: A text is inerrant when it states no false proposition. (7.3, P1)
-P2: The Bible states two propositions, one requiring the negation of the other. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9, P2.10–P2.12, P2.13–P2.15, P2.16–P2.18, P2.19–P2.21, P2.22–P2.24, P2.25–P2.27, P2.28–P2.30, P2.31–P2.33, P2.34–P2.36, P2.37–P2.39, P2.40–P2.42, P2.43–P2.45, P2.46–P2.48, P2.49–P2.51, P2.52–P2.54, P2.55–P2.57, P2.58–P2.60, P2.61–P2.63, P2.64–P2.66, P2.67–P2.69, P2.70–P2.72, P2.73–P2.75, P2.76–P2.78, P2.79–P2.81, P2.82–P2.84, P2.85–P2.87, P2.88–P2.90, P2.91–P2.93, P2.94–P2.96, P2.97–P2.99, P2.100–P2.102)
+P2: The Bible states two propositions, one requiring the negation of the other. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9, P2.10–P2.12, P2.13–P2.15, P2.16–P2.18, P2.19–P2.21, P2.22–P2.24, P2.25–P2.27, P2.28–P2.30, P2.31–P2.33, P2.34–P2.36, P2.37–P2.39, P2.40–P2.42, P2.43–P2.45, P2.46–P2.48, P2.49–P2.51, P2.52–P2.54, P2.55–P2.57, P2.58–P2.60, P2.61–P2.63, P2.64–P2.66, P2.67–P2.69, P2.70–P2.72, P2.73–P2.75, P2.76–P2.78, P2.79–P2.81, P2.82–P2.84, P2.85–P2.87, P2.88–P2.90, P2.91–P2.93, P2.94–P2.96)
     P2.1: The Bible states that the Passover meal had been eaten when Jesus was crucified, since the evening before, "they prepared the Passover" and were "eating." (Mark 14:16–18, 15:25)
     P2.2: The Bible states that the Passover meal had not been eaten when Jesus was crucified, since that morning the priests kept out of the governor's headquarters so they "could eat the Passover." (John 18:28, 19:14–16)
         P2.2.1: "The Passover" in Mark 14:16 and "the Passover" in John 18:28 are the same meal, eaten on the evening the Passover lamb is sacrificed. (Mark 14:12; Exodus 12:6–8)
+        P2.2.2: The Bible uses "eat the Passover" for that meal: "prepare for you to eat the Passover," and "I have earnestly desired to eat this Passover with you." (Mark 14:12; Luke 22:15)
+        P2.2.3: That the priests meant to eat the later offerings of the feast, not the Passover meal, is less likely than the plain reading: John uses the words the Bible uses for the meal, and states that the day Jesus was handed over was "the day of Preparation of the Passover." (John 18:28, 19:14; P2.2.2; 7.2)
     P2.3: The second requires the negation of the first.
     P2.4: The Bible states that Judas acquired the Field of Blood: "this man acquired a field." (Acts 1:18–19)
     P2.5: The Bible states that Judas did not acquire the Field of Blood. (P2.5.1, P2.5.2)
         P2.5.1: The Bible states that the Field of Blood was bought after Judas died: "he went and hanged himself," and the chief priests "bought with them the potter's field." (Matthew 27:5–8)
         P2.5.2: "Acquired" is to come to own, and a man who has died does not come to own a field.
             P2.5.2.1: The field in both came to be owned through one purchase, made with the money paid to Judas. (Acts 1:18; Matthew 27:3–7)
+            P2.5.2.2: That the priests bought the field with Judas's money, and so in his name, is less likely than the plain reading: Acts tells the acquiring as Judas's own act, "this man acquired a field with the reward of his wickedness," and Matthew tells the buying as the priests' act, after Judas had died. (Acts 1:18; Matthew 27:5–7; 7.2)
     P2.6: The second requires the negation of the first.
     P2.7: The Bible states that the ruler's daughter had died when he asked Jesus to come: "has just died." (Matthew 9:18)
     P2.8: The Bible states that the ruler's daughter had not died when he asked Jesus to come: "is at the point of death." (Mark 5:23)
         P2.8.1: "At the point of death" is to be not yet dead, since only later does word come, "Your daughter is dead." (Mark 5:35)
         P2.8.2: The ruler in both is the one whose daughter Jesus raised after healing a woman with a discharge of blood on the way. (Matthew 9:18–25; Mark 5:22–42)
+        P2.8.3: That Matthew puts into the ruler's mouth the later news of the death is less likely than the plain reading: Matthew gives "My daughter has just died" as what the ruler said as he knelt, and has Jesus rise and follow him after it. (Matthew 9:18–19; 7.2)
     P2.9: The second requires the negation of the first.
     P2.10: The Bible states that Jesus was crucified at the third hour: "the third hour when they crucified him." (Mark 15:25)
     P2.11: The Bible states that Jesus was not crucified at the third hour. (P2.11.1, P2.11.2)
         P2.11.1: The Bible states that Jesus had not been handed over to be crucified at about the sixth hour: "about the sixth hour," before "he delivered him over." (John 19:14–16)
         P2.11.2: A man is crucified after he is handed over to be crucified.
             P2.11.2.1: "The third hour" and "the sixth hour" count from daybreak in both, since Mark's "sixth hour" to "ninth hour" is daylight and John counts "twelve hours in the day." (Mark 15:33–34; John 11:9)
+            P2.11.2.2: That the hours are rounded to blocks of three, so that Mark's third hour and John's sixth meet near noon, is less likely than the plain reading: Mark counts the third hour apart from the sixth, with the crucifixion at the third and the darkness "when the sixth hour had come," after the mocking. (Mark 15:25–33; 7.2)
     P2.12: The second requires the negation of the first.
     P2.13: The Bible states that David killed Goliath: "struck the Philistine and killed him." (1 Samuel 17:4, 17:50)
     P2.14: The Bible states that David did not kill Goliath. (P2.14.1, P2.14.2)
         P2.14.1: The Bible states that Elhanan killed Goliath: "struck down Goliath the Gittite." (2 Samuel 21:19)
             P2.14.1.1: "Struck down" is to kill, since those struck down "fell by the hand of ... his servants." (2 Samuel 21:22)
-            P2.14.1.2: "The brother of" in some translations of 2 Samuel 21:19 is not in the Hebrew text of the Bible we have, and if a copyist made an error there, the Bible we have still states it.
+            P2.14.1.2: "The brother of" in some translations of 2 Samuel 21:19 is taken from 1 Chronicles 20:5, which has Elhanan strike down "Lahmi the brother of Goliath," and is not in the Hebrew text of 2 Samuel 21:19 we have; if a copyist made an error there, the Bible we have still states it. (1 Chronicles 20:5)
         P2.14.2: Elhanan is not David, and Goliath was killed once.
             P2.14.2.1: Goliath in both is the man of Gath whose spear shaft was "like a weaver's beam." (1 Samuel 17:4, 17:7; 2 Samuel 21:19)
     P2.15: The second requires the negation of the first.
     P2.16: The Bible states that God made every bird before he made man: "every winged bird" on "the fifth day," and man on "the sixth day." (Genesis 1:21–31)
     P2.17: The Bible states that God did not make every bird before he made man. (P2.17.1, P2.17.2)
-        P2.17.1: The Bible states that God formed every bird after he formed man: God "formed the man," and "formed ... every bird of the heavens." (Genesis 2:7, 2:19)
+        P2.17.1: The Bible states that God formed every bird after he formed man: God "formed the man," and then, after "I will make him a helper," formed "every bird of the heavens and brought them to the man." (Genesis 2:7, 2:18–19)
             P2.17.1.1: "I will make him a helper" comes before God forms the birds, and "there was not found a helper" after, so the birds were formed for a man already formed. (Genesis 2:18–20)
-            P2.17.1.2: "Had formed" in some translations of Genesis 2:19 adds "had," which is not in the Hebrew text of the Bible we have.
+            P2.17.1.2: "Had formed" in the ESV of Genesis 2:19 is the Hebrew wayyitser, the form the account uses for each next step, as in "the LORD God formed the man," and the ESV notes the reading "And out of the ground the LORD God formed." (Genesis 2:7, 2:19)
+            P2.17.1.3: That wayyitser here looks back to birds formed before the man is less likely than the plain reading: the verse stands between "I will make him a helper" and "there was not found a helper," and tells the forming and the bringing as one act, done to find him a helper. (Genesis 2:18–20; P2.17.1.2; 7.2)
         P2.17.2: To form a bird is to make it, and a bird is made once.
             P2.17.2.1: "Every bird of the heavens" is all the birds, in both. (Genesis 1:30, 2:19)
     P2.18: The second requires the negation of the first.
@@ -1797,6 +1803,7 @@ P2: The Bible states two propositions, one requiring the negation of the other. 
         P2.20.1: "Did not seek guidance" is to not ask, not to ask in the wrong way.
         P2.20.2: "Inquired" and "seek guidance" are the same act, since each book uses both Hebrew verbs, sha'al and darash, for Saul's consulting the medium. (1 Samuel 28:7, 28:16; 1 Chronicles 10:13)
         P2.20.3: Both are about Saul's seeking guidance before he died on Mount Gilboa. (1 Samuel 28:4–8, 31:1–6; 1 Chronicles 10:1–6, 10:13)
+        P2.20.4: That "did not seek guidance from the LORD" means he did not seek the LORD faithfully is less likely than the plain reading: the verse before uses the same words for what he did instead, he "consulted a medium, seeking guidance," and the not seeking is given as the reason "the LORD put him to death." (1 Chronicles 10:13–14; 7.2)
     P2.21: The second requires the negation of the first.
     P2.22: The Bible states that Ahaziah began to reign at twenty-two: "twenty-two years old when he began to reign." (2 Kings 8:26)
     P2.23: The Bible states that Ahaziah did not begin to reign at twenty-two. (P2.23.1, P2.23.2)
@@ -1808,14 +1815,17 @@ P2: The Bible states two propositions, one requiring the negation of the other. 
     P2.25: The Bible states that Jesus allowed the twelve a staff: "except a staff." (Mark 6:8)
     P2.26: The Bible states that Jesus did not allow the twelve a staff: "Take nothing for your journey, no staff." (Luke 9:3)
         P2.26.1: The journey in both is the sending of the twelve with authority over unclean spirits, told to stay in the house they enter and to shake the dust off their feet. (Mark 6:7–11; Luke 9:1–5)
+        P2.26.2: "Take" in Mark 6:8 and "Take" in Luke 9:3 are the same Greek verb, airō.
+        P2.26.3: That Jesus forbade getting a new staff, not taking one, is less likely than the plain reading: that reading rests on Matthew's "Acquire no ... staff," and Mark and Luke use the same verb, "take," one with the staff allowed and the other with it forbidden. (Matthew 10:9–10; Mark 6:8; Luke 9:3; P2.26.2; 7.2)
     P2.27: The second requires the negation of the first.
     P2.28: The Bible states that the centurion came to Jesus himself: he "came forward to him," and Jesus said "to the centurion, 'Go.'" (Matthew 8:5, 8:13)
     P2.29: The Bible states that the centurion did not come to Jesus himself: he "sent ... elders" and "sent friends," saying, "I did not presume to come to you." (Luke 7:3, 7:6–7)
         P2.29.1: The centurion in both is the one at Capernaum who said, "I am not worthy to have you come under my roof," "say the word," and "I too am a man under authority." (Matthew 8:5–9; Luke 7:1–8)
+        P2.29.2: That Matthew tells as the centurion's own what he did through messengers is less likely than the plain reading: Luke has him say, "I did not presume to come to you," and where Matthew has Jesus answer him, "Go; let it be done for you as you have believed," Luke has "those who had been sent" return to the house. (Luke 7:7, 7:10; Matthew 8:13; 7.2)
     P2.30: The second requires the negation of the first.
     P2.31: The Bible states that the men with Saul heard the voice: "hearing the voice." (Acts 9:7)
     P2.32: The Bible states that the men with Saul did not hear the voice. (Acts 22:9)
-        P2.32.1: "Did not understand" in some translations of Acts 22:9 is the Greek verb akouō, "hear," the verb of "hearing the voice" in Acts 9:7.
+        P2.32.1: "Did not understand" in the ESV of Acts 22:9 is the Greek ouk ēkousan, "did not hear," of the verb akouō, the verb of "hearing the voice" in Acts 9:7, and the ESV notes "Or hear with understanding."
         P2.32.2: "The voice" in both is the voice that said "Saul, Saul" on the road to Damascus, and the men in both are those with him. (Acts 9:3–7, 22:6–9)
         P2.32.3: The case of "voice" does not change "hear," since Acts uses both cases for Saul's own hearing of the same words. (Acts 9:4, 22:7, 26:14)
     P2.33: The second requires the negation of the first.
@@ -1836,7 +1846,7 @@ P2: The Bible states two propositions, one requiring the negation of the other. 
     P2.39: The second requires the negation of the first.
     P2.40: The Bible states that Jehoiachin became king at eighteen: "Jehoiachin was eighteen years old when he became king." (2 Kings 24:8)
     P2.41: The Bible states that Jehoiachin did not become king at eighteen. (P2.41.1, P2.41.2)
-        P2.41.1: The Bible states that Jehoiachin became king at eight: "Jehoiachin was eight years old when he became king." (2 Chronicles 36:9)
+        P2.41.1: The Bible states that Jehoiachin became king at eight: "Jehoiachin was eight years old when he became king." (2 Chronicles 36:9, Hebrew text)
             P2.41.1.1: "Eighteen" in some translations of 2 Chronicles 36:9 is not in the Hebrew text of the Bible we have, and if a copyist made an error there, the Bible we have still states it.
         P2.41.2: A man is one age when he becomes king.
             P2.41.2.1: Both are Jehoiachin son of Jehoiakim, who reigned about three months in Jerusalem. (2 Kings 24:6–8; 2 Chronicles 36:8–9)
@@ -1847,7 +1857,8 @@ P2: The Bible states two propositions, one requiring the negation of the other. 
             P2.44.1.1: The Bible states that Abiathar was Ahimelech's son, who escaped when Ahimelech was killed. (1 Samuel 22:20)
         P2.44.2: "In the time of Abiathar the high priest" is to Abiathar being high priest then.
             P2.44.2.1: Both are the time David entered the house of God and ate "the bread of the Presence," which only the priests may eat. (Mark 2:26; 1 Samuel 21:6)
-            P2.44.2.2: That "in the time of Abiathar" means "in the passage about Abiathar" is less likely than the plain reading: the Greek epi with a high priest's name marks the time of his office, as in "during the high priesthood of Annas and Caiaphas," and the passage in 1 Samuel names Ahimelech, not Abiathar, as the priest. (Mark 2:26; Luke 3:2; 1 Samuel 21:1; 7.2)
+            P2.44.2.2: Matthew and Luke, telling the same saying, leave out "in the time of Abiathar the high priest," and so do Codex Bezae and Codex Washingtonianus of Mark. (Matthew 12:4; Luke 6:4)
+            P2.44.2.3: That "in the time of Abiathar" means "in the passage about Abiathar" is less likely than the plain reading: the Greek epi with a high priest's name marks the time of his office, as in "during the high priesthood of Annas and Caiaphas," and the passage in 1 Samuel names Ahimelech, not Abiathar, as the priest. (Mark 2:26; Luke 3:2; 1 Samuel 21:1; 7.2)
     P2.45: The second requires the negation of the first.
     P2.46: The Bible states that the Zechariah murdered "between the sanctuary and the altar" was "the son of Barachiah." (Matthew 23:35)
     P2.47: The Bible states that the Zechariah murdered "between the sanctuary and the altar" was not "the son of Barachiah." (P2.47.1, P2.47.2)
@@ -1881,12 +1892,13 @@ P2: The Bible states two propositions, one requiring the negation of the other. 
     P2.54: The second requires the negation of the first.
     P2.55: The Bible states that the women told no one: "they said nothing to anyone, for they were afraid." (Mark 16:8)
         P2.55.1: "Said nothing to anyone" is the Greek oudeni ouden eipan, "said nothing to no one."
-        P2.55.2: Mark 16:8 is the end of Mark in the oldest complete manuscripts. (7.4, P1.1)
+        P2.55.2: The oldest complete manuscripts of Mark end at 16:8, and later ones go on with 16:9–20. (7.4, P1.1)
     P2.56: The Bible states that the women told someone. (P2.56.1, P2.56.2)
         P2.56.1: The Bible states that the women told the eleven: "returning from the tomb they told all these things to the eleven and to all the rest." (Luke 24:9)
         P2.56.2: "Anyone" includes the eleven.
             P2.56.2.1: Both are the women who came to the tomb and found it empty. (Mark 16:1–8; Luke 24:1–10)
             P2.56.2.2: That they told no one on the way, and later told the eleven, is less likely than the plain reading: Mark's account ends with their silence, and Luke has them tell the eleven on "returning from the tomb." (Mark 16:8; Luke 24:9; 7.2)
+            P2.56.2.3: That "said nothing to anyone" leaves room for telling the disciples, as "say nothing to anyone, but go, show yourself to the priest" leaves room for the priest, is less likely than the plain reading: there the exception is stated, and here none is, and the silence is given its reason, "for they were afraid," after the command, "go, tell his disciples and Peter." (Mark 1:44, 16:7–8; 7.2)
     P2.57: The second requires the negation of the first.
     P2.58: The Bible states that words are written in Isaiah: "As it is written in Isaiah the prophet, 'Behold, I send my messenger before your face.'" (Mark 1:2)
         P2.58.1: Later manuscripts change "in Isaiah the prophet" to "in the prophets." (Mark 1:2)
@@ -1902,107 +1914,93 @@ P2: The Bible states two propositions, one requiring the negation of the other. 
         P2.62.2: Heli is not Jacob, and a man has one father.
             P2.62.2.1: Both are the father of Joseph, the husband of Mary, the one the people supposed to be Jesus's father.
             P2.62.2.2: Luke names Joseph, not Mary, as the son of Heli.
-            P2.62.2.3: That Luke gives Mary's line, with Heli as Joseph's father-in-law, is less likely than the plain reading: the same word, tou, "the son of," joins each name in the list to the next, from Joseph to Adam, and Luke names Joseph, not Mary, as "of the house of David." (Luke 3:23–38, 1:27; 7.2)
+            P2.62.2.3: That Jacob and Heli were half brothers, and that Jacob raised up a son to Heli, who died childless, by marrying his widow, is less likely than the plain reading: neither Gospel tells of such a marriage, the account was put forward by Julius Africanus in the 3rd century to make the two lines agree, and the two lines differ in nearly every name from David to Joseph, through Solomon in one and Nathan in the other. (Eusebius, Church History 1.7; Matthew 1:6–16; Luke 3:23–31; 7.2)
+            P2.62.2.4: That Luke gives Mary's line, with Heli as Joseph's father-in-law, is less likely than the plain reading: the same word, tou, "the son of," joins each name in the list to the next, from Joseph to Adam, and Luke names Joseph, not Mary, as "of the house of David." (Luke 3:23–38, 1:27; 7.2)
     P2.63: The second requires the negation of the first.
     P2.64: The Bible states that both men crucified with him reviled him: "Those who were crucified with him also reviled him," and "the robbers who were crucified with him also reviled him in the same way." (Mark 15:32; Matthew 27:44)
     P2.65: The Bible states that one of them did not revile him, but rebuked the other: "One of the criminals who were hanged railed at him ... But the other rebuked him." (Luke 23:39–40)
         P2.65.1: "The robbers who were crucified with him" is to both, since there were two. (Matthew 27:38)
         P2.65.2: That both reviled him at first, and one later changed, is less likely than the plain reading: neither account tells of a change, and Luke gives the rebuke as the answer to the other's railing, in the same exchange: "Do you not fear God, since you are under the same sentence of condemnation?" (Luke 23:39–40; 7.2)
     P2.66: The second requires the negation of the first.
-    P2.67: The Bible states that the eleven were sent to Galilee to see him, and went: "go and tell my brothers to go to Galilee, and there they will see me," and "the eleven disciples went to Galilee." (Matthew 28:10, 28:16)
-    P2.68: The Bible states that the eleven were not sent to Galilee to see him. (P2.68.1, P2.68.2)
-        P2.68.1: The Bible states that on the day he rose he told the eleven to stay in Jerusalem until they were clothed with power: "stay in the city until you are clothed with power from on high." (Luke 24:49)
-        P2.68.2: To go to Galilee before Pentecost is not to stay in the city until Pentecost.
-            P2.68.2.1: "Stay in the city" is said "that same hour" of the first day, in Jerusalem. (Luke 24:13, 24:33–36)
-            P2.68.2.2: "Clothed with power from on high" is to the coming of the Spirit at Pentecost, fifty days later. (Acts 1:4–5, 2:1–4)
-            P2.68.2.3: That Luke joins words spoken weeks apart into one evening is less likely than the plain reading: where Mark has the angel say, "he is going before you to Galilee. There you will see him," Luke has, "Remember how he told you, while he was still in Galilee," and Luke tells no going to Galilee. (Mark 16:7; Luke 24:6; 7.2)
+    P2.67: The Bible states that Michal had no child: "Michal the daughter of Saul had no child to the day of her death." (2 Samuel 6:23)
+    P2.68: The Bible states that Michal had a child. (P2.68.1)
+        P2.68.1: The Bible states that Michal bore five sons: "the five sons of Michal the daughter of Saul, whom she bore to Adriel." (2 Samuel 21:8, Hebrew text)
+            P2.68.1.1: "Whom she bore" is the Hebrew asher yaledah, "whom she gave birth to." (2 Samuel 21:8)
+            P2.68.1.2: "Merab" in the ESV of 2 Samuel 21:8 follows two Hebrew manuscripts and the Greek, and the ESV notes that most Hebrew manuscripts read "Michal"; if a copyist made an error there, the Bible we have still states it.
+        P2.68.2: Both are Michal the daughter of Saul.
+        P2.68.3: That she raised her sister's sons is less likely than the plain reading: "whom she bore" is yalad, the verb of giving birth, which the same book uses of a mother who bore her own son: "she bore a son, and he called his name Solomon." (2 Samuel 21:8, 12:24; 7.2)
     P2.69: The second requires the negation of the first.
-    P2.70: The Bible states that no one has ever seen God: "No one has ever seen God," and "man shall not see me and live." (John 1:18; Exodus 33:20)
-    P2.71: The Bible states that someone has seen God. (P2.71.1)
-        P2.71.1: The Bible states that men saw God: "I have seen God face to face, and yet my life has been delivered," and "they saw the God of Israel." (Genesis 32:30; Exodus 24:10)
-        P2.71.2: "Ever" is the Greek popote, "at any time." (John 1:18)
-        P2.71.3: "And yet my life has been delivered" is to Jacob having seen what men do not see and live. (Genesis 32:30; Exodus 33:20)
-        P2.71.4: That they saw a form of God, not God himself, is less likely than the plain reading: the texts mark the seeing as one that should have cost their lives, "he did not lay his hand on the chief men of the people of Israel; they beheld God," and "yet my life has been delivered," and a form that is not God would cost no one his life. (Exodus 24:11; Genesis 32:30; Exodus 33:20; 7.2)
+    P2.70: The Bible states that David took 1,700 horsemen from Hadadezer: "David took from him 1,700 horsemen, and 20,000 foot soldiers." (2 Samuel 8:4)
+    P2.71: The Bible states that David did not take 1,700 horsemen from Hadadezer. (P2.71.1, P2.71.2)
+        P2.71.1: The Bible states that David took 7,000 horsemen from Hadadezer: "David took from him 1,000 chariots, 7,000 horsemen, and 20,000 foot soldiers." (1 Chronicles 18:4)
+            P2.71.1.1: If a copyist made an error in either number, the Bible we have still states it.
+        P2.71.2: A count of 7,000 horsemen is not a count of 1,700 horsemen.
+            P2.71.2.1: Both are what David took from Hadadezer king of Zobah, in the same battle. (2 Samuel 8:3; 1 Chronicles 18:3)
     P2.72: The second requires the negation of the first.
-    P2.73: The Bible states that Michal had no child: "Michal the daughter of Saul had no child to the day of her death." (2 Samuel 6:23)
-    P2.74: The Bible states that Michal had a child. (P2.74.1)
-        P2.74.1: The Bible states that Michal bore five sons: "the five sons of Michal the daughter of Saul, whom she bore to Adriel." (2 Samuel 21:8)
-            P2.74.1.1: "Whom she bore" is the Hebrew asher yaledah, "whom she gave birth to." (2 Samuel 21:8)
-            P2.74.1.2: "Merab" in some translations of 2 Samuel 21:8 is not in the Hebrew text of the Bible we have, and if a copyist made an error there, the Bible we have still states it.
-        P2.74.2: Both are Michal the daughter of Saul.
-        P2.74.3: That she raised her sister's sons is less likely than the plain reading: "whom she bore" is yalad, the verb of giving birth, which the same book uses of a mother who bore her own son: "she bore a son, and he called his name Solomon." (2 Samuel 21:8, 12:24; 7.2)
+    P2.73: The Bible states that David killed the men of 700 chariots: "David killed of the Syrians the men of 700 chariots, and 40,000 horsemen." (2 Samuel 10:18)
+    P2.74: The Bible states that David did not kill the men of 700 chariots. (P2.74.1, P2.74.2)
+        P2.74.1: The Bible states that David killed the men of 7,000 chariots: "David killed of the Syrians the men of 7,000 chariots and 40,000 foot soldiers." (1 Chronicles 19:18)
+            P2.74.1.1: If a copyist made an error in either number, the Bible we have still states it.
+        P2.74.2: A count of 7,000 chariots is not a count of 700 chariots.
+            P2.74.2.1: Both are the same battle, in which the Syrian commander Shobach, or Shophach, died. (2 Samuel 10:18; 1 Chronicles 19:18)
     P2.75: The second requires the negation of the first.
-    P2.76: The Bible states that David took 1,700 horsemen from Hadadezer: "David took from him 1,700 horsemen, and 20,000 foot soldiers." (2 Samuel 8:4)
-    P2.77: The Bible states that David did not take 1,700 horsemen from Hadadezer. (P2.77.1, P2.77.2)
-        P2.77.1: The Bible states that David took 7,000 horsemen from Hadadezer: "David took from him 1,000 chariots, 7,000 horsemen, and 20,000 foot soldiers." (1 Chronicles 18:4)
-            P2.77.1.1: If a copyist made an error in either number, the Bible we have still states it.
-        P2.77.2: A count of 7,000 horsemen is not a count of 1,700 horsemen.
-            P2.77.2.1: Both are what David took from Hadadezer king of Zobah, in the same battle. (2 Samuel 8:3; 1 Chronicles 18:3)
+    P2.76: The Bible states that Baasha reigned from Asa's third year for twenty-four years, and that his son reigned in Asa's twenty-sixth year: "he reigned twenty-four years," and "in the twenty-sixth year of Asa ... Elah the son of Baasha began to reign." (1 Kings 15:33, 16:8)
+    P2.77: The Bible states that Baasha did not reign from Asa's third year for twenty-four years. (P2.77.1, P2.77.2)
+        P2.77.1: The Bible states that Baasha went up against Judah in Asa's thirty-sixth year: "In the thirty-sixth year of the reign of Asa, Baasha king of Israel went up against Judah." (2 Chronicles 16:1)
+            P2.77.1.1: If a copyist made an error in the number, the Bible we have still states it.
+        P2.77.2: Asa's third year and twenty-four years make Asa's twenty-sixth or twenty-seventh year the last of Baasha's reign: 3 + 24 = 27.
+            P2.77.2.1: "Of the reign of Asa" is the Hebrew le-malkhut Asa.
+            P2.77.2.2: That the thirty-sixth year is counted from the division of the kingdom, not from Asa's first year, is less likely than the plain reading: the same book counts Asa's years from his own reign in the same words, "the fifteenth year of the reign of Asa," and has him die "in the forty-first year of his reign." (2 Chronicles 15:10, 16:13; 7.2)
     P2.78: The second requires the negation of the first.
-    P2.79: The Bible states that David killed the men of 700 chariots: "David killed of the Syrians the men of 700 chariots, and 40,000 horsemen." (2 Samuel 10:18)
-    P2.80: The Bible states that David did not kill the men of 700 chariots. (P2.80.1, P2.80.2)
-        P2.80.1: The Bible states that David killed the men of 7,000 chariots: "David killed of the Syrians the men of 7,000 chariots and 40,000 foot soldiers." (1 Chronicles 19:18)
-            P2.80.1.1: If a copyist made an error in either number, the Bible we have still states it.
-        P2.80.2: A count of 7,000 chariots is not a count of 700 chariots.
-            P2.80.2.1: Both are the same battle, in which the Syrian commander Shobach, or Shophach, died. (2 Samuel 10:18; 1 Chronicles 19:18)
+    P2.79: The Bible states that they lived in Judea, and went to Nazareth only after Egypt: "going into the house, they saw the child," and "he was afraid to go there ... And he went and lived in a city called Nazareth." (Matthew 2:11, 2:22–23)
+        P2.79.1: "He was afraid to go there" is to Judea being where he meant to return. (Matthew 2:22)
+        P2.79.2: "He went and lived in a city called Nazareth" is to going there to live, not to going home. (Matthew 2:23)
+    P2.80: The Bible states that they did not go to Nazareth only after Egypt. (P2.80.1, P2.80.2)
+        P2.80.1: The Bible states that they lived in Nazareth before the birth: "Joseph also went up from Galilee, from the town of Nazareth, to Judea," and "their own town of Nazareth." (Luke 2:4, 2:39)
+        P2.80.2: To have lived in Nazareth before the birth is to have been in Nazareth before Egypt.
+            P2.80.2.1: Both are where Joseph and Mary lived before Jesus was born.
+            P2.80.2.2: That they moved to Bethlehem after the birth, and meant to stay there, is less likely than the plain reading: Luke has them go back to "their own town of Nazareth" when the purification was done, and Matthew brings in Nazareth after Egypt as a new place, "a city called Nazareth." (Luke 2:39; Matthew 2:23; 7.2)
     P2.81: The second requires the negation of the first.
-    P2.82: The Bible states that Baasha reigned from Asa's third year for twenty-four years, and that his son reigned in Asa's twenty-sixth year: "he reigned twenty-four years," and "in the twenty-sixth year of Asa ... Elah the son of Baasha began to reign." (1 Kings 15:33, 16:8)
-    P2.83: The Bible states that Baasha did not reign from Asa's third year for twenty-four years. (P2.83.1, P2.83.2)
-        P2.83.1: The Bible states that Baasha went up against Judah in Asa's thirty-sixth year: "In the thirty-sixth year of the reign of Asa, Baasha king of Israel went up against Judah." (2 Chronicles 16:1)
-            P2.83.1.1: If a copyist made an error in the number, the Bible we have still states it.
-        P2.83.2: Asa's third year and twenty-four years make Asa's twenty-sixth or twenty-seventh year the last of Baasha's reign: 3 + 24 = 27.
-            P2.83.2.1: "Of the reign of Asa" is the Hebrew le-malkhut Asa.
-            P2.83.2.2: That the thirty-sixth year is counted from the division of the kingdom, not from Asa's first year, is less likely than the plain reading: the same book counts Asa's years from his own reign in the same words, "the fifteenth year of the reign of Asa," and has him die "in the forty-first year of his reign." (2 Chronicles 15:10, 16:13; 7.2)
+    P2.82: The Bible states that after the wise men came they fled to Egypt and stayed until Herod died: "departed to Egypt and remained there until the death of Herod." (Matthew 2:14–15)
+        P2.82.1: Herod killed the boys "two years old or under, according to the time that he had ascertained from the wise men." (Matthew 2:16)
+    P2.83: The Bible states that they did not flee to Egypt and stay until Herod died. (P2.83.1, P2.83.2)
+        P2.83.1: The Bible states that when the purification was done they went home to Nazareth: "when they had performed everything according to the Law of the Lord, they returned into Galilee, to their own town of Nazareth." (Luke 2:39)
+            P2.83.1.1: The purification is forty days after the birth of a son. (Luke 2:22; Leviticus 12:2–4)
+        P2.83.2: "They returned into Galilee" follows "when they had performed everything according to the Law," with nothing told between. (Luke 2:39)
+            P2.83.2.1: That the flight to Egypt came between the purification and the return is less likely than the plain reading: Luke joins the return to the end of the purification with the Greek hos, "when," and has the parents go up to Jerusalem "every year," where Matthew has Joseph afraid to go into Judea. (Luke 2:39, 2:41; Matthew 2:22; 7.2)
     P2.84: The second requires the negation of the first.
-    P2.85: The Bible states that they lived in Judea, and went to Nazareth only after Egypt: "going into the house, they saw the child," and "he was afraid to go there ... And he went and lived in a city called Nazareth." (Matthew 2:11, 2:22–23)
-        P2.85.1: "He was afraid to go there" is to Judea being where he meant to return. (Matthew 2:22)
-        P2.85.2: "He went and lived in a city called Nazareth" is to going there to live, not to going home. (Matthew 2:23)
-    P2.86: The Bible states that they did not go to Nazareth only after Egypt. (P2.86.1, P2.86.2)
-        P2.86.1: The Bible states that they lived in Nazareth before the birth: "Joseph also went up from Galilee, from the town of Nazareth, to Judea," and "their own town of Nazareth." (Luke 2:4, 2:39)
-        P2.86.2: To have lived in Nazareth before the birth is to have been in Nazareth before Egypt.
-            P2.86.2.1: Both are where Joseph and Mary lived before Jesus was born.
-            P2.86.2.2: That they moved to Bethlehem after the birth, and meant to stay there, is less likely than the plain reading: Luke has them go back to "their own town of Nazareth" when the purification was done, and Matthew brings in Nazareth after Egypt as a new place, "a city called Nazareth." (Luke 2:39; Matthew 2:23; 7.2)
+    P2.85: The Bible states that one sign would be given, the sign of Jonah: "no sign will be given to it except the sign of Jonah." (Matthew 16:4)
+    P2.86: The Bible states that no sign at all would be given: "no sign will be given to this generation." (Mark 8:12)
+        P2.86.1: "No sign will be given" is the Greek ei dothesetai, an oath form that means no sign at all. (Mark 8:12)
+        P2.86.2: Both are Jesus's answer to the Pharisees who sought a sign from heaven, after the feeding of the four thousand. (Matthew 15:38–16:4; Mark 8:9–12)
+        P2.86.3: That Mark leaves out the exception is less likely than the plain reading: Mark gives the denial as an oath, "Truly, I say to you," which an exception would break. (Mark 8:12; 7.2)
     P2.87: The second requires the negation of the first.
-    P2.88: The Bible states that after the wise men came they fled to Egypt and stayed until Herod died: "departed to Egypt and remained there until the death of Herod." (Matthew 2:14–15)
-        P2.88.1: Herod killed the boys "two years old or under, according to the time that he had ascertained from the wise men." (Matthew 2:16)
-    P2.89: The Bible states that they did not flee to Egypt and stay until Herod died. (P2.89.1, P2.89.2)
-        P2.89.1: The Bible states that when the purification was done they went home to Nazareth: "when they had performed everything according to the Law of the Lord, they returned into Galilee, to their own town of Nazareth." (Luke 2:39)
-            P2.89.1.1: The purification is forty days after the birth of a son. (Luke 2:22; Leviticus 12:2–4)
-        P2.89.2: "They returned into Galilee" follows "when they had performed everything according to the Law," with nothing told between. (Luke 2:39)
-            P2.89.2.1: That the flight to Egypt came between the purification and the return is less likely than the plain reading: Luke joins the return to the end of the purification with the Greek hos, "when," and has the parents go up to Jerusalem "every year," where Matthew has Joseph afraid to go into Judea. (Luke 2:39, 2:41; Matthew 2:22; 7.2)
+    P2.88: The Bible states that Saul knew David and his father before the fight with Goliath: "Send me David your son," and David "became his armor-bearer," and "Saul sent to Jesse, saying, 'Let David remain in my service.'" (1 Samuel 16:19–22)
+    P2.89: The Bible states that Saul did not know David's father before the fight with Goliath. (P2.89.1, P2.89.2)
+        P2.89.1: The Bible states that at the fight with Goliath, Saul did not know whose son David was: "Abner, whose son is this youth?" and "Whose son are you, young man?" (1 Samuel 17:55–58)
+            P2.89.1.1: The oldest Greek translation leaves out 1 Samuel 17:55–58, and the Hebrew text of the Bible we have has it. (Septuagint, Codex Vaticanus)
+        P2.89.2: One who knew David's father before the fight knew at the fight whose son David was.
+            P2.89.2.1: Both are Saul and David, before David became Saul's son-in-law.
+            P2.89.2.2: That Saul asked about Jesse's standing, not his name, is less likely than the plain reading: David answers with a name and a town, "I am the son of your servant Jesse the Bethlehemite," and Abner, Saul's commander, answers, "As your soul lives, O king, I do not know." (1 Samuel 17:55, 17:58; 7.2)
     P2.90: The second requires the negation of the first.
-    P2.91: The Bible states that one sign would be given, the sign of Jonah: "no sign will be given to it except the sign of Jonah." (Matthew 16:4)
-    P2.92: The Bible states that no sign at all would be given: "no sign will be given to this generation." (Mark 8:12)
-        P2.92.1: "No sign will be given" is the Greek ei dothesetai, an oath form that means no sign at all. (Mark 8:12)
-        P2.92.2: Both are Jesus's answer to the Pharisees who sought a sign from heaven, after the feeding of the four thousand. (Matthew 15:38–16:4; Mark 8:9–12)
-        P2.92.3: That Mark leaves out the exception is less likely than the plain reading: Mark gives the denial as an oath, "Truly, I say to you," which an exception would break. (Mark 8:12; 7.2)
+    P2.91: The Bible states that Aaron died on Mount Hor: "Aaron the priest went up Mount Hor ... and died there." (Numbers 33:38)
+    P2.92: The Bible states that Aaron did not die on Mount Hor. (P2.92.1, P2.92.2)
+        P2.92.1: The Bible states that Aaron died at Moserah: "the people of Israel journeyed from Beeroth Bene-jaakan to Moserah. There Aaron died, and there he was buried." (Deuteronomy 10:6)
+        P2.92.2: Moserah is not Mount Hor, and a man dies in one place.
+            P2.92.2.1: Both are the death of Aaron, after which Eleazar his son became priest. (Numbers 20:28; Deuteronomy 10:6)
+            P2.92.2.2: The Bible lists Moseroth and Mount Hor as different camps, with six camps between them. (Numbers 33:30–37)
+            P2.92.2.3: That Moserah was the land around Mount Hor is less likely than the plain reading: both lists put Moserah before Jotbathah on the way, and Numbers puts Mount Hor after Ezion-geber and Kadesh, further on. (Deuteronomy 10:6–7; Numbers 33:30–37; 7.2)
     P2.93: The second requires the negation of the first.
-    P2.94: The Bible states that Saul knew David and his father before the fight with Goliath: "Send me David your son," and David "became his armor-bearer," and "Saul sent to Jesse, saying, 'Let David remain in my service.'" (1 Samuel 16:19–22)
-    P2.95: The Bible states that Saul did not know David's father before the fight with Goliath. (P2.95.1, P2.95.2)
-        P2.95.1: The Bible states that at the fight with Goliath, Saul did not know whose son David was: "Abner, whose son is this youth?" and "Whose son are you, young man?" (1 Samuel 17:55–58)
-            P2.95.1.1: The oldest Greek translation leaves out 1 Samuel 17:55–58, and the Hebrew text of the Bible we have has it. (Septuagint, Codex Vaticanus)
-        P2.95.2: One who knew David's father before the fight knew at the fight whose son David was.
-            P2.95.2.1: Both are Saul and David, before David became Saul's son-in-law.
-            P2.95.2.2: That Saul asked about Jesse's standing, not his name, is less likely than the plain reading: David answers with a name and a town, "I am the son of your servant Jesse the Bethlehemite," and Abner, Saul's commander, answers, "As your soul lives, O king, I do not know." (1 Samuel 17:55, 17:58; 7.2)
+    P2.94: The Bible states that the women came to the tomb after sunrise: "very early on the first day of the week, when the sun had risen, they went to the tomb." (Mark 16:2)
+        P2.94.1: "When the sun had risen" is the Greek anateilantos tou heliou. (Mark 16:2)
+    P2.95: The Bible states that the women did not come to the tomb after sunrise. (P2.95.1, P2.95.2)
+        P2.95.1: The Bible states that Mary Magdalene came to the tomb while it was dark: "Mary Magdalene came to the tomb early, while it was still dark." (John 20:1)
+            P2.95.1.1: "While it was still dark" is the Greek skotias eti ouses. (John 20:1)
+        P2.95.2: To come while it is still dark is not to come after the sun has risen.
+            P2.95.2.1: "Came to the tomb" is to reaching it, since "she saw that the stone had been taken away." (John 20:1)
+            P2.95.2.2: Mary Magdalene is among the women in Mark. (Mark 16:1)
+            P2.95.2.3: That they set out in the dark and arrived after sunrise is less likely than the plain reading: each sets its time on the coming to the tomb, with the same Greek verb, erchomai, and John has Mary see on arriving, in the dark, that the stone had been taken away. (Mark 16:2; John 20:1; 7.2)
     P2.96: The second requires the negation of the first.
-    P2.97: The Bible states that Aaron died on Mount Hor: "Aaron the priest went up Mount Hor ... and died there." (Numbers 33:38)
-    P2.98: The Bible states that Aaron did not die on Mount Hor. (P2.98.1, P2.98.2)
-        P2.98.1: The Bible states that Aaron died at Moserah: "the people of Israel journeyed from Beeroth Bene-jaakan to Moserah. There Aaron died, and there he was buried." (Deuteronomy 10:6)
-        P2.98.2: Moserah is not Mount Hor, and a man dies in one place.
-            P2.98.2.1: Both are the death of Aaron, after which Eleazar his son became priest. (Numbers 20:28; Deuteronomy 10:6)
-            P2.98.2.2: The Bible lists Moseroth and Mount Hor as different camps, with six camps between them. (Numbers 33:30–37)
-            P2.98.2.3: That Moserah was the land around Mount Hor is less likely than the plain reading: both lists put Moserah before Jotbathah on the way, and Numbers puts Mount Hor after Ezion-geber and Kadesh, further on. (Deuteronomy 10:6–7; Numbers 33:30–37; 7.2)
-    P2.99: The second requires the negation of the first.
-    P2.100: The Bible states that the women came to the tomb after sunrise: "very early on the first day of the week, when the sun had risen, they went to the tomb." (Mark 16:2)
-        P2.100.1: "When the sun had risen" is the Greek anateilantos tou heliou. (Mark 16:2)
-    P2.101: The Bible states that the women did not come to the tomb after sunrise. (P2.101.1, P2.101.2)
-        P2.101.1: The Bible states that Mary Magdalene came to the tomb while it was dark: "Mary Magdalene came to the tomb early, while it was still dark." (John 20:1)
-            P2.101.1.1: "While it was still dark" is the Greek skotias eti ouses. (John 20:1)
-        P2.101.2: To come while it is still dark is not to come after the sun has risen.
-            P2.101.2.1: "Came to the tomb" is to reaching it, since "she saw that the stone had been taken away." (John 20:1)
-            P2.101.2.2: Mary Magdalene is among the women in Mark. (Mark 16:1)
-            P2.101.2.3: That they set out in the dark and arrived after sunrise is less likely than the plain reading: each sets its time on the coming to the tomb, with the same Greek verb, erchomai, and John has Mary see on arriving, in the dark, that the stone had been taken away. (Mark 16:2; John 20:1; 7.2)
-    P2.102: The second requires the negation of the first.
 P3: A proposition and its negation cannot both be true. (1.0, A2)
 C1: So the Bible states two propositions that cannot both be true. (P2, P3)
 P4: If two propositions cannot both be true, at least one of them is not true.

@@ -121,7 +121,8 @@ for i, ln in enumerate(lines):
             ext.append((tsec, lab))
         # wording check: the trailing parenthetical cites exactly one external label and nothing else
         if m2 and par == (TRAIL.search(ln).group(1) if TRAIL.search(ln) else None):
-            if len(refs) == 1 and len(ext) == 1:
+            pure = re.fullmatch(r'\s*\d+\.\d+(\s*,\s*[PCADR]\d*(?:\.\d+)*)?\s*', par)
+            if pure and len(refs) == 1 and len(ext) == 1:
                 tsec, lab = ext[-1]
                 if tsec in sections and (lab is None or lab in sections[tsec]['labels']):
                     want = label_text(tsec, lab)
