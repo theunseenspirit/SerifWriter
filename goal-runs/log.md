@@ -86,7 +86,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 73. 52.1 The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely
 - [x] 74. 53.1 The Book of Mormon states at least one proposition about where its words came from that is unlikely
 - [x] 75. 54.1 The Pearl of Great Price states a proposition about the Book of Abraham that is unlikely
-- [ ] 76. 55.1 The Doctrine and Covenants states a proposition about what would happen that is unlikely
+- [x] 76. 55.1 The Doctrine and Covenants states a proposition about what would happen that is unlikely
 - [ ] 77. 56.1 The scriptures of the Latter-day Saints state at least one proposition about the past that is unlikely
 - [ ] 78. 57.1 The Book of Mormon states at least one proposition about wonders and the past that is unlikely
 - [ ] 79. 58.1 The scriptures of the Latter-day Saints state at least one proposition about the earth, names, and the city of Enoch that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 75 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 76 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -893,3 +893,6 @@ Sections done: 75 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 - Before: answered the "missing papyrus" view but not the "catalyst" view, the other one the church's essay sets out.
 - After: new P2.1.2 answers it from the book's own heading ("written by his own hand, upon papyrus"), which the catalyst view denies. P2.3.2 now quotes the church's essay granting that Latter-day Saint and other Egyptologists agree the characters do not match the translation (confirmed). The essay's dating of the fragments could not be confirmed here, so it is not quoted.
 - Sources added: the Gospel Topics essay on the Book of Abraham (1).
+
+### 55.1 The Doctrine and Covenants states a proposition about what would happen that is unlikely
+- Reviewed; no change. The temple "reared in this generation" (Doctrine and Covenants 84:4–5) against the temple lot in Independence; the reading of "this generation" as an age of the church is answered, and Doctrine and Covenants 124:49–51, the later release from the command, is already set out in the section.
