@@ -2180,24 +2180,7 @@ P2: The Bible states at least one command, law, or act of God that is unjust by 
 C1: So the Bible states that God commanded or did what it states is unjust. (P2)
 C: Therefore, the Bible states two propositions about God's ways, one requiring the negation of the other. (P1, C1)
 
-### 7.9 The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
-P1: The Bible states that sins are not forgiven without blood: "without the shedding of blood there is no forgiveness of sins." (Hebrews 9:22)
-    P1.1: "There is no forgiveness" is in Greek ou ginetai aphesis, "forgiveness does not come about." (Hebrews 9:22)
-    P1.2: "Almost" is in the clause about what is purified, "almost everything is purified with blood," not in the clause about forgiveness. (Hebrews 9:22)
-P2: The Bible states that sins are forgiven without blood. (P2.1, P2.2)
-    P2.1: The Bible states that a sin was forgiven by an offering of flour: "a tenth of an ephah of fine flour for a sin offering," and "he shall be forgiven." (Leviticus 5:11, 5:13)
-        P2.1.1: "He shall be forgiven" is the Hebrew venislach lo, said of the one who brings the flour. (Leviticus 5:13)
-        P2.1.2: The flour is brought when "he cannot afford two turtledoves or two pigeons," in place of the birds whose blood would be sprinkled. (Leviticus 5:9, 5:11)
-    P2.2: Flour sheds no blood.
-        P2.2.1: That the flour was burned "on the LORD's food offerings," which had blood, is less likely than the plain reading: to be burned on other offerings is not "the shedding of blood" for this sin, since the flour is itself "a sin offering," brought in place of the birds whose blood would have been sprinkled. (Leviticus 5:9–12; 7.2)
-    P2.3: If "no forgiveness" in Hebrews 9:22 is to forgiveness "under the law," the flour offering was under the law. (Hebrews 9:22; Leviticus 5:13)
-    P2.4: The Bible states it again, of a coal touching the lips: "your guilt is taken away, and your sin atoned for." (Isaiah 6:7)
-        P2.4.1: "Your sin atoned for" is the Hebrew verb kipper, the verb of "the priest shall make atonement for him" said of the flour. (Isaiah 6:7; Leviticus 5:13)
-P3: The second requires the negation of the first.
-P4: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, the Bible states two propositions about forgiveness without blood, one requiring the negation of the other. (P1, P2, P3, P4)
-
-### 7.10 The Bible states propositions about God and Jesus that cannot all be true
+### 7.9 The Bible states propositions about God and Jesus that cannot all be true
 P1: The Bible states that Jesus is God: "the Word was God," "the Word became flesh," and "My Lord and my God!" (John 1:1, 1:14, 20:28)
 P2: If Jesus is God, then what is true of God as God is true of Jesus.
     P2.1: What is true of God as God is true of whatever is God.
@@ -2237,7 +2220,7 @@ P3: The Bible states at least one proposition about God as God whose negation it
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states propositions about God and Jesus that cannot all be true. (P1, P2, P3, P4)
 
-### 7.11 The Bible states two propositions about what is possible for God, one requiring the negation of the other
+### 7.10 The Bible states two propositions about what is possible for God, one requiring the negation of the other
 P1: The Bible states that all things are possible for God: "with God all things are possible," and "nothing will be impossible with God." (Matthew 19:26; Luke 1:37)
     P1.1: "All things" is the Greek panta. (Matthew 19:26)
 P2: The Bible states that some things are impossible for God: "it is impossible for God to lie," and "God cannot be tempted with evil." (Hebrews 6:18; James 1:13)
@@ -2246,7 +2229,7 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states two propositions about what is possible for God, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 7.12 If the Bible is true, the free will defense does not explain why there is evil
+### 7.11 If the Bible is true, the free will defense does not explain why there is evil
 P1: The free will defense is that a world with free creatures is better than one without them, and that it is possible that God could prevent wrong "only by removing the possibility of moral good." (Plantinga 1974)
 P2: The free will defense explains why there is evil only if God is not able to make a world in which free creatures do good and none does wrong, and God is not able to make a world better than this one without freedom to do wrong. (P1)
     P2.1: If God is able to make a world in which free creatures do good and none does wrong, the good of freedom does not need the wrong.
@@ -2273,7 +2256,7 @@ P6: The Bible states a new world in which God's servants worship him and nothing
 C3: So, if the Bible is true, either God is able to make a world in which free creatures do good and none does wrong, or God is able to make a world better than this one without freedom to do wrong. (P6)
 C: Therefore, if the Bible is true, the free will defense does not explain why there is evil. (P2, any one of C2, C3)
 
-### 7.13 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
+### 7.12 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
 P1: The Bible states that God knows everything: "he knows everything." (1 John 3:20)
 P2: The Bible states that God does not change: "For I the LORD do not change," and "with whom there is no variation or shadow due to change." (Malachi 3:6; James 1:17)
     P2.1: That "do not change" is to God's character, not to what he knows, is less likely than the plain reading: the Bible sets God's sameness against the wearing out of heaven and earth, "You will change them like a robe, and they will pass away, but you are the same," which is a change in being, not in character. (Psalm 102:26–27; 7.2)
@@ -2286,7 +2269,7 @@ C2: So the Bible states that God knows everything, which requires that God chang
 P6: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states propositions about God's knowledge and God's changelessness that cannot both be true. (C2, P6)
 
-### 7.14 The doctrine of the Trinity states propositions that cannot all be true
+### 7.13 The doctrine of the Trinity states propositions that cannot all be true
 P1: The doctrine of the Trinity states that each of the three is God: "the Father is God, the Son is God, and the Holy Ghost is God." (Athanasian Creed)
 P2: The doctrine states that the Father is not the Son: "there is one Person of the Father, another of the Son, and another of the Holy Ghost." (Athanasian Creed)
     P2.1: "Another" is to not the same.
@@ -2302,7 +2285,7 @@ P7: A proposition and its negation cannot both be true. (1.0, A2)
     P7.1: Calling propositions a mystery does not show that they can all be true.
 C: Therefore, the doctrine of the Trinity states propositions that cannot all be true. (P4, C1, C2, P7)
 
-### 7.15 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
+### 7.14 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
 P2: The claim is that God knows, before he creates anyone, what each person would freely do in every situation, and so knows the future without causing people's free acts. (Molina 1588; Craig 1987)
 P3: That such propositions are true before the person exists has not been shown.
@@ -2313,16 +2296,16 @@ P3: That such propositions are true before the person exists has not been shown.
     P3.5: That such propositions are true with nothing making them true is less likely than its negation: what a person does is what makes true that he does it, and these propositions are held true without it only so that foreknowledge and freedom can both be true. (Adams 1977; 7.2)
 C: Therefore, the claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true. (P1, P2, P3)
 
-### 7.16 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
+### 7.15 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
 P1: The Bible states that Jesus said beforehand that Peter would deny him: "this very night, before the rooster crows, you will deny me three times." (Matthew 26:34)
     P1.1: "You will deny me" is to Peter denying him, not to Peter perhaps denying him.
-    P1.2: The Bible states that Jesus is God. (7.10, P1)
+    P1.2: The Bible states that Jesus is God. (7.9, P1)
     P1.3: The Bible states that God's words do not fail: "God is not man, that he should lie." (Numbers 23:19)
 P2: Jesus's saying it is in the past, since it was said before the rooster crowed.
     P2.1: That God knows from outside time does not put Jesus's saying it outside time.
 P3: What is in the past is fixed: no one can now make it not have happened.
     P3.1: That a past knowing of a future act is not fixed until the act is done does not make the propositions agree: Jesus's saying it is a spoken event, not only a knowing, so it was done when it was said. (William of Ockham; 7.2)
-    P3.2: That God knew it by knowing what Peter would freely do in that situation does not make the propositions agree: that God has such knowledge has not been shown, and however God came to know it, Jesus's saying it is in the past. (Molina 1588; 7.15; P2)
+    P3.2: That God knew it by knowing what Peter would freely do in that situation does not make the propositions agree: that God has such knowledge has not been shown, and however God came to know it, Jesus's saying it is in the past. (Molina 1588; 7.14; P2)
     P3.3: The Bible states that no one can reverse what God has done: "I work, and who can turn it back?" (Isaiah 43:13)
     P3.4: "Who can turn it back" is the Hebrew mi yeshivennah, the verb of "he has blessed, and I cannot revoke it." (Isaiah 43:13; Numbers 23:20)
     P3.5: Jesus's saying it is something God did. (P1.2)
@@ -2339,22 +2322,22 @@ C2: So the Bible states that Peter was able not to deny Jesus, and states what r
 P7: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states propositions about God's foreknowledge and people's choices that cannot all be true. (C2, P7)
 
-### 7.17 The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
+### 7.16 The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
 P1: The Bible states that God can do all things: "I know that you can do all things, and that no purpose of yours can be thwarted," and "with God all things are possible." (Job 42:2; Matthew 19:26)
 P2: The Bible states that God cannot do all things. (P2.1, P2.2)
     P2.1: The Bible states that God declares beforehand what he will do, and does it: "declaring the end from the beginning and from ancient times things not yet done, saying, 'My counsel shall stand, and I will accomplish all my purpose.'" (Isaiah 46:10)
         P2.1.1: The Bible states that God's words do not fail: "God is not man, that he should lie." (Numbers 23:19)
         P2.1.2: What God has declared is in the past once he has declared it.
-        P2.1.3: What is in the past is fixed: no one can now make it not have happened. (7.16, P3)
-        P2.1.4: If something fixed requires something else, no one can make the second not happen. (7.16, P5)
+        P2.1.3: What is in the past is fixed: no one can now make it not have happened. (7.15, P3)
+        P2.1.4: If something fixed requires something else, no one can make the second not happen. (7.15, P5)
         P2.1.5: So, by what the Bible states, once God has declared what he will do, God cannot do otherwise. (P2.1, P2.1.1, P2.1.2, P2.1.3, P2.1.4)
     P2.2: One who cannot do otherwise than he has declared cannot do all things.
-        P2.2.1: That "all things" leaves out doing otherwise than God has declared is less likely than the plain reading: it is the narrowing answered in 7.11, and on it a being that could do only what it had already declared could do "all things." (7.11, P2.1; 7.2)
+        P2.2.1: That "all things" leaves out doing otherwise than God has declared is less likely than the plain reading: it is the narrowing answered in 7.10, and on it a being that could do only what it had already declared could do "all things." (7.10, P2.1; 7.2)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 7.18 The Bible states propositions about God's will to save that cannot all be true
+### 7.17 The Bible states propositions about God's will to save that cannot all be true
 P1: The Bible states that God wants all people to be saved: "who desires all people to be saved," and "not wishing that any should perish." (1 Timothy 2:4; 2 Peter 3:9)
     P1.1: "All people" is to every person, since Christ "gave himself as a ransom for all." (1 Timothy 2:6)
 P2: The Bible states that God does whatever he wants: "he does all that he pleases," and "Whatever the LORD pleases, he does, in heaven and on earth." (Psalm 115:3, 135:6)
@@ -2366,7 +2349,7 @@ P4: If God does all he wants, and wants all to be saved, all are saved.
 P5: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states propositions about God's will to save that cannot all be true. (C1, P4, P5)
 
-### 7.19 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
+### 7.18 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
 P1: The Bible states two propositions about what its prophets foretold, one requiring the negation of the other. (any one of P1.1–P1.3, P1.4–P1.6, P1.7–P1.9, P1.10–P1.12)
     P1.1: The Bible states that the words were spoken of Jesus: "This was to fulfill what the Lord had spoken by the prophet, 'Out of Egypt I called my son.'" (Matthew 2:15)
         P1.1.1: "To fulfill what the Lord had spoken by the prophet" is to the words foretelling what happened to Jesus.
@@ -2405,7 +2388,7 @@ P1: The Bible states two propositions about what its prophets foretold, one requ
     P1.12: The second requires the negation of the first.
 C: Therefore, the Bible states two propositions about what its prophets foretold, one requiring the negation of the other. (P1)
 
-### 7.20 The Bible states prophecies, and states that what they foretold did not happen
+### 7.19 The Bible states prophecies, and states that what they foretold did not happen
 P1: The Bible states at least one prophecy, and states that what it foretold did not happen. (any one of P1.1–P1.3, P1.4–P1.6)
     P1.1: The Bible states that Nebuchadnezzar's army would plunder Tyre: "I will bring against Tyre from the north Nebuchadnezzar king of Babylon," and "They will plunder your riches." (Ezekiel 26:7, 26:12)
         P1.1.1: "They" in 26:12 are the army of "he" in 26:7–11, Nebuchadnezzar, whose horses trample the streets of the city. (Ezekiel 26:10–11)
@@ -2421,12 +2404,12 @@ P1: The Bible states at least one prophecy, and states that what it foretold did
     P1.6: The second requires the negation of the first.
 C: Therefore, the Bible states prophecies, and states that what they foretold did not happen. (P1)
 
-### 7.21 The Bible stating a claim about the world does not guarantee that it is true
+### 7.20 The Bible stating a claim about the world does not guarantee that it is true
 P1: The Bible states at least one false proposition. (7.6, C2)
 P2: If a text states a false proposition, its stating a claim does not guarantee that the claim is true. (2.31, P1)
 C: Therefore, the Bible stating a claim about the world does not guarantee that it is true. (P1, P2)
 
-### 7.22 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
+### 7.21 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
 P1: The Bible states at least one false proposition, including about faith or practice. (7.6, C; 7.7, C3)
 P2: A text can tell us which of its propositions are false only by stating that they are false. (2.31, P2)
 P3: The Bible does not state, of any proposition it states, that it is false.
@@ -2434,20 +2417,20 @@ C1: So the Bible cannot tell us which of its propositions are false. (P1, P2, P3
 P4: The doctrine of inerrancy cannot tell us which parts of the Bible we have are true. (7.3)
 C: Therefore, neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false. (C1, P4)
 
-### 7.23 We should determine whether what the Bible states is true from outside the Bible
+### 7.22 We should determine whether what the Bible states is true from outside the Bible
 P1: We should believe what is true. (1.3)
 P2: Believing what is true requires determining what is true. (1.5, P2)
 P3: If we should do something, then we should do what it requires. (1.0, R1)
 C1: So we should determine whether what the Bible states is true. (P1, P2, P3)
-P4: Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false. (7.22)
+P4: Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false. (7.21)
 C: Therefore, we should determine whether what the Bible states is true from outside the Bible. (C1, P4)
 
-### 7.24 We should determine whether what the Bible states is true by evidence or reason
-P1: We should determine whether what the Bible states is true from outside the Bible. (7.23)
+### 7.23 We should determine whether what the Bible states is true by evidence or reason
+P1: We should determine whether what the Bible states is true from outside the Bible. (7.22)
 P2: We can determine what is true only by evidence or reason. (1.23, C1)
 C: Therefore, we should determine whether what the Bible states is true by evidence or reason. (P1, P2)
 
-### 7.25 The Bible states a false proposition about when the end would come
+### 7.24 The Bible states a false proposition about when the end would come
 P1: The Bible states that the Son of Man would come "in clouds with great power and glory" and gather "his elect from the four winds." (Mark 13:26–27)
 P2: The Bible states that this would happen before that generation passed: "this generation will not pass away until all these things take place." (Mark 13:30)
     P2.1: "This generation" is to the people then living, since Mark uses it of Jesus's hearers: "Why does this generation seek a sign?" (Mark 8:12)
@@ -2459,7 +2442,7 @@ P3: That generation has passed.
 P4: The Son of Man has not come in clouds and gathered his elect from the four winds.
     P4.1: No one saw the elect gathered "from the ends of the earth to the ends of heaven" in AD 70. (Mark 13:27)
     P4.2: Christians who hold the Bible inerrant confess that he "will come again," and so hold that he has not yet come. (Nicene Creed)
-P5: We should determine whether what the Bible states is true by evidence or reason. (7.24)
+P5: We should determine whether what the Bible states is true by evidence or reason. (7.23)
 C: Therefore, the Bible states a false proposition about when the end would come. (P1, P2, P3, P4, P5)
 
 ## Jesus and the Law
@@ -2555,15 +2538,15 @@ C: Therefore, the Bible states prophecies that it says the LORD spoke, and state
 ## The Bible and the evidence
 
 ### 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
-P1: We should determine whether what the Bible states is true by evidence or reason. (7.24)
+P1: We should determine whether what the Bible states is true by evidence or reason. (7.23)
 P2: We should determine what is true about the world by evidence. (1.6)
 P3: Our confidence in a proposition about the world should match the strength of the evidence for it. (1.13)
 P4: We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation. (1.14)
 C: Therefore, we should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence. (P1, P2, P3, P4)
 
 ### 11.2 Checked evidence is stronger than the Bible stating a claim about the world
-P1: The Bible stating a claim about the world does not guarantee that it is true. (7.21)
-P2: Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false. (7.22)
+P1: The Bible stating a claim about the world does not guarantee that it is true. (7.20)
+P2: Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false. (7.21)
 C1: So the Bible stating a claim about the world cannot tell us whether the claim is false. (P1, P2)
 P3: Checked evidence is evidence that others have examined again, or that evidence independent of it agrees with, and that has not been shown to be mistaken. (2.32, P1)
     P3.1: Rocks, fossils, bones, genomes, inscriptions, and radiocarbon samples can be examined again by others.
@@ -3549,7 +3532,7 @@ P4: Each prophecy the Gospels report fulfilled is shown to match only by those w
         P4.3.2: Where Mark has Judas promised "money," Matthew has "thirty pieces of silver," the sum in Zechariah, and states that it fulfilled what was spoken by the prophet. (Mark 14:11; Matthew 26:15, 27:9–10; Zechariah 11:12–13)
         P4.3.3: Where Mark has wine "mixed with myrrh," Matthew has wine "mixed with gall," the word of the Greek Psalm, "they gave me gall for my food." (Mark 15:23; Matthew 27:34; Psalm 68:22, Septuagint)
     P4.4: No record independent of the Gospels tells of the two animals, the thirty pieces of silver, or the gall.
-P5: Some of the prophecies the Gospels cite were not about the future, or are not in the prophets. (7.19)
+P5: Some of the prophecies the Gospels cite were not about the future, or are not in the prophets. (7.18)
 C1: So the fulfillments in the Gospels are not evidence that the prophecies came from knowledge of the future. (P3, P4, P5)
 C: Therefore, fulfilled prophecy does not show that Christianity is true. (P1, P2, C1)
 
@@ -4088,9 +4071,9 @@ P1: The Quran states that Allah's word has gone forth that some will not believe
     P1.1: "Will not believe" is to their not believing, not to their perhaps not believing.
     P1.2: Islam requires that what Allah states is true. (34.2, P2)
 P2: Allah's word that they will not believe is in the past, since it "hath effect" before they die disbelieving.
-P3: What is in the past is fixed: no one can now make it not have happened. (7.16, P3)
+P3: What is in the past is fixed: no one can now make it not have happened. (7.15, P3)
 P4: What Allah says will happen does happen, so if Allah's word is that they will not believe, they will not believe. (P1, P1.2)
-P5: If something fixed requires something else, no one can make the second not happen. (7.16, P5)
+P5: If something fixed requires something else, no one can make the second not happen. (7.15, P5)
 C1: So once Allah's word has gone forth that they will not believe, they cannot do otherwise. (P1, P2, P3, P4, P5)
 P6: The Quran states that whoever will may believe, and holds each to account for not believing: "whosoever will, let him believe, and whosoever will, let him disbelieve. Lo! We have prepared for disbelievers Fire." (Quran 18:29)
     P6.1: "Whosoever will, let him believe" is said to all to whom "the truth from the Lord" comes. (Quran 18:29)

@@ -11,16 +11,16 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 1. 7.6 The Bible is not inerrant
 - [x] 2. 7.7 The Bible is not infallible
 - [x] 3. 7.8 The Bible states two propositions about God's ways, one requiring the negation of the other
-- [ ] 4. 7.9 The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
-- [ ] 5. 7.10 The Bible states propositions about God and Jesus that cannot all be true
-- [ ] 6. 7.11 The Bible states two propositions about what is possible for God, one requiring the negation of the other
-- [ ] 7. 7.13 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
-- [ ] 8. 7.14 The doctrine of the Trinity states propositions that cannot all be true
-- [ ] 9. 7.16 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
-- [ ] 10. 7.17 The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
-- [ ] 11. 7.18 The Bible states propositions about God's will to save that cannot all be true
-- [ ] 12. 7.19 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
-- [ ] 13. 7.20 The Bible states prophecies, and states that what they foretold did not happen
+- [x] 4. 7.9-removed The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
+- [ ] 5. 7.9 The Bible states propositions about God and Jesus that cannot all be true
+- [ ] 6. 7.10 The Bible states two propositions about what is possible for God, one requiring the negation of the other
+- [ ] 7. 7.12 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
+- [ ] 8. 7.13 The doctrine of the Trinity states propositions that cannot all be true
+- [ ] 9. 7.15 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
+- [ ] 10. 7.16 The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
+- [ ] 11. 7.17 The Bible states propositions about God's will to save that cannot all be true
+- [ ] 12. 7.18 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
+- [ ] 13. 7.19 The Bible states prophecies, and states that what they foretold did not happen
 - [ ] 14. 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
 - [ ] 15. 8.2 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
 - [ ] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
@@ -53,7 +53,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ### Phase B: cases where outside evidence counts against what a text states
 
-- [ ] 43. 7.25 The Bible states a false proposition about when the end would come
+- [ ] 43. 7.24 The Bible states a false proposition about when the end would come
 - [ ] 44. 13.1 The Bible states at least one proposition about creation that is unlikely
 - [ ] 45. 14.1 The Bible states a proposition about the sky that is unlikely
 - [ ] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
@@ -267,12 +267,12 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 251. 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
 - [ ] 252. 7.4 The Bible we have cannot tell us which of its differing readings are original
 - [ ] 253. 7.5 The Bible cannot tell us which books belong in it
-- [ ] 254. 7.12 If the Bible is true, the free will defense does not explain why there is evil
-- [ ] 255. 7.15 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
-- [ ] 256. 7.21 The Bible stating a claim about the world does not guarantee that it is true
-- [ ] 257. 7.22 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
-- [ ] 258. 7.23 We should determine whether what the Bible states is true from outside the Bible
-- [ ] 259. 7.24 We should determine whether what the Bible states is true by evidence or reason
+- [ ] 254. 7.11 If the Bible is true, the free will defense does not explain why there is evil
+- [ ] 255. 7.14 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
+- [ ] 256. 7.20 The Bible stating a claim about the world does not guarantee that it is true
+- [ ] 257. 7.21 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
+- [ ] 258. 7.22 We should determine whether what the Bible states is true from outside the Bible
+- [ ] 259. 7.23 We should determine whether what the Bible states is true by evidence or reason
 - [ ] 260. 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
 - [ ] 261. 11.2 Checked evidence is stronger than the Bible stating a claim about the world
 - [ ] 262. 12.1 By the dates of the Bible, the Exodus was about 1446 BC
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 3 of 500. Cases removed: 3. Cases added: 0. Sources added: 11.
+Sections done: 4 of 500. Cases removed: 4. Cases added: 0. Sources added: 11.
 
 ## Open questions
 
@@ -543,3 +543,8 @@ Sections done: 3 of 500. Cases removed: 3. Cases added: 0. Sources added: 11.
 - Before: 6 cases. P2.2.2 quoted Leviticus 25:46, which forbids ruling ruthlessly, as if it forbade holding Israelites as property; P2.6.4 rested only on Deuteronomy 24:16, which a defender reads as a rule for human courts that does not bind God.
 - After: 6 cases, none removed. P2.2.2 now quotes the verses that forbid it (Leviticus 25:39, 25:42). P2.6.4 adds Ezekiel 18:20, which states the rule of God's own judgment. New P2.1.3.1 answers the reply that God may take life as he wills: the command in 1 Samuel 15:3 was to human hands, which Deuteronomy 24:16 binds. P2.2.3.1 gives the Hebrew (checked in the Westminster Leningrad Codex).
 - Sources added: Leviticus 25:39, 25:42; Ezekiel 18:20 at P2.6.4 (2).
+
+### 7.9 (old numbering) The Bible states two propositions about forgiveness without blood: section removed
+- Before: a contradiction between Hebrews 9:22, "without the shedding of blood there is no forgiveness of sins," and the flour sin offering of Leviticus 5:11–13 (with Isaiah 6:7).
+- Removed, with the reason: Hebrews itself states that "it is impossible for the blood of bulls and goats to take away sins" (Hebrews 10:4) and that Christ's death redeems "the transgressions committed under the first covenant" (Hebrews 9:15). On Hebrews' own terms, then, the blood without which there is no forgiveness is finally Christ's, and the sins forgiven under the flour offering are not forgiven without it. That reading rests on Hebrews' own words, not only on making the texts agree, and the plain reading does not clearly beat it.
+- Renumbered: sections 7.10–7.25 are now 7.9–7.24, with every citation of them across the book updated (citations in parentheses and the one mention in prose, "answered in 7.10"). The plan above uses the new numbers.
