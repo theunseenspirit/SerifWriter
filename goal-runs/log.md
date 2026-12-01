@@ -99,7 +99,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 86. 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
 - [x] 87. 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
 - [x] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
-- [ ] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
+- [x] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
 - [ ] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
 - [ ] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
 - [ ] 92. 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 88 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 89 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -937,3 +937,6 @@ Sections done: 88 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
 - Reviewed; no change. The newborn's seven strides and speech, weighed under 2.6; the Lotus Sutra as the Buddha's own words, against its composition in stages from about the 1st century BC (Williams 2009) and its Chinese translation of AD 286. The second case touches only Mahayana Buddhists, who hold the Lotus Sutra; 72.2 and 72.3 treat that distinction.
+
+### 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
+- Reviewed; no change. Husk-less rice in the early world and the late appearance of the sexes (Digha Nikaya 27), each tied by the discourse to the appearing of the sun and moon or to a custom of this world (the dirt thrown at a bride), which answers the parable reading; sources as cited (Fuller et al. 2009; Butterfield 2000) were not each re-confirmed by search in this run.
