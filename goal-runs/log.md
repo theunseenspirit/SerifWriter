@@ -393,7 +393,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 377. 63.12 We should not believe that every suffering is the fruit of the sufferer's own past deeds
 - [x] 378. 63.13 That deeds bear fruit in later lives is unlikely
 - [x] 379. 63.14 The argument from the growth of the human population does not show that beings are not reborn
-- [ ] 380. 64.1 That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true
+- [x] 380. 64.1 That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true
 - [ ] 381. 64.4 The Hindu scriptures state at least one false proposition
 - [ ] 382. 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
 - [ ] 383. 69.1 The time scales of the Puranas do not show that they came from knowledge beyond their time
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 379 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
+Sections done: 380 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ## Open questions
 
@@ -1829,3 +1829,6 @@ Sections done: 379 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ### 63.14 The argument from the growth of the human population does not show that beings are not reborn
 - Reviewed; no change.
+
+### 64.1 That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true
+- P2 lacked the comma closing "as its orthodox schools hold it"; fixed.
