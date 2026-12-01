@@ -179,7 +179,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 163. 2.30 The common arguments for a religion are not evidence that it is true, even together
 - [x] 164. 2.31 If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false
 - [x] 165. 2.32 If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it
-- [ ] 166. 2.33 We should determine whether what a religious text states is true by evidence or reason
+- [x] 166. 2.33 We should determine whether what a religious text states is true by evidence or reason
 - [ ] 167. 2.34 We should believe what a religious text states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
 - [ ] 168. 2.35 If a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely
 - [ ] 169. 2.36 A mark of plain statement is evidence that a text states a proposition, and does not say it only as a figure
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 165 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 166 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1184,4 +1184,7 @@ Sections done: 165 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Each step follows from what it cites.
 
 ### 2.32 If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it
+- Reviewed; no change. Each step follows from what it cites.
+
+### 2.33 We should determine whether what a religious text states is true by evidence or reason
 - Reviewed; no change. Each step follows from what it cites.
