@@ -135,14 +135,16 @@ P1: We should determine what is true about the world by evidence. (1.6)
 P2: Determining what is true about the world by evidence requires determining by evidence how strongly to believe it.
 P3: If we should do something, then we should do what it requires. (1.0, R1)
 P4: To determine by evidence how strongly to believe a proposition is to match how strongly we believe it to the strength of the evidence for it.
-    P4.1: The strength of evidence for a proposition is how much more likely it is if the proposition is true than if it is false. (1.7)
+    P4.1: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)
+    P4.2: So the strength of evidence for a proposition is how much more likely it is if the proposition is true than if it is false. (P4.1)
 P5: Our confidence in a proposition is how strongly we believe it.
 C: Therefore, our confidence in a proposition about the world should match the strength of the evidence for it. (P1, P2, P3, P4, P5)
 
 ### 1.14 We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation
 P1: Our confidence in a proposition about the world should match the strength of the evidence for it. (1.13)
-    P1.1: The reply that we believe much without checking it, from teachers and books, is met by this: testimony is evidence when it is more likely if what it states is true than if it is false, as testimony that others have checked is. (1.7)
-    P1.2: The reply that belief in God, like the belief that there are other minds, is basic and needs no evidence holds alike for the beliefs of religions that contradict each other, which are held as basic alike, and gives no way to tell which is true. (Plantinga 2000)
+    P1.1: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)
+    P1.2: The reply that we believe much without checking it, from teachers and books, is met by this: testimony is evidence when it is more likely if what it states is true than if it is false, as testimony that others have checked is. (P1.1)
+    P1.3: The reply that belief in God, like the belief that there are other minds, is basic and needs no evidence holds alike for the beliefs of religions that contradict each other, which are held as basic alike, and gives no way to tell which is true. (Plantinga 2000)
 P2: We believe a proposition only if we are more confident in it than in its negation.
 P3: The negation of a proposition about the world is also a proposition about the world.
 C: Therefore, we should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation. (P1, P2, P3)
