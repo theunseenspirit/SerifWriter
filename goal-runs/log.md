@@ -96,7 +96,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 83. 66.1 The Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely
 - [x] 84. 67.1 The Hindu scriptures state at least one proposition about the earth, the rivers, and the flood that is unlikely
 - [x] 85. 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
-- [ ] 86. 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
+- [x] 86. 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
 - [ ] 87. 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
 - [ ] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
 - [ ] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 85 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 86 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -927,3 +927,6 @@ Sections done: 85 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
 - Reviewed; no change. Hanuman carrying the mountain, Drona from the pot, and Gandhari's hundred sons, each weighed under 2.6 and each answering the figurative reading from the text's own measures or the reason it gives for a name (2.36).
+
+### 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
+- Reviewed; no change. Sineru 84,000 leagues; the earth on water on air, with great winds as the first cause of earthquakes; the sun and moon appearing after self-luminous beings. Each is given as a premise of a teaching or an answer to a question (2.36), and the "terms of his day" reply is answered: to speak in those terms is to state what was then held.
