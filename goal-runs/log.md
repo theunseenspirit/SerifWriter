@@ -504,7 +504,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 488. 110.2 Each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe
 - [x] 489. 110.3 The arguments for the religions examined are of the same kinds, and fail for the same reasons
 - [x] 490. 110.4 We should not believe that any religion examined is true
-- [ ] 491. 110.5 That the religions examined are unlikely does not show that no religion is true
+- [x] 491. 110.5 That the religions examined are unlikely does not show that no religion is true
 - [ ] 492. 111.1 We should not believe that God exists
 - [ ] 493. 111.2 A god whose existence makes a difference in the world can be judged by evidence, and one whose existence makes none cannot
 - [ ] 494. 111.3 That a god whose existence makes a difference in the world exists is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 490 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 491 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2161,4 +2161,7 @@ Sections done: 490 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - P1–P5 said "each" religion is argued for from inner experience, prophecy, the keeping of its text, science, and miracles; the book records, for example, no argument from prophecy for Buddhism, Jainism, Daoism, Confucianism, or Shinto. Now "several," which the sections cited show; P6, on the common arguments for each, is unchanged.
 
 ### 110.4 We should not believe that any religion examined is true
+- Reviewed; no change.
+
+### 110.5 That the religions examined are unlikely does not show that no religion is true
 - Reviewed; no change.
