@@ -509,7 +509,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 493. 111.2 A god whose existence makes a difference in the world can be judged by evidence, and one whose existence makes none cannot
 - [x] 494. 111.3 That a god whose existence makes a difference in the world exists is unlikely
 - [x] 495. 112.1 We cannot know whether a god whose existence makes no difference in the world exists
-- [ ] 496. 112.2 We do not know why anything exists
+- [x] 496. 112.2 We do not know why anything exists
 - [ ] 497. 113.1 We should not believe that a god exists
 - [ ] 498. 113.2 We should not believe we know whether a god exists
 - [ ] 499. 113.3 We should be agnostic atheists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 495 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 496 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2176,4 +2176,7 @@ Sections done: 495 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 112.1 We cannot know whether a god whose existence makes no difference in the world exists
+- Reviewed; no change.
+
+### 112.2 We do not know why anything exists
 - Reviewed; no change.
