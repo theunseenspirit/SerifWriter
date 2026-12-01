@@ -462,7 +462,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 446. 92.1 A spiritual reading of the Guru Granth Sahib either holds an unlikely proposition or does not hold what Sikhism requires
 - [x] 447. 93.1 That Daoism, as its religious schools hold it, is true requires that people can become immortals by the arts of the Dao
 - [x] 448. 93.3 The Daoist scriptures state at least one false proposition
-- [ ] 449. 93.4 Checked evidence is stronger than the Daoist scriptures stating a claim about the world
+- [x] 449. 93.4 Checked evidence is stronger than the Daoist scriptures stating a claim about the world
 - [ ] 450. 93.6 That the Dao produced all things, as the Daodejing describes it, is unfalsifiable
 - [ ] 451. 93.7 We should not believe that the Dao produced all things, as the Daodejing describes it
 - [ ] 452. 93.8 That people can become immortals by the arts of the Dao is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 449 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 450 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -2038,4 +2038,7 @@ Sections done: 449 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 93.1 That Daoism, as its religious schools hold it, is true requires that people can become immortals by the arts of the Dao
+- Reviewed; no change.
+
+### 93.4 Checked evidence is stronger than the Daoist scriptures stating a claim about the world
 - Reviewed; no change.
