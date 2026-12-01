@@ -497,7 +497,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 481. 107.3 The common arguments for Shinto do not show that it is true, even together
 - [x] 482. 108.1 That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely
 - [x] 483. 108.2 A practice of Shinto that holds no proposition about the world is not judged by these arguments
-- [ ] 484. 108.3 We should not believe that Shinto, as the Kojiki and the Nihongi teach it, is true
+- [x] 484. 108.3 We should not believe that Shinto, as the Kojiki and the Nihongi teach it, is true
 - [ ] 485. 108.4 Not believing that Shinto, as the Kojiki and the Nihongi teach it, is true is neither believing nor knowing that it is false
 - [ ] 486. 108.5 What we should believe about Shinto, as the Kojiki and the Nihongi teach it, would change if the evidence changed
 - [ ] 487. 109.1 A reading of the Kojiki as myth does not hold what Shinto, as the Kojiki and the Nihongi teach it, requires
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 483 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 484 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2140,4 +2140,7 @@ Sections done: 483 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 108.2 A practice of Shinto that holds no proposition about the world is not judged by these arguments
+- Reviewed; no change.
+
+### 108.3 We should not believe that Shinto, as the Kojiki and the Nihongi teach it, is true
 - Reviewed; no change.
