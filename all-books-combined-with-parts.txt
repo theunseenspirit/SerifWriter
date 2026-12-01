@@ -5527,7 +5527,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the riv
     P2.7: The Hindu scriptures state that a fish warned Manu, "A flood will carry away all these creatures," and that the flood swept away all creatures but Manu. (Satapatha Brahmana 1.8.1)
         P2.7.1: It is given as the start of the people after it: "Through her he generated this race, which is this race of Manu." (Satapatha Brahmana 1.8.1.10; 2.36)
         P2.7.2: That the flood was in one region is less likely than the plain reading: the fish says the flood "will carry away all these creatures," and the account gives Manu, the one survivor, as the father of "this race of Manu," which no flood of one region would make him. (P2.7, P2.7.1; 7.2)
-    P2.8: Evidence independent of the Hindu scriptures supports its negation: no layer of a flood that covered the earth is found, and the peoples of the earth go back unbroken through any time it could be set. (17.1, C)
+    P2.8: Evidence independent of the Hindu scriptures supports its negation: no layer of a flood that covered the earth is found, and the peoples of the earth go back unbroken through any time it could be set. (17.1, P2.2.1, P2.8.1, P2.11.2)
         P2.8.1: If it were true, every people would descend from Manu, and one flood layer would cover the earth. (1.27)
     P2.9: The evidence for it is weaker than the evidence for its negation. (64.5; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Hindu scriptures stating it.
