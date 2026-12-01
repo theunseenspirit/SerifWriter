@@ -49,7 +49,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
 - [x] 40. 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
 - [x] 41. 97.3-removed The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other
-- [ ] 42. 103.2 The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other
+- [x] 42. 103.2 The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other
 
 ### Phase B: cases where outside evidence counts against what a text states
 
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 41 of 500. Cases removed: 18. Cases added: 0. Sources added: 39.
+Sections done: 42 of 500. Cases removed: 18. Cases added: 0. Sources added: 39.
 
 ## Open questions
 
@@ -531,6 +531,7 @@ Sections done: 41 of 500. Cases removed: 18. Cases added: 0. Sources added: 39.
 - 64.2: confirm that Chandogya 3.19.1 and 6.2.1 use the same Sanskrit (asad evedam agra asit); if they do, add it to the section as a mark of plain statement.
 - 80.4 (Jain scriptures state at least one false proposition): it rests only on 80.3, whose two accounts belong to different branches. When 80.4 is reached, consider saying "the scriptures of the two branches of Jainism" so that a Svetambara or Digambara reader is not told that his own canon contradicts itself. The same holds for 72.3 (Buddhist), which rests only on the Lotus Sutra against the Pali discourses, held together only by Mahayana Buddhists.
 - Analects citations use the common modern chapter numbers (7.21, 11.12) while quoting Legge, whose own chapter numbers differ by one in places (7.20, 11.11). Decide on one scheme and say so in the note on translations before Part XII.
+- 103.2: confirm the Nihongi's age of 127 for Jimmu in Aston's translation (Book III), which could not be reached here; reference works give 127.
 
 ## Section notes
 
@@ -746,3 +747,6 @@ Sections done: 41 of 500. Cases removed: 18. Cases added: 0. Sources added: 39.
 - Removed, with the reason: Xunzi is a Confucian philosopher, but his book is not among the classics, and 97.1 defines the religion as "Confucianism, as the classics teach it." A well-read defender of that Confucianism answers that Xunzi's naturalistic Heaven is one thinker's dissent from the classics, not the classics contradicting themselves; the same standard is applied to the other religions, whose contradictions are drawn from texts the religion holds as scripture.
 - Fixed while renumbering: the aggregate section (now 97.3) cited "(any one of 96.2, 97.3)", and 96.2 is a Daoism section, not a contradiction in the Confucian texts. Its P1 now states 97.2's conclusion word for word, with P1.1 (1.0, A2). 102.1, P1 cited the removed section for Xunzi's view and now cites Xunzi 17 directly, with his words.
 - Renumbered: 97.4–97.7 are now 97.3–97.6, with every citation updated.
+
+### 103.2 The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other
+- Reviewed; no change. The Kojiki's 137 years is confirmed in Chamberlain's translation. The Nihongi's 127 is the figure reference works give for it; Aston's wording could not be reached here, so it is added to the open questions. The reply that the two count years differently is answered as it stands.
