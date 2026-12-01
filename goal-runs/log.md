@@ -398,7 +398,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 382. 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
 - [x] 383. 69.1 The time scales of the Puranas do not show that they came from knowledge beyond their time
 - [x] 384. 69.2 The figure of Sayana does not show that the Vedas knew the speed of light
-- [ ] 385. 69.3 The argument that the Vedas have no author does not show that what they state is true
+- [x] 385. 69.3 The argument that the Vedas have no author does not show that what they state is true
 - [ ] 386. 69.4 The keeping of the Vedas word for word does not show that what they state is true
 - [ ] 387. 69.5 An experience in meditation that the self is Brahman is not evidence that it is
 - [ ] 388. 69.6 The shoals between India and Sri Lanka do not show that the Ramayana is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 384 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
+Sections done: 385 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ## Open questions
 
@@ -1843,4 +1843,7 @@ Sections done: 384 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 - Reviewed; no change.
 
 ### 69.2 The figure of Sayana does not show that the Vedas knew the speed of light
+- Reviewed; no change.
+
+### 69.3 The argument that the Vedas have no author does not show that what they state is true
 - Reviewed; no change.
