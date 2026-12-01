@@ -383,7 +383,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 367. 63.2 That scriptures state that beings are reborn is not evidence that they are
 - [x] 368. 63.3 Reports of memories of past lives are not evidence that beings are reborn
 - [x] 369. 63.4 The argument from the kinds of causes does not show that beings are reborn
-- [ ] 370. 63.5 The argument from prodigies does not show that beings are reborn
+- [x] 370. 63.5 The argument from prodigies does not show that beings are reborn
 - [ ] 371. 63.6 The argument from birthmarks does not show that beings are reborn
 - [ ] 372. 63.7 The argument from justice does not show that beings are reborn
 - [ ] 373. 63.8 The argument from phobias does not show that beings are reborn
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 369 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 370 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1798,4 +1798,7 @@ Sections done: 369 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 - Reviewed; no change.
 
 ### 63.4 The argument from the kinds of causes does not show that beings are reborn
+- Reviewed; no change.
+
+### 63.5 The argument from prodigies does not show that beings are reborn
 - Reviewed; no change.
