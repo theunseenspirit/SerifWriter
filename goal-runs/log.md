@@ -10,7 +10,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 - [x] 1. 7.6 The Bible is not inerrant
 - [x] 2. 7.7 The Bible is not infallible
-- [ ] 3. 7.8 The Bible states two propositions about God's ways, one requiring the negation of the other
+- [x] 3. 7.8 The Bible states two propositions about God's ways, one requiring the negation of the other
 - [ ] 4. 7.9 The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
 - [ ] 5. 7.10 The Bible states propositions about God and Jesus that cannot all be true
 - [ ] 6. 7.11 The Bible states two propositions about what is possible for God, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 2 of 500. Cases removed: 3. Cases added: 0. Sources added: 9.
+Sections done: 3 of 500. Cases removed: 3. Cases added: 0. Sources added: 11.
 
 ## Open questions
 
@@ -538,3 +538,8 @@ Sections done: 2 of 500. Cases removed: 3. Cases added: 0. Sources added: 9.
 - After: 11 cases. Romans 4:2–5 is now quoted whole. Replies under 7.2 added for "justified" as "shown righteous" in James, the relative-negation reading of Jeremiah 7:22, the permissive reading of 1 Kings 22, and the "handed over to their own statutes" reading of Ezekiel 20:25. "Visiting" iniquity is tied to paqad as punishment (Exodus 32:34). Ezekiel 20:26 is shown to repeat the Hebrew words of the law of the firstborn, Exodus 13:12 (checked in the Westminster Leningrad Codex), and the masculine chuqqim of 20:25 is the word Ezekiel uses for "my statutes" (11:12, 36:27), which answers the masculine/feminine argument of Hahn and Bergsma (JBL 123, 2004).
 - Sources added: Exodus 32:34; Exodus 13:12 (Hebrew); Amos 5:25; Ezekiel 14:9; James 2:23–24 (5 primary texts).
 - Removed: the forgiveness case (Colossians 2:13–14 against Matthew 18:32–35). Its first proposition, that forgiveness "cannot be revoked", is the book's inference from a past act, not something Colossians states, and Christian traditions that hold forgiveness can be lost read Colossians without it; the case did not survive a defender's reading. P3.25–P3.48 renumbered to P3.21–P3.44; no other section cited them.
+
+### 7.8 The Bible states two propositions about God's ways, one requiring the negation of the other
+- Before: 6 cases. P2.2.2 quoted Leviticus 25:46, which forbids ruling ruthlessly, as if it forbade holding Israelites as property; P2.6.4 rested only on Deuteronomy 24:16, which a defender reads as a rule for human courts that does not bind God.
+- After: 6 cases, none removed. P2.2.2 now quotes the verses that forbid it (Leviticus 25:39, 25:42). P2.6.4 adds Ezekiel 18:20, which states the rule of God's own judgment. New P2.1.3.1 answers the reply that God may take life as he wills: the command in 1 Samuel 15:3 was to human hands, which Deuteronomy 24:16 binds. P2.2.3.1 gives the Hebrew (checked in the Westminster Leningrad Codex).
+- Sources added: Leviticus 25:39, 25:42; Ezekiel 18:20 at P2.6.4 (2).
