@@ -103,7 +103,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
 - [x] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
 - [x] 92. 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
-- [ ] 93. 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
+- [x] 93. 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
 - [ ] 94. 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
 - [ ] 95. 89.1 The Guru Granth Sahib states a proposition about a wonder that is unlikely
 - [ ] 96. 93.5 The Daoist scriptures state a proposition about long life that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 92 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
+Sections done: 93 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -952,3 +952,6 @@ Sections done: 92 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ### 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
 - Reviewed; no change. Rishabha teaching writing uncountable years before Mahavira, against the invention of writing about 3200 BC; the Kalpa Sutra dating itself 84,950 years after Arishtanemi, against the first towns about 10,000 years ago. Each answers the 'other reckoning' reading from the Kalpa Sutra's own like dating from Mahavira and Parshva.
+
+### 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
+- Reviewed; no change. Jambudvipa round, 100,000 yojanas across, with Meru at its middle (Tattvartha Sutra, held by both branches), and the moving of Mahavira's embryo by Harinegamesi (a Svetambara account; the Digambaras reject it, which leaves the case standing for the Svetambara scriptures). Weighed as the other religions' cosmologies and wonders are.
