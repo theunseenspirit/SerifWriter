@@ -356,7 +356,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 340. 48.3 That the hadith are not the Quran does not change what the Quran states
 - [x] 341. 48.4 That the scriptures before the Quran were changed does not make the Quran stating a claim stronger evidence than checked evidence
 - [x] 342. 48.5 That those who study the history of the Quran are not all Muslims does not change whether what they find is true
-- [ ] 343. 49.1 That the religion of the Latter-day Saints is true requires that the Book of Mormon is a true record of peoples who lived in the Americas
+- [x] 343. 49.1 That the religion of the Latter-day Saints is true requires that the Book of Mormon is a true record of peoples who lived in the Americas
 - [ ] 344. 49.2 The Book of Mormon we have cannot tell us which of its readings are original
 - [ ] 345. 49.7 The scriptures of the Latter-day Saints state at least one false proposition
 - [ ] 346. 49.8 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 342 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
+Sections done: 343 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 
 ## Open questions
 
@@ -1717,4 +1717,7 @@ Sections done: 342 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 - P2.3 said Codex Sinaiticus was copied "three centuries before Muhammad"; it dates to the mid-4th century, about two and a half centuries before his preaching. Now "more than two centuries."
 
 ### 48.5 That those who study the history of the Quran are not all Muslims does not change whether what they find is true
+- Reviewed; no change.
+
+### 49.1 That the religion of the Latter-day Saints is true requires that the Book of Mormon is a true record of peoples who lived in the Americas
 - Reviewed; no change.
