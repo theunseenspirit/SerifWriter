@@ -535,6 +535,7 @@ Sections done: 264 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 - 39.1, the Mary case (now P2.4–P2.6): weigh it against the reading of the Quran's charges as deliberate polemical exaggeration (as some scholars of the Quran and the Bible argue), on which 5:116 would not report what Christians held; not checked in this run.
 - 59.1, P3: whether "one who translates by the power of God would not give a modern hoax as the history of an ancient man, by whatever means he read it" holds against the Latter-day Saint teaching that a prophet speaks as a prophet only at some times; if not, the section should say what weight the evidence has on that teaching.
 - 73.2, the five-hundred-years case: weigh the reading of saddhamma as the realization of the teaching (its fruits in practice), on which its decline is not the end of its being taught; scholarship on the decline prophecies (for example Nattier 1991) was not checked in this run.
+- 12.3: the Septuagint's chronology of Genesis 5 and 11 (larger ages at fathering, and an added Cainan in 11:12–13) puts the flood several centuries earlier than the Hebrew text does. The Orthodox churches use it. The cases dated by 12.3 (17.1, P2.7–P2.9 on Egypt; 18.1 on Babel; 57.1 on the tower) should be checked against it; the exact Septuagint totals were not confirmed in this run, so nothing was added to the book.
 
 ## Section notes
 
