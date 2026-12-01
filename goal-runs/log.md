@@ -248,7 +248,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 232. 5.4 That a God who is all-good, all-powerful, and wants all people to believe in him exists is unlikely
 - [x] 233. 5.5 That the mind depends on the brain is evidence that the mind does not survive death
 - [x] 234. 5.6 The argument from the inconceivability of one's own annihilation does not show that the mind survives death
-- [ ] 235. 5.7 The design argument, if it showed a designer, would show one unlike God
+- [x] 235. 5.7 The design argument, if it showed a designer, would show one unlike God
 - [ ] 236. 5.8 The contrast theodicy does not explain the suffering in the world
 - [ ] 237. 5.9 The arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God
 - [ ] 238. 5.10 The soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 234 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 235 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1392,4 +1392,7 @@ Sections done: 234 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 5.6 The argument from the inconceivability of one's own annihilation does not show that the mind survives death
+- Reviewed; no change.
+
+### 5.7 The design argument, if it showed a designer, would show one unlike God
 - Reviewed; no change.
