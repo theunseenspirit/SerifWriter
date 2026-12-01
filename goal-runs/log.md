@@ -101,7 +101,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
 - [x] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
 - [x] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
-- [ ] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
+- [x] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
 - [ ] 92. 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
 - [ ] 93. 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
 - [ ] 94. 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 90 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 91 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -943,3 +943,9 @@ Sections done: 90 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
 - Reviewed; no change. Psychic powers (with the rule given after Pindola's display, Cullavagga 5.8), the galaxy shaking at the birth, the thousandfold world system of suns circling Sinerus, and future lifespans of 80,000 years. The last is a statement about the future, which the section weighs by what is known of the limits of human ageing (Dong, Milholland, and Vijg 2016), not by its not having happened yet, which would prove nothing (as 28.1, P2.7.5 notes for the Bible).
+
+### 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
+- Before: 3 cases (two suns and two moons; Rishabha's life of 8,400,000 purvas; water, earth, fire, and wind as bodies of living beings).
+- After: 2 cases.
+- Removed: the water-bodies case. It argued both that the lives in water and fire are of a kind no instrument can find, so unfalsifiable (P2.7.2–P2.7.3, citing 1.22), and that microscopes and chemistry show none (P2.8). The two do not fit: if nothing would be different were the proposition false, then nothing found is more likely on its negation, and it cannot be shown unlikely by evidence (1.7, 1.22). A Jain defender holds exactly the first: the one-sensed water-bodied beings are not cells. The proposition belongs with the unfalsifiable claims, which 85.1 and the sections after it can weigh under 1.22, not with the unlikely ones.
+- Kept: the two suns (Surya Prajnapti, a Svetambara text, with the Tattvartha Sutra, which both branches hold, for the days and nights) and Rishabha's lifespan.
