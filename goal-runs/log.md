@@ -71,7 +71,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 58. 27.1 The Bible states at least one proposition about wonders that is unlikely
 - [x] 59. 28.1 The Bible states at least one proposition about what would happen that is unlikely
 - [x] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
-- [ ] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
+- [x] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
 - [ ] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
 - [ ] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
 - [ ] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 60 of 500. Cases removed: 20. Cases added: 0. Sources added: 55.
+Sections done: 61 of 500. Cases removed: 20. Cases added: 0. Sources added: 56.
 
 ## Open questions
 
@@ -837,3 +837,7 @@ Sections done: 60 of 500. Cases removed: 20. Cases added: 0. Sources added: 55.
 
 ### 35.1 The Quran states at least one proposition about creation that is unlikely
 - Reviewed; no change. Four cases (all people from a single soul and its mate; the first man made directly from clay; the earth before the heaven and its lamps; the fluid issuing from between the backbone and the ribs), each the counterpart of a Bible case kept in 13.1 or answered the same way, so that the two scriptures are held to the same standard. The 41:9–12 case keeps its temporal reading for the reason given in 34.5: the works are counted in days. Quotations checked against Pickthall.
+
+### 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
+- Reviewed; one addition. The hadith cited are confirmed on sunnah.com: Muslim 2229 (shooting stars shot at jinn who eavesdrop, not for anyone's birth or death) and Abu Dawud 4002 ("It sets in a spring of warm water"); P2.10.5 now notes that al-Albani graded the chain of Abu Dawud 4002 sound. Some Muslim scholars prefer the version in which the sun prostrates beneath the Throne; that version does not help the defense of 18:86. Four cases kept (the sky held from falling; shooting stars as missiles at devils; mountains set so the earth does not shake; the sun setting in a muddy spring).
+- Sources added: al-Albani's grading of Abu Dawud 4002 (1).
