@@ -258,7 +258,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 242. 6.2 Asking what made God does not show that no God exists
 - [x] 243. 6.3 The transcendental argument for the nonexistence of God does not show that no God exists
 - [x] 244. 6.4 The argument that talk of God is meaningless does not show that "God exists" is neither true nor false
-- [ ] 245. 6.5 The argument that human life is absurd does not show that no God exists
+- [x] 245. 6.5 The argument that human life is absurd does not show that no God exists
 - [ ] 246. 6.6 The argument that a God who needs nothing would have no reason to act does not show that no God exists
 - [ ] 247. 6.7 That many people testify that they do not believe in God does not show that no God exists
 - [ ] 248. 6.8 That most religions of the past came to be held false does not show that the religions of today are false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 244 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 245 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1422,4 +1422,7 @@ Sections done: 244 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. The book holds the arguments against God to the same test as those for God: each is found not to show its conclusion where its premises have not been shown.
 
 ### 6.4 The argument that talk of God is meaningless does not show that "God exists" is neither true nor false
+- Reviewed; no change. The book holds the arguments against God to the same test as those for God: each is found not to show its conclusion where its premises have not been shown.
+
+### 6.5 The argument that human life is absurd does not show that no God exists
 - Reviewed; no change. The book holds the arguments against God to the same test as those for God: each is found not to show its conclusion where its premises have not been shown.
