@@ -266,7 +266,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 250. 7.2 A harmonization supported only by its making a text agree is less likely than the text's plain reading
 - [x] 251. 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
 - [x] 252. 7.4 The Bible we have cannot tell us which of its differing readings are original
-- [ ] 253. 7.5 The Bible cannot tell us which books belong in it
+- [x] 253. 7.5 The Bible cannot tell us which books belong in it
 - [ ] 254. 7.10 If the Bible is true, the free will defense does not explain why there is evil
 - [ ] 255. 7.13 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
 - [ ] 256. 7.18 The Bible stating a claim about the world does not guarantee that it is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 252 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 253 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1446,4 +1446,7 @@ Sections done: 252 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 - P3.1 rested on one scholar (Ehrman 2005). New P3.1.1 adds a second of a different leaning: Daniel Wallace, an evangelical textual critic, puts the variants near 400,000 against about 138,000 words (confirmed from his 2013 post and Mounce's account), while holding that most do not change the sense, which the line reports too.
 
 ### 7.4 The Bible we have cannot tell us which of its differing readings are original
+- Reviewed; no change.
+
+### 7.5 The Bible cannot tell us which books belong in it
 - Reviewed; no change.
