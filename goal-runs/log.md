@@ -57,7 +57,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 44. 13.1 The Bible states at least one proposition about creation that is unlikely
 - [x] 45. 14.1 The Bible states a proposition about the sky that is unlikely
 - [x] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
-- [ ] 47. 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
+- [x] 47. 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
 - [ ] 48. 17.1 The Bible states at least one proposition about the flood that is unlikely
 - [ ] 49. 18.1 The Bible states at least one proposition about Babel that is unlikely
 - [ ] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 46 of 500. Cases removed: 19. Cases added: 0. Sources added: 44.
+Sections done: 47 of 500. Cases removed: 20. Cases added: 0. Sources added: 45.
 
 ## Open questions
 
@@ -772,3 +772,11 @@ Sections done: 46 of 500. Cases removed: 19. Cases added: 0. Sources added: 44.
 - After: 2 cases.
 - Removed: the mustard seed. The case rested on "of all the seeds on earth" naming the whole earth, but the Greek of Mark 4:31 uses the same words, epi tēs gēs, twice in the verse, first of the seed "when sown on the ground," so the seeds compared are the seeds sown in the ground; and Matthew 13:32 sets the grown plant against "the garden plants," ta lachana, which gives the class compared (Greek checked in SBLGNT). On that better-supported reading the orchid evidence does not touch the case. P2.7–P2.9 renumbered to P2.4–P2.6; no other section cited them.
 - Kept: the hare (Hirakawa 2001 on coprophagy; the Septuagint's dasypous) and the serpent's food (Isaiah 65:25 gives dust in a list of animals' diets beside "the lion shall eat straw like the ox").
+
+### 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
+- Before: 4 cases (Jacob's striped sticks; a demon causing a boy's seizures; a demon causing blindness and muteness; prayer in faith healing the sick).
+- After: 3 cases.
+- Removed: Jacob's sticks (Genesis 30:37–43). The case leaned on the ESV's "and so" in 30:39, but the Hebrew is only "and," vattelad'na (checked in the Westminster Leningrad Codex), so the narrator reports the order of events without stating that the sticks caused them; and the account itself gives the cause in God's words in Jacob's dream: the males that mated "were striped, spotted, and mottled, for I have seen all that Laban is doing to you" (Genesis 31:10–12). On that better-supported reading the sticks are Jacob's practice, not the text's account of heredity, and the genetics evidence does not touch it.
+- Added: new P2.1.5 (seizures) answers the reply that the Bible counts only some seizures as demonic (Matthew 4:24 lists them apart): Matthew uses the same word, selēniazetai, of this boy and ties the end of his seizures to the demon's leaving (Greek checked in SBLGNT).
+- Labels P2.4–P2.12 renumbered to P2.1–P2.9; no other section cited them.
+- Sources added: Matthew 4:24 and the Greek of 17:15 (1).
