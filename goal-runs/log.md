@@ -450,7 +450,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 434. 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
 - [x] 435. 87.4 The Guru Granth Sahib states at least one false proposition
 - [x] 436. 87.5 Checked evidence is stronger than the Guru Granth Sahib stating a claim about the world
-- [ ] 437. 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
+- [x] 437. 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
 - [ ] 438. 90.2 The count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time
 - [ ] 439. 90.3 The stories of Guru Nanak's wonders do not show that Sikhism is true
 - [ ] 440. 90.4 The common arguments for Sikhism do not show that it is true, even together
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 438 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 439 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -2005,4 +2005,7 @@ Sections done: 438 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - P1.2 dated the adding of Guru Tegh Bahadur's hymns to "about 1704"; the date is disputed (tradition puts it at Damdama about 1706, Mann finds them in copies of the 1680s). Now states only what is certain: his hymns, he having died in 1675, are not in the Adi Granth of 1604 and are in the text we have.
 
 ### 87.5 Checked evidence is stronger than the Guru Granth Sahib stating a claim about the world
+- Reviewed; no change.
+
+### 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
 - Reviewed; no change.
