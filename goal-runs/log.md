@@ -303,7 +303,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 287. 30.19 Claims that the Bible foretold modern science are not evidence that it is from God
 - [x] 288. 30.20 The common arguments for Christianity do not show that it is true, even together
 - [x] 289. 31.1 On both conservative and liberal readings of the Bible, that Christianity is true is unlikely
-- [ ] 290. 31.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
+- [x] 290. 31.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
 - [ ] 291. 31.3 A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires
 - [ ] 292. 32.1 We should not believe that Christianity is true
 - [ ] 293. 32.2 Not believing that Christianity is true is neither believing nor knowing that it is false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 289 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 290 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1558,4 +1558,7 @@ Sections done: 289 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 - Reviewed; no change. Premises follow from what they cite; counts (Guru Granth Sahib contributors, canon sizes) and the Franklin–Folger chart are already sourced.
 
 ### 31.1 On both conservative and liberal readings of the Bible, that Christianity is true is unlikely
+- Reviewed; no change. Each line follows from what it cites.
+
+### 31.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
 - Reviewed; no change. Each line follows from what it cites.
