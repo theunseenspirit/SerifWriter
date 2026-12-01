@@ -286,7 +286,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 270. 30.2 The creed in 1 Corinthians 15 does not show that the resurrection happened
 - [x] 271. 30.3 The trilemma does not show that Jesus is God
 - [x] 272. 30.4 Fulfilled prophecy does not show that Christianity is true
-- [ ] 273. 30.5 The argument from the women at the tomb does not show that the resurrection happened
+- [x] 273. 30.5 The argument from the women at the tomb does not show that the resurrection happened
 - [ ] 274. 30.6 Undesigned coincidences do not show that the miracles of the Gospels happened
 - [ ] 275. 30.7 The argument from the apostles' deaths does not show that the resurrection happened
 - [ ] 276. 30.8 The Shroud of Turin does not show that the resurrection happened
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 272 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 273 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1507,4 +1507,7 @@ Sections done: 272 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 - P3.1 and P3.2 called the legend and sincere-mistake options "a fourth possibility" and "a fifth possibility"; they now say what the argument needs, that it does not rule them out (P3.3), so the case does not rest on calling anything merely possible.
 
 ### 30.4 Fulfilled prophecy does not show that Christianity is true
+- Reviewed; no change. Each premise follows from what it cites; the copied-from-Mark changes (donkey and colt, thirty pieces of silver, gall) are already cited to the Gospel texts.
+
+### 30.5 The argument from the women at the tomb does not show that the resurrection happened
 - Reviewed; no change. Each premise follows from what it cites; the copied-from-Mark changes (donkey and colt, thirty pieces of silver, gall) are already cited to the Gospel texts.
