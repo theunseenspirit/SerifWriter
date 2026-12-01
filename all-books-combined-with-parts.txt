@@ -47,6 +47,7 @@ C: Therefore, we should believe what is true. (P1, P2, P3, P4, P5)
 
 ### 1.4 Believing a proposition does not depend on whether it is true
 P1: Some people believe a proposition, and others believe its negation, alike.
+    P1.1: The reply that beliefs formed by seeing are more often true than false grants that what depends on the truth there is the seeing, not the believing: the same believing comes as readily from being taught what is false.
 P2: A proposition and its negation cannot both be true. (1.0, A2)
 C1: So believing a proposition is alike whether it is true or false. (P1, P2)
 P3: Something depends on whether a proposition is true when, and only when, it is more likely if the proposition is true than if it is false.

@@ -120,7 +120,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 104. 1.1 Truth exists
 - [x] 105. 1.2 Anyone who argues believes that believing what is true is good
 - [x] 106. 1.3 We should believe what is true
-- [ ] 107. 1.4 Believing a proposition does not depend on whether it is true
+- [x] 107. 1.4 Believing a proposition does not depend on whether it is true
 - [ ] 108. 1.5 We should determine what is true by something other than believing
 - [ ] 109. 1.6 We should determine what is true about the world by evidence
 - [ ] 110. 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 106 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 107 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1004,3 +1004,6 @@ Sections done: 106 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 1.3 We should believe what is true
 - P3.1 cited 1.2, P1 in other words. Now P3.1 restates 1.2, P1 word for word, and the new P3.2 draws the step from it: to deny that we argue is to offer the denial as true, and so to argue.
+
+### 1.4 Believing a proposition does not depend on whether it is true
+- Added P1.1, the reply a well-read objector makes (beliefs formed by perception are reliably true): what depends on the truth there is the seeing, not the believing, which comes as readily from being taught what is false. The title is kept word for word, since later sections cite it.
