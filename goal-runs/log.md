@@ -264,7 +264,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 248. 6.8 That most religions of the past came to be held false does not show that the religions of today are false
 - [x] 249. 7.1 That Christianity is true requires that the resurrection happened
 - [x] 250. 7.2 A harmonization supported only by its making a text agree is less likely than the text's plain reading
-- [ ] 251. 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
+- [x] 251. 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
 - [ ] 252. 7.4 The Bible we have cannot tell us which of its differing readings are original
 - [ ] 253. 7.5 The Bible cannot tell us which books belong in it
 - [ ] 254. 7.10 If the Bible is true, the free will defense does not explain why there is evil
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 250 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 251 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1441,3 +1441,6 @@ Sections done: 250 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 7.2 A harmonization supported only by its making a text agree is less likely than the text's plain reading
 - Reviewed; no change. 7.2 states the principle the book's replies to harmonizations rest on; its own wording, 'less likely than the text's plain reading,' is the comparison the 'unlikely' lines draw on, and is kept.
+
+### 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
+- P3.1 rested on one scholar (Ehrman 2005). New P3.1.1 adds a second of a different leaning: Daniel Wallace, an evangelical textual critic, puts the variants near 400,000 against about 138,000 words (confirmed from his 2013 post and Mounce's account), while holding that most do not change the sense, which the line reports too.
