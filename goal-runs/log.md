@@ -31,7 +31,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 21. 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
 - [x] 22. 34.8 The Quran states propositions about Allah's decree and people's choices that cannot all be true
 - [x] 23. 34.9-removed The Quran states two propositions about changing Allah's words, one requiring the negation of the other
-- [ ] 24. 34.9 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
+- [x] 24. 34.9 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
 - [ ] 25. 34.10 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
 - [ ] 26. 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
 - [ ] 27. 49.3 The scriptures of the Latter-day Saints state two propositions about the many wives of David and Solomon, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 23 of 500. Cases removed: 14. Cases added: 0. Sources added: 30.
+Sections done: 24 of 500. Cases removed: 14. Cases added: 0. Sources added: 32.
 
 ## Open questions
 
@@ -660,3 +660,8 @@ Sections done: 23 of 500. Cases removed: 14. Cases added: 0. Sources added: 30.
 - Before: "There is naught that can change His words" and "There is no changing the Words of Allah" (6:115, 10:64) against "When We put a revelation in place of (another) revelation" (16:101; 2:106).
 - Removed, with the reason: the other reading is better supported by the Quran's own words. The verses that forbid change use kalimat, which the Quran uses for Allah's decree ("Thus is the Word of thy Lord justified concerning those who do wrong: that they believe not," 10:33; "those for whom the word of thy Lord hath effect," 10:96), while the verses of exchange use aya, a verse. "Naught that can change," la mubaddila, names an agent other than the one who speaks, and Allah exchanging His own verse is not another's changing it; 10:64's impersonal "no changing" stands in a promise of "good tidings." All checked against Pickthall and the Arabic of Hafs.
 - Renumbered: 34.10–34.13 are now 34.9–34.12, with every citation updated (the many "(34.13; ...)" lines in chapters 35–44 and 47 now read "(34.12; ...)").
+
+### 34.9 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
+- Before: P2.1 cited 7.4, P1.1, a line about the ending of Mark, for the claim that the Gospels were copied centuries before Muhammad; the reply that 5:47 addressed the Christians of Jesus's own day was not answered.
+- After: P2.1 cites the manuscripts themselves, Codex Vaticanus and Codex Sinaiticus, both of the 4th century (dates confirmed). New P2.3.1 answers the "Jesus's day" reading from 5:43 and 7:157, which speak of the Torah and Gospel that people in Muhammad's day had "with them." Quotations checked against Pickthall.
+- Sources added: Codex Vaticanus and Codex Sinaiticus as dated witnesses; Quran 5:43 at P2.3.1 (2).

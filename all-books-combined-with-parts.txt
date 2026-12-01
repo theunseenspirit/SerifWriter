@@ -4022,9 +4022,10 @@ P1: The Quran states that the Torah and the Gospel that the Jews and Christians 
     P1.2: The Quran states that the Prophet is described "in the Torah and the Gospel (which are) with them." (Quran 7:157)
     P1.3: The Quran states that "There is none who can change His words." (Quran 18:27)
 P2: The Quran states the negation of what the Gospel the Christians then had states: that Jesus was not crucified. (Quran 4:157)
-    P2.1: The Gospels the Christians had in Muhammad's day are the Gospels we have, since manuscripts copied centuries before him have them. (7.4, P1.1)
+    P2.1: The Gospels the Christians had in Muhammad's day are the Gospels we have, since manuscripts copied centuries before him have them. (Codex Vaticanus and Codex Sinaiticus, 4th century)
     P2.2: The Gospels we have state that Jesus was crucified: "And they crucified him." (Mark 15:24)
     P2.3: That "the Gospel" is a book given to Jesus and since lost, and not the Gospels the Christians had, is less likely than the plain reading: "Let the People of the Gospel judge by that which Allah hath revealed therein" is to a Gospel that the People of the Gospel then had, since no one can judge by a book he does not have. (Quran 5:47; 7.2)
+    P2.3.1: That "Let the People of the Gospel judge" was said to the Christians of Jesus's own day is less likely than the plain reading: the Quran says the same of the Jews who came to Muhammad, "How come they unto thee for judgment when they have the Torah, wherein Allah hath delivered judgment," and speaks of "the Torah and the Gospel (which are) with them." (Quran 5:43, 5:47, 7:157; 7.2)
     P2.4: That the passages on the crucifixion are among words that some changed is less likely than the plain reading: the verses on changing words speak of "those who are Jews" and of those "who write the Scripture with their hands," and the Quran tells the People of the Gospel to judge by what Allah revealed "therein," in the Gospel they had. (Quran 4:46, 2:79, 5:47; 7.2)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
