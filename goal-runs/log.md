@@ -104,7 +104,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
 - [x] 92. 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
 - [x] 93. 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
-- [ ] 94. 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
+- [x] 94. 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
 - [ ] 95. 89.1 The Guru Granth Sahib states a proposition about a wonder that is unlikely
 - [ ] 96. 93.5 The Daoist scriptures state a proposition about long life that is unlikely
 - [ ] 97. 98.1 The Confucian texts state a proposition about what things are made of that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 93 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
+Sections done: 94 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -959,3 +959,6 @@ Sections done: 93 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 ### Cross-cutting change: the warrant of 1.27
 - Before: 159 lines of the form "If it were true, ... would ... (1.27)" each cited 1.27 alone, though their wording is not 1.27's, against the rule that a line citing a single label matches it word for word.
 - After: each such line is now a plain premise with no citation, and the evidence line it stands under ("Evidence independent of ... supports its negation: ...") cites its own supporting lines and 1.27, keeping any sources it already cited (for example "(Dothan 1982; Feldman et al. 2019; P2.2.1; 1.27)"). The argument is unchanged; the warrant now sits on the line it warrants. The checker's wording diagnostic now stands at 137.
+
+### 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
+- Reviewed; no change. Beings formed of air, water, and fire (the elements of the Indian schools, Dasgupta 1922), and the 8.4 million species, each answering the figurative reading. The 8.4 million count is also treated in 90.2 as a claim of foreknowledge.
