@@ -473,7 +473,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 457. 95.2 A practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments
 - [x] 458. 95.3 We should not believe that Daoism, as its religious schools hold it, is true
 - [x] 459. 95.4 Not believing that Daoism, as its religious schools hold it, is true is neither believing nor knowing that it is false
-- [ ] 460. 95.5 What we should believe about Daoism, as its religious schools hold it, would change if the evidence changed
+- [x] 460. 95.5 What we should believe about Daoism, as its religious schools hold it, would change if the evidence changed
 - [ ] 461. 96.1 That the Dao cannot be put into words does not exempt what the Daodejing states about it from evidence
 - [ ] 462. 96.2 A reading of immortality as a figure for a calm mind does not hold what Daoism, as its religious schools hold it, requires
 - [ ] 463. 97.1 That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 460 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 461 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2071,4 +2071,7 @@ Sections done: 460 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 95.4 Not believing that Daoism, as its religious schools hold it, is true is neither believing nor knowing that it is false
+- Reviewed; no change.
+
+### 95.5 What we should believe about Daoism, as its religious schools hold it, would change if the evidence changed
 - Reviewed; no change.
