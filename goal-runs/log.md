@@ -91,7 +91,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 78. 57.1 The Book of Mormon states at least one proposition about wonders and the past that is unlikely
 - [x] 79. 58.1 The scriptures of the Latter-day Saints state at least one proposition about the earth, names, and the city of Enoch that is unlikely
 - [x] 80. 59.1 That Joseph Smith translated part of the Kinderhook plates is evidence that he did not translate by the power of God
-- [ ] 81. 65.1 The Hindu scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
+- [x] 81. 65.1 The Hindu scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
 - [ ] 82. 65.2 The Hindu scriptures state at least one proposition about the past that is unlikely
 - [ ] 83. 66.1 The Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely
 - [ ] 84. 67.1 The Hindu scriptures state at least one proposition about the earth, the rivers, and the flood that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 80 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 81 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -911,3 +911,6 @@ Sections done: 80 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 59.1 That Joseph Smith translated part of the Kinderhook plates is evidence that he did not translate by the power of God
 - Reviewed; no change. The strongest reply, that Smith only compared a character with his Egyptian grammar, by ordinary means and not by revelation, is already set out (P1.2), and P3 holds the conclusion to what follows: the section claims only that the episode is evidence, under 1.27, not that it settles the question. Added to the open questions whether P3 ("by whatever means he read it") is a premise a Latter-day Saint reader would grant, since the church holds that prophets act as prophets only at some times.
+
+### 65.1 The Hindu scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
+- Reviewed; no change. Five cases from the Vishnu Purana and the Mahabharata (the moon farther than the sun; Meru 84,000 yojanas high; the seven seas; Rahu swallowing the sun and moon; the gods drinking the waning moon). Each answers the meditative or figurative reading from the texts' placing of Bharata, the land where we live, in the same world, and each gives the claim as a cause or a measure (2.36). Puranic Hinduism is set apart from the orthodox schools later, in 70.1–70.2, so these cases are weighed against the right tradition.
