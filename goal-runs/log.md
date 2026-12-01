@@ -154,7 +154,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 138. 2.5 A religious experience is not evidence that a religion is true
 - [x] 139. 2.6 The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it
 - [x] 140. 2.7 A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled
-- [ ] 141. 2.8 A changed life is not evidence that a religion is true
+- [x] 141. 2.8 A changed life is not evidence that a religion is true
 - [ ] 142. 2.9 Testimony that a miracle happened is not evidence that a religion is true
 - [ ] 143. 2.10 Dying for a religion is not evidence that it is true
 - [ ] 144. 2.11 A religion's popularity is not evidence that it is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 140 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 141 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1109,4 +1109,7 @@ Sections done: 140 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Steps follow from what they cite; the replies a defender would make (a way of life rather than claims; changed texts; one's own text alone; forms of life, Phillips 1970; the principle of credulity and Alston 1991; God can do what he wills) are each answered in the section.
 
 ### 2.7 A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled
+- Reviewed; no change. Examples drawn from several religions alike, and each section answers the reply that one's own religion's case is the true one.
+
+### 2.8 A changed life is not evidence that a religion is true
 - Reviewed; no change. Examples drawn from several religions alike, and each section answers the reply that one's own religion's case is the true one.
