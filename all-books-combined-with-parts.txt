@@ -6441,7 +6441,7 @@ C: Therefore, that Jainism is true requires that beings are reborn by their karm
 P1: Jains differ on whether the scriptures they hold are Mahavira's teaching.
     P1.1: Both the Svetambara and the Digambara Jains hold that the fourteen Purvas, the oldest part of the teaching, were lost. (Dundas 2002)
     P1.2: The Digambara Jains hold that the rest of the old canon was lost as well, and do not accept the canon of the Svetambara Jains. (Dundas 2002)
-    P1.3: The Kalpa Sutra states that it was written down 980 years after Mahavira's death. (Kalpa Sutra 148)
+    P1.3: The Kalpa Sutra states that, at its writing, 980 years had passed since Mahavira's death: "nine centuries have elapsed, and of the tenth century this is the eightieth year." (Kalpa Sutra 148)
 P2: A text can tell us which of its teachings are a teacher's own only by stating which are.
 P3: The Jain scriptures we have do not state which of their teachings are Mahavira's own.
 C: Therefore, the Jain scriptures we have cannot tell us which of their teachings are Mahavira's. (P1, P2, P3)
