@@ -82,7 +82,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 69. 44.1 The Quran states at least one proposition about wonders and the sky that is unlikely
 - [x] 70. 45.3 The sound hadith state at least one proposition about the world that is unlikely
 - [x] 71. 50.1 The Book of Mormon states at least one proposition about the animals and plants of the Americas that is unlikely
-- [ ] 72. 51.1 The Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely
+- [x] 72. 51.1 The Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely
 - [ ] 73. 52.1 The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely
 - [ ] 74. 53.1 The Book of Mormon states at least one proposition about where its words came from that is unlikely
 - [ ] 75. 54.1 The Pearl of Great Price states a proposition about the Book of Abraham that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 71 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
+Sections done: 72 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
 
 ## Open questions
 
@@ -877,3 +877,6 @@ Sections done: 71 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
 
 ### 45.3 The sound hadith state at least one proposition about the world that is unlikely
 - Reviewed; no change. Four cases (the sun prostrating beneath the Throne at sunset, Bukhari 3199; the seasons from the Fire's two breaths, given as the reason to delay the noon prayer; resemblance by order of discharge, Bukhari 3329; black cumin healing all but death, Bukhari 5687–5688). Each is given as an answer to a question or the reason for a practice, marks of plain statement under 2.36, and each answers the likeness reading.
+
+### 51.1 The Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely
+- Reviewed; no change. Three cases (smelted steel; chariots; "reformed Egyptian"), each answering the loan-shift or "all lost" reading. Sources as cited (Ekholm 1946 on the wheeled figurines, and the metallurgy of the Americas) were not each re-confirmed by search in this run.
