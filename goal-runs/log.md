@@ -360,7 +360,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 344. 49.2 The Book of Mormon we have cannot tell us which of its readings are original
 - [x] 345. 49.7 The scriptures of the Latter-day Saints state at least one false proposition
 - [x] 346. 49.8 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
-- [ ] 347. 60.1 A feeling that the Book of Mormon is true, after praying about it, is not evidence that it is from God
+- [x] 347. 60.1 A feeling that the Book of Mormon is true, after praying about it, is not evidence that it is from God
 - [ ] 348. 60.2 The testimony of the witnesses to the plates is not evidence that the Book of Mormon is from God
 - [ ] 349. 60.3 Chiasmus in the Book of Mormon does not show that it is an ancient record
 - [ ] 350. 60.4 The name Nahom does not show that the Book of Mormon is an ancient record
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 346 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 347 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1729,4 +1729,7 @@ Sections done: 346 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 - P4 (the title page's "if there are faults") was not cited by C; removed as an aside. The same quotation is used in 49.8 P2.1, where it does work.
 
 ### 49.8 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
+- Reviewed; no change.
+
+### 60.1 A feeling that the Book of Mormon is true, after praying about it, is not evidence that it is from God
 - Reviewed; no change.

@@ -5379,7 +5379,7 @@ P1: An argument shows us that its conclusion is true only if it is valid and its
 P2: The argument from the Civil War is that the Doctrine and Covenants foretold, in 1832, wars "beginning at the rebellion of South Carolina," and that the Civil War began there in 1861. (Doctrine and Covenants 87:1)
 P3: That the prophecy was specific and not guessed from what was known has not been shown.
     P3.1: South Carolina had declared the federal tariffs void in November 1832, a month before the prophecy, and war between the states was widely feared. (Freehling 1966)
-    P3.2: The prophecy states that the South would call on Great Britain, and that "war shall be poured out upon all nations," which did not happen in the Civil War. (Doctrine and Covenants 87:3)
+    P3.2: The prophecy states that the South would call on Great Britain, and that "war will be poured out upon all nations," which did not happen in the Civil War. (Doctrine and Covenants 87:2–3)
     P3.3: The prophecy was first printed in 1851. (Pearl of Great Price, 1851)
 P4: A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7)
 C: Therefore, the prophecy of the Civil War does not show that the Doctrine and Covenants came from knowledge of the future. (P1, P2, P3, P4)
@@ -5407,7 +5407,7 @@ P2: The argument from Hebraisms is that the Book of Mormon has forms of Hebrew s
 P3: That the forms could not come from the King James Bible and the speech of Joseph Smith's day has not been shown.
     P3.1: "And it came to pass" is in the King James Bible hundreds of times. (Genesis 4:3)
     P3.2: The Book of Mormon states that its plates were written "in the characters which are called among us the reformed Egyptian," and that "if we could have written in Hebrew," there would have been no imperfection. (Mormon 9:32–33)
-C: Therefore, hebraisms do not show that the Book of Mormon was translated from an ancient record. (P1, P2, P3)
+C: Therefore, Hebraisms do not show that the Book of Mormon was translated from an ancient record. (P1, P2, P3)
 
 ### 60.10 The common arguments for the religion of the Latter-day Saints do not show that it is true, even together
 P1: The common arguments for the religion of the Latter-day Saints are the common arguments for a religion, the philosophical arguments for God, the arguments for Christianity, the feeling that the Book of Mormon is true, the witnesses, chiasmus, Nahom, the speed of the dictation, the prophecy of the Civil War, Bountiful, wordprints, and Hebraisms.
@@ -5417,8 +5417,9 @@ P4: The common arguments for Christianity do not show that it is true, even toge
 P5: The feeling, the witnesses, chiasmus, Nahom, the dictation, the prophecy, Bountiful, wordprints, and Hebraisms each do not show what they conclude. (60.1, 60.2, 60.3, 60.4, 60.5, 60.6, 60.7, 60.8, 60.9)
 P6: Joining arguments together does not show a premise that none of them shows. (4.55, P3)
 P7: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
-P8: That the Book of Mormon is a true record of peoples who lived in the Americas is unlikely. (P8.1)
-    P8.1: Therefore, the Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely. (52.1, C)
+P8: That the Book of Mormon is a true record of peoples who lived in the Americas is unlikely. (P8.1, P8.2)
+    P8.1: The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely. (52.1, C)
+    P8.2: If a proposition requires another that is unlikely, it is unlikely too. (1.19)
 C: Therefore, the common arguments for the religion of the Latter-day Saints do not show that it is true, even together. (P1, P2, P3, P4, P5, P6, P7, P8)
 
 ## Is the religion of the Latter-day Saints true?
