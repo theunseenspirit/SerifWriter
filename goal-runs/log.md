@@ -21,8 +21,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
 - [x] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
 - [x] 13. 7.17 The Bible states prophecies, and states that what they foretold did not happen
-- [ ] 14. 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
-- [ ] 15. 8.2 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
+- [x] 14. 8.1-removed The Bible states two propositions about the food laws, one requiring the negation of the other
+- [ ] 15. 8.1 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
 - [ ] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
 - [ ] 17. 9.2 The Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other
 - [ ] 18. 10.1 The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 13 of 500. Cases removed: 8. Cases added: 0. Sources added: 18.
+Sections done: 14 of 500. Cases removed: 9. Cases added: 0. Sources added: 18.
 
 ## Open questions
 
@@ -597,3 +597,8 @@ Sections done: 13 of 500. Cases removed: 8. Cases added: 0. Sources added: 18.
 ### 7.17 The Bible states prophecies, and states that what they foretold did not happen
 - Reviewed; no change. Both cases (Tyre, Ezekiel 26 against 29:18; Jehoiakim's heir, Jeremiah 36:30 against 2 Kings 24:6–8) rest on the Bible's own words, and each already answers the standard harmonization (other nations as "they"; a three-month reign not counting).
 - Not added: outside evidence for Nebuchadnezzar's siege of Tyre. Josephus gives it as thirteen years (Against Apion 1.156), but that figure is disputed (Dixon, Journal of Ancient History 2022), and the case does not need it.
+
+### 8.1 (old numbering) The Bible states two propositions about the food laws: section removed
+- Before: "not an iota, not a dot, will pass from the Law" (Matthew 5:18) against "Thus he declared all foods clean" (Mark 7:19, ESV).
+- Removed, with the reason: the second proposition rests on one rendering of the participle katharizōn panta ta brōmata, "cleansing all foods." The setting of Mark 7 is eating with unwashed hands (Mark 7:1–5), and a peer-reviewed study reads the clause as part of Jesus's argument that digestion purifies food of the impurity it picks up, not as a verdict on the food laws (Williams, "The Stomach Purifies All Foods", New Testament Studies 70, 2024). With the setting on its side, that reading is not clearly beaten by the ESV's. Metzger's note that the masculine katharizōn is best attested (Textual Commentary on Mark 7:19) was seen only as quoted secondhand, so it is not cited.
+- Renumbered: 8.2 is now 8.1. No other section cited either.

@@ -2418,23 +2418,7 @@ C: Therefore, the Bible states a false proposition about when the end would come
 
 ## Jesus and the Law
 
-### 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
-P1: The Bible states that nothing will pass from the Law until heaven and earth pass away: "until heaven and earth pass away, not an iota, not a dot, will pass from the Law until all is accomplished." (Matthew 5:18)
-    P1.1: The Law includes the food laws, as of the pig: "You shall not eat any of their flesh." (Leviticus 11:7–8)
-    P1.2: "Will pass" is the Greek parelthe, said both of the Law and of heaven and earth. (Matthew 5:18)
-    P1.3: The Bible states that whoever relaxes the least of the commandments "will be called least in the kingdom of heaven." (Matthew 5:19)
-P2: The Bible states that something passed from the Law before heaven and earth passed away. (P2.1, P2.2)
-    P2.1: The Bible states that Jesus, before his death, declared all foods clean: "(Thus he declared all foods clean.)" (Mark 7:19)
-        P2.1.1: "Declared all foods clean" is the Greek katharizon panta ta bromata. (Mark 7:19)
-        P2.1.2: Heaven and earth had not passed away when it was said.
-    P2.2: When all foods are declared clean, the food laws pass from the Law.
-        P2.2.1: That "until all is accomplished" was met at Jesus's death is less likely than the plain reading: on that reading, the food laws still stood when Jesus declared all foods clean, since he declared it before his death, and the verse names the end it lasts to, "until heaven and earth pass away." (Matthew 5:18; Mark 7:19, 15:37; 7.2)
-        P2.2.2: That "Thus he declared all foods clean" is Mark's comment and not Jesus's words does not make the two agree: the comment is in the Bible, so the Bible states it.
-P3: The second requires the negation of the first.
-P4: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, the Bible states two propositions about the food laws, one requiring the negation of the other. (P1, P2, P3, P4)
-
-### 8.2 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
+### 8.1 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
 P1: The Bible states that the yearly atonement for Israel is a statute forever: "this shall be a statute forever for you, that atonement may be made for the people of Israel once in the year because of all their sins." (Leviticus 16:34)
     P1.1: "A statute forever" is the Hebrew chuqqat olam. (Leviticus 16:34)
     P1.2: "Forever" is olam, the word of "The LORD will reign forever and ever." (Exodus 15:18)
