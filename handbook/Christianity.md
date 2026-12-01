@@ -3,7 +3,7 @@
 # Introduction
 
 This book asks whether Christianity is true.
-It answers by evidence and reason alone, and holds Christianity to the same test it would hold any religion to.
+It answers by evidence and reason.
 It examines Christianity from every side from which it is argued for or can be tested.
 Part I sets out how we know what is true, why the common arguments for any religion do not show that it is true, and why people believe.
 Part II examines the arguments for God, the arguments against God, and the arguments against God that do not succeed.
