@@ -102,7 +102,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
 - [x] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
 - [x] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
-- [ ] 92. 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
+- [x] 92. 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
 - [ ] 93. 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
 - [ ] 94. 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
 - [ ] 95. 89.1 The Guru Granth Sahib states a proposition about a wonder that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 91 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
+Sections done: 92 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -949,3 +949,6 @@ Sections done: 91 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 - After: 2 cases.
 - Removed: the water-bodies case. It argued both that the lives in water and fire are of a kind no instrument can find, so unfalsifiable (P2.7.2–P2.7.3, citing 1.22), and that microscopes and chemistry show none (P2.8). The two do not fit: if nothing would be different were the proposition false, then nothing found is more likely on its negation, and it cannot be shown unlikely by evidence (1.7, 1.22). A Jain defender holds exactly the first: the one-sensed water-bodied beings are not cells. The proposition belongs with the unfalsifiable claims, which 85.1 and the sections after it can weigh under 1.22, not with the unlikely ones.
 - Kept: the two suns (Surya Prajnapti, a Svetambara text, with the Tattvartha Sutra, which both branches hold, for the days and nights) and Rishabha's lifespan.
+
+### 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
+- Reviewed; no change. Rishabha teaching writing uncountable years before Mahavira, against the invention of writing about 3200 BC; the Kalpa Sutra dating itself 84,950 years after Arishtanemi, against the first towns about 10,000 years ago. Each answers the 'other reckoning' reading from the Kalpa Sutra's own like dating from Mahavira and Parshva.
