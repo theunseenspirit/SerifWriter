@@ -984,6 +984,7 @@ P2: The argument from reason is that if our minds came about by natural causes a
 P3: That minds formed by natural causes alone would be unreliable has not been shown.
     P3.1: Animals whose beliefs about food and danger are more often true survive more often.
     P3.2: Natural selection keeps what helps animals survive.
+    P3.3: The reply that false beliefs, paired with the right desires, could lead to the same useful acts, so that selection need not favor true beliefs, needs such pairings to hold across all the tasks an animal meets, where one true belief about where the food is serves every desire that bears on food. (Plantinga 1993)
 P4: That we can trust our reasoning rests on checking it, not on where it came from.
     P4.1: Our reasoning about the world is trusted as far as its predictions have been checked and come true.
     P4.2: Our reasoning is often mistaken in ways that checking finds.

@@ -196,7 +196,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 180. 4.7 The ontological argument does not show that God exists
 - [x] 181. 4.8 Gödel's ontological argument does not show that God exists
 - [x] 182. 4.9 The moral argument does not show that God exists
-- [ ] 183. 4.10 The argument from consciousness does not show that God exists
+- [x] 183. 4.10 The argument from consciousness does not show that God exists
 - [ ] 184. 4.11 The argument from logic does not show that God exists
 - [ ] 185. 4.12 The argument from reason does not show that God exists
 - [ ] 186. 4.13 The argument from desire does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 182 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 183 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1237,3 +1237,6 @@ Sections done: 182 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 4.9 The moral argument does not show that God exists
 - Reviewed. Each answers the defender's main replies (irreducible complexity, Pallen and Matzke 2006; the possibility premise and the reverse argument; Sobel's modal collapse; the Euthyphro, God's nature, and Wielenberg's reply; evolutionary debunking, Street 2006 and Joyce 2006). 4.5's P4.3 now reads as an 'unlikely' line with its reasons beneath (see the cross-cutting change).
+
+### 4.10 The argument from consciousness does not show that God exists
+- Reviewed; no change.
