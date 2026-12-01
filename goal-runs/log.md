@@ -267,7 +267,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 251. 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
 - [x] 252. 7.4 The Bible we have cannot tell us which of its differing readings are original
 - [x] 253. 7.5 The Bible cannot tell us which books belong in it
-- [ ] 254. 7.10 If the Bible is true, the free will defense does not explain why there is evil
+- [x] 254. 7.10 If the Bible is true, the free will defense does not explain why there is evil
 - [ ] 255. 7.13 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
 - [ ] 256. 7.18 The Bible stating a claim about the world does not guarantee that it is true
 - [ ] 257. 7.19 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 253 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 254 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1450,3 +1450,6 @@ Sections done: 253 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ### 7.5 The Bible cannot tell us which books belong in it
 - Reviewed; no change.
+
+### 7.10 If the Bible is true, the free will defense does not explain why there is evil
+- Reviewed; no change. 7.10 answers transworld depravity from the holy angels and the world to come; 7.13 rests on the grounding objection (Adams 1977).
