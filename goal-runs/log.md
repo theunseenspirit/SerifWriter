@@ -70,7 +70,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 57. 26.1 The Bible states at least one proposition about who wrote it that is unlikely
 - [x] 58. 27.1 The Bible states at least one proposition about wonders that is unlikely
 - [x] 59. 28.1 The Bible states at least one proposition about what would happen that is unlikely
-- [ ] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
+- [x] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
 - [ ] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
 - [ ] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
 - [ ] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 59 of 500. Cases removed: 20. Cases added: 0. Sources added: 55.
+Sections done: 60 of 500. Cases removed: 20. Cases added: 0. Sources added: 55.
 
 ## Open questions
 
@@ -834,3 +834,6 @@ Sections done: 59 of 500. Cases removed: 20. Cases added: 0. Sources added: 55.
 - Before: the Damascus case set Isaiah 17:1 against Damascus being a city before and after Isaiah, which a defender meets by reading the oracle as fulfilled, for a time, when Assyria took the city in 732 BC (the reading the section itself takes for the time of fulfillment).
 - After: new P2.8.2 adds that when Tiglath-pileser III took Damascus in 732 BC he made it the seat of a new Assyrian province under a governor (confirmed), so it did not cease to be a city even then; P2.8.4 now states what the proposition rules out accordingly. Tyre and Egypt kept as they were.
 - Sources added: the Assyrian province of Damascus (1).
+
+### 35.1 The Quran states at least one proposition about creation that is unlikely
+- Reviewed; no change. Four cases (all people from a single soul and its mate; the first man made directly from clay; the earth before the heaven and its lamps; the fluid issuing from between the backbone and the ribs), each the counterpart of a Bible case kept in 13.1 or answered the same way, so that the two scriptures are held to the same standard. The 41:9–12 case keeps its temporal reading for the reason given in 34.5: the works are counted in days. Quotations checked against Pickthall.
