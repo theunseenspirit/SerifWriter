@@ -112,7 +112,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 99. 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
 - [x] 100. 105.1 The Kojiki states at least one proposition about the early emperors that is unlikely
 - [x] 101. 106.1 The Kojiki states at least one proposition about wonders that is unlikely
-- [ ] 102. 110.1 Reports of miracles since the Bible state at least one proposition about the world that is unlikely
+- [x] 102. 110.1 Reports of miracles since the Bible state at least one proposition about the world that is unlikely
 
 ### Phase C: remaining argument sections, in book order
 
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 101 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 102 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -989,3 +989,6 @@ Sections done: 101 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 ### Cross-cutting change: "is unlikely," with the reasons beneath
 - At your request, every reply to a harmonization or rival reading that read "That X is less likely than the plain reading: [reasons]" or "That X is less likely than its negation: [reasons]" now reads "That X is unlikely." The reasons follow as a sub-premise beneath it, which carries the verse and source citations; the line itself cites the sub-premise and, where it had it, 7.2. 236 lines were changed. Where the line already had sub-premises, the new one takes the next number. Labels and all citations of them are unchanged, and the checker's counts are unchanged.
 - Two indentation slips from earlier edits (7.14, P3.2.1; 27.1, P2.4.1.1) and the order of the lines under 34.9, P2.3 were fixed at the same time.
+
+### 110.1 Reports of miracles since the Bible state at least one proposition about the world that is unlikely
+- Reviewed; no change. The Fatima sun (with the bishop of Leiria's own statement, in his pastoral letter of 1930, that no astronomical observatory registered it; confirmed in substance from secondary English renderings, the Portuguese original not seen) and the milk miracle of 1995 (Butler 1995). The section quotes the bishop's words in one English rendering; others differ slightly.
