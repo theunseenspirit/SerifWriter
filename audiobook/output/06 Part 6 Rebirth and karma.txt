@@ -52,6 +52,8 @@ Among the Druze of Lebanon, the Alevis of Turkey, and the Tlingit and Haida of N
 
 That sex can change from one life to the next, and that it cannot, are a proposition and its negation, and so cannot both be true.
 
+A proposition and its negation cannot both be true.
+
 The reports are found most where rebirth is believed: in India, Sri Lanka, Turkey, Lebanon, Thailand, and Burma.
 
 People asked under hypnosis to remember past lives report lives that fit what they were told to expect beforehand.
@@ -79,6 +81,8 @@ Premise 2. The argument from the kinds of causes is that each moment of awarenes
 Premise 3. That awareness can come only from earlier awareness has not been shown.
 
 Drugs acting on the brain stop consciousness in general anesthesia, and it comes back as the drugs leave the brain.
+
+Drugs acting on the brain stop consciousness in general anesthesia.
 
 Awareness grows in the unborn and newborn child as its brain grows.
 
@@ -124,6 +128,8 @@ Premise 3. That the world is just has not been shown.
 
 That a proposition would make the world just is not evidence that it is true, since the comfort of believing is not evidence.
 
+The comfort of believing is not evidence.
+
 Blindness, poverty, and illness at birth are explained by genes, disease, and the place of birth, which are found alike in the children of the good and the bad.
 
 Final conclusion. Therefore, the argument from justice does not show that beings are reborn.
@@ -159,6 +165,8 @@ Section 63 point 10. That beings are reborn is unlikely.
 Premise 1. Rebirth requires that a being's memories, character, or the fruits of its deeds go on after its brain has died, to a new body.
 
 The Buddha is said to have remembered his past lives: "There, I was named this, my clan was that."
+
+That beings are reborn is a proposition about the world.
 
 Premise 2. That the mind depends on the brain is evidence that the mind does not survive death.
 
@@ -216,7 +224,7 @@ Premise 1. That deeds bear fruit in later lives requires that beings are reborn.
 
 A deed done in one life can bear fruit in a later life only if there is a later life of the one who did it.
 
-The reply that deeds bear fruit in this life, as kindness wins friends, is about this life, does not need rebirth, and is not the doctrine of 64.11.
+The reply that deeds bear fruit in this life, as kindness wins friends, is about this life, does not need rebirth, and is not the doctrine of 63.11.
 
 Premise 2. That beings are reborn is unlikely.
 

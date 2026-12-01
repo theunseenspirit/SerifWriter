@@ -40,7 +40,9 @@ Final conclusion. Therefore, the Kojiki and the Nihongi state two propositions a
 
 Section 103 point 3. The Kojiki and the Nihongi state at least one false proposition.
 
-Premise 1. The Kojiki and the Nihongi state two propositions that cannot both be true.
+Premise 1. The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -220,6 +222,8 @@ Conclusion 2. So a sense of holy beings in nature is no more likely if the kami 
 
 Premise 4. That the kami exist is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, a sense of the kami in nature is not evidence that the kami exist.
@@ -240,7 +244,7 @@ Final conclusion. Therefore, the length of the line of emperors does not show th
 
 Section 107 point 3. The common arguments for Shinto do not show that it is true, even together.
 
-Premise 1. The common arguments for Shinto are the common arguments for a religion, the sense of the kami in nature and the length of the line of emperors.
+Premise 1. The common arguments for Shinto are the common arguments for a religion, the sense of the kami in nature, and the length of the line of emperors.
 
 Premise 2. The common arguments for a religion are not evidence that it is true, even together.
 
@@ -250,7 +254,7 @@ Premise 4. Joining arguments together does not show a premise that none of them 
 
 Premise 5. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
 
-Premise 6. That Jimmu began the line of emperors in 660 BC, which Shinto as the Kojiki and the Nihongi teach it requires, is unlikely.
+Premise 6. That the gods made the islands of Japan, which Shinto as the Kojiki and the Nihongi teach it requires, is unlikely.
 
 Final conclusion. Therefore, the common arguments for Shinto do not show that it is true, even together.
 
@@ -259,6 +263,8 @@ Chapter 108. Is Shinto true?.
 Section 108 point 1. That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely.
 
 Premise 1. That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan.
+
+That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun.
 
 Premise 2. That the gods made the islands of Japan is unlikely.
 

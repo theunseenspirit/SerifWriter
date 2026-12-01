@@ -26,6 +26,8 @@ That we know of no cause of a universe other than a mind is not knowing what exp
 
 Not knowing what explains an event is not evidence.
 
+The further argument offered, that the cause must be a person, since only a free choice could give a beginning to an effect from a timeless cause, needs that the cause is timeless, which the argument's premises do not give, and that nothing but a choice could start change from a changeless state, which has not been shown.
+
 Conclusion 1. So the cosmological argument does not conclude that God exists.
 
 Premise 4. That whatever begins to exist has a cause has not been shown for the universe.
@@ -154,7 +156,9 @@ Humans, chimpanzees, orangutans, and macaques carry the same broken gene for mak
 
 Descent from a common ancestor in which the gene broke explains the same breaks in each.
 
-That a designer put the same broken gene in each is less likely than descent: guinea pigs, which also cannot make vitamin C, carry the gene broken by other mutations, so that the breaks are shared where descent is shared and differ where it is not, as descent predicts.
+That a designer put the same broken gene in each is unlikely.
+
+Guinea pigs, which also cannot make vitamin C, carry the gene broken by other mutations, so that the breaks are shared where descent is shared and differ where it is not, as descent predicts.
 
 Premise 5. That living things had a designer is not that God exists.
 
@@ -310,6 +314,8 @@ Animals whose beliefs about food and danger are more often true survive more oft
 
 Natural selection keeps what helps animals survive.
 
+The reply that false beliefs, paired with the right desires, could lead to the same useful acts, so that selection need not favor true beliefs, needs such pairings to hold across all the tasks an animal meets, where one true belief about where the food is serves every desire that bears on food.
+
 Premise 4. That we can trust our reasoning rests on checking it, not on where it came from.
 
 Our reasoning about the world is trusted as far as its predictions have been checked and come true.
@@ -429,6 +435,8 @@ If steady motion is not change in the argument's sense, then change in that sens
 Premise 4. That the chain of changers cannot go on without end has not been shown.
 
 The puzzles offered against an infinite series, such as a hotel with infinitely many rooms, are strange but not contradictory.
+
+The reply that the chain meant is not one through time but one acting at once, each changer changing the next only as it is itself changed, as a hand moves a stick that moves a stone, and that such a chain needs a first, assumes that each thing in the world has no power of its own to change another, which is what has not been shown.
 
 Premise 5. That a first changer is one, has a mind, or is God is not among the argument's premises.
 
@@ -576,6 +584,8 @@ Premise 3. We should not believe a proposition about the world unless the eviden
 
 Premise 4. The choice is not forced, since we can believe neither a proposition nor its negation.
 
+We can believe neither a proposition nor its negation.
+
 Premise 5. The choice is live, forced, and momentous alike for people of religions that contradict each other, and cannot tell us which to believe.
 
 Final conclusion. Therefore, the will to believe does not show that God exists.
@@ -602,23 +612,25 @@ Conclusion 3. So the wager can be made alike for gods that contradict each other
 
 Final conclusion. Therefore, Pascal's wager is not evidence that God exists.
 
-Section 4 point 26. That a creator exists would not be evidence that a religion is true.
+Section 4 point 26. That a creator exists would not be evidence for one religion that claims a creator over another.
 
 Premise 1. Religions that contradict each other claim a creator as their god alike.
 
+That a creator exists would count against religions that hold there is none, as Jainism does, but it is claimed alike by Christianity, Islam, the religion of the Latter-day Saints, Sikhism, and many schools of Hinduism.
+
 Premise 2. A proposition and its negation cannot both be true.
 
-Conclusion 1. So that a creator exists is alike whether a religion is true or false.
+Conclusion 1. So that a creator exists is alike whichever of the religions that claim a creator is true.
 
 Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
 
-Conclusion 2. So that a creator exists is no more likely if a religion is true than if it is false.
+Conclusion 2. So that a creator exists is no more likely if one religion that claims a creator is true than if another is.
 
 Premise 4. That a religion is true is a proposition about the world.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
-Final conclusion. Therefore, that a creator exists would not be evidence that a religion is true.
+Final conclusion. Therefore, that a creator exists would not be evidence for one religion that claims a creator over another.
 
 Section 4 point 27. The argument from cosmic coincidences does not show that God exists.
 
@@ -890,6 +902,8 @@ The Bible states that God will not keep the world as it has been: "the heavens w
 
 Premise 4. That a way of reasoning cannot be justified without using it does not show that God exists.
 
+The argument from the unreasonableness of reason does not show that faith in God is justified.
+
 Final conclusion. Therefore, the argument from induction does not show that God exists.
 
 Section 4 point 41. The arguments from reference and meaning do not show that God exists.
@@ -923,6 +937,8 @@ The intuition that every property picks out a set was shown false: the set of al
 Some held slavery to be right as a moral truth: the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator."
 
 Our intuitions are trusted as far as proof or checking confirms them.
+
+Our reasoning about the world is trusted as far as its predictions have been checked and come true.
 
 Our moral intuitions come from the moral sense, which natural causes produce, and these causes would produce the same intuitions whether or not they are true.
 
@@ -1088,6 +1104,8 @@ When each part of a collection has been explained, the collection has no further
 
 That parts act on each other by stable laws is what the laws of nature describe, and that the laws of nature have a lawgiver has not been shown.
 
+That the laws of nature are laws in the sense that has a lawgiver has not been shown.
+
 Premise 4. That only a mind can unite many things as one has not been shown.
 
 A crystal grows as one ordered whole of many atoms, by the forces between them.
@@ -1132,6 +1150,8 @@ The reply that conscience is God's voice, dimmed by sin, grants that what consci
 
 That a command feels absolute is certainty, and certainty is not evidence.
 
+Certainty is not evidence.
+
 Premise 4. That the authority conscience feels cannot come from nature, from oneself, or from society has been shown false.
 
 Conscience grows in young children within their bond with those who raise them: children whose bond with their mothers was close and mutually responsive went on to show more conscience.
@@ -1174,6 +1194,8 @@ Premise 2. Each either rests on a premise that has not been shown to be true, or
 
 Premise 3. Joining arguments together does not show a premise that none of them shows.
 
+The reply that arguments each too weak to prove can together make God probable, as a cumulative case, holds only of arguments each of which is some evidence; an argument that rests on a premise not shown, or that offers what is alike whether or not God exists, adds nothing to the sum.
+
 Premise 4. Joining arguments that do not conclude that God exists makes them conclude it only if what they conclude, together, requires that God exists.
 
 Those that do not conclude that God exists conclude at most that a maker, a designer, a necessary being, or something outside natural law exists, or that we may or should believe.
@@ -1181,6 +1203,8 @@ Those that do not conclude that God exists conclude at most that a maker, a desi
 That a maker, a designer, a necessary being, and something outside natural law exist, together, does not require that any of them is all-good, since an evil maker would make, design, and exist necessarily as well.
 
 That we may or should believe a proposition does not require that it is true.
+
+Believing a proposition does not depend on whether it is true.
 
 Premise 5. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
 
@@ -1302,6 +1326,8 @@ Premise 5. That some who seek God and are open to believing do not believe is ev
 
 Premise 6. That people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists.
 
+Holding the religion of the place where one was raised is not evidence that it is true, and that people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists.
+
 Premise 7. Evidence that no God who is all-good and all-powerful exists is evidence that no God who is all-good, all-powerful, and more exists.
 
 Conclusion 2. So the evidence for the negation of that such a God exists is stronger than the evidence shown for it.
@@ -1388,11 +1414,9 @@ Premise 1. The cosmological, contingency, and fine-tuning arguments, if they sho
 
 Premise 2. For each answer offered for why a good God allows evil, a like answer can be given for why an evil God allows good.
 
-That an evil God gives free will so that people may choose evil, and suffer the more, is as possible as that a good God gives it so that people may choose good.
+That an evil God gives free will so that people may choose evil, and suffer the more, answers why an evil God allows good choices in the same way that a good God's giving it so that people may choose good answers why a good God allows evil ones.
 
-That an evil God allows beauty so that its loss hurts more is as possible as that a good God allows ugliness so that beauty is seen.
-
-That a proposition about the world is possible is not evidence that it is true.
+That an evil God allows beauty so that its loss hurts more answers why an evil God allows beauty in the same way that a good God's allowing ugliness so that beauty is seen answers why a good God allows ugliness.
 
 Premise 3. Most people reject an evil God because of the good in the world.
 
@@ -1418,6 +1442,8 @@ Premise 4. That such suffering is needed for others to grow, who see it, has not
 
 Premise 5. No human existed to see the suffering of animals before humans existed, so no human grew by seeing it.
 
+Animals suffered for hundreds of millions of years before humans existed.
+
 Premise 6. The Westminster Confession states that infants who die can be saved: "Elect infants, dying in infancy, are regenerated and saved by Christ."
 
 An infant who dies in infancy has not grown into goodness by its own struggle.
@@ -1442,15 +1468,21 @@ In the eyes of animals with backbones, the nerve fibers run in front of the ligh
 
 Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C.
 
+Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C, in the same place, with shared disabling mutations.
+
 Premise 2. These are more likely if living things came by descent with change than if an all-wise designer made each kind as it is.
 
 Descent from a common ancestor in which the nerve already passed behind these vessels explains the same path in each, lengthened as necks grew longer.
 
-That an all-wise designer had reasons for them that we do not know is less likely than descent: the layouts follow the lines of descent, the nerve's path shared by all four-limbed animals and the blind spot absent from the octopus, whose eye evolved apart, as descent predicts and reasons unknown to us do not.
+That an all-wise designer had reasons for them that we do not know is unlikely.
+
+The layouts follow the lines of descent, the nerve's path shared by all four-limbed animals and the blind spot absent from the octopus, whose eye evolved apart, as descent predicts and reasons unknown to us do not.
 
 That cells in the retina guide light through it does not explain the blind spot, which the eyes of octopuses lack.
 
 Premise 3. That an all-wise designer made each kind of living thing as it is is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 4. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -1474,11 +1506,17 @@ Premise 3. If some events of the world had no natural cause, it would be more li
 
 That some events have not yet been explained is not evidence that a god caused them.
 
+Not knowing what explains an event is not evidence.
+
 That the record is evidence does not make its conclusion certain.
+
+Our confidence in a proposition about the world should match the strength of the evidence for it.
 
 Conclusion 1. So the record in P1 and P2 is more likely if the events of the world have natural causes than if some do not.
 
 Premise 4. That the events of the world have natural causes is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -1497,6 +1535,8 @@ Premise 3. That a designer must be at least as improbable as what it designs has
 Some theists hold that God has no parts, and so is not complex.
 
 That a being with no parts exists has not been shown either.
+
+The argument from composition does not show that God exists.
 
 How likely a being is that would, if it exists, exist necessarily has not been measured by how complex it is.
 
@@ -1518,6 +1558,8 @@ Premise 4. The cosmological argument's premise is that whatever begins to exist 
 
 The question does show that, if every existing thing needed a maker, God would need one alike.
 
+The cosmological argument is that whatever begins to exist has a cause, that the universe began to exist, and so that the universe has a cause.
+
 Final conclusion. Therefore, asking what made God does not show that no God exists.
 
 Section 6 point 3. The transcendental argument for the nonexistence of God does not show that no God exists.
@@ -1533,6 +1575,8 @@ The laws of logic are axioms, which are used, not derived, and do not mention Go
 Science checks how events usually go, and a God who acted rarely would leave how events usually go to be checked.
 
 That goodness does not depend on God's command answers the moral argument, and does not show that no God exists.
+
+That objective moral values depend on God has not been shown.
 
 Final conclusion. Therefore, the transcendental argument for the nonexistence of God does not show that no God exists.
 
@@ -1552,6 +1596,8 @@ A miracle claim is a proposition about the world that a miracle happened.
 
 That a proposition cannot be checked is a reason not to believe it, not a reason to hold that it has no meaning.
 
+We should not believe an unfalsifiable proposition.
+
 Final conclusion. Therefore, the argument that talk of God is meaningless does not show that "God exists" is neither true nor false.
 
 Section 6 point 5. The argument that human life is absurd does not show that no God exists.
@@ -1563,6 +1609,8 @@ Premise 2. The argument is that human existence is absurd, with no purpose given
 Premise 3. That human existence has no purpose given to it has not been shown.
 
 Not knowing of a purpose is not knowing that there is none.
+
+Not believing a proposition is not the same as knowing it is false.
 
 Premise 4. That a God who existed would have given human existence a purpose that people would know has not been shown.
 

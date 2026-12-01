@@ -46,7 +46,9 @@ Final conclusion. Therefore, the Daodejing states two propositions about speakin
 
 Section 93 point 3. The Daoist scriptures state at least one false proposition.
 
-Premise 1. The Daoist scriptures state two propositions that cannot both be true.
+Premise 1. The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -130,6 +132,8 @@ Premise 2. No one has been shown to live beyond about 122 years.
 
 Premise 3. The elixirs of the Daoist scriptures poisoned those who took them.
 
+Evidence independent of the Daoist scriptures supports its negation: cinnabar is a sulfide of mercury, mercury poisons the body, and several emperors of the Tang are recorded to have died after taking elixirs.
+
 Conclusion 1. So much evidence supports that people cannot become immortals by the arts of the Dao.
 
 Premise 4. The evidence that people can become immortals is the Daoist scriptures stating it, and stories of immortals.
@@ -150,9 +154,11 @@ Premise 1. An argument shows us that its conclusion is true only if it is valid 
 
 Premise 2. The argument from acupuncture is that needling the body at points on the channels of qi eases pain, and so that qi flows in those channels, as Daoist teaching holds.
 
-Premise 3. That needling at the points of the channels works better than needling elsewhere, or than pretending to needle, has not been shown.
+Premise 3. That needling at the points of the channels works better than needling elsewhere, or than pretending to needle, by more than a small amount, has not been shown.
 
 A review of trials found that acupuncture had a small effect on pain that could not be told apart from bias, and that pretended needling did nearly as well.
+
+A larger review, by researchers who hold acupuncture effective, found real needling better than pretended needling by about a fifth of a standard deviation, against about half of one over no needling, and the gap smaller still where the pretended needling also pierced the skin.
 
 No structure that carries qi has been found in the body.
 

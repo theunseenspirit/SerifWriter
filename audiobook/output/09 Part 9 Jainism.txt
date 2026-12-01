@@ -26,7 +26,7 @@ Both the Svetambara and the Digambara Jains hold that the fourteen Purvas, the o
 
 The Digambara Jains hold that the rest of the old canon was lost as well, and do not accept the canon of the Svetambara Jains.
 
-The Kalpa Sutra states that it was written down 980 years after Mahavira's death.
+The Kalpa Sutra states that, at its writing, 980 years had passed since Mahavira's death: "nine centuries have elapsed, and of the tenth century this is the eightieth year."
 
 Premise 2. A text can tell us which of its teachings are a teacher's own only by stating which are.
 
@@ -56,7 +56,9 @@ Final conclusion. Therefore, the Jain scriptures state two propositions about wh
 
 Section 80 point 4. The Jain scriptures state at least one false proposition.
 
-Premise 1. The Jain scriptures state two propositions that cannot both be true.
+Premise 1. The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -139,6 +141,8 @@ Premise 2. The Jain scriptures state at least one proposition about the past for
 The Jain scriptures state that Rishabha, the first Tirthankara, "taught, for the benefit of the people, the seventy-two sciences, of which writing is the first."
 
 The Jain scriptures place Rishabha uncountable years before Mahavira.
+
+The Jain scriptures state that Rishabha, the first Tirthankara, lived 8,400,000 former years, or purvas, in all.
 
 That writing was taught and lost, and found again, is unlikely.
 
@@ -270,6 +274,8 @@ Section 85 point 1. That Jainism is true is unlikely.
 
 Premise 1. That Jainism is true requires that beings are reborn.
 
+That Jainism is true requires that beings are reborn by their karma, and that what Mahavira taught is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
@@ -321,6 +327,8 @@ The Jain teaching sets out seven ways of stating a claim: in some respect it is,
 The Jain scriptures hold that Mahavira knew all things as they are, and give his teaching of the world as that knowledge, not as one side of it.
 
 Premise 2. That two suns light the earth, or that a man lived 8,400,000 former years, is false in every respect that can be checked.
+
+The Jain scriptures state at least one proposition about the world that is unlikely.
 
 Premise 3. A proposition and its negation cannot both be true.
 

@@ -86,6 +86,8 @@ Premise 2. We should not believe an unfalsifiable proposition.
 
 The reply that the teaching makes rulers rule well is about what believing it does, not about whether Heaven gives the right to rule.
 
+That a belief has good or bad consequences is not evidence that it is true.
+
 Final conclusion. Therefore, we should not believe that Heaven gives and takes away the right to rule.
 
 Chapter 99. The Confucian texts on kings and the weather.
@@ -160,7 +162,7 @@ Final conclusion. Therefore, the comfort of the rites for the ancestors does not
 
 Section 100 point 3. The common arguments for Confucianism do not show that it is true, even together.
 
-Premise 1. The common arguments for Confucianism are the common arguments for a religion, the order of Confucian societies and the comfort of the rites.
+Premise 1. The common arguments for Confucianism are the common arguments for a religion, the order of Confucian societies, and the comfort of the rites.
 
 Premise 2. The common arguments for a religion are not evidence that it is true, even together.
 
@@ -209,6 +211,8 @@ Premise 1. Our confidence in a proposition about the world should match the stre
 Premise 2. We should question our beliefs about the world.
 
 Premise 3. That Confucianism, as the classics teach it, is true is a proposition about the world.
+
+That a religion is true is a proposition about the world.
 
 Premise 4. If the strength of the evidence for a proposition changes, the confidence that matches it changes.
 

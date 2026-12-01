@@ -32,7 +32,7 @@ The edition of 1830 states that "king Benjamin had a gift from God" to interpret
 
 Editions before 1981 state that the Lamanites will become "a white and a delightsome people," and the current edition "a pure and a delightsome people."
 
-Joseph Smith made nearly three thousand changes for the edition of 1837.
+Joseph Smith made more than a thousand changes for the edition of 1837.
 
 Premise 2. A text can tell us which of its readings are original only by stating which are original.
 
@@ -142,8 +142,6 @@ Premise 2. If two propositions cannot both be true, at least one of them is not 
 
 Premise 3. A proposition is false when it is not true.
 
-Premise 4. The Book of Mormon states that it may have faults: "if there are faults they are the mistakes of men."
-
 Final conclusion. Therefore, the scriptures of the Latter-day Saints state at least one false proposition.
 
 Section 49 point 8. Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world.
@@ -191,6 +189,8 @@ The evidence for its negation is checked evidence: even defenders of the Book of
 The Book of Mormon states that the Jaredites, who came from the great tower, had elephants: "there were elephants and cureloms and cumoms; all of which were useful unto man."
 
 By the dates of the Bible, the tower came after the flood, between about 2593 and 2243 BC.
+
+Therefore, by the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 plus 427 equals 2593, and 1951 plus 292 equals 2243.
 
 That "elephants" names another animal is unlikely.
 
@@ -664,6 +664,8 @@ The Book of Mormon promises that God "will manifest the truth of it unto you, by
 
 Christians report an inner witness of the Spirit that the Bible is true.
 
+An inner witness of the Spirit is not evidence that a religion is true.
+
 Muslims report that the Quran, recited or read, brings them certainty that it is from Allah.
 
 A religious experience is not evidence that a religion is true.
@@ -677,6 +679,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So a feeling that a scripture is true is no more likely if the Book of Mormon is from God than if not.
 
 Premise 4. That the Book of Mormon is from God is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -703,6 +707,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So witnesses' testimony to plates is no more likely if the Book of Mormon is from God than if not.
 
 Premise 4. That the Book of Mormon is from God is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -760,7 +766,7 @@ Premise 3. That the prophecy was specific and not guessed from what was known ha
 
 South Carolina had declared the federal tariffs void in November 1832, a month before the prophecy, and war between the states was widely feared.
 
-The prophecy states that the South would call on Great Britain, and that "war shall be poured out upon all nations," which did not happen in the Civil War.
+The prophecy states that the South would call on Great Britain, and that "war will be poured out upon all nations," which did not happen in the Civil War.
 
 The prophecy was first printed in 1851.
 
@@ -810,7 +816,7 @@ Premise 3. That the forms could not come from the King James Bible and the speec
 
 The Book of Mormon states that its plates were written "in the characters which are called among us the reformed Egyptian," and that "if we could have written in Hebrew," there would have been no imperfection.
 
-Final conclusion. Therefore, hebraisms do not show that the Book of Mormon was translated from an ancient record.
+Final conclusion. Therefore, Hebraisms do not show that the Book of Mormon was translated from an ancient record.
 
 Section 60 point 10. The common arguments for the religion of the Latter-day Saints do not show that it is true, even together.
 
@@ -829,6 +835,10 @@ Premise 6. Joining arguments together does not show a premise that none of them 
 Premise 7. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
 
 Premise 8. That the Book of Mormon is a true record of peoples who lived in the Americas is unlikely.
+
+The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely.
+
+If a proposition requires another that is unlikely, it is unlikely too.
 
 Final conclusion. Therefore, the common arguments for the religion of the Latter-day Saints do not show that it is true, even together.
 
@@ -937,6 +947,8 @@ Premise 1. A feeling that the Book of Mormon is true, after praying about it, is
 The Book of Mormon promises that whoever asks God "with a sincere heart, with real intent" will be shown its truth "by the power of the Holy Ghost."
 
 People of religions that contradict each other report an inner witness that their own scripture is true, alike.
+
+An inner witness of the Spirit is not evidence that a religion is true.
 
 Leaders of the church, whom it holds to be prophets and seers, bought documents forged by Mark Hofmann and did not find them to be forged until after he was arrested in 1985.
 

@@ -68,15 +68,15 @@ Final conclusion. Therefore, each religion examined requires at least one propos
 
 Section 110 point 3. The arguments for the religions examined are of the same kinds, and fail for the same reasons.
 
-Premise 1. Each religion examined is argued for from inner experience, and a religious experience is not evidence that a religion is true.
+Premise 1. Several of the religions examined are argued for from inner experience, and a religious experience is not evidence that a religion is true.
 
-Premise 2. Each is argued for from prophecy, and a prophecy matching an event is evidence only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
+Premise 2. Several are argued for from prophecy, and a prophecy matching an event is evidence only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
 
-Premise 3. Each is argued for from the careful keeping of its text, and a text's surviving is not evidence that what it states is true.
+Premise 3. Several are argued for from the careful keeping of its text, and a text's surviving is not evidence that what it states is true.
 
-Premise 4. Each is argued for from science it is said to have known before its time, and such claims are not evidence that a religion is true.
+Premise 4. Several are argued for from science it is said to have known before its time, and such claims are not evidence that a religion is true.
 
-Premise 5. Each is argued for from miracles or powers reported by its followers, and such testimony is not evidence that a religion is true.
+Premise 5. Several are argued for from miracles or powers reported by its followers, and such testimony is not evidence that a religion is true.
 
 Premise 6. The common arguments for each do not show that it is true, even together.
 
@@ -119,6 +119,8 @@ Premise 3. The evidence offered that God exists is given in these arguments.
 Conclusion 1. So no evidence has been shown that God exists.
 
 Premise 4. That God exists is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. If no evidence has been shown for a proposition, the evidence for it has not been shown to be stronger than the evidence for its negation.
 
@@ -202,6 +204,8 @@ Premise 4. Reason alone cannot determine whether a proposition that could be tru
 
 Premise 5. That such a god exists is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Conclusion 3. So neither evidence nor reason can determine whether such a god exists.
 
 Premise 6. If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true.
@@ -235,6 +239,8 @@ Chapter 113. Agnostic atheism.
 Section 113 point 1. We should not believe that a god exists.
 
 Premise 1. Either a god's existence makes a difference in the world or it does not.
+
+Either a proposition or its negation is true.
 
 Premise 2. No evidence has been shown that a god whose existence makes a difference in the world exists.
 
@@ -308,7 +314,11 @@ Premise 4. There can be evidence for or against that a god whose existence makes
 
 A prophecy that is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled would be such evidence.
 
+A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
+
 A miracle claim for which the evidence is stronger than the evidence for how events usually go would be such evidence.
+
+The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it.
 
 Premise 5. If the strength of the evidence for a proposition changes, the confidence that matches it changes.
 

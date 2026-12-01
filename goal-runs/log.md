@@ -529,7 +529,7 @@ Sections done: 500 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Chapters 10 and 98 are now empty: its one section was removed, and the later chapters keep their numbers (11.1 onward) rather than being renumbered across the whole book, which would touch hundreds of citations for no gain in the argument. If continuous numbering is wanted, it can be done in one mechanical pass at the end.
 - 49.5: the Latter-day Saint reading of "the Father" in Mosiah 15 as a title of Christ (the First Presidency's exposition of 1916, and 3 Nephi 19, where Jesus prays to the Father) needs weighing against the plain reading; neither the 1916 text nor 3 Nephi 19 was checked in this run.
 - 64.2: confirm that Chandogya 3.19.1 and 6.2.1 use the same Sanskrit (asad evedam agra asit); if they do, add it to the section as a mark of plain statement.
-- 80.4 (Jain scriptures state at least one false proposition): it rests only on 80.3, whose two accounts belong to different branches. When 80.4 is reached, consider saying "the scriptures of the two branches of Jainism" so that a Svetambara or Digambara reader is not told that his own canon contradicts itself. The same holds for 72.3 (Buddhist), which rests only on the Lotus Sutra against the Pali discourses, held together only by Mahayana Buddhists.
+- 80.4 and 72.3 (each "scriptures state at least one false proposition"): 80.4 now restates 80.3 word for word, but the branch question is unresolved. 80.3's two accounts belong to two canons (Svetambara and Digambara), and 72.2's to the Pali discourses and the Lotus Sutra, held together only by Mahayana Buddhists, so neither shows that one branch's own canon states a false proposition. 80.5 and 72.4, which rest on them, are cited by about twenty "evidence for it is weaker" lines in 73.1–76.x and 81.1–83.x; each of those lines also rests on checked evidence against a text stating a claim, so the cases stand, but a reader of one branch is not shown that his own canon fails the test of 2.31. A fix needs a contradiction inside one canon, or 80.4–80.5 and 72.3–72.4 restated as about the canons taken together.
 - Analects citations use the common modern chapter numbers (7.21, 11.12) while quoting Legge, whose own chapter numbers differ by one in places (7.20, 11.11). Decide on one scheme and say so in the note on translations before Part XII.
 - 103.2: confirm the Nihongi's age of 127 for Jimmu in Aston's translation (Book III), which could not be reached here; reference works give 127.
 - 39.1, the Mary case (now P2.4–P2.6): weigh it against the reading of the Quran's charges as deliberate polemical exaggeration (as some scholars of the Quran and the Bible argue), on which 5:116 would not report what Christians held; not checked in this run.
@@ -2192,3 +2192,38 @@ Sections done: 500 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ### 113.4 What we should believe about whether a god exists would change if the evidence changed
 - Reviewed; no change.
+
+## Final summary
+
+All 500 items of the plan are committed (Phases A, B, and C; ten of them are sections that were removed and are listed under their old numbers). Final check: bad refs 0, missing labels 0, "is possible." + (1.17) pairs 0; the single-label wording diagnostic is also 0. Sections in the book: 490.
+
+### Cases removed (23)
+Each was removed because another reading is better supported, by the text's own words or usage (step 4); the reasons are in the section notes above.
+- Whole sections (10): old 7.9 forgiveness without blood; old 7.10 what is possible for God; old 7.16 whether God can do otherwise; 10.1 prophecies the LORD did not speak, by the Bible's own test (its two cases, Huldah and Zedekiah); old 34.9 changing Allah's words; old 49.6 whom the Lord denies; old 64.3 Manu on the meat of sacrifice; old 72.2 whether illness is the fruit of past deeds; old 97.3 Xunzi on Heaven and kings; 98.1 the five elements.
+- Cases within sections (13): 7.6 Galilee, and seeing God; 7.7 forgiveness revoked; 7.9 the death of one who alone has immortality; 7.16 Hosea 11:1; 15.1 the mustard seed; 16.1 Jacob's striped sticks; 34.5 the thousand and the fifty thousand years, Iblis among the angels, and intercession; 38.1 Mary, "sister of Aaron"; 81.1 the lives in water-bodies.
+- One removal was reversed on re-review: the food laws (now 8.1), whose other reading (Mark 7:19c as about digestion, Williams 2024) is a minority proposal and not better supported.
+
+### Cases added (0)
+No new case met step 5: none was found whose passages could be confirmed here and whose plain reading clearly beats every known harmonization.
+
+### Claims most worth spot-checking
+These rest on a web search, a translation reached only second-hand, or a judgment between readings:
+- 8.1, the food-laws case and its reply to Williams 2024 (Mark 7:18–19; Leviticus 11:43).
+- 7.6 and 7.7, the replies under 7.2 to the standard harmonizations (the chagigah reading of John 18:28, the pluperfect of Genesis 2:19, Jeremiah 7:22).
+- 12.3, the Masoretic chronology used to date the cases of 17.1 and after (the Septuagint gives a different one; see Open questions).
+- 30.10 P3.4.3, literacy in Roman Palestine (Bar-Ilan 1992, Hezser 2001, Wise 2015): sources give from about 3% to under 10%.
+- 34.3, the four Hafs/Warsh differences of letters (2:132, 3:133, 5:54, 57:24), confirmed by search, not from printed copies.
+- 34.5 P2.5, the thumma case (2:29 against 79:30) and its reply.
+- 46.3 P3.4, Roman victories in most years from 622 to 627 (Kaegi 2003).
+- 46.12 P3.1, al-Tabari's and Ibn Kathir's glosses on 51:47, seen through tafsir pages, not the printed Arabic.
+- 49.2 P1.5, the number of changes for the 1837 Book of Mormon ("more than a thousand"; BYU gives nearly three thousand, the Church's history page over a thousand).
+- 63.9, Thomason's findings on xenoglossy (1984, 1987).
+- 94.1 P3.2, Vickers et al. 2018 (about 0.2 SD over sham, 0.5 over no acupuncture).
+- 103.1 P1.2, the emperor's view of his descent in Kinoshita's diary (Kinoshita 1990), and 103.2, Aston's age of 127 for Jimmu.
+
+### Open questions
+See the list under "Open questions" above; the ones that could change a case are 7.12 (Brower and Rea 2005), 7.16 (Isaiah 7:14), 9.2 (the South Galatian view), 39.1 (polemical reading of Quran 5:116), 49.5 (the Father as a title of Christ), 59.1, 73.2 (saddhamma), and 80.4/72.3 (one branch's canon).
+
+### Where a next run should start
+The plan is finished. A next run should start with the open questions, in the order above, then the claims worth spot-checking.
+

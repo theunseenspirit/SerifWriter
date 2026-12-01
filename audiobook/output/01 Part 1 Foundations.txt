@@ -54,7 +54,9 @@ Premise 2. Anyone who argues believes that believing what is true is good.
 
 Premise 3. We argue.
 
-To deny that we argue is to offer the denial as true, which is to argue.
+To argue is to offer a conclusion as true.
+
+To deny that we argue is to offer the denial as true, and so to argue.
 
 Premise 4. Truth exists.
 
@@ -67,6 +69,8 @@ Final conclusion. Therefore, we should believe what is true.
 Section 1 point 4. Believing a proposition does not depend on whether it is true.
 
 Premise 1. Some people believe a proposition, and others believe its negation, alike.
+
+The reply that beliefs formed by seeing are more often true than false grants that what depends on the truth there is the seeing, not the believing: the same believing comes as readily from being taught what is false.
 
 Premise 2. A proposition and its negation cannot both be true.
 
@@ -129,6 +133,8 @@ In tests of general knowledge, answers people were certain of were wrong 15 to 3
 Hearing a statement again makes people more sure that it is true, whether it is true or false.
 
 The reply that some things we are certain of cannot be false, as that we exist, rests on something other than the certainty: to doubt that we exist, we must exist.
+
+The reply that people who are certain are right more often than chance grants that what goes with being right is what the certainty rests on, the knowledge behind the answer: the same certainty, with nothing behind it, comes from hearing a statement again.
 
 Premise 2. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
 
@@ -222,7 +228,9 @@ Premise 3. If we should do something, then we should do what it requires.
 
 Premise 4. To determine by evidence how strongly to believe a proposition is to match how strongly we believe it to the strength of the evidence for it.
 
-The strength of evidence for a proposition is how much more likely it is if the proposition is true than if it is false.
+Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+So the strength of evidence for a proposition is how much more likely it is if the proposition is true than if it is false.
 
 Premise 5. Our confidence in a proposition is how strongly we believe it.
 
@@ -231,6 +239,8 @@ Final conclusion. Therefore, our confidence in a proposition about the world sho
 Section 1 point 14. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
 
 Premise 1. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 The reply that we believe much without checking it, from teachers and books, is met by this: testimony is evidence when it is more likely if what it states is true than if it is false, as testimony that others have checked is.
 
@@ -346,8 +356,6 @@ Conclusion 1. So we have no evidence for an unfalsifiable proposition.
 
 Premise 4. If we have no evidence for a proposition, the evidence for it is not stronger than the evidence for its negation.
 
-That an unfalsifiable proposition is true is possible.
-
 That a proposition about the world is possible is not evidence that it is true.
 
 Premise 5. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
@@ -359,6 +367,8 @@ Section 1 point 23. If neither evidence nor reason can determine whether a propo
 Premise 1. We can determine what is true only by what depends on what is true.
 
 Premise 2. Whatever is true is either about the world or not about the world.
+
+Either a proposition or its negation is true.
 
 Premise 3. Evidence is whatever depends on what is true about the world.
 
@@ -422,6 +432,8 @@ Premise 3. Something is evidence for a proposition's negation when it is less li
 
 A proposition's negation is true exactly when the proposition is false.
 
+Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
 Final conclusion. Therefore, finding what a proposition rules out is evidence for its negation.
 
 Section 1 point 28. To test what a text states is to test the text as we have it.
@@ -429,6 +441,8 @@ Section 1 point 28. To test what a text states is to test the text as we have it
 Premise 1. We should determine what is true about the world by evidence.
 
 Premise 2. What a text states is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 3. The evidence of what a text states is what can be read of it: its manuscripts, and the editions and translations made from them.
 
@@ -794,6 +808,10 @@ Conclusion 2. So a religious text's being unlike other books is no more likely i
 
 Premise 4. That a religious text is true is a proposition about the world.
 
+A proposition about the world is a proposition that could be true and could be false.
+
+That a religious text is true could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, a religious text's being unlike other books is not evidence that it is true.
@@ -833,6 +851,8 @@ Premise 1. Some people pray that a proposition is true, and others pray that its
 In the American Civil War, Lincoln said of the North and the South, "Both read the same Bible and pray to the same God, and each invokes His aid against the other."
 
 The reply that God answers every prayer, by yes, by no, or by wait, fits any outcome, so that nothing would be different if prayers were not answered.
+
+We should not believe an unfalsifiable proposition.
 
 Premise 2. Either a proposition or its negation is true.
 
@@ -1334,6 +1354,8 @@ Conclusion 2. So that people are inclined to see agents behind events is no more
 
 Premise 4. That a god exists is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, that people are inclined to see agents behind events is not evidence that a god exists.
@@ -1359,6 +1381,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So that people are inclined to see purpose in nature is no more likely if a god made it than if not.
 
 Premise 4. That a god made nature is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 

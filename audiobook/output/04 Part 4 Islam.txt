@@ -212,6 +212,8 @@ Premise 1. The Quran states that Allah's word has gone forth that some will not 
 
 Islam requires that what Allah states is true.
 
+Islam requires that what Allah states is true: "Who is more true in statement than Allah?"
+
 Premise 2. Allah's word that they will not believe is in the past, since it "hath effect" before they die disbelieving.
 
 Premise 3. What is in the past is fixed: no one can now make it not have happened.
@@ -348,6 +350,8 @@ The evidence for it is the Quran stating it.
 
 The evidence for its negation is checked evidence: the same evidence is checked in 13.1.
 
+The evidence for its negation is checked evidence: the immune genes have been sequenced again by others, and other genome studies, by other methods, find no time when the ancestors numbered fewer than about a thousand.
+
 The Quran states that the first man was made directly from clay: "He created him of dust, then He said unto him: Be! and he is," and "We created man of potter's clay of black mud altered."
 
 The Quran draws a likeness from it, as from a fact: "Lo! the likeness of Jesus with Allah is as the likeness of Adam. He created him of dust."
@@ -365,6 +369,8 @@ The evidence for it is weaker than the evidence for its negation.
 The evidence for it is the Quran stating it.
 
 The evidence for its negation is checked evidence: the same evidence is checked in 13.1.
+
+The evidence for its negation is checked evidence: the genomes of humans and chimpanzees have been sequenced and compared again by other laboratories.
 
 The Quran states that the earth was made before the heaven was fashioned and decked with lamps: the earth "in two Days," and "Then turned He to the heaven when it was smoke, and We decked the nether heaven with lamps."
 
@@ -566,6 +572,8 @@ The evidence for it is the Quran stating it.
 
 The evidence for its negation is checked evidence: the same evidence is checked in 17.1.
 
+The evidence for its negation is checked evidence: the fossils have been examined again by others.
+
 Final conclusion. Therefore, the Quran states at least one proposition about Noah and the flood that is unlikely.
 
 Chapter 38. Names before their time in the Quran.
@@ -697,6 +705,8 @@ The reports nearest the event give no sign of a substitute, Paul, who met Peter 
 Evidence independent of the Quran supports its negation: writers of the first and second centuries, who do not depend on each other, report that Jesus was crucified.
 
 Tacitus reports that Christus was put to death under Pontius Pilate.
+
+Tacitus reports that Christus was put to death under Pontius Pilate, and does not report that he rose.
 
 The core of Josephus's passage on Jesus, held by most scholars to be his own, reports that Pilate condemned him to the cross.
 
@@ -1080,6 +1090,8 @@ It is claimed that the Bible foretold that the earth hangs in space: "he hangs t
 
 In each, the claim is made after the science was found, by reading the verse in its light.
 
+A religious text's claimed scientific foreknowledge is not evidence that it is true.
+
 Premise 2. A proposition and its negation cannot both be true.
 
 Conclusion 1. So a claim that the Quran foretold modern science is alike whether the Quran is from Allah or not.
@@ -1089,6 +1101,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So a claim that the Quran foretold modern science is no more likely if the Quran is from Allah than if it is not.
 
 Premise 4. That the Quran is from Allah is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -1108,7 +1122,7 @@ The Persians took Jerusalem in 614, and the Romans' victory that ended the war c
 
 The early copies were written without vowels, and the verbs can be read the other way, with the Romans victorious first and to be defeated later, a reading reported from early Muslims.
 
-A war between two empires had two outcomes, and the Romans won battles in many of the years after 614, so that some victory would come within any few years.
+A war between two empires had two outcomes, and the Romans won battles in most years from 622 to 627, so that some victory would come within a few years of many dates.
 
 Premise 4. A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
 
@@ -1124,6 +1138,8 @@ The Hebrew text of the Bible was copied by scribes who counted its letters.
 
 The Quran has been handed down by recitation and in writing since the 7th century, in readings that differ.
 
+The readings of the Quran that Muslims recite differ in their letters, and not only in their vowels.
+
 A religious text surviving in many early manuscripts is not evidence that what it states is true.
 
 Premise 2. A proposition and its negation cannot both be true.
@@ -1135,6 +1151,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So the careful keeping of a text is no more likely if the Quran is from Allah than if it is not.
 
 Premise 4. That the Quran is from Allah is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -1172,9 +1190,15 @@ Premise 3. That one who did not lie about a revelation received one has not been
 
 One who is sincere can be mistaken, since certainty is not evidence.
 
+Certainty is not evidence.
+
 Founders of religions that contradict Islam were alike sincere and suffered for their message, as Joseph Smith, who held that an angel gave him the Book of Mormon, was killed by a mob in 1844.
 
+Dying for a religion is not evidence that it is true.
+
 The argument leaves out that he was sincere and mistaken, as the trilemma leaves it out for Jesus.
+
+The trilemma does not show that Jesus is God.
 
 Final conclusion. Therefore, the argument from Muhammad's character does not show that the Quran is from Allah.
 
@@ -1197,6 +1221,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So a religion's rapid spread is no more likely if the Quran is from Allah than if it is not.
 
 Premise 4. That the Quran is from Allah is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -1242,6 +1268,8 @@ Conclusion 2. So a pattern of numbers in a text is no more likely if the Quran i
 
 Premise 4. That the Quran is from Allah is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, the number nineteen in the Quran is not evidence that it is from Allah.
@@ -1286,7 +1314,7 @@ Premise 2. The argument from the expanding universe is that the Quran states, "W
 
 Premise 3. That the verse states that the universe is expanding has not been shown.
 
-The verse states that the heaven was built wide, and does not state that it is growing wider.
+The early commentators read "make the vast extent" as that Allah has power to create, or that he made the heaven wide, and not as that it grows wider.
 
 A religious text's claimed scientific foreknowledge is not evidence that it is true.
 
@@ -1380,7 +1408,7 @@ Premise 2. The common arguments for a religion are not evidence that it is true,
 
 Premise 3. The common philosophical arguments for God do not show that God exists, even together.
 
-Premise 4. That a creator exists would not be evidence that a religion is true.
+Premise 4. That a creator exists would not be evidence for one religion that claims a creator over another.
 
 Premise 5. The challenge, the claimed science, the Romans, the keeping, the unlettered prophet, Muhammad's character, the spread, the Bible's foretelling, the number nineteen, the sayings of the hadith, and the seven claims of science each do not show what they conclude.
 
@@ -1420,11 +1448,15 @@ Premise 1. A figurative reading does not hold that the Quran states what its wor
 
 A figurative reading holds, for example, that the sun only seemed to Dhu'l-Qarneyn to set in a spring.
 
+That the verse states only how it looked to him is unlikely.
+
 Premise 2. The Quran states that Jesus was not crucified: "they slew him not nor crucified him."
 
 The verse says it to deny what some said had happened: "because of their saying: We slew the Messiah."
 
 Premise 3. A figurative reading either holds that Jesus was not crucified or does not.
+
+Either a proposition or its negation is true.
 
 Premise 4. That Jesus was not crucified is unlikely.
 
@@ -1504,6 +1536,8 @@ Premise 1. That Islam is true is unlikely by the Quran alone.
 
 The propositions of 35.1 and 36.1 are stated in the Quran, and that the Quran states them plainly is shown from the Quran itself, without the hadith.
 
+That Islam is true is unlikely.
+
 Premise 2. How the hadith are judged does not change what the Quran states.
 
 Some Muslims, called Quranists, reject the hadith and hold to the Quran alone, and they too hold the propositions of 35.1 and 36.1, since those are in the Quran.
@@ -1520,7 +1554,7 @@ The Quran states that Allah revealed the Torah and the Gospel before it, as guid
 
 The Quran tells the Christians of Muhammad's day to judge by their Gospel: "Let the People of the Gospel judge by that which Allah hath revealed therein."
 
-The Gospels in copies made three centuries before Muhammad, as Codex Sinaiticus, state that Jesus was crucified, as the Gospels we have do.
+The Gospels in copies made more than two centuries before Muhammad, as Codex Sinaiticus, state that Jesus was crucified, as the Gospels we have do.
 
 So either the Gospel the Christians of Muhammad's day had was sound, and it states that Jesus was crucified, which the Quran denies, or the Quran tells them to judge by a Gospel that had been changed.
 
@@ -1531,5 +1565,7 @@ Section 48 point 5. That those who study the history of the Quran are not all Mu
 Premise 1. Who makes an argument does not change whether it is valid or whether its premises are true.
 
 Premise 2. The evidence cited in 41.1 has been checked by scholars who hold differing views of the Quran.
+
+The evidence for its negation is checked evidence: the Sana'a manuscript has been dated by radiocarbon and its lower text read with ultraviolet light, and its readings have been checked by scholars who hold differing views of the Quran.
 
 Final conclusion. Therefore, that those who study the history of the Quran are not all Muslims does not change whether what they find is true.

@@ -26,7 +26,7 @@ Premise 1. Early copies of the Granth differ in the hymns they hold.
 
 The Banno copy holds hymns that the authorized text does not.
 
-Guru Gobind Singh added the hymns of Guru Tegh Bahadur to the Adi Granth of 1604, about 1704.
+The hymns of Guru Tegh Bahadur, who died in 1675, are not in the Adi Granth of 1604, and are in the Guru Granth Sahib we have.
 
 Premise 2. A text can tell us which hymns belong in it only by stating which belong.
 
@@ -58,7 +58,9 @@ Final conclusion. Therefore, the Guru Granth Sahib states two propositions about
 
 Section 87 point 4. The Guru Granth Sahib states at least one false proposition.
 
-Premise 1. The Guru Granth Sahib states two propositions that cannot both be true.
+Premise 1. The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -184,6 +186,8 @@ Premise 3. That the number came from knowledge of the species of the earth has n
 
 The number was the count of the Puranas before Guru Nanak, which gives 400,000 kinds of humans.
 
+The same count gives 400,000 kinds of humans, and humans are one species.
+
 The count of 8.4 million kinds of beings does not show knowledge beyond its time.
 
 Final conclusion. Therefore, the count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time.
@@ -226,6 +230,8 @@ Section 91 point 1. That Sikhism is true is unlikely.
 
 Premise 1. That Sikhism is true requires that beings are reborn.
 
+That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
@@ -239,6 +245,8 @@ Premise 1. A reading of the Guru Granth Sahib without rebirth holds that beings 
 Premise 2. That Sikhism is true requires that beings are reborn.
 
 The Guru Granth Sahib states it in so many words: "In so many incarnations, you were rocks and mountains."
+
+That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true.
 
 Final conclusion. Therefore, a reading of the Guru Granth Sahib without rebirth does not hold what Sikhism, as the Guru Granth Sahib states it, requires.
 
@@ -282,9 +290,13 @@ Section 92 point 1. A spiritual reading of the Guru Granth Sahib either holds an
 
 Premise 1. A spiritual reading of the Guru Granth Sahib either holds that beings are reborn, or does not hold it.
 
+Either a proposition or its negation is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. That Sikhism is true requires that beings are reborn.
+
+That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true.
 
 Conclusion 1. So if the reading holds that beings are reborn, it holds an unlikely proposition.
 

@@ -14,7 +14,7 @@ The orthodox schools of Hindu thought are those that hold the Veda to be an auth
 
 Many who are called Hindus hold no doctrine about the Veda; this section is about the Hinduism of the schools that hold it.
 
-Premise 2. Hinduism, as its orthodox schools hold it is a religion.
+Premise 2. Hinduism, as its orthodox schools hold it, is a religion.
 
 Premise 3. If a religion is true, then what it requires is true.
 
@@ -524,6 +524,8 @@ The Puranas state that Brahma has lived half his life, about 155 million million
 
 The same Puranas state that the sun is a hundred thousand leagues from the earth.
 
+The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun."
+
 A religious text's claimed scientific foreknowledge is not evidence that it is true.
 
 Final conclusion. Therefore, the time scales of the Puranas do not show that they came from knowledge beyond their time.
@@ -608,6 +610,8 @@ Conclusion 2. So an experience in meditation that the self is Brahman is no more
 
 Premise 4. That the self is Brahman is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, an experience in meditation that the self is Brahman is not evidence that it is.
@@ -624,6 +628,8 @@ Images from orbit show the shape of the shoals, and cannot show whether people m
 
 The shoals are about 48 kilometers long, and the bridge the Ramayana states is a hundred yojanas long.
 
+Evidence independent of the Hindu scriptures supports its negation: the shoals between India and Sri Lanka are about 48 kilometers long, and the narrowest sea between the two is about 50 kilometers wide, while a hundred yojanas is from about 800 to about 1,500 kilometers.
+
 A religious text naming real places is not evidence that it is true.
 
 Final conclusion. Therefore, the shoals between India and Sri Lanka do not show that the Ramayana is true.
@@ -636,7 +642,7 @@ Premise 2. The argument from yogic powers is that yogis are reported to remember
 
 Premise 3. That anyone has these powers has not been shown under test.
 
-A prize of a million dollars was offered from 1964 to 2015 for any such power shown under agreed test, and no one won it.
+A prize of a million dollars was offered from 1996 to 2015, after smaller prizes from 1964, for any such power shown under agreed test, and no one won it.
 
 Testimony that a miracle happened is not evidence that a religion is true.
 
@@ -744,6 +750,8 @@ Section 70 point 1. That Hinduism, as its orthodox schools hold it, is true is u
 
 Premise 1. That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn.
 
+That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
@@ -823,6 +831,8 @@ Section 71 point 2. That the numbers of the Puranas are symbols has not been sho
 Premise 1. The Puranas give their numbers as counts, as of the leagues from the earth to the sun.
 
 Indian astronomers reckoned with the numbers as counts: Aryabhata wrote that 3,600 years of the Kali age had passed when he was twenty-three, which puts its start at 3102 BC.
+
+The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun."
 
 Premise 2. The reply that the numbers are symbols is supported only by its making the Puranas agree with the evidence.
 

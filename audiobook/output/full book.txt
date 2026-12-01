@@ -69,7 +69,9 @@ Premise 2. Anyone who argues believes that believing what is true is good.
 
 Premise 3. We argue.
 
-To deny that we argue is to offer the denial as true, which is to argue.
+To argue is to offer a conclusion as true.
+
+To deny that we argue is to offer the denial as true, and so to argue.
 
 Premise 4. Truth exists.
 
@@ -82,6 +84,8 @@ Final conclusion. Therefore, we should believe what is true.
 Section 1 point 4. Believing a proposition does not depend on whether it is true.
 
 Premise 1. Some people believe a proposition, and others believe its negation, alike.
+
+The reply that beliefs formed by seeing are more often true than false grants that what depends on the truth there is the seeing, not the believing: the same believing comes as readily from being taught what is false.
 
 Premise 2. A proposition and its negation cannot both be true.
 
@@ -144,6 +148,8 @@ In tests of general knowledge, answers people were certain of were wrong 15 to 3
 Hearing a statement again makes people more sure that it is true, whether it is true or false.
 
 The reply that some things we are certain of cannot be false, as that we exist, rests on something other than the certainty: to doubt that we exist, we must exist.
+
+The reply that people who are certain are right more often than chance grants that what goes with being right is what the certainty rests on, the knowledge behind the answer: the same certainty, with nothing behind it, comes from hearing a statement again.
 
 Premise 2. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
 
@@ -237,7 +243,9 @@ Premise 3. If we should do something, then we should do what it requires.
 
 Premise 4. To determine by evidence how strongly to believe a proposition is to match how strongly we believe it to the strength of the evidence for it.
 
-The strength of evidence for a proposition is how much more likely it is if the proposition is true than if it is false.
+Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
+So the strength of evidence for a proposition is how much more likely it is if the proposition is true than if it is false.
 
 Premise 5. Our confidence in a proposition is how strongly we believe it.
 
@@ -246,6 +254,8 @@ Final conclusion. Therefore, our confidence in a proposition about the world sho
 Section 1 point 14. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
 
 Premise 1. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 The reply that we believe much without checking it, from teachers and books, is met by this: testimony is evidence when it is more likely if what it states is true than if it is false, as testimony that others have checked is.
 
@@ -361,8 +371,6 @@ Conclusion 1. So we have no evidence for an unfalsifiable proposition.
 
 Premise 4. If we have no evidence for a proposition, the evidence for it is not stronger than the evidence for its negation.
 
-That an unfalsifiable proposition is true is possible.
-
 That a proposition about the world is possible is not evidence that it is true.
 
 Premise 5. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
@@ -374,6 +382,8 @@ Section 1 point 23. If neither evidence nor reason can determine whether a propo
 Premise 1. We can determine what is true only by what depends on what is true.
 
 Premise 2. Whatever is true is either about the world or not about the world.
+
+Either a proposition or its negation is true.
 
 Premise 3. Evidence is whatever depends on what is true about the world.
 
@@ -437,6 +447,8 @@ Premise 3. Something is evidence for a proposition's negation when it is less li
 
 A proposition's negation is true exactly when the proposition is false.
 
+Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
 Final conclusion. Therefore, finding what a proposition rules out is evidence for its negation.
 
 Section 1 point 28. To test what a text states is to test the text as we have it.
@@ -444,6 +456,8 @@ Section 1 point 28. To test what a text states is to test the text as we have it
 Premise 1. We should determine what is true about the world by evidence.
 
 Premise 2. What a text states is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 3. The evidence of what a text states is what can be read of it: its manuscripts, and the editions and translations made from them.
 
@@ -809,6 +823,10 @@ Conclusion 2. So a religious text's being unlike other books is no more likely i
 
 Premise 4. That a religious text is true is a proposition about the world.
 
+A proposition about the world is a proposition that could be true and could be false.
+
+That a religious text is true could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, a religious text's being unlike other books is not evidence that it is true.
@@ -848,6 +866,8 @@ Premise 1. Some people pray that a proposition is true, and others pray that its
 In the American Civil War, Lincoln said of the North and the South, "Both read the same Bible and pray to the same God, and each invokes His aid against the other."
 
 The reply that God answers every prayer, by yes, by no, or by wait, fits any outcome, so that nothing would be different if prayers were not answered.
+
+We should not believe an unfalsifiable proposition.
 
 Premise 2. Either a proposition or its negation is true.
 
@@ -1349,6 +1369,8 @@ Conclusion 2. So that people are inclined to see agents behind events is no more
 
 Premise 4. That a god exists is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, that people are inclined to see agents behind events is not evidence that a god exists.
@@ -1374,6 +1396,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So that people are inclined to see purpose in nature is no more likely if a god made it than if not.
 
 Premise 4. That a god made nature is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -1483,6 +1507,8 @@ That the cause is one, has a mind, is timeless, or is a god is not among the arg
 That we know of no cause of a universe other than a mind is not knowing what explains it.
 
 Not knowing what explains an event is not evidence.
+
+The further argument offered, that the cause must be a person, since only a free choice could give a beginning to an effect from a timeless cause, needs that the cause is timeless, which the argument's premises do not give, and that nothing but a choice could start change from a changeless state, which has not been shown.
 
 Conclusion 1. So the cosmological argument does not conclude that God exists.
 
@@ -1612,7 +1638,9 @@ Humans, chimpanzees, orangutans, and macaques carry the same broken gene for mak
 
 Descent from a common ancestor in which the gene broke explains the same breaks in each.
 
-That a designer put the same broken gene in each is less likely than descent: guinea pigs, which also cannot make vitamin C, carry the gene broken by other mutations, so that the breaks are shared where descent is shared and differ where it is not, as descent predicts.
+That a designer put the same broken gene in each is unlikely.
+
+Guinea pigs, which also cannot make vitamin C, carry the gene broken by other mutations, so that the breaks are shared where descent is shared and differ where it is not, as descent predicts.
 
 Premise 5. That living things had a designer is not that God exists.
 
@@ -1768,6 +1796,8 @@ Animals whose beliefs about food and danger are more often true survive more oft
 
 Natural selection keeps what helps animals survive.
 
+The reply that false beliefs, paired with the right desires, could lead to the same useful acts, so that selection need not favor true beliefs, needs such pairings to hold across all the tasks an animal meets, where one true belief about where the food is serves every desire that bears on food.
+
 Premise 4. That we can trust our reasoning rests on checking it, not on where it came from.
 
 Our reasoning about the world is trusted as far as its predictions have been checked and come true.
@@ -1887,6 +1917,8 @@ If steady motion is not change in the argument's sense, then change in that sens
 Premise 4. That the chain of changers cannot go on without end has not been shown.
 
 The puzzles offered against an infinite series, such as a hotel with infinitely many rooms, are strange but not contradictory.
+
+The reply that the chain meant is not one through time but one acting at once, each changer changing the next only as it is itself changed, as a hand moves a stick that moves a stone, and that such a chain needs a first, assumes that each thing in the world has no power of its own to change another, which is what has not been shown.
 
 Premise 5. That a first changer is one, has a mind, or is God is not among the argument's premises.
 
@@ -2034,6 +2066,8 @@ Premise 3. We should not believe a proposition about the world unless the eviden
 
 Premise 4. The choice is not forced, since we can believe neither a proposition nor its negation.
 
+We can believe neither a proposition nor its negation.
+
 Premise 5. The choice is live, forced, and momentous alike for people of religions that contradict each other, and cannot tell us which to believe.
 
 Final conclusion. Therefore, the will to believe does not show that God exists.
@@ -2060,23 +2094,25 @@ Conclusion 3. So the wager can be made alike for gods that contradict each other
 
 Final conclusion. Therefore, Pascal's wager is not evidence that God exists.
 
-Section 4 point 26. That a creator exists would not be evidence that a religion is true.
+Section 4 point 26. That a creator exists would not be evidence for one religion that claims a creator over another.
 
 Premise 1. Religions that contradict each other claim a creator as their god alike.
 
+That a creator exists would count against religions that hold there is none, as Jainism does, but it is claimed alike by Christianity, Islam, the religion of the Latter-day Saints, Sikhism, and many schools of Hinduism.
+
 Premise 2. A proposition and its negation cannot both be true.
 
-Conclusion 1. So that a creator exists is alike whether a religion is true or false.
+Conclusion 1. So that a creator exists is alike whichever of the religions that claim a creator is true.
 
 Premise 3. If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false.
 
-Conclusion 2. So that a creator exists is no more likely if a religion is true than if it is false.
+Conclusion 2. So that a creator exists is no more likely if one religion that claims a creator is true than if another is.
 
 Premise 4. That a religion is true is a proposition about the world.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
-Final conclusion. Therefore, that a creator exists would not be evidence that a religion is true.
+Final conclusion. Therefore, that a creator exists would not be evidence for one religion that claims a creator over another.
 
 Section 4 point 27. The argument from cosmic coincidences does not show that God exists.
 
@@ -2348,6 +2384,8 @@ The Bible states that God will not keep the world as it has been: "the heavens w
 
 Premise 4. That a way of reasoning cannot be justified without using it does not show that God exists.
 
+The argument from the unreasonableness of reason does not show that faith in God is justified.
+
 Final conclusion. Therefore, the argument from induction does not show that God exists.
 
 Section 4 point 41. The arguments from reference and meaning do not show that God exists.
@@ -2381,6 +2419,8 @@ The intuition that every property picks out a set was shown false: the set of al
 Some held slavery to be right as a moral truth: the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator."
 
 Our intuitions are trusted as far as proof or checking confirms them.
+
+Our reasoning about the world is trusted as far as its predictions have been checked and come true.
 
 Our moral intuitions come from the moral sense, which natural causes produce, and these causes would produce the same intuitions whether or not they are true.
 
@@ -2546,6 +2586,8 @@ When each part of a collection has been explained, the collection has no further
 
 That parts act on each other by stable laws is what the laws of nature describe, and that the laws of nature have a lawgiver has not been shown.
 
+That the laws of nature are laws in the sense that has a lawgiver has not been shown.
+
 Premise 4. That only a mind can unite many things as one has not been shown.
 
 A crystal grows as one ordered whole of many atoms, by the forces between them.
@@ -2590,6 +2632,8 @@ The reply that conscience is God's voice, dimmed by sin, grants that what consci
 
 That a command feels absolute is certainty, and certainty is not evidence.
 
+Certainty is not evidence.
+
 Premise 4. That the authority conscience feels cannot come from nature, from oneself, or from society has been shown false.
 
 Conscience grows in young children within their bond with those who raise them: children whose bond with their mothers was close and mutually responsive went on to show more conscience.
@@ -2632,6 +2676,8 @@ Premise 2. Each either rests on a premise that has not been shown to be true, or
 
 Premise 3. Joining arguments together does not show a premise that none of them shows.
 
+The reply that arguments each too weak to prove can together make God probable, as a cumulative case, holds only of arguments each of which is some evidence; an argument that rests on a premise not shown, or that offers what is alike whether or not God exists, adds nothing to the sum.
+
 Premise 4. Joining arguments that do not conclude that God exists makes them conclude it only if what they conclude, together, requires that God exists.
 
 Those that do not conclude that God exists conclude at most that a maker, a designer, a necessary being, or something outside natural law exists, or that we may or should believe.
@@ -2639,6 +2685,8 @@ Those that do not conclude that God exists conclude at most that a maker, a desi
 That a maker, a designer, a necessary being, and something outside natural law exist, together, does not require that any of them is all-good, since an evil maker would make, design, and exist necessarily as well.
 
 That we may or should believe a proposition does not require that it is true.
+
+Believing a proposition does not depend on whether it is true.
 
 Premise 5. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
 
@@ -2760,6 +2808,8 @@ Premise 5. That some who seek God and are open to believing do not believe is ev
 
 Premise 6. That people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists.
 
+Holding the religion of the place where one was raised is not evidence that it is true, and that people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists.
+
 Premise 7. Evidence that no God who is all-good and all-powerful exists is evidence that no God who is all-good, all-powerful, and more exists.
 
 Conclusion 2. So the evidence for the negation of that such a God exists is stronger than the evidence shown for it.
@@ -2846,11 +2896,9 @@ Premise 1. The cosmological, contingency, and fine-tuning arguments, if they sho
 
 Premise 2. For each answer offered for why a good God allows evil, a like answer can be given for why an evil God allows good.
 
-That an evil God gives free will so that people may choose evil, and suffer the more, is as possible as that a good God gives it so that people may choose good.
+That an evil God gives free will so that people may choose evil, and suffer the more, answers why an evil God allows good choices in the same way that a good God's giving it so that people may choose good answers why a good God allows evil ones.
 
-That an evil God allows beauty so that its loss hurts more is as possible as that a good God allows ugliness so that beauty is seen.
-
-That a proposition about the world is possible is not evidence that it is true.
+That an evil God allows beauty so that its loss hurts more answers why an evil God allows beauty in the same way that a good God's allowing ugliness so that beauty is seen answers why a good God allows ugliness.
 
 Premise 3. Most people reject an evil God because of the good in the world.
 
@@ -2876,6 +2924,8 @@ Premise 4. That such suffering is needed for others to grow, who see it, has not
 
 Premise 5. No human existed to see the suffering of animals before humans existed, so no human grew by seeing it.
 
+Animals suffered for hundreds of millions of years before humans existed.
+
 Premise 6. The Westminster Confession states that infants who die can be saved: "Elect infants, dying in infancy, are regenerated and saved by Christ."
 
 An infant who dies in infancy has not grown into goodness by its own struggle.
@@ -2900,15 +2950,21 @@ In the eyes of animals with backbones, the nerve fibers run in front of the ligh
 
 Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C.
 
+Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C, in the same place, with shared disabling mutations.
+
 Premise 2. These are more likely if living things came by descent with change than if an all-wise designer made each kind as it is.
 
 Descent from a common ancestor in which the nerve already passed behind these vessels explains the same path in each, lengthened as necks grew longer.
 
-That an all-wise designer had reasons for them that we do not know is less likely than descent: the layouts follow the lines of descent, the nerve's path shared by all four-limbed animals and the blind spot absent from the octopus, whose eye evolved apart, as descent predicts and reasons unknown to us do not.
+That an all-wise designer had reasons for them that we do not know is unlikely.
+
+The layouts follow the lines of descent, the nerve's path shared by all four-limbed animals and the blind spot absent from the octopus, whose eye evolved apart, as descent predicts and reasons unknown to us do not.
 
 That cells in the retina guide light through it does not explain the blind spot, which the eyes of octopuses lack.
 
 Premise 3. That an all-wise designer made each kind of living thing as it is is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 4. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -2932,11 +2988,17 @@ Premise 3. If some events of the world had no natural cause, it would be more li
 
 That some events have not yet been explained is not evidence that a god caused them.
 
+Not knowing what explains an event is not evidence.
+
 That the record is evidence does not make its conclusion certain.
+
+Our confidence in a proposition about the world should match the strength of the evidence for it.
 
 Conclusion 1. So the record in P1 and P2 is more likely if the events of the world have natural causes than if some do not.
 
 Premise 4. That the events of the world have natural causes is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -2955,6 +3017,8 @@ Premise 3. That a designer must be at least as improbable as what it designs has
 Some theists hold that God has no parts, and so is not complex.
 
 That a being with no parts exists has not been shown either.
+
+The argument from composition does not show that God exists.
 
 How likely a being is that would, if it exists, exist necessarily has not been measured by how complex it is.
 
@@ -2976,6 +3040,8 @@ Premise 4. The cosmological argument's premise is that whatever begins to exist 
 
 The question does show that, if every existing thing needed a maker, God would need one alike.
 
+The cosmological argument is that whatever begins to exist has a cause, that the universe began to exist, and so that the universe has a cause.
+
 Final conclusion. Therefore, asking what made God does not show that no God exists.
 
 Section 6 point 3. The transcendental argument for the nonexistence of God does not show that no God exists.
@@ -2991,6 +3057,8 @@ The laws of logic are axioms, which are used, not derived, and do not mention Go
 Science checks how events usually go, and a God who acted rarely would leave how events usually go to be checked.
 
 That goodness does not depend on God's command answers the moral argument, and does not show that no God exists.
+
+That objective moral values depend on God has not been shown.
 
 Final conclusion. Therefore, the transcendental argument for the nonexistence of God does not show that no God exists.
 
@@ -3010,6 +3078,8 @@ A miracle claim is a proposition about the world that a miracle happened.
 
 That a proposition cannot be checked is a reason not to believe it, not a reason to hold that it has no meaning.
 
+We should not believe an unfalsifiable proposition.
+
 Final conclusion. Therefore, the argument that talk of God is meaningless does not show that "God exists" is neither true nor false.
 
 Section 6 point 5. The argument that human life is absurd does not show that no God exists.
@@ -3021,6 +3091,8 @@ Premise 2. The argument is that human existence is absurd, with no purpose given
 Premise 3. That human existence has no purpose given to it has not been shown.
 
 Not knowing of a purpose is not knowing that there is none.
+
+Not believing a proposition is not the same as knowing it is false.
 
 Premise 4. That a God who existed would have given human existence a purpose that people would know has not been shown.
 
@@ -3138,6 +3210,8 @@ The Chicago Statement holds that inspiration "applies only to the autographic te
 Premise 3. We do not have the original texts of the Bible.
 
 The copies we have of the New Testament differ from one another in more places than there are words in it.
+
+An evangelical scholar of the text puts the variants near 400,000, against about 138,000 words in the Greek New Testament, while holding that most of them do not change the sense.
 
 Premise 4. That a text we do not have is inerrant cannot tell us which parts of the texts we have are true.
 
@@ -4229,6 +4303,8 @@ The Bible states that the new world is better than this one: "the sufferings of 
 
 Either those in the new world are free to do wrong or they are not.
 
+Either a proposition or its negation is true.
+
 If they are free to do wrong, the new world is a world in which free creatures do good and none does wrong.
 
 If they are not free to do wrong, the new world is a world better than this one without freedom to do wrong.
@@ -4236,6 +4312,8 @@ If they are not free to do wrong, the new world is a world better than this one 
 What God makes, God is able to make.
 
 That God is able to make the new world only out of those who did wrong in this one is the soul-making theodicy, not the free will defense.
+
+The soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die.
 
 Conclusion 3. So, if the Bible is true, either God is able to make a world in which free creatures do good and none does wrong, or God is able to make a world better than this one without freedom to do wrong.
 
@@ -4254,6 +4332,8 @@ The Bible sets God's sameness against the wearing out of heaven and earth, "You 
 Premise 3. To know everything is to know what is true now.
 
 That God knows every time from outside time, without knowing which time is now, does not make the two agree: a God who does not know which time is now does not know what is true now, such as that it is now morning, and so does not know everything.
+
+A harmonization supported only by its making a text agree is less likely than the text's plain reading.
 
 That knowing, of every time, what is true at that time is knowing what is true now does not make the two agree: one can know that it is morning at nine o'clock on a given day without knowing that it is now morning, as one can know facts about a person without knowing that one is that person.
 
@@ -4338,6 +4418,8 @@ Premise 1. The Bible states that Jesus said beforehand that Peter would deny him
 "You will deny me" is to Peter denying him, not to Peter perhaps denying him.
 
 The Bible states that Jesus is God.
+
+The Bible states that Jesus is God: "the Word was God," "the Word became flesh," and "My Lord and my God!"
 
 The Bible states that God's words do not fail: "God is not man, that he should lie."
 
@@ -4844,6 +4926,8 @@ Premise 6. The Bible states that Abraham "was a hundred years old" when Isaac wa
 Conclusion 1. So Abraham was born at most 720 years before the Exodus, about 2166 BC or later: 430 plus 130 plus 60 plus 100 equals 720, and 1446 plus 720 equals 2166.
 
 Premise 7. By the dates of the Bible, the promise to Abraham came about 1876 BC or earlier.
+
+So the promise to Abraham came about 1876 BC or earlier: 1446 plus 430.
 
 Premise 8. The promise came when Abraham was seventy-five or older.
 
@@ -5409,6 +5493,8 @@ The Bible states it again with a count: "a few, that is, eight persons, were bro
 
 By the dates of the Bible, the flood came between about 2593 and 2243 BC.
 
+By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 plus 427 equals 2593, and 1951 plus 292 equals 2243.
+
 Evidence independent of the Bible supports its negation: the people of Egypt lived on without a break through those years.
 
 Egypt's kings ruled, built, and wrote in an unbroken line from before 2650 BC to after 2200 BC.
@@ -5436,6 +5522,8 @@ It is given as the start of the table of nations, which ends: "from these the na
 The Bible states that Noah "was six hundred years old" at the flood.
 
 By the dates of the Bible, the flood came between about 2593 and 2243 BC.
+
+By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 plus 427 equals 2593, and 1951 plus 292 equals 2243.
 
 So Noah was born about 3193 BC or later: 2593 plus 600 equals 3193.
 
@@ -5509,6 +5597,8 @@ Babel came after the flood, since its people are of the nations that "spread abr
 
 By the dates of the Bible, the flood came between about 2593 and 2243 BC.
 
+By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 plus 427 equals 2593, and 1951 plus 292 equals 2243.
+
 Evidence independent of the Bible supports its negation: Egyptian and Sumerian were each spoken and written without a break through those years.
 
 Egyptian was written in Egypt in an unbroken tradition from before 2700 BC to after 2000 BC.
@@ -5536,6 +5626,8 @@ The Bible states that the people of all the earth came from Babel after the floo
 It is told as an event at a named place, with what the builders used: "they found a plain in the land of Shinar," and "they had brick for stone, and bitumen for mortar."
 
 By the dates of the Bible, the flood came between about 2593 and 2243 BC.
+
+By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 plus 427 equals 2593, and 1951 plus 292 equals 2243.
 
 So the people of Australia came there after about 2593 BC, less than 4,700 years ago.
 
@@ -5587,6 +5679,8 @@ Genesis traces the Philistines to one ancestor, "Casluhim (from whom the Philist
 
 By the dates of the Bible, Isaac died about 1671 BC or earlier.
 
+By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier.
+
 Evidence independent of the Bible supports its negation: the Philistines first settled in Canaan in the 12th century BC.
 
 Inscriptions of Ramesses III name the Peleset, the Philistines, among the Sea Peoples who attacked Egypt in his eighth year, about 1177 BC.
@@ -5610,6 +5704,8 @@ The Bible states that Abraham's household in Canaan had tame camels: "the servan
 Abraham's household was in Canaan: "the Canaanites, among whom I dwell."
 
 By the dates of the Bible, Abraham died about 1776 BC or earlier.
+
+By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier.
 
 Evidence independent of the Bible supports its negation: tame camels came to the southern Levant about 930 BC.
 
@@ -6287,7 +6383,9 @@ Conclusion 2. So it is more likely that the writers of Matthew and Luke changed 
 
 Premise 5. The Bible states that Luke wrote after "many have undertaken to compile a narrative."
 
-Premise 6. That all three copied from a third text, now lost, is less likely than that the writers of Matthew and Luke copied from Mark: such a text would have Mark's words, Mark's order, and Mark's word to his readers, and the harder readings that Matthew and Luke ease, and so would be Mark.
+Premise 6. That all three copied from a third text, now lost, is unlikely.
+
+Such a text would have Mark's words, Mark's order, and Mark's word to his readers, and the harder readings that Matthew and Luke ease, and so would be Mark.
 
 Final conclusion. Therefore, the writers of Matthew and Luke copied from Mark.
 
@@ -6531,6 +6629,8 @@ Premise 1. That Christianity is true requires that the resurrection happened.
 
 Premise 2. The resurrection that Christianity requires is the resurrection the Bible states.
 
+Christianity requires that the resurrection happened.
+
 Premise 3. The Bible states that the one who was buried was raised: "that he was buried, that he was raised."
 
 "He was buried" and "he was raised" are said of the same "he."
@@ -6583,9 +6683,15 @@ The line in Josephus that Jesus "appeared to them alive again the third day" is 
 
 That the first Christians believed that the resurrection happened does not depend on whether it happened.
 
+Believing a proposition does not depend on whether it is true.
+
 That some died for Christianity is no more likely if it is true than if it is false.
 
+So dying for a religion is no more likely if it is true than if it is false.
+
 If the resurrection had not happened, Christianity would be false.
+
+That Christianity is true requires that the resurrection happened.
 
 That the Bible names real people and places, such as Pilate, is no more likely if the resurrection happened than if it did not.
 
@@ -6635,11 +6741,15 @@ Paul uses the same word for his own sight of Jesus as for the sights of Peter, t
 
 That the disciples believed he rose does not depend on whether he rose.
 
+Believing a proposition does not depend on whether it is true.
+
 That no known natural explanation fits every report is not knowing what explains the reports.
 
 Not knowing what explains an event is not evidence.
 
 Premise 4. That the disciples, Paul, and James believed Jesus appeared to them, and that the tomb was empty, are known only from testimony in the Bible and in later Christian texts.
+
+The evidence that the tomb was empty, and that people saw Jesus after he died, is also testimony in the Bible.
 
 Premise 5. The evidence that the resurrection happened is weaker than the evidence for its negation.
 
@@ -6685,9 +6795,9 @@ Premise 2. The trilemma is that Jesus claimed to be God, that he was therefore a
 
 Premise 3. That Jesus was a liar, a lunatic, or Lord has not been shown.
 
-That others added the claims to the story after him is a fourth possibility.
+That others added the claims to the story after him is not ruled out by the argument.
 
-That he was sincerely mistaken, without being a lunatic, is a fifth possibility.
+That he was sincerely mistaken, without being a lunatic, is not ruled out by the argument.
 
 A choice among three is shown only if every fourth possibility is ruled out.
 
@@ -6699,7 +6809,9 @@ The claims in Mark that are offered as claims to be God are claims the Bible als
 
 The plainest claims, such as "before Abraham was, I am," are in John, the last Gospel written, and not in Mark.
 
-That the claims in John are Jesus's own words is less likely than that they are the writer's: the earlier Gospels, which tell of the same ministry, do not have them, and in John, Jesus speaks in the same style as the writer and as John the Baptist, so that where his words end and the writer's begin cannot be told.
+That the claims in John are Jesus's own words is unlikely.
+
+The earlier Gospels, which tell of the same ministry, do not have them, and in John, Jesus speaks in the same style as the writer and as John the Baptist, so that where his words end and the writer's begin cannot be told.
 
 Final conclusion. Therefore, the trilemma does not show that Jesus is God.
 
@@ -6734,6 +6846,8 @@ Where Mark has wine "mixed with myrrh," Matthew has wine "mixed with gall," the 
 No record independent of the Gospels tells of the two animals, the thirty pieces of silver, or the gall.
 
 Premise 5. Some of the prophecies the Gospels cite were not about the future, or are not in the prophets.
+
+The Bible states two propositions about what its prophets foretold, one requiring the negation of the other.
 
 Conclusion 1. So the fulfillments in the Gospels are not evidence that the prophecies came from knowledge of the future.
 
@@ -6802,6 +6916,8 @@ Believing a proposition does not depend on whether it is true.
 Dying for a religion is no more likely if it is true than if it is false.
 
 Premise 5. That the apostles believed they saw him does not show what they saw.
+
+That the resurrection explains these facts best has not been shown.
 
 Final conclusion. Therefore, the argument from the apostles' deaths does not show that the resurrection happened.
 
@@ -6875,6 +6991,8 @@ The writers of Matthew and Luke copied from Mark.
 
 Matthew's account of the call of Matthew is Mark's account of the call of Levi, in Mark's words, with the name changed.
 
+Matthew's account of the call of Matthew is Mark's account of the call of Levi, in Mark's words, with the name changed: "he saw Levi the son of Alphaeus sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him," and "he saw a man called Matthew sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him."
+
 An eyewitness does not need to take the account of his own call from the words of one who, by the earliest report, was not there.
 
 The Gospels were written in Greek, forty to seventy years after Jesus's death.
@@ -6885,7 +7003,7 @@ The Bible states that Peter and John were "uneducated, common men."
 
 "Uneducated" is the Greek agrammatoi, "unlettered."
 
-About three in a hundred Jews of Roman Palestine could read and write.
+Fewer than one in ten Jews of Roman Palestine could read and write.
 
 The Gospels report scenes that no disciple saw.
 
@@ -6950,6 +7068,8 @@ Premise 5. The prophecy fits events of the 2nd century BC, when the book was wri
 "An anointed one shall be cut off" fits the killing of the high priest Onias III, about 171 BC.
 
 "On the wing of abominations shall come one who makes desolate" fits the "desolating sacrilege" set on the altar in 167 BC.
+
+Evidence independent of the Bible supports its negation: the book was written in the 2nd century BC.
 
 Conclusion 1. So the seventy weeks are not specific, and fit the time of their writing.
 
@@ -7029,6 +7149,8 @@ Conclusion 1. So the writers outside the Bible confirm at most that Jesus lived 
 
 Premise 6. That a text is right about some things does not show that it is right about others, as a text can name real places and state what did not happen in them.
 
+A text can name real places and state what did not happen in them, as novels do.
+
 Final conclusion. Therefore, mentions of Jesus outside the Bible do not show that the resurrection happened.
 
 Section 30 point 15. Embarrassing details in the Gospels do not show that their miracles happened.
@@ -7038,6 +7160,8 @@ Premise 1. An argument shows us that its conclusion is true only if it is valid 
 Premise 2. The argument from embarrassment is that the Gospels report things that shamed their own side, such as Peter's denial and the disciples' doubt, that writers would not make these up, and so that the Gospels told the truth.
 
 Premise 3. That an embarrassing detail is true does not show that the other details in the same text are true.
+
+A text can name real places and state what did not happen in them, as novels do.
 
 Premise 4. Texts of religions that contradict each other report details that shamed their own side alike.
 
@@ -7061,6 +7185,8 @@ Premise 2. The argument from Jesus's teaching about the Bible is that Jesus is G
 
 Premise 3. That Jesus is God has not been shown.
 
+The trilemma does not show that Jesus is God.
+
 Premise 4. The Bible states that Jesus spoke of the flood as something that happened on a day: "until the day when Noah entered the ark," "the flood came and swept them all away."
 
 "Until the day when Noah entered the ark" is to a day on which it happened, as "the coming of the Son of Man" is to a day on which it will happen.
@@ -7070,6 +7196,8 @@ That Jesus spoke of the flood only as a story his hearers knew is unlikely.
 He gives the flood as the likeness of a day that he states will come, and a likeness drawn from an event is a mark of plain statement.
 
 Premise 5. That the flood happened as the Bible states is unlikely.
+
+The Bible states at least one proposition about the flood that is unlikely.
 
 Conclusion 1. So, if Jesus spoke of the flood as having happened, that everything Jesus taught is true requires an unlikely proposition.
 
@@ -7095,6 +7223,8 @@ The Bible states that the Passover had not been kept as it was then kept "since 
 
 Premise 4. That the Exodus and the conquest happened as the Bible states is unlikely.
 
+The Bible states at least one proposition about the Exodus and the conquest that is unlikely.
+
 Final conclusion. Therefore, the argument from a revelation to a whole nation does not show that the revelation at Sinai happened.
 
 Section 30 point 18. The argument from the unity of the Bible does not show that the Bible is from God.
@@ -7111,7 +7241,11 @@ The count gives books to Daniel, to Peter, and to Paul that it is unlikely they 
 
 The count gives Isaiah 40 to 55 to Isaiah, and Isaiah 40 to 55 was written in the 6th century BC, during the exile, by someone other than Isaiah.
 
+Isaiah 40 to 55 was written in the 6th century BC, during the exile, by someone other than Isaiah.
+
 The span of 1,500 years begins with Moses at the Exodus, and that the Exodus happened as the Bible states is unlikely.
+
+The Bible states at least one proposition about the Exodus and the conquest that is unlikely.
 
 Premise 4. The writers counted were of one people and one tradition, and those after the first had the earlier books before them.
 
@@ -7175,6 +7309,8 @@ It is claimed that the Rig Veda foretold the beginning of the universe: "Then wa
 
 In each, the claim is made after the science was found, by reading the verse in its light.
 
+A religious text's claimed scientific foreknowledge is not evidence that it is true.
+
 Premise 2. A proposition and its negation cannot both be true.
 
 Conclusion 1. So a claim that the Bible foretold modern science is alike whether the Bible is from God or not.
@@ -7184,6 +7320,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So a claim that the Bible foretold modern science is no more likely if the Bible is from God than if it is not.
 
 Premise 4. That the Bible is from God is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -7199,6 +7337,8 @@ The book that states that God "hangs the earth on nothing" also states that he "
 
 The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it.
 
+The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it: "separated the waters that were under the expanse from the waters that were above the expanse," and "God set them in the expanse of the heavens."
+
 Premise 7. "Whatever passes along the paths of the seas" is said of the creatures of the sea, beside "the birds of the heavens, and the fish of the sea."
 
 Sailors knew the great currents before any reading of the verse: Benjamin Franklin and Timothy Folger charted the Gulf Stream about 1770.
@@ -7213,7 +7353,7 @@ Premise 2. The common arguments for a religion are not evidence that it is true,
 
 Premise 3. The common philosophical arguments for God do not show that God exists, even together.
 
-Premise 4. That a creator exists would not be evidence that a religion is true.
+Premise 4. That a creator exists would not be evidence for one religion that claims a creator over another.
 
 Premise 5. The minimal facts argument, the creed, the trilemma, fulfilled prophecy, the argument from the women, undesigned coincidences, the argument from the apostles' deaths, the Shroud, 1948, the argument from eyewitnesses, the seventy weeks, Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, and claims of foretold science each do not show what they conclude.
 
@@ -7251,6 +7391,8 @@ Premise 3. The appeal to the original texts gives no evidence that these passage
 
 What the original texts stated is shown only by the copies.
 
+To test what a text states is to test the text as we have it.
+
 Premise 4. The Bible states unlikely propositions about creation, the sky, animals and plants, heredity and illness, the flood, Babel, the patriarchs, the Exodus and the conquest, the kings and armies of Israel and Judah, the Philistines at the Exodus, the ancient Near East, the time of Jesus, who wrote it, wonders, and what would happen.
 
 Conclusion 1. So a conservative reading holds unlikely propositions about the world.
@@ -7274,6 +7416,8 @@ Premise 2. The evidence that the resurrection happened is weaker than the eviden
 Conclusion 1. So by its own method, a liberal reading should not hold that the resurrection happened.
 
 Premise 3. A liberal reading either holds that a bodily resurrection happened or does not.
+
+Either a proposition or its negation is true.
 
 Premise 4. That the resurrection happened is unlikely.
 
@@ -7333,7 +7477,11 @@ Premise 2. Not believing that God exists is not the same as believing that God d
 
 One who does not believe that the number of stars is even does not need faith that it is odd.
 
-Conclusion 1. So not believing that God exists does not require believing any proposition about God.
+Before the coins in a jar are counted, we can believe neither that their number is even nor that it is odd.
+
+Not believing a proposition is not the same as believing it is false.
+
+Conclusion 1. So not believing that God exists does not require believing that God does not exist.
 
 Final conclusion. Therefore, not believing that God exists does not require faith.
 
@@ -7341,7 +7489,11 @@ Section 33 point 2. The method of these books does not assume that miracles cann
 
 Premise 1. The method of these books holds that something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
+Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
+
 Premise 2. The method holds that the more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it.
+
+The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it.
 
 Premise 3. To need more evidence for a proposition is not to hold that it cannot be true.
 
@@ -7349,13 +7501,19 @@ Premise 4. No premise of these books states that a miracle cannot happen.
 
 These books grant that a miracle is possible, and hold only that its being possible is not evidence that it happened.
 
+That a proposition about the world is possible is not evidence that it is true.
+
 Final conclusion. Therefore, the method of these books does not assume that miracles cannot happen.
 
 Section 33 point 3. The arguments of these books do not require that Jesus did not exist.
 
 Premise 1. Either Jesus existed or he did not.
 
+Either a proposition or its negation is true.
+
 Premise 2. If Jesus did not exist, the resurrection did not happen, and so Christianity is not true, since it requires that the resurrection happened.
+
+That Christianity is true requires that the resurrection happened.
 
 Premise 3. If Jesus existed, that Christianity is true is still unlikely, since the argument that the resurrection is unlikely rests on how events usually go, not on whether Jesus existed.
 
@@ -7373,6 +7531,8 @@ Premise 1. Whether a proposition is true does not depend on why it was stated.
 
 Premise 2. The Bible states propositions about the world.
 
+The Bible states that God made the earth before the sun: "the earth" in "the beginning," and "the two great lights" on "the fourth day."
+
 Premise 3. The Bible gives what God did in six days as the reason for the law of the seventh day, and so states it as what happened.
 
 That the passages were meant to teach only what God is like, not what the world is like, is unlikely.
@@ -7386,6 +7546,8 @@ Section 33 point 5. That science has been wrong before does not make the Bible s
 Premise 1. The mistakes of science that have been found were found by more evidence that was checked, not by a text stating a claim.
 
 The belief that the continents do not move was given up when the sea floor was measured.
+
+The reply that this rule would keep us from believing new discoveries is met by how they came to be believed: the drift of the continents, first rejected, was believed once the evidence for it, as the magnetic stripes of the sea floor, grew stronger than the evidence against it.
 
 The belief in a still ether through which the earth moves was given up when the speed of light was found the same in every direction.
 
@@ -7407,6 +7569,8 @@ Premise 3. Whether a premise is true does not depend on who states it.
 
 That the sun formed before the earth is as true when an atheist states it as when a Christian does.
 
+Evidence independent of the Bible supports its negation: the sun formed before the earth.
+
 Final conclusion. Therefore, who makes an argument does not change whether it is valid or whether its premises are true.
 
 Section 33 point 7. The arguments of these books do not require that Christianity copied other religions.
@@ -7415,9 +7579,13 @@ Premise 1. No premise of these books states that Christianity copied its beliefs
 
 Premise 2. The argument that the resurrection is unlikely rests on how events usually go, not on where the belief in it came from.
 
+That the resurrection happened is unlikely.
+
 Premise 3. The arguments that the Bible states unlikely and contradictory propositions rest on what it states and on evidence independent of it, not on where its stories came from.
 
 Premise 4. Where a belief came from does not change whether it is true, as who makes an argument does not change whether its premises are true.
+
+Who makes an argument does not change whether it is valid or whether its premises are true.
 
 Final conclusion. Therefore, the arguments of these books do not require that Christianity copied other religions.
 
@@ -7439,9 +7607,11 @@ Section 33 point 9. The argument from suffering does not require that the one wh
 
 Premise 1. The argument from suffering asks whether a God that the believer holds to be all-good would prevent suffering that serves no purpose.
 
+A God who is all-good would prevent any suffering that serves no purpose, if he could.
+
 Premise 2. An argument that reasons from what the other side holds needs only that the other side hold it.
 
-An argument may take the other side's premises to show what follows from them without holding them, as the proof that there is no largest prime begins by supposing that there is one.
+An argument may take the other side's premises to show what follows from them without holding them, as a proof by contradiction supposes what it sets out to refute.
 
 Premise 3. That God is all-good is held by the believer.
 
@@ -7486,6 +7656,8 @@ Section 33 point 12. That some who did not believe in God did great wrongs is no
 Premise 1. Some who did not believe that God exists did great wrongs: about 18 million people passed through the labor camps of Stalin's Soviet Union from 1929 to 1953.
 
 Premise 2. Some who believed that God exists did great wrongs: the vice-president of the Confederacy defended slavery as "in conformity with the ordinance of the Creator."
+
+Some held slavery to be right as a moral truth: the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator."
 
 Conclusion 1. So great wrongs are done alike by some who believe that God exists and by some who do not.
 
@@ -7712,6 +7884,8 @@ Premise 1. The Quran states that Allah's word has gone forth that some will not 
 
 Islam requires that what Allah states is true.
 
+Islam requires that what Allah states is true: "Who is more true in statement than Allah?"
+
 Premise 2. Allah's word that they will not believe is in the past, since it "hath effect" before they die disbelieving.
 
 Premise 3. What is in the past is fixed: no one can now make it not have happened.
@@ -7848,6 +8022,8 @@ The evidence for it is the Quran stating it.
 
 The evidence for its negation is checked evidence: the same evidence is checked in 13.1.
 
+The evidence for its negation is checked evidence: the immune genes have been sequenced again by others, and other genome studies, by other methods, find no time when the ancestors numbered fewer than about a thousand.
+
 The Quran states that the first man was made directly from clay: "He created him of dust, then He said unto him: Be! and he is," and "We created man of potter's clay of black mud altered."
 
 The Quran draws a likeness from it, as from a fact: "Lo! the likeness of Jesus with Allah is as the likeness of Adam. He created him of dust."
@@ -7865,6 +8041,8 @@ The evidence for it is weaker than the evidence for its negation.
 The evidence for it is the Quran stating it.
 
 The evidence for its negation is checked evidence: the same evidence is checked in 13.1.
+
+The evidence for its negation is checked evidence: the genomes of humans and chimpanzees have been sequenced and compared again by other laboratories.
 
 The Quran states that the earth was made before the heaven was fashioned and decked with lamps: the earth "in two Days," and "Then turned He to the heaven when it was smoke, and We decked the nether heaven with lamps."
 
@@ -8066,6 +8244,8 @@ The evidence for it is the Quran stating it.
 
 The evidence for its negation is checked evidence: the same evidence is checked in 17.1.
 
+The evidence for its negation is checked evidence: the fossils have been examined again by others.
+
 Final conclusion. Therefore, the Quran states at least one proposition about Noah and the flood that is unlikely.
 
 Chapter 38. Names before their time in the Quran.
@@ -8197,6 +8377,8 @@ The reports nearest the event give no sign of a substitute, Paul, who met Peter 
 Evidence independent of the Quran supports its negation: writers of the first and second centuries, who do not depend on each other, report that Jesus was crucified.
 
 Tacitus reports that Christus was put to death under Pontius Pilate.
+
+Tacitus reports that Christus was put to death under Pontius Pilate, and does not report that he rose.
 
 The core of Josephus's passage on Jesus, held by most scholars to be his own, reports that Pilate condemned him to the cross.
 
@@ -8580,6 +8762,8 @@ It is claimed that the Bible foretold that the earth hangs in space: "he hangs t
 
 In each, the claim is made after the science was found, by reading the verse in its light.
 
+A religious text's claimed scientific foreknowledge is not evidence that it is true.
+
 Premise 2. A proposition and its negation cannot both be true.
 
 Conclusion 1. So a claim that the Quran foretold modern science is alike whether the Quran is from Allah or not.
@@ -8589,6 +8773,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So a claim that the Quran foretold modern science is no more likely if the Quran is from Allah than if it is not.
 
 Premise 4. That the Quran is from Allah is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -8608,7 +8794,7 @@ The Persians took Jerusalem in 614, and the Romans' victory that ended the war c
 
 The early copies were written without vowels, and the verbs can be read the other way, with the Romans victorious first and to be defeated later, a reading reported from early Muslims.
 
-A war between two empires had two outcomes, and the Romans won battles in many of the years after 614, so that some victory would come within any few years.
+A war between two empires had two outcomes, and the Romans won battles in most years from 622 to 627, so that some victory would come within a few years of many dates.
 
 Premise 4. A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
 
@@ -8624,6 +8810,8 @@ The Hebrew text of the Bible was copied by scribes who counted its letters.
 
 The Quran has been handed down by recitation and in writing since the 7th century, in readings that differ.
 
+The readings of the Quran that Muslims recite differ in their letters, and not only in their vowels.
+
 A religious text surviving in many early manuscripts is not evidence that what it states is true.
 
 Premise 2. A proposition and its negation cannot both be true.
@@ -8635,6 +8823,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So the careful keeping of a text is no more likely if the Quran is from Allah than if it is not.
 
 Premise 4. That the Quran is from Allah is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -8672,9 +8862,15 @@ Premise 3. That one who did not lie about a revelation received one has not been
 
 One who is sincere can be mistaken, since certainty is not evidence.
 
+Certainty is not evidence.
+
 Founders of religions that contradict Islam were alike sincere and suffered for their message, as Joseph Smith, who held that an angel gave him the Book of Mormon, was killed by a mob in 1844.
 
+Dying for a religion is not evidence that it is true.
+
 The argument leaves out that he was sincere and mistaken, as the trilemma leaves it out for Jesus.
+
+The trilemma does not show that Jesus is God.
 
 Final conclusion. Therefore, the argument from Muhammad's character does not show that the Quran is from Allah.
 
@@ -8697,6 +8893,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So a religion's rapid spread is no more likely if the Quran is from Allah than if it is not.
 
 Premise 4. That the Quran is from Allah is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -8742,6 +8940,8 @@ Conclusion 2. So a pattern of numbers in a text is no more likely if the Quran i
 
 Premise 4. That the Quran is from Allah is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, the number nineteen in the Quran is not evidence that it is from Allah.
@@ -8786,7 +8986,7 @@ Premise 2. The argument from the expanding universe is that the Quran states, "W
 
 Premise 3. That the verse states that the universe is expanding has not been shown.
 
-The verse states that the heaven was built wide, and does not state that it is growing wider.
+The early commentators read "make the vast extent" as that Allah has power to create, or that he made the heaven wide, and not as that it grows wider.
 
 A religious text's claimed scientific foreknowledge is not evidence that it is true.
 
@@ -8880,7 +9080,7 @@ Premise 2. The common arguments for a religion are not evidence that it is true,
 
 Premise 3. The common philosophical arguments for God do not show that God exists, even together.
 
-Premise 4. That a creator exists would not be evidence that a religion is true.
+Premise 4. That a creator exists would not be evidence for one religion that claims a creator over another.
 
 Premise 5. The challenge, the claimed science, the Romans, the keeping, the unlettered prophet, Muhammad's character, the spread, the Bible's foretelling, the number nineteen, the sayings of the hadith, and the seven claims of science each do not show what they conclude.
 
@@ -8920,11 +9120,15 @@ Premise 1. A figurative reading does not hold that the Quran states what its wor
 
 A figurative reading holds, for example, that the sun only seemed to Dhu'l-Qarneyn to set in a spring.
 
+That the verse states only how it looked to him is unlikely.
+
 Premise 2. The Quran states that Jesus was not crucified: "they slew him not nor crucified him."
 
 The verse says it to deny what some said had happened: "because of their saying: We slew the Messiah."
 
 Premise 3. A figurative reading either holds that Jesus was not crucified or does not.
+
+Either a proposition or its negation is true.
 
 Premise 4. That Jesus was not crucified is unlikely.
 
@@ -9004,6 +9208,8 @@ Premise 1. That Islam is true is unlikely by the Quran alone.
 
 The propositions of 35.1 and 36.1 are stated in the Quran, and that the Quran states them plainly is shown from the Quran itself, without the hadith.
 
+That Islam is true is unlikely.
+
 Premise 2. How the hadith are judged does not change what the Quran states.
 
 Some Muslims, called Quranists, reject the hadith and hold to the Quran alone, and they too hold the propositions of 35.1 and 36.1, since those are in the Quran.
@@ -9020,7 +9226,7 @@ The Quran states that Allah revealed the Torah and the Gospel before it, as guid
 
 The Quran tells the Christians of Muhammad's day to judge by their Gospel: "Let the People of the Gospel judge by that which Allah hath revealed therein."
 
-The Gospels in copies made three centuries before Muhammad, as Codex Sinaiticus, state that Jesus was crucified, as the Gospels we have do.
+The Gospels in copies made more than two centuries before Muhammad, as Codex Sinaiticus, state that Jesus was crucified, as the Gospels we have do.
 
 So either the Gospel the Christians of Muhammad's day had was sound, and it states that Jesus was crucified, which the Quran denies, or the Quran tells them to judge by a Gospel that had been changed.
 
@@ -9031,6 +9237,8 @@ Section 48 point 5. That those who study the history of the Quran are not all Mu
 Premise 1. Who makes an argument does not change whether it is valid or whether its premises are true.
 
 Premise 2. The evidence cited in 41.1 has been checked by scholars who hold differing views of the Quran.
+
+The evidence for its negation is checked evidence: the Sana'a manuscript has been dated by radiocarbon and its lower text read with ultraviolet light, and its readings have been checked by scholars who hold differing views of the Quran.
 
 Final conclusion. Therefore, that those who study the history of the Quran are not all Muslims does not change whether what they find is true.
 
@@ -9069,7 +9277,7 @@ The edition of 1830 states that "king Benjamin had a gift from God" to interpret
 
 Editions before 1981 state that the Lamanites will become "a white and a delightsome people," and the current edition "a pure and a delightsome people."
 
-Joseph Smith made nearly three thousand changes for the edition of 1837.
+Joseph Smith made more than a thousand changes for the edition of 1837.
 
 Premise 2. A text can tell us which of its readings are original only by stating which are original.
 
@@ -9179,8 +9387,6 @@ Premise 2. If two propositions cannot both be true, at least one of them is not 
 
 Premise 3. A proposition is false when it is not true.
 
-Premise 4. The Book of Mormon states that it may have faults: "if there are faults they are the mistakes of men."
-
 Final conclusion. Therefore, the scriptures of the Latter-day Saints state at least one false proposition.
 
 Section 49 point 8. Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world.
@@ -9228,6 +9434,8 @@ The evidence for its negation is checked evidence: even defenders of the Book of
 The Book of Mormon states that the Jaredites, who came from the great tower, had elephants: "there were elephants and cureloms and cumoms; all of which were useful unto man."
 
 By the dates of the Bible, the tower came after the flood, between about 2593 and 2243 BC.
+
+Therefore, by the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 plus 427 equals 2593, and 1951 plus 292 equals 2243.
 
 That "elephants" names another animal is unlikely.
 
@@ -9701,6 +9909,8 @@ The Book of Mormon promises that God "will manifest the truth of it unto you, by
 
 Christians report an inner witness of the Spirit that the Bible is true.
 
+An inner witness of the Spirit is not evidence that a religion is true.
+
 Muslims report that the Quran, recited or read, brings them certainty that it is from Allah.
 
 A religious experience is not evidence that a religion is true.
@@ -9714,6 +9924,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So a feeling that a scripture is true is no more likely if the Book of Mormon is from God than if not.
 
 Premise 4. That the Book of Mormon is from God is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -9740,6 +9952,8 @@ Premise 3. If something is alike whether a proposition is true or false, then it
 Conclusion 2. So witnesses' testimony to plates is no more likely if the Book of Mormon is from God than if not.
 
 Premise 4. That the Book of Mormon is from God is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
@@ -9797,7 +10011,7 @@ Premise 3. That the prophecy was specific and not guessed from what was known ha
 
 South Carolina had declared the federal tariffs void in November 1832, a month before the prophecy, and war between the states was widely feared.
 
-The prophecy states that the South would call on Great Britain, and that "war shall be poured out upon all nations," which did not happen in the Civil War.
+The prophecy states that the South would call on Great Britain, and that "war will be poured out upon all nations," which did not happen in the Civil War.
 
 The prophecy was first printed in 1851.
 
@@ -9847,7 +10061,7 @@ Premise 3. That the forms could not come from the King James Bible and the speec
 
 The Book of Mormon states that its plates were written "in the characters which are called among us the reformed Egyptian," and that "if we could have written in Hebrew," there would have been no imperfection.
 
-Final conclusion. Therefore, hebraisms do not show that the Book of Mormon was translated from an ancient record.
+Final conclusion. Therefore, Hebraisms do not show that the Book of Mormon was translated from an ancient record.
 
 Section 60 point 10. The common arguments for the religion of the Latter-day Saints do not show that it is true, even together.
 
@@ -9866,6 +10080,10 @@ Premise 6. Joining arguments together does not show a premise that none of them 
 Premise 7. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
 
 Premise 8. That the Book of Mormon is a true record of peoples who lived in the Americas is unlikely.
+
+The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely.
+
+If a proposition requires another that is unlikely, it is unlikely too.
 
 Final conclusion. Therefore, the common arguments for the religion of the Latter-day Saints do not show that it is true, even together.
 
@@ -9975,6 +10193,8 @@ The Book of Mormon promises that whoever asks God "with a sincere heart, with re
 
 People of religions that contradict each other report an inner witness that their own scripture is true, alike.
 
+An inner witness of the Spirit is not evidence that a religion is true.
+
 Leaders of the church, whom it holds to be prophets and seers, bought documents forged by Mark Hofmann and did not find them to be forged until after he was arrested in 1985.
 
 Premise 2. Something that is not evidence cannot outweigh evidence.
@@ -10036,6 +10256,8 @@ Among the Druze of Lebanon, the Alevis of Turkey, and the Tlingit and Haida of N
 
 That sex can change from one life to the next, and that it cannot, are a proposition and its negation, and so cannot both be true.
 
+A proposition and its negation cannot both be true.
+
 The reports are found most where rebirth is believed: in India, Sri Lanka, Turkey, Lebanon, Thailand, and Burma.
 
 People asked under hypnosis to remember past lives report lives that fit what they were told to expect beforehand.
@@ -10063,6 +10285,8 @@ Premise 2. The argument from the kinds of causes is that each moment of awarenes
 Premise 3. That awareness can come only from earlier awareness has not been shown.
 
 Drugs acting on the brain stop consciousness in general anesthesia, and it comes back as the drugs leave the brain.
+
+Drugs acting on the brain stop consciousness in general anesthesia.
 
 Awareness grows in the unborn and newborn child as its brain grows.
 
@@ -10108,6 +10332,8 @@ Premise 3. That the world is just has not been shown.
 
 That a proposition would make the world just is not evidence that it is true, since the comfort of believing is not evidence.
 
+The comfort of believing is not evidence.
+
 Blindness, poverty, and illness at birth are explained by genes, disease, and the place of birth, which are found alike in the children of the good and the bad.
 
 Final conclusion. Therefore, the argument from justice does not show that beings are reborn.
@@ -10143,6 +10369,8 @@ Section 63 point 10. That beings are reborn is unlikely.
 Premise 1. Rebirth requires that a being's memories, character, or the fruits of its deeds go on after its brain has died, to a new body.
 
 The Buddha is said to have remembered his past lives: "There, I was named this, my clan was that."
+
+That beings are reborn is a proposition about the world.
 
 Premise 2. That the mind depends on the brain is evidence that the mind does not survive death.
 
@@ -10200,7 +10428,7 @@ Premise 1. That deeds bear fruit in later lives requires that beings are reborn.
 
 A deed done in one life can bear fruit in a later life only if there is a later life of the one who did it.
 
-The reply that deeds bear fruit in this life, as kindness wins friends, is about this life, does not need rebirth, and is not the doctrine of 64.11.
+The reply that deeds bear fruit in this life, as kindness wins friends, is about this life, does not need rebirth, and is not the doctrine of 63.11.
 
 Premise 2. That beings are reborn is unlikely.
 
@@ -10237,7 +10465,7 @@ The orthodox schools of Hindu thought are those that hold the Veda to be an auth
 
 Many who are called Hindus hold no doctrine about the Veda; this section is about the Hinduism of the schools that hold it.
 
-Premise 2. Hinduism, as its orthodox schools hold it is a religion.
+Premise 2. Hinduism, as its orthodox schools hold it, is a religion.
 
 Premise 3. If a religion is true, then what it requires is true.
 
@@ -10747,6 +10975,8 @@ The Puranas state that Brahma has lived half his life, about 155 million million
 
 The same Puranas state that the sun is a hundred thousand leagues from the earth.
 
+The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun."
+
 A religious text's claimed scientific foreknowledge is not evidence that it is true.
 
 Final conclusion. Therefore, the time scales of the Puranas do not show that they came from knowledge beyond their time.
@@ -10831,6 +11061,8 @@ Conclusion 2. So an experience in meditation that the self is Brahman is no more
 
 Premise 4. That the self is Brahman is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, an experience in meditation that the self is Brahman is not evidence that it is.
@@ -10847,6 +11079,8 @@ Images from orbit show the shape of the shoals, and cannot show whether people m
 
 The shoals are about 48 kilometers long, and the bridge the Ramayana states is a hundred yojanas long.
 
+Evidence independent of the Hindu scriptures supports its negation: the shoals between India and Sri Lanka are about 48 kilometers long, and the narrowest sea between the two is about 50 kilometers wide, while a hundred yojanas is from about 800 to about 1,500 kilometers.
+
 A religious text naming real places is not evidence that it is true.
 
 Final conclusion. Therefore, the shoals between India and Sri Lanka do not show that the Ramayana is true.
@@ -10859,7 +11093,7 @@ Premise 2. The argument from yogic powers is that yogis are reported to remember
 
 Premise 3. That anyone has these powers has not been shown under test.
 
-A prize of a million dollars was offered from 1964 to 2015 for any such power shown under agreed test, and no one won it.
+A prize of a million dollars was offered from 1996 to 2015, after smaller prizes from 1964, for any such power shown under agreed test, and no one won it.
 
 Testimony that a miracle happened is not evidence that a religion is true.
 
@@ -10967,6 +11201,8 @@ Section 70 point 1. That Hinduism, as its orthodox schools hold it, is true is u
 
 Premise 1. That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn.
 
+That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
@@ -11046,6 +11282,8 @@ Section 71 point 2. That the numbers of the Puranas are symbols has not been sho
 Premise 1. The Puranas give their numbers as counts, as of the leagues from the earth to the sun.
 
 Indian astronomers reckoned with the numbers as counts: Aryabhata wrote that 3,600 years of the Kali age had passed when he was twenty-three, which puts its start at 3102 BC.
+
+The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun."
 
 Premise 2. The reply that the numbers are symbols is supported only by its making the Puranas agree with the evidence.
 
@@ -11496,9 +11734,13 @@ Premise 3. That the parts of Buddhism that agree with science are the parts that
 
 The parts that Buddhism requires include rebirth and the Buddha's knowledge of past lives.
 
+That Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true.
+
 That beings are reborn is unlikely.
 
 The discourses also state that the earth rests on water and air.
+
+The Buddhist scriptures state that "this great earth is established on water, the water is established on air," and that "when a great wind blows, it stirs the water, and the water stirs the earth."
 
 Agreeing with science in some propositions does not make a text's other propositions true.
 
@@ -11544,6 +11786,8 @@ Section 78 point 1. That Buddhism, as the early discourses teach it, is true is 
 
 Premise 1. That Buddhism, as the early discourses teach it, is true requires that beings are reborn.
 
+That Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
@@ -11561,6 +11805,8 @@ The discourses count among right view that "there is this world and the other wo
 The discourses state that on the night of his awakening the Buddha recalled many of his own past lives.
 
 The reply that rebirth was a belief of the Buddha's time, and not his teaching, meets the discourses' own count of it as right view.
+
+That Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true.
 
 Final conclusion. Therefore, a Buddhism without rebirth does not hold what the early discourses require.
 
@@ -11622,6 +11868,8 @@ Premise 2. Whether it is called a self or a stream of causes, it must go on afte
 
 A flame lit from a flame needs the first to touch the new wick, and no contact has been found by which anything goes from a dying brain to a new body.
 
+Rebirth requires that a being's memories, character, or the fruits of its deeds go on after its brain has died, to a new body.
+
 Premise 3. That the mind depends on the brain is evidence that the mind does not survive death.
 
 Final conclusion. Therefore, that what is reborn is not a self does not answer the evidence against rebirth.
@@ -11633,6 +11881,8 @@ Premise 1. If a religious text states at least one false proposition, and does n
 Premise 2. The discourses do not state which of the Buddha's words are in the terms of his day.
 
 The discourses give the cause of earthquakes, a great wind stirring the water on which the earth rests, as the Buddha's own words, and do not mark it as the terms of his day.
+
+The Buddhist scriptures state that "this great earth is established on water, the water is established on air," and that "when a great wind blows, it stirs the water, and the water stirs the earth."
 
 The reply that the true words are those that agree with science picks out the true words by science, so that the evidence, and not the text, shows them true.
 
@@ -11667,7 +11917,7 @@ Both the Svetambara and the Digambara Jains hold that the fourteen Purvas, the o
 
 The Digambara Jains hold that the rest of the old canon was lost as well, and do not accept the canon of the Svetambara Jains.
 
-The Kalpa Sutra states that it was written down 980 years after Mahavira's death.
+The Kalpa Sutra states that, at its writing, 980 years had passed since Mahavira's death: "nine centuries have elapsed, and of the tenth century this is the eightieth year."
 
 Premise 2. A text can tell us which of its teachings are a teacher's own only by stating which are.
 
@@ -11697,7 +11947,9 @@ Final conclusion. Therefore, the Jain scriptures state two propositions about wh
 
 Section 80 point 4. The Jain scriptures state at least one false proposition.
 
-Premise 1. The Jain scriptures state two propositions that cannot both be true.
+Premise 1. The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -11780,6 +12032,8 @@ Premise 2. The Jain scriptures state at least one proposition about the past for
 The Jain scriptures state that Rishabha, the first Tirthankara, "taught, for the benefit of the people, the seventy-two sciences, of which writing is the first."
 
 The Jain scriptures place Rishabha uncountable years before Mahavira.
+
+The Jain scriptures state that Rishabha, the first Tirthankara, lived 8,400,000 former years, or purvas, in all.
 
 That writing was taught and lost, and found again, is unlikely.
 
@@ -11911,6 +12165,8 @@ Section 85 point 1. That Jainism is true is unlikely.
 
 Premise 1. That Jainism is true requires that beings are reborn.
 
+That Jainism is true requires that beings are reborn by their karma, and that what Mahavira taught is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
@@ -11963,6 +12219,8 @@ The Jain scriptures hold that Mahavira knew all things as they are, and give his
 
 Premise 2. That two suns light the earth, or that a man lived 8,400,000 former years, is false in every respect that can be checked.
 
+The Jain scriptures state at least one proposition about the world that is unlikely.
+
 Premise 3. A proposition and its negation cannot both be true.
 
 Final conclusion. Therefore, the Jain teaching of many-sidedness does not make the Jain claims about the world true.
@@ -11996,7 +12254,7 @@ Premise 1. Early copies of the Granth differ in the hymns they hold.
 
 The Banno copy holds hymns that the authorized text does not.
 
-Guru Gobind Singh added the hymns of Guru Tegh Bahadur to the Adi Granth of 1604, about 1704.
+The hymns of Guru Tegh Bahadur, who died in 1675, are not in the Adi Granth of 1604, and are in the Guru Granth Sahib we have.
 
 Premise 2. A text can tell us which hymns belong in it only by stating which belong.
 
@@ -12028,7 +12286,9 @@ Final conclusion. Therefore, the Guru Granth Sahib states two propositions about
 
 Section 87 point 4. The Guru Granth Sahib states at least one false proposition.
 
-Premise 1. The Guru Granth Sahib states two propositions that cannot both be true.
+Premise 1. The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -12154,6 +12414,8 @@ Premise 3. That the number came from knowledge of the species of the earth has n
 
 The number was the count of the Puranas before Guru Nanak, which gives 400,000 kinds of humans.
 
+The same count gives 400,000 kinds of humans, and humans are one species.
+
 The count of 8.4 million kinds of beings does not show knowledge beyond its time.
 
 Final conclusion. Therefore, the count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time.
@@ -12196,6 +12458,8 @@ Section 91 point 1. That Sikhism is true is unlikely.
 
 Premise 1. That Sikhism is true requires that beings are reborn.
 
+That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
@@ -12209,6 +12473,8 @@ Premise 1. A reading of the Guru Granth Sahib without rebirth holds that beings 
 Premise 2. That Sikhism is true requires that beings are reborn.
 
 The Guru Granth Sahib states it in so many words: "In so many incarnations, you were rocks and mountains."
+
+That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true.
 
 Final conclusion. Therefore, a reading of the Guru Granth Sahib without rebirth does not hold what Sikhism, as the Guru Granth Sahib states it, requires.
 
@@ -12252,9 +12518,13 @@ Section 92 point 1. A spiritual reading of the Guru Granth Sahib either holds an
 
 Premise 1. A spiritual reading of the Guru Granth Sahib either holds that beings are reborn, or does not hold it.
 
+Either a proposition or its negation is true.
+
 Premise 2. That beings are reborn is unlikely.
 
 Premise 3. That Sikhism is true requires that beings are reborn.
+
+That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true.
 
 Conclusion 1. So if the reading holds that beings are reborn, it holds an unlikely proposition.
 
@@ -12311,7 +12581,9 @@ Final conclusion. Therefore, the Daodejing states two propositions about speakin
 
 Section 93 point 3. The Daoist scriptures state at least one false proposition.
 
-Premise 1. The Daoist scriptures state two propositions that cannot both be true.
+Premise 1. The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -12395,6 +12667,8 @@ Premise 2. No one has been shown to live beyond about 122 years.
 
 Premise 3. The elixirs of the Daoist scriptures poisoned those who took them.
 
+Evidence independent of the Daoist scriptures supports its negation: cinnabar is a sulfide of mercury, mercury poisons the body, and several emperors of the Tang are recorded to have died after taking elixirs.
+
 Conclusion 1. So much evidence supports that people cannot become immortals by the arts of the Dao.
 
 Premise 4. The evidence that people can become immortals is the Daoist scriptures stating it, and stories of immortals.
@@ -12415,9 +12689,11 @@ Premise 1. An argument shows us that its conclusion is true only if it is valid 
 
 Premise 2. The argument from acupuncture is that needling the body at points on the channels of qi eases pain, and so that qi flows in those channels, as Daoist teaching holds.
 
-Premise 3. That needling at the points of the channels works better than needling elsewhere, or than pretending to needle, has not been shown.
+Premise 3. That needling at the points of the channels works better than needling elsewhere, or than pretending to needle, by more than a small amount, has not been shown.
 
 A review of trials found that acupuncture had a small effect on pain that could not be told apart from bias, and that pretended needling did nearly as well.
+
+A larger review, by researchers who hold acupuncture effective, found real needling better than pretended needling by about a fifth of a standard deviation, against about half of one over no needling, and the gap smaller still where the pretended needling also pierced the skin.
 
 No structure that carries qi has been found in the body.
 
@@ -12616,6 +12892,8 @@ Premise 2. We should not believe an unfalsifiable proposition.
 
 The reply that the teaching makes rulers rule well is about what believing it does, not about whether Heaven gives the right to rule.
 
+That a belief has good or bad consequences is not evidence that it is true.
+
 Final conclusion. Therefore, we should not believe that Heaven gives and takes away the right to rule.
 
 Chapter 99. The Confucian texts on kings and the weather.
@@ -12690,7 +12968,7 @@ Final conclusion. Therefore, the comfort of the rites for the ancestors does not
 
 Section 100 point 3. The common arguments for Confucianism do not show that it is true, even together.
 
-Premise 1. The common arguments for Confucianism are the common arguments for a religion, the order of Confucian societies and the comfort of the rites.
+Premise 1. The common arguments for Confucianism are the common arguments for a religion, the order of Confucian societies, and the comfort of the rites.
 
 Premise 2. The common arguments for a religion are not evidence that it is true, even together.
 
@@ -12739,6 +13017,8 @@ Premise 1. Our confidence in a proposition about the world should match the stre
 Premise 2. We should question our beliefs about the world.
 
 Premise 3. That Confucianism, as the classics teach it, is true is a proposition about the world.
+
+That a religion is true is a proposition about the world.
 
 Premise 4. If the strength of the evidence for a proposition changes, the confidence that matches it changes.
 
@@ -12797,7 +13077,9 @@ Final conclusion. Therefore, the Kojiki and the Nihongi state two propositions a
 
 Section 103 point 3. The Kojiki and the Nihongi state at least one false proposition.
 
-Premise 1. The Kojiki and the Nihongi state two propositions that cannot both be true.
+Premise 1. The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -12977,6 +13259,8 @@ Conclusion 2. So a sense of holy beings in nature is no more likely if the kami 
 
 Premise 4. That the kami exist is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Premise 5. Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false.
 
 Final conclusion. Therefore, a sense of the kami in nature is not evidence that the kami exist.
@@ -12997,7 +13281,7 @@ Final conclusion. Therefore, the length of the line of emperors does not show th
 
 Section 107 point 3. The common arguments for Shinto do not show that it is true, even together.
 
-Premise 1. The common arguments for Shinto are the common arguments for a religion, the sense of the kami in nature and the length of the line of emperors.
+Premise 1. The common arguments for Shinto are the common arguments for a religion, the sense of the kami in nature, and the length of the line of emperors.
 
 Premise 2. The common arguments for a religion are not evidence that it is true, even together.
 
@@ -13007,7 +13291,7 @@ Premise 4. Joining arguments together does not show a premise that none of them 
 
 Premise 5. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
 
-Premise 6. That Jimmu began the line of emperors in 660 BC, which Shinto as the Kojiki and the Nihongi teach it requires, is unlikely.
+Premise 6. That the gods made the islands of Japan, which Shinto as the Kojiki and the Nihongi teach it requires, is unlikely.
 
 Final conclusion. Therefore, the common arguments for Shinto do not show that it is true, even together.
 
@@ -13016,6 +13300,8 @@ Chapter 108. Is Shinto true?.
 Section 108 point 1. That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely.
 
 Premise 1. That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan.
+
+That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun.
 
 Premise 2. That the gods made the islands of Japan is unlikely.
 
@@ -13148,15 +13434,15 @@ Final conclusion. Therefore, each religion examined requires at least one propos
 
 Section 110 point 3. The arguments for the religions examined are of the same kinds, and fail for the same reasons.
 
-Premise 1. Each religion examined is argued for from inner experience, and a religious experience is not evidence that a religion is true.
+Premise 1. Several of the religions examined are argued for from inner experience, and a religious experience is not evidence that a religion is true.
 
-Premise 2. Each is argued for from prophecy, and a prophecy matching an event is evidence only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
+Premise 2. Several are argued for from prophecy, and a prophecy matching an event is evidence only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
 
-Premise 3. Each is argued for from the careful keeping of its text, and a text's surviving is not evidence that what it states is true.
+Premise 3. Several are argued for from the careful keeping of its text, and a text's surviving is not evidence that what it states is true.
 
-Premise 4. Each is argued for from science it is said to have known before its time, and such claims are not evidence that a religion is true.
+Premise 4. Several are argued for from science it is said to have known before its time, and such claims are not evidence that a religion is true.
 
-Premise 5. Each is argued for from miracles or powers reported by its followers, and such testimony is not evidence that a religion is true.
+Premise 5. Several are argued for from miracles or powers reported by its followers, and such testimony is not evidence that a religion is true.
 
 Premise 6. The common arguments for each do not show that it is true, even together.
 
@@ -13199,6 +13485,8 @@ Premise 3. The evidence offered that God exists is given in these arguments.
 Conclusion 1. So no evidence has been shown that God exists.
 
 Premise 4. That God exists is a proposition about the world, since it could be true and could be false.
+
+A proposition about the world is a proposition that could be true and could be false.
 
 Premise 5. If no evidence has been shown for a proposition, the evidence for it has not been shown to be stronger than the evidence for its negation.
 
@@ -13282,6 +13570,8 @@ Premise 4. Reason alone cannot determine whether a proposition that could be tru
 
 Premise 5. That such a god exists is a proposition about the world, since it could be true and could be false.
 
+A proposition about the world is a proposition that could be true and could be false.
+
 Conclusion 3. So neither evidence nor reason can determine whether such a god exists.
 
 Premise 6. If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true.
@@ -13315,6 +13605,8 @@ Chapter 113. Agnostic atheism.
 Section 113 point 1. We should not believe that a god exists.
 
 Premise 1. Either a god's existence makes a difference in the world or it does not.
+
+Either a proposition or its negation is true.
 
 Premise 2. No evidence has been shown that a god whose existence makes a difference in the world exists.
 
@@ -13388,7 +13680,11 @@ Premise 4. There can be evidence for or against that a god whose existence makes
 
 A prophecy that is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled would be such evidence.
 
+A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled.
+
 A miracle claim for which the evidence is stronger than the evidence for how events usually go would be such evidence.
+
+The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it.
 
 Premise 5. If the strength of the evidence for a proposition changes, the confidence that matches it changes.
 
