@@ -282,7 +282,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 266. 29.1 The resurrection that Christianity requires is a bodily resurrection
 - [x] 267. 29.2 That the resurrection happened is unlikely
 - [x] 268. 29.3 That Christianity is true is unlikely
-- [ ] 269. 30.1 The minimal facts argument does not show that the resurrection happened
+- [x] 269. 30.1 The minimal facts argument does not show that the resurrection happened
 - [ ] 270. 30.2 The creed in 1 Corinthians 15 does not show that the resurrection happened
 - [ ] 271. 30.3 The trilemma does not show that Jesus is God
 - [ ] 272. 30.4 Fulfilled prophecy does not show that Christianity is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 268 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 269 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1496,3 +1496,6 @@ Sections done: 268 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ### 29.3 That Christianity is true is unlikely
 - Reviewed; no change. The arguments offered for the resurrection are weighed in 30.1–30.20.
+
+### 30.1 The minimal facts argument does not show that the resurrection happened
+- Reviewed; no change. Rees 1971 (grief visions in about half of widowed people) and the use of ophthe for Paul's vision are cited as known.

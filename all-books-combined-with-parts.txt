@@ -3626,8 +3626,8 @@ C: Therefore, the creed in 1 Corinthians 15 does not show that the resurrection 
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
 P2: The trilemma is that Jesus claimed to be God, that he was therefore a liar, a lunatic, or Lord, that he was neither a liar nor a lunatic, and so that he is Lord. (Lewis 1952)
 P3: That Jesus was a liar, a lunatic, or Lord has not been shown.
-    P3.1: That others added the claims to the story after him is a fourth possibility.
-    P3.2: That he was sincerely mistaken, without being a lunatic, is a fifth possibility.
+    P3.1: That others added the claims to the story after him is not ruled out by the argument.
+    P3.2: That he was sincerely mistaken, without being a lunatic, is not ruled out by the argument.
     P3.3: A choice among three is shown only if every fourth possibility is ruled out.
 P4: That Jesus claimed to be God has not been shown.
     P4.1: In Mark, the earliest Gospel, Jesus says, "Why do you call me good? No one is good except God alone." (Mark 10:18; Brown 1997)
