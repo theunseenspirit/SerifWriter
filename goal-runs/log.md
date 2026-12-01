@@ -138,7 +138,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 122. 1.19 If a proposition requires another that is unlikely, it is unlikely too
 - [x] 123. 1.20 Not believing a proposition is not the same as believing it is false
 - [x] 124. 1.21 Not believing a proposition is not the same as knowing it is false
-- [ ] 125. 1.22 We should not believe an unfalsifiable proposition
+- [x] 125. 1.22 We should not believe an unfalsifiable proposition
 - [ ] 126. 1.23 If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true
 - [ ] 127. 1.24 If we cannot know whether a proposition is true, we should not believe we know whether it is true
 - [ ] 128. 1.25 An argument shows its conclusion is true only if it is valid and its premises are true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 124 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 125 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1058,3 +1058,6 @@ Sections done: 124 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 1.21 Not believing a proposition is not the same as knowing it is false
 - Reviewed; no change. Each line citing an earlier label matches its wording.
+
+### 1.22 We should not believe an unfalsifiable proposition
+- P4.1, "That an unfalsifiable proposition is true is possible," was followed by P4.2 citing 1.17, the pairing the run's final check counts. P4.1 is removed and the line citing 1.17 (now P4.1) carries the point alone: that it is possible is not evidence. Nothing cited 1.22, P4.1 or P4.2.
