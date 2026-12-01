@@ -292,7 +292,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 276. 30.8 The Shroud of Turin does not show that the resurrection happened
 - [x] 277. 30.9 The founding of the state of Israel in 1948 does not show that the Bible's prophecies came from knowledge of the future
 - [x] 278. 30.10 The argument that the Gospels are eyewitness testimony does not show that the resurrection happened
-- [ ] 279. 30.11 Daniel's seventy weeks do not show that the Bible's prophecies came from knowledge of the future
+- [x] 279. 30.11 Daniel's seventy weeks do not show that the Bible's prophecies came from knowledge of the future
 - [ ] 280. 30.12 The servant of Isaiah 53 does not show that the Bible's prophecies came from knowledge of the future
 - [ ] 281. 30.13 The Bayesian case for the resurrection does not show that the resurrection happened
 - [ ] 282. 30.14 Mentions of Jesus outside the Bible do not show that the resurrection happened
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 278 of 500. Cases removed: 23. Cases added: 0. Sources added: 62.
+Sections done: 279 of 500. Cases removed: 23. Cases added: 0. Sources added: 62.
 
 ## Open questions
 
@@ -1526,3 +1526,6 @@ Sections done: 278 of 500. Cases removed: 23. Cases added: 0. Sources added: 62.
 
 ### 30.10 The argument that the Gospels are eyewitness testimony does not show that the resurrection happened
 - P3.4.3 said "about three in a hundred" on Hezser 2001 alone; Hezser does not fix a rate (the 3% figure is Bar-Ilan's). Now "fewer than one in ten," which all three support: Bar-Ilan 1992 (under 3%), Hezser 2001 (at least 90% unable to read), and Wise 2015 (5–10% of men; a scholar who argues for higher literacy).
+
+### 30.11 Daniel's seventy weeks do not show that the Bible's prophecies came from knowledge of the future
+- Reviewed; no change. Start dates and the Masoretic break (Daniel 9:25), Onias III (2 Maccabees 4:33–34), and the servant named Israel (Isaiah 41:8, 49:3) are cited to the texts.
