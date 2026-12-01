@@ -385,7 +385,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 369. 63.4 The argument from the kinds of causes does not show that beings are reborn
 - [x] 370. 63.5 The argument from prodigies does not show that beings are reborn
 - [x] 371. 63.6 The argument from birthmarks does not show that beings are reborn
-- [ ] 372. 63.7 The argument from justice does not show that beings are reborn
+- [x] 372. 63.7 The argument from justice does not show that beings are reborn
 - [ ] 373. 63.8 The argument from phobias does not show that beings are reborn
 - [ ] 374. 63.9 The argument from xenoglossy does not show that beings are reborn
 - [ ] 375. 63.10 That beings are reborn is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 371 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 372 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1804,4 +1804,7 @@ Sections done: 371 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 - Reviewed; no change.
 
 ### 63.6 The argument from birthmarks does not show that beings are reborn
+- Reviewed; no change.
+
+### 63.7 The argument from justice does not show that beings are reborn
 - Reviewed; no change.
