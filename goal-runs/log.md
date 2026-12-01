@@ -118,7 +118,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 - [x] 103. 1.0 Axioms
 - [x] 104. 1.1 Truth exists
-- [ ] 105. 1.2 Anyone who argues believes that believing what is true is good
+- [x] 105. 1.2 Anyone who argues believes that believing what is true is good
 - [ ] 106. 1.3 We should believe what is true
 - [ ] 107. 1.4 Believing a proposition does not depend on whether it is true
 - [ ] 108. 1.5 We should determine what is true by something other than believing
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 104 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 105 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -997,4 +997,7 @@ Sections done: 104 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Each line follows from what it cites, and no line cites a single earlier label in other words.
 
 ### 1.1 Truth exists
+- Reviewed; no change. Each line follows from what it cites, and no line cites a single earlier label in other words.
+
+### 1.2 Anyone who argues believes that believing what is true is good
 - Reviewed; no change. Each line follows from what it cites, and no line cites a single earlier label in other words.
