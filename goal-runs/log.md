@@ -406,7 +406,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 390. 69.8 The count of 8.4 million kinds of beings does not show knowledge beyond its time
 - [x] 391. 69.9 The Vaimanika Shastra does not show that ancient India had aircraft
 - [x] 392. 69.10 The birth of the Kauravas does not show that ancient India knew of test-tube births
-- [ ] 393. 69.11 The astras of the epics do not show that ancient India had guided missiles
+- [x] 393. 69.11 The astras of the epics do not show that ancient India had guided missiles
 - [ ] 394. 69.12 The head of Ganesha does not show that ancient India had plastic surgery
 - [ ] 395. 69.13 The common arguments for Hinduism do not show that it is true, even together
 - [ ] 396. 70.1 That Hinduism, as its orthodox schools hold it, is true is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 392 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 393 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1867,4 +1867,7 @@ Sections done: 392 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 69.10 The birth of the Kauravas does not show that ancient India knew of test-tube births
+- Reviewed; no change.
+
+### 69.11 The astras of the epics do not show that ancient India had guided missiles
 - Reviewed; no change.
