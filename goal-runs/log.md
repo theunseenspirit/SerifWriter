@@ -308,7 +308,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 292. 32.1 We should not believe that Christianity is true
 - [x] 293. 32.2 Not believing that Christianity is true is neither believing nor knowing that it is false
 - [x] 294. 32.3 What we should believe about Christianity would change if the evidence changed
-- [ ] 295. 33.1 Not believing that God exists does not require faith
+- [x] 295. 33.1 Not believing that God exists does not require faith
 - [ ] 296. 33.2 The method of these books does not assume that miracles cannot happen
 - [ ] 297. 33.3 The arguments of these books do not require that Jesus did not exist
 - [ ] 298. 33.4 That the Bible is not a science book does not change whether what it states about the world is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 294 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 295 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1574,3 +1574,6 @@ Sections done: 294 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ### 32.3 What we should believe about Christianity would change if the evidence changed
 - Reviewed; no change. Each line follows from what it cites.
+
+### 33.1 Not believing that God exists does not require faith
+- C1 said not believing "does not require believing any proposition about God," which P2 does not show; it now says only what P2 gives: it does not require believing that God does not exist.
