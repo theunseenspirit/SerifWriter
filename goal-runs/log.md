@@ -28,7 +28,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 18. 10.1-removed The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
 - [x] 19. 34.5 The Quran is not free of contradiction
 - [x] 20. 34.6 The Quran states two propositions about Allah's justice, one requiring the negation of the other
-- [ ] 21. 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
+- [x] 21. 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
 - [ ] 22. 34.8 The Quran states propositions about Allah's decree and people's choices that cannot all be true
 - [ ] 23. 34.9 The Quran states two propositions about changing Allah's words, one requiring the negation of the other
 - [ ] 24. 34.10 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 20 of 500. Cases removed: 13. Cases added: 0. Sources added: 27.
+Sections done: 21 of 500. Cases removed: 13. Cases added: 0. Sources added: 28.
 
 ## Open questions
 
@@ -645,3 +645,8 @@ Sections done: 20 of 500. Cases removed: 13. Cases added: 0. Sources added: 27.
 - Before: P2.1.2 quoted 7:179 as "We have brought forth for hell many," which is not Pickthall's wording ("Already have We urged unto hell many"), though the book names Pickthall as its edition.
 - After: P2.1.2 quotes Pickthall and gives the Arabic, and new P2.1.2.1 shows from Pickthall's own renderings that dhara'a is the verb of making living things ("which He created," 6:136; "hath sown you broadcast," 23:79). P2.2.1 now meets the defender's best text, "So when they went astray Allah sent their hearts astray" (61:5): it tells of some, not of all. All quotations checked against Pickthall and the Arabic of Hafs.
 - Sources added: Quran 6:136, 23:79, 61:5 (3).
+
+### 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
+- Before: the case rested on 2:143 and 3:140, with a reply to the "make known" reading.
+- After: new P2.1.2 adds a third statement in the same terms, "We shall try you till We know," hatta na'lama (47:31), where the knowing is the end point of the test, a mark of plain statement under 2.36. Quotations checked against Pickthall and the Arabic of Hafs. Kept as it was otherwise; it is the Quran's counterpart of the Hezekiah case kept in 7.7.
+- Sources added: Quran 47:31 (1).

@@ -3993,6 +3993,7 @@ P1: The Quran states that Allah knows everything, beforehand: "Not a leaf fallet
 P2: The Quran states that Allah does not know everything beforehand. (P2.1, P2.2)
     P2.1: The Quran states that Allah does things so that He may come to know: "only that We might know him who followeth the messenger," and "to the end that Allah may know those who believe." (Quran 2:143; 3:140)
         P2.1.1: "That We might know" is the Arabic li-na'lama, and "that Allah may know" is li-ya'lama Allahu. (Quran 2:143; 3:140)
+        P2.1.2: The Quran states it again, with a test that runs until the knowing: "We shall try you till We know those of you who strive hard," hatta na'lama. (Quran 47:31; 2.36)
     P2.2: To do something so that one may know a thing is to not yet know it.
         P2.2.1: That "know" here means "make known," or "mark out," is less likely than the plain reading: "make known" is another form of the verb, a'lama, and li-na'lama is the form the Quran uses for knowing, as in "Allah knoweth, ye know not." (Quran 2:143, 2:216; 7.2)
 P3: The second requires the negation of the first.
