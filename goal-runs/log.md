@@ -342,7 +342,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 326. 46.13 The barrier between the seas does not show that the Quran came from knowledge beyond its time
 - [x] 327. 46.14 The moon's light does not show that the Quran came from knowledge beyond its time
 - [x] 328. 46.15 The restoring of fingers does not show that the Quran knew of fingerprints
-- [ ] 329. 46.16 The exchange of burned skins does not show that the Quran knew where pain is felt
+- [x] 329. 46.16 The exchange of burned skins does not show that the Quran knew where pain is felt
 - [ ] 330. 46.17 The stages of the embryo in the Quran do not show that it came from knowledge beyond its time
 - [ ] 331. 46.18 The common arguments for Islam do not show that it is true, even together
 - [ ] 332. 47.1 That Islam is true is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 328 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
+Sections done: 329 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 
 ## Open questions
 
@@ -1675,4 +1675,7 @@ Sections done: 328 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 - Reviewed; no change.
 
 ### 46.15 The restoring of fingers does not show that the Quran knew of fingerprints
+- Reviewed; no change.
+
+### 46.16 The exchange of burned skins does not show that the Quran knew where pain is felt
 - Reviewed; no change.
