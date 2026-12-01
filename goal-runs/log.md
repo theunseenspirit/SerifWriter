@@ -375,7 +375,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 359. 61.3 A reading of the Book of Mormon as inspired fiction does not hold what the religion of the Latter-day Saints requires
 - [x] 360. 61.4 We should not believe that the religion of the Latter-day Saints is true
 - [x] 361. 61.5 Not believing that the religion of the Latter-day Saints is true is neither believing nor knowing that it is false
-- [ ] 362. 61.6 What we should believe about the religion of the Latter-day Saints would change if the evidence changed
+- [x] 362. 61.6 What we should believe about the religion of the Latter-day Saints would change if the evidence changed
 - [ ] 363. 62.1 That evidence for the Book of Mormon has not yet been found is not why its propositions are unlikely
 - [ ] 364. 62.2 That the translation used the wording of the King James Version does not answer when the chapters of Isaiah were written
 - [ ] 365. 62.3 That a spiritual witness outweighs evidence has not been shown
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 361 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 362 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1774,4 +1774,7 @@ Sections done: 361 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 - Reviewed; no change.
 
 ### 61.5 Not believing that the religion of the Latter-day Saints is true is neither believing nor knowing that it is false
+- Reviewed; no change.
+
+### 61.6 What we should believe about the religion of the Latter-day Saints would change if the evidence changed
 - Reviewed; no change.
