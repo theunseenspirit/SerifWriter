@@ -191,7 +191,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 175. 4.2 The cosmological argument does not show that God exists
 - [x] 176. 4.3 The contingency argument does not show that God exists
 - [x] 177. 4.4 The fine-tuning argument does not show that God exists
-- [ ] 178. 4.5 The design argument from living things does not show that God exists
+- [x] 178. 4.5 The design argument from living things does not show that God exists
 - [ ] 179. 4.6 The argument from the laws of nature does not show that God exists
 - [ ] 180. 4.7 The ontological argument does not show that God exists
 - [ ] 181. 4.8 Gödel's ontological argument does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 177 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 178 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1222,3 +1222,6 @@ Sections done: 177 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 ### 4.4 The fine-tuning argument does not show that God exists
 - Reviewed; no change. The section answers the defenders' main replies (the composition of explanations, Hume; Leslie's firing squad; the normalization problem, McGrew, McGrew, and Vestrup 2001).
 - Four more lines of the same kind, comparing a rival account with descent or with another account ("is less likely than descent: ...", "is less likely than that the writers of Matthew and Luke copied from Mark: ..."), were rewritten the same way (4.5, P4.3; 5.11, P2.2; 26.2, P6; and the line on John's claims in Part III).
+
+### 4.5 The design argument from living things does not show that God exists
+- Reviewed. Each answers the defender's main replies (irreducible complexity, Pallen and Matzke 2006; the possibility premise and the reverse argument; Sobel's modal collapse; the Euthyphro, God's nature, and Wielenberg's reply; evolutionary debunking, Street 2006 and Joyce 2006). 4.5's P4.3 now reads as an 'unlikely' line with its reasons beneath (see the cross-cutting change).
