@@ -273,7 +273,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 257. 7.19 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
 - [x] 258. 7.20 We should determine whether what the Bible states is true from outside the Bible
 - [x] 259. 7.21 We should determine whether what the Bible states is true by evidence or reason
-- [ ] 260. 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
+- [x] 260. 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
 - [ ] 261. 11.2 Checked evidence is stronger than the Bible stating a claim about the world
 - [ ] 262. 12.1 By the dates of the Bible, the Exodus was about 1446 BC
 - [ ] 263. 12.2 By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 259 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 260 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1468,3 +1468,6 @@ Sections done: 259 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ### 7.21 We should determine whether what the Bible states is true by evidence or reason
 - Reviewed; no change. 7.10 answers transworld depravity from the holy angels and the world to come; 7.13 rests on the grounding objection (Adams 1977).
+
+### 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
+- Reviewed; no change.
