@@ -387,7 +387,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 371. 63.6 The argument from birthmarks does not show that beings are reborn
 - [x] 372. 63.7 The argument from justice does not show that beings are reborn
 - [x] 373. 63.8 The argument from phobias does not show that beings are reborn
-- [ ] 374. 63.9 The argument from xenoglossy does not show that beings are reborn
+- [x] 374. 63.9 The argument from xenoglossy does not show that beings are reborn
 - [ ] 375. 63.10 That beings are reborn is unlikely
 - [ ] 376. 63.11 That every suffering is the fruit of the sufferer's own past deeds is unfalsifiable
 - [ ] 377. 63.12 We should not believe that every suffering is the fruit of the sufferer's own past deeds
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 373 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 374 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ## Open questions
 
@@ -1811,3 +1811,6 @@ Sections done: 373 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ### 63.8 The argument from phobias does not show that beings are reborn
 - Reviewed; no change.
+
+### 63.9 The argument from xenoglossy does not show that beings are reborn
+- P3.1 cited "Thomason 1995," which I could not confirm; now cites Thomason's confirmed papers, American Speech 59 (1984) and Skeptical Inquirer 11 (1987), which find the speakers gave mostly one- or two-word answers and no command of the language.
