@@ -83,6 +83,7 @@ P1: Certainty is alike whether a proposition about the world is true or false.
     P1.2: In tests of general knowledge, answers people were certain of were wrong 15 to 30 percent of the time, and answers they gave odds of 10,000 to 1 or more were wrong 10 to 15 percent of the time. (Fischhoff, Slovic, and Lichtenstein 1977)
     P1.3: Hearing a statement again makes people more sure that it is true, whether it is true or false. (Hasher, Goldstein, and Toppino 1977)
     P1.4: The reply that some things we are certain of cannot be false, as that we exist, rests on something other than the certainty: to doubt that we exist, we must exist. (Descartes 1641)
+    P1.5: The reply that people who are certain are right more often than chance grants that what goes with being right is what the certainty rests on, the knowledge behind the answer: the same certainty, with nothing behind it, comes from hearing a statement again. (P1.2, P1.3)
 P2: If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false. (1.4, P4)
 C1: So certainty is no more likely if a proposition about the world is true than if it is false. (P1, P2)
 P3: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)

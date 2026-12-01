@@ -122,7 +122,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 106. 1.3 We should believe what is true
 - [x] 107. 1.4 Believing a proposition does not depend on whether it is true
 - [x] 108. 1.5 We should determine what is true by something other than believing
-- [ ] 109. 1.6 We should determine what is true about the world by evidence
+- [x] 109. 1.6 We should determine what is true about the world by evidence
 - [ ] 110. 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
 - [ ] 111. 1.8 Certainty is not evidence
 - [ ] 112. 1.9 Faith is not evidence
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 108 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 109 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1009,4 +1009,7 @@ Sections done: 108 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Added P1.1, the reply a well-read objector makes (beliefs formed by perception are reliably true): what depends on the truth there is the seeing, not the believing, which comes as readily from being taught what is false. The title is kept word for word, since later sections cite it.
 
 ### 1.5 We should determine what is true by something other than believing
+- Reviewed; no change.
+
+### 1.6 We should determine what is true about the world by evidence
 - Reviewed; no change.
