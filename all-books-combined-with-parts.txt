@@ -2709,7 +2709,7 @@ C: Therefore, the Bible states a proposition about the sky that is unlikely. (P1
 
 ### 15.1 The Bible states at least one proposition about animals and plants that is unlikely
 P1: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)
-P2: The Bible states at least one proposition about animals and plants for which the evidence for its negation is stronger than the evidence for it. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9)
+P2: The Bible states at least one proposition about animals and plants for which the evidence for its negation is stronger than the evidence for it. (any one of P2.1–P2.3, P2.4–P2.6)
     P2.1: The Bible states that the hare chews the cud: "the hare, because it chews the cud." (Leviticus 11:6; Deuteronomy 14:7)
         P2.1.1: "Chews the cud" is in Hebrew "brings up the cud," ma'alat gerah. (Leviticus 11:6)
         P2.1.2: It is given as the reason for a law: the hare "is unclean to you" because it chews the cud and does not part the hoof, and the law is stated again in Deuteronomy. (Leviticus 11:6; Deuteronomy 14:7; 2.36)
@@ -2723,30 +2723,19 @@ P2: The Bible states at least one proposition about animals and plants for which
     P2.3: The evidence for it is weaker than the evidence for its negation. (11.2; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Bible stating it.
         P2.3.2: The evidence for its negation is checked evidence: the stomach and feeding of hares have been observed again by others.
-    P2.4: The Bible states that the mustard seed is the smallest of all seeds: "the smallest of all seeds," "the smallest of all the seeds on earth." (Matthew 13:32; Mark 4:31)
-        P2.4.1: "Of all the seeds on earth" is to all seeds on earth. (Mark 4:31)
-        P2.4.2: The parable likens the kingdom to the seed, and the smallness is said of the seed itself, as what makes the likeness fit: it is the smallest when sown, and "larger than all the garden plants" when grown. (Mark 4:30–32; 2.36)
-        P2.4.3: That it means only the seeds sown in Galilee is less likely than the plain reading: "on earth" names the whole earth and no part of it, and neither Gospel names Galilee or any other place in the parable. (Matthew 13:31–32; P2.4.1; 7.2)
-    P2.5: Evidence independent of the Bible supports its negation: orchid seeds are far smaller than mustard seeds.
-        P2.5.1: Some orchid seeds weigh a few millionths of a gram. (Arditti and Ghani 2000)
-        P2.5.2: A mustard seed weighs about a thousandth of a gram or more.
-        P2.5.3: If it were true, no seed on earth would be smaller than the mustard seed. (1.27)
+    P2.4: The Bible states that serpents eat dust: "dust you shall eat all the days of your life," and "dust shall be the serpent's food." (Genesis 3:14; Isaiah 65:25)
+        P2.4.1: "Dust shall be the serpent's food" is in Hebrew 'afar lachmo, "dust is its bread." (Isaiah 65:25)
+        P2.4.2: "The serpent's food" in Isaiah 65:25 is to serpents in general, beside the wolf, the lamb, and the lion.
+        P2.4.3: It is told as part of an event, the curse that gives the serpent its way of going: "on your belly you shall go, and dust you shall eat all the days of your life." (Genesis 3:14; 2.36)
+        P2.4.4: The Bible draws a likeness from it, as from what serpents do: "they shall lick the dust like a serpent, like the crawling things of the earth." (Micah 7:17; 2.36)
+        P2.4.5: That "eat dust" is a picture of being brought low is less likely than the plain reading: Micah draws his picture from the serpent, "like a serpent," as from what serpents do, and Isaiah gives dust as the serpent's food in a list of what animals will eat, beside "the lion shall eat straw like the ox." (Isaiah 65:25; P2.4.4; 7.2)
+    P2.5: Evidence independent of the Bible supports its negation: snakes eat animals, not dust.
+        P2.5.1: Every kind of snake eats animals. (Greene 1997)
+        P2.5.2: No snake lives on dust.
+        P2.5.3: If it were true, serpents would eat dust as food. (1.27)
     P2.6: The evidence for it is weaker than the evidence for its negation. (11.2; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Bible stating it.
-        P2.6.2: The evidence for its negation is checked evidence: orchid and mustard seeds have been weighed again by others.
-    P2.7: The Bible states that serpents eat dust: "dust you shall eat all the days of your life," and "dust shall be the serpent's food." (Genesis 3:14; Isaiah 65:25)
-        P2.7.1: "Dust shall be the serpent's food" is in Hebrew 'afar lachmo, "dust is its bread." (Isaiah 65:25)
-        P2.7.2: "The serpent's food" in Isaiah 65:25 is to serpents in general, beside the wolf, the lamb, and the lion.
-        P2.7.3: It is told as part of an event, the curse that gives the serpent its way of going: "on your belly you shall go, and dust you shall eat all the days of your life." (Genesis 3:14; 2.36)
-        P2.7.4: The Bible draws a likeness from it, as from what serpents do: "they shall lick the dust like a serpent, like the crawling things of the earth." (Micah 7:17; 2.36)
-        P2.7.5: That "eat dust" is a picture of being brought low is less likely than the plain reading: Micah draws his picture from the serpent, "like a serpent," as from what serpents do, and Isaiah gives dust as the serpent's food in a list of what animals will eat, beside "the lion shall eat straw like the ox." (Isaiah 65:25; P2.7.4; 7.2)
-    P2.8: Evidence independent of the Bible supports its negation: snakes eat animals, not dust.
-        P2.8.1: Every kind of snake eats animals. (Greene 1997)
-        P2.8.2: No snake lives on dust.
-        P2.8.3: If it were true, serpents would eat dust as food. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (11.2; P2.9.1, P2.9.2)
-        P2.9.1: The evidence for it is the Bible stating it.
-        P2.9.2: The evidence for its negation is checked evidence: the diets of snakes have been watched, and their stomachs examined, by many others.
+        P2.6.2: The evidence for its negation is checked evidence: the diets of snakes have been watched, and their stomachs examined, by many others.
 C: Therefore, the Bible states at least one proposition about animals and plants that is unlikely. (P1, P2)
 
 ## Heredity and illness
