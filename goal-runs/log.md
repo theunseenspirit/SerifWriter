@@ -149,7 +149,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 133. 1.30 If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is
 - [x] 134. 2.1 That a religion is true is a proposition about the world
 - [x] 135. 2.2 A religious text saying a proposition is true does not guarantee that it is true
-- [ ] 136. 2.3 A religious text saying that it is true is not evidence that it is true
+- [x] 136. 2.3 A religious text saying that it is true is not evidence that it is true
 - [ ] 137. 2.4 Holding that a religion can be judged only by its own standards does not exempt its claims about the world from evidence
 - [ ] 138. 2.5 A religious experience is not evidence that a religion is true
 - [ ] 139. 2.6 The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 135 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 136 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1094,4 +1094,7 @@ Sections done: 135 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Steps follow from what they cite; the replies a defender would make (a way of life rather than claims; changed texts; one's own text alone; forms of life, Phillips 1970; the principle of credulity and Alston 1991; God can do what he wills) are each answered in the section.
 
 ### 2.2 A religious text saying a proposition is true does not guarantee that it is true
+- Reviewed; no change. Steps follow from what they cite; the replies a defender would make (a way of life rather than claims; changed texts; one's own text alone; forms of life, Phillips 1970; the principle of credulity and Alston 1991; God can do what he wills) are each answered in the section.
+
+### 2.3 A religious text saying that it is true is not evidence that it is true
 - Reviewed; no change. Steps follow from what they cite; the replies a defender would make (a way of life rather than claims; changed texts; one's own text alone; forms of life, Phillips 1970; the principle of credulity and Alston 1991; God can do what he wills) are each answered in the section.
