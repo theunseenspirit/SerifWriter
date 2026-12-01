@@ -15,7 +15,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 5. 7.9 The Bible states propositions about God and Jesus that cannot all be true
 - [x] 6. 7.10-removed The Bible states two propositions about what is possible for God, one requiring the negation of the other
 - [x] 7. 7.11 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
-- [ ] 8. 7.12 The doctrine of the Trinity states propositions that cannot all be true
+- [x] 8. 7.12 The doctrine of the Trinity states propositions that cannot all be true
 - [ ] 9. 7.14 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
 - [x] 10. 7.16-removed The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
 - [ ] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
@@ -517,11 +517,13 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 8 of 500. Cases removed: 7. Cases added: 0. Sources added: 14.
+Sections done: 9 of 500. Cases removed: 7. Cases added: 0. Sources added: 15.
 
 ## Open questions
 
 - The rule "a line that cites a single label matches that label's wording word for word" is applied to lines that restate an earlier result. Lines that cite a section only as the warrant for a step (as "(1.27)" after "If it were true, ...", or "(7.2)" after a reply to a harmonization) are given their local or textual citations as well, so that they no longer cite a single label. The checker's wording count (a diagnostic, not one of the three required counts) flags lines whose whole citation is one earlier label and whose wording differs from it.
+
+- 7.12, P4.1 dates the relation "the same God without being the same person" to twentieth-century philosophers. Brower and Rea (Faith and Philosophy 2005) claim a precedent in Aristotle's "accidental sameness" and in medieval writers; if that holds, P4.1 should say only that the creed and the Bible do not name the relation. Not yet checked.
 
 ## Section notes
 
@@ -568,3 +570,9 @@ Sections done: 8 of 500. Cases removed: 7. Cases added: 0. Sources added: 14.
 - Before: P5 rested on one philosopher (Kretzmann 1966), and the B-theory reply, that tenseless knowledge of every time is knowledge of what is true now, went unanswered.
 - After: P3.2 answers it with the essential indexical (Perry 1979). P5.1 adds an independent source of a different leaning: William Lane Craig, an evangelical apologist, argues that a timeless God cannot know tensed facts and so has been in time since creation ("Omniscience, Tensed Facts, and Divine Eternity", Faith and Philosophy 2000).
 - Sources added: Perry 1979 (Noûs 13); Craig 2000 (2).
+
+### 7.12 The doctrine of the Trinity states propositions that cannot all be true
+- Before: P4 offered "is the same as" or "is a" for "the Father is God", and did not answer the classical reply that "God" names the one shared divine nature, so that "one God" counts natures.
+- After: P1.1 quotes the creed's "every Person by himself to be God and Lord" (Latin singulatim), and P4.2 uses it to answer the shared-nature reading: what is God by itself is a God. P4.3 notes that the creed meets the objection by forbidding its conclusion ("three Gods, or three Lords"). Creed wording confirmed against the CCEL text.
+- Sources added: the Athanasian Creed, verses 19–20 (1).
+- Open question added below: whether the constitution model of the Trinity (Brower and Rea 2005), which claims an older source for "sameness without identity" than the twentieth century, weakens P4.1's dating.

@@ -2259,11 +2259,14 @@ C: Therefore, the Bible states propositions about God's knowledge and God's chan
 
 ### 7.12 The doctrine of the Trinity states propositions that cannot all be true
 P1: The doctrine of the Trinity states that each of the three is God: "the Father is God, the Son is God, and the Holy Ghost is God." (Athanasian Creed)
+    P1.1: The doctrine states that each is God by himself: "we are compelled by the Christian verity to acknowledge every Person by himself to be God and Lord," in Latin singulatim, one by one. (Athanasian Creed)
 P2: The doctrine states that the Father is not the Son: "there is one Person of the Father, another of the Son, and another of the Holy Ghost." (Athanasian Creed)
     P2.1: "Another" is to not the same.
 P3: The doctrine states that there is one God: "they are not three Gods, but one God." (Athanasian Creed)
 P4: "Is" in "the Father is God" means either "is the same as" or "is a."
     P4.1: That "is" here means a third relation, being the same God without being the same person, is less likely than its negation: the relation is named nowhere in the creed or the Bible, and was set out by philosophers of the twentieth century to meet this very objection. (Geach 1967; van Inwagen 1988; 7.2)
+    P4.2: That "God" in "the Father is God" names the one divine nature that the three share, so that "one God" counts natures, does not make them agree: the creed acknowledges each Person "by himself" to be God, and what is God by itself is a God. (P1.1)
+    P4.3: The creed meets the objection by forbidding its conclusion, not by answering it: having acknowledged each Person by himself to be God, it states that Christians are "forbidden" to say that there are "three Gods, or three Lords." (Athanasian Creed; 2.36)
 P5: If "is" means "is the same as," then the Father is the same as the Son.
     P5.1: Two things that are each the same as one thing are the same as each other.
 P6: If "is" means "is a," then the Father, the Son, and the Holy Ghost are each a God, and are three, since none is the same as another. (P2)
