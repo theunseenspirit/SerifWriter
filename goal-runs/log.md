@@ -470,7 +470,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 454. 94.2 That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time
 - [x] 455. 94.3 The common arguments for Daoism do not show that it is true, even together
 - [x] 456. 95.1 That Daoism, as its religious schools hold it, is true is unlikely
-- [ ] 457. 95.2 A practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments
+- [x] 457. 95.2 A practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments
 - [ ] 458. 95.3 We should not believe that Daoism, as its religious schools hold it, is true
 - [ ] 459. 95.4 Not believing that Daoism, as its religious schools hold it, is true is neither believing nor knowing that it is false
 - [ ] 460. 95.5 What we should believe about Daoism, as its religious schools hold it, would change if the evidence changed
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 457 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 458 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2062,4 +2062,7 @@ Sections done: 457 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 95.1 That Daoism, as its religious schools hold it, is true is unlikely
+- Reviewed; no change.
+
+### 95.2 A practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments
 - Reviewed; no change.
