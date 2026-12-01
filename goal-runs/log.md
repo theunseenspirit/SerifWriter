@@ -67,7 +67,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 54. 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
 - [x] 55. 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
 - [x] 56. 25.1 The Bible states at least one proposition about the time of Jesus that is unlikely
-- [ ] 57. 26.1 The Bible states at least one proposition about who wrote it that is unlikely
+- [x] 57. 26.1 The Bible states at least one proposition about who wrote it that is unlikely
 - [ ] 58. 27.1 The Bible states at least one proposition about wonders that is unlikely
 - [ ] 59. 28.1 The Bible states at least one proposition about what would happen that is unlikely
 - [ ] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 56 of 500. Cases removed: 20. Cases added: 0. Sources added: 52.
+Sections done: 57 of 500. Cases removed: 20. Cases added: 0. Sources added: 54.
 
 ## Open questions
 
@@ -819,3 +819,8 @@ Sections done: 56 of 500. Cases removed: 20. Cases added: 0. Sources added: 52.
 
 ### 25.1 The Bible states at least one proposition about the time of Jesus that is unlikely
 - Reviewed; no change. Five cases (Quirinius's census in Herod's days; a census of all the world; registration by ancestral town; Theudas before Judas; Gerasa by the sea), each resting on more than one ancient witness (Josephus with Cassius Dio; the Res Gestae; census returns from Roman Egypt; Origen and the manuscripts at Mark 5:1), and each answering the standard harmonization (an earlier term of Quirinius and the Tivoli inscription; provincial censuses; property in Bethlehem; another Theudas; a village of like name). Sources as cited were not each re-confirmed by search in this run.
+
+### 26.1 The Bible states at least one proposition about who wrote it that is unlikely
+- Before: P2.2.1 cited all of 24.1 for "the book is wrong about Babylon in Daniel's own time," though 24.1 can be met by its Esther cases alone.
+- After: P2.2.1 cites the two Daniel cases in 24.1 (P2.1–P2.3, P2.4–P2.6). New P2.2.5 adds an ancient witness: Porphyry, Against the Christians book 12, preserved by Jerome's Commentary on Daniel, already dated the book to Antiochus IV in the 3rd century AD (confirmed). New P2.5.4.1 notes that Bauckham, the evangelical scholar the section cites, himself concludes that 2 Peter is a testament in Peter's name of about AD 80–90 (Word Biblical Commentary 50, 1983, confirmed in reviews), a second source of a different leaning from the critical consensus. The Pastorals case kept as it was.
+- Sources added: Porphyry in Jerome; Bauckham's conclusion (2).
