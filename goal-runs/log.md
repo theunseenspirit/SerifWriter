@@ -234,7 +234,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 218. 4.45 The argument from the incompleteness of nature does not show that God exists
 - [x] 219. 4.46 The argument from composition does not show that God exists
 - [x] 220. 4.47 The argument from essence and existence does not show that God exists
-- [ ] 221. 4.48 The argument from efficient causes does not show that God exists
+- [x] 221. 4.48 The argument from efficient causes does not show that God exists
 - [ ] 222. 4.49 The argument from time and contingency does not show that God exists
 - [ ] 223. 4.50 The argument from final causes does not show that God exists
 - [ ] 224. 4.51 The argument from the world as an interacting whole does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 220 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 221 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1350,4 +1350,7 @@ Sections done: 220 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 4.47 The argument from essence and existence does not show that God exists
+- Reviewed; no change.
+
+### 4.48 The argument from efficient causes does not show that God exists
 - Reviewed; no change.
