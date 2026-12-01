@@ -456,7 +456,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 440. 90.4 The common arguments for Sikhism do not show that it is true, even together
 - [x] 441. 91.1 That Sikhism is true is unlikely
 - [x] 442. 91.2 A reading of the Guru Granth Sahib without rebirth does not hold what Sikhism, as the Guru Granth Sahib states it, requires
-- [ ] 443. 91.3 We should not believe that Sikhism is true
+- [x] 443. 91.3 We should not believe that Sikhism is true
 - [ ] 444. 91.4 Not believing that Sikhism is true is neither believing nor knowing that it is false
 - [ ] 445. 91.5 What we should believe about Sikhism would change if the evidence changed
 - [ ] 446. 92.1 A spiritual reading of the Guru Granth Sahib either holds an unlikely proposition or does not hold what Sikhism requires
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 444 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 445 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -2023,4 +2023,7 @@ Sections done: 444 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 91.2 A reading of the Guru Granth Sahib without rebirth does not hold what Sikhism, as the Guru Granth Sahib states it, requires
+- Reviewed; no change.
+
+### 91.3 We should not believe that Sikhism is true
 - Reviewed; no change.
