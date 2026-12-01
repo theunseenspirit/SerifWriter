@@ -75,7 +75,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
 - [x] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
 - [x] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
-- [ ] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
+- [x] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
 - [ ] 66. 41.1 The Quran we have states a proposition about its own keeping that is unlikely
 - [ ] 67. 42.1 The Quran states a proposition about a wonder that is unlikely
 - [ ] 68. 43.1 The Quran states at least one proposition about the living world that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 64 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
+Sections done: 65 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
 
 ## Open questions
 
@@ -854,3 +854,6 @@ Sections done: 64 of 500. Cases removed: 21. Cases added: 0. Sources added: 56.
 
 ### 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
 - Reviewed; no change. Kept both cases (Ezra as son of Allah; Jesus and his mother as two gods). The strongest reply to the second is that the Quran's charge is rhetorical polemic against Marian devotion, not a report of the creed; the section answers it from 5:75, where the Quran argues against the divinity of Jesus and his mother alike ("they both used to eat food"), which assumes both were held divine. Added to the open questions, since scholars who read the Quran's polemic as deliberate hyperbole would weigh this differently.
+
+### 40.1 The Quran states at least one proposition about Jesus that is unlikely
+- Reviewed; no change. The crucifixion case rests on three independent witnesses (Tacitus, the core of Josephus's passage as most scholars hold it, Meier 1991, and Paul's letters) and answers the substitution reading; the infancy case sets the cradle speech and the clay birds against John 2:11, "the first of his signs," and their first appearance in 2nd-century and later infancy gospels.
