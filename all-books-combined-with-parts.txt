@@ -6637,21 +6637,6 @@ P2: We should not believe an unfalsifiable proposition. (1.22)
     P2.1: The reply that the teaching makes rulers rule well is about what believing it does, not about whether Heaven gives the right to rule. (33.11)
 C: Therefore, we should not believe that Heaven gives and takes away the right to rule. (P1, P2)
 
-## The Confucian texts and the evidence
-
-### 98.1 The Confucian texts state a proposition about what things are made of that is unlikely
-P1: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)
-P2: The Confucian texts state at least one proposition about what things are made of for which the evidence for its negation is stronger than the evidence for it. (P2.1–P2.3)
-    P2.1: The Confucian texts state that the elements are five: "The first is water; the second is fire; the third, wood; the fourth, metal; and the fifth, earth." (Book of Documents, Great Plan)
-        P2.1.1: It gives each with what it does and the taste it makes, as kinds of stuff: water soaks and descends, fire blazes and ascends, and the five make the salt, the bitter, the sour, the acrid, and the sweet. (Book of Documents, Great Plan, Legge 1865; 2.36)
-        P2.1.2: That the five are phases of change, and not kinds of stuff, is less likely than the plain reading: the Great Plan names them as the things themselves, water, fire, wood, metal, and earth, and gives each its nature, as that metal yields and changes, and the reading of them as phases was made centuries later. (P2.1.1; Needham 1956; 7.2)
-    P2.2: Evidence independent of the Confucian texts supports its negation: matter is made of about ninety chemical elements found in nature, and water, wood, and earth are compounds or mixtures of them, while fire is a chemical reaction. (P2.2.1; 1.27)
-        P2.2.1: If it were true, water, wood, and earth could not be split into other substances.
-    P2.3: The evidence for it is weaker than the evidence for its negation. (97.4; P2.3.1, P2.3.2)
-        P2.3.1: The evidence for it is the Confucian texts stating it.
-        P2.3.2: The evidence for its negation is checked evidence: water is split into hydrogen and oxygen in laboratories every day.
-C: Therefore, the Confucian texts state a proposition about what things are made of that is unlikely. (P1, P2)
-
 ## The Confucian texts on kings and the weather
 
 ### 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely

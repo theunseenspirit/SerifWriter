@@ -107,7 +107,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 94. 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
 - [x] 95. 89.1 The Guru Granth Sahib states a proposition about a wonder that is unlikely
 - [x] 96. 93.5 The Daoist scriptures state a proposition about long life that is unlikely
-- [ ] 97. 98.1 The Confucian texts state a proposition about what things are made of that is unlikely
+- [x] 97. 98.1-removed The Confucian texts state a proposition about what things are made of that is unlikely
 - [ ] 98. 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
 - [ ] 99. 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
 - [ ] 100. 105.1 The Kojiki states at least one proposition about the early emperors that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 96 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
+Sections done: 97 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -526,7 +526,7 @@ Sections done: 96 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 - 7.12, P4.1 dates the relation "the same God without being the same person" to twentieth-century philosophers. Brower and Rea (Faith and Philosophy 2005) claim a precedent in Aristotle's "accidental sameness" and in medieval writers; if that holds, P4.1 should say only that the creed and the Bible do not name the relation. Not yet checked.
 - 7.16, Isaiah 7:14 case (now P1.4–P1.6): Matthew uses "fulfill" for the Law, which foretells nothing (Matthew 5:17), so a defender can say Matthew 1:22 claims a fuller meaning, not a prediction. The case was kept because Isaiah 7:14 is a future-tense sign; it should be weighed again with the typological and double-fulfillment readings (for example Blomberg, Trinity Journal 2002, which was not checked here).
 - 9.2: whether the plain reading clearly beats the identification of Galatians 2 with the relief visit of Acts 11:30 (the South Galatian view). If a reviewer judges that reading as well supported, the case should be removed under step (4). Scholarly sources on both sides were not checked in this run.
-- Chapter 10 is now empty: its one section was removed, and the later chapters keep their numbers (11.1 onward) rather than being renumbered across the whole book, which would touch hundreds of citations for no gain in the argument. If continuous numbering is wanted, it can be done in one mechanical pass at the end.
+- Chapters 10 and 98 are now empty: its one section was removed, and the later chapters keep their numbers (11.1 onward) rather than being renumbered across the whole book, which would touch hundreds of citations for no gain in the argument. If continuous numbering is wanted, it can be done in one mechanical pass at the end.
 - 49.5: the Latter-day Saint reading of "the Father" in Mosiah 15 as a title of Christ (the First Presidency's exposition of 1916, and 3 Nephi 19, where Jesus prays to the Father) needs weighing against the plain reading; neither the 1916 text nor 3 Nephi 19 was checked in this run.
 - 64.2: confirm that Chandogya 3.19.1 and 6.2.1 use the same Sanskrit (asad evedam agra asit); if they do, add it to the section as a mark of plain statement.
 - 80.4 (Jain scriptures state at least one false proposition): it rests only on 80.3, whose two accounts belong to different branches. When 80.4 is reached, consider saying "the scriptures of the two branches of Jainism" so that a Svetambara or Digambara reader is not told that his own canon contradicts itself. The same holds for 72.3 (Buddhist), which rests only on the Lotus Sutra against the Pali discourses, held together only by Mahayana Buddhists.
@@ -968,3 +968,8 @@ Sections done: 96 of 500. Cases removed: 22. Cases added: 0. Sources added: 59.
 
 ### 93.5 The Daoist scriptures state a proposition about long life that is unlikely
 - Reviewed; no change. Ge Hong's cinnabar elixir, kept in the Daoist canon and taken by Tang emperors who died of it (Needham 1976); the 'pure heart' reply is answered from the poison in the elixir.
+
+### 98.1 The Confucian texts state a proposition about what things are made of that is unlikely: section removed
+- Before: the Great Plan's five, "water ... fire ... wood ... metal ... earth," read as the elements of which things are made, against chemistry's elements.
+- Removed, with the reason: the Great Plan lists the five xing with what each does and the taste it makes, but does not state that things are made of them; "elements" is Legge's English for xing. The reading of the passage as a list of five materials or agents, not a theory of what all matter is made of, is better supported by the text itself, and on it the chemistry does not touch the passage.
+- With its one case gone, the section and its heading ("The Confucian texts and the evidence") were removed; nothing cited 98.1, and chapter 98 is left empty, as chapter 10 is.
