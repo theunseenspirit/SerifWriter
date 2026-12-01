@@ -65,7 +65,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
 - [x] 53. 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
 - [x] 54. 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
-- [ ] 55. 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
+- [x] 55. 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
 - [ ] 56. 25.1 The Bible states at least one proposition about the time of Jesus that is unlikely
 - [ ] 57. 26.1 The Bible states at least one proposition about who wrote it that is unlikely
 - [ ] 58. 27.1 The Bible states at least one proposition about wonders that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 54 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
+Sections done: 55 of 500. Cases removed: 20. Cases added: 0. Sources added: 52.
 
 ## Open questions
 
@@ -811,3 +811,8 @@ Sections done: 54 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
 
 ### 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
 - Reviewed; no change. It already answers the reading that the land was called by a later name, from the reason given for avoiding the road and from "the inhabitants of Philistia" in the song of the crossing. Sources as cited (Dothan 1982; Feldman et al. 2019) were not each re-confirmed by search in this run.
+
+### 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
+- Before: 5 cases (Belshazzar son of Nebuchadnezzar; Darius the Mede receiving Babylon; Esther queen in Xerxes's seventh year; Mordecai exiled with Jeconiah; Nineveh three days across). The Darius case answered the Cyrus and Gubaru readings but not the third standard one, Cyaxares II.
+- After: new P2.4.4 answers it: Cyaxares II is named only by Xenophon's Cyropaedia (1.5.2), against Herodotus and Ctesias, who give Astyages no son, and no Babylonian record names him (Rowley 1935 found Darius the Mede identifiable with no known king; confirmed in the literature on the question).
+- Sources added: Xenophon, Cyropaedia 1.5.2; Rowley 1935 (2).
