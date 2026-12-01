@@ -391,7 +391,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 375. 63.10 That beings are reborn is unlikely
 - [x] 376. 63.11 That every suffering is the fruit of the sufferer's own past deeds is unfalsifiable
 - [x] 377. 63.12 We should not believe that every suffering is the fruit of the sufferer's own past deeds
-- [ ] 378. 63.13 That deeds bear fruit in later lives is unlikely
+- [x] 378. 63.13 That deeds bear fruit in later lives is unlikely
 - [ ] 379. 63.14 The argument from the growth of the human population does not show that beings are not reborn
 - [ ] 380. 64.1 That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true
 - [ ] 381. 64.4 The Hindu scriptures state at least one false proposition
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 377 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
+Sections done: 378 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ## Open questions
 
@@ -1823,3 +1823,6 @@ Sections done: 377 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ### 63.12 We should not believe that every suffering is the fruit of the sufferer's own past deeds
 - Reviewed; no change.
+
+### 63.13 That deeds bear fruit in later lives is unlikely
+- P1.2 pointed to "the doctrine of 64.11," a section that does not exist and would be later; it is the doctrine of 63.11.
