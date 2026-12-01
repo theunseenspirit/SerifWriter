@@ -459,7 +459,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 443. 91.3 We should not believe that Sikhism is true
 - [x] 444. 91.4 Not believing that Sikhism is true is neither believing nor knowing that it is false
 - [x] 445. 91.5 What we should believe about Sikhism would change if the evidence changed
-- [ ] 446. 92.1 A spiritual reading of the Guru Granth Sahib either holds an unlikely proposition or does not hold what Sikhism requires
+- [x] 446. 92.1 A spiritual reading of the Guru Granth Sahib either holds an unlikely proposition or does not hold what Sikhism requires
 - [ ] 447. 93.1 That Daoism, as its religious schools hold it, is true requires that people can become immortals by the arts of the Dao
 - [x] 448. 93.3 The Daoist scriptures state at least one false proposition
 - [ ] 449. 93.4 Checked evidence is stronger than the Daoist scriptures stating a claim about the world
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 447 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 448 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -2032,4 +2032,7 @@ Sections done: 447 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 91.5 What we should believe about Sikhism would change if the evidence changed
+- Reviewed; no change.
+
+### 92.1 A spiritual reading of the Guru Granth Sahib either holds an unlikely proposition or does not hold what Sikhism requires
 - Reviewed; no change.
