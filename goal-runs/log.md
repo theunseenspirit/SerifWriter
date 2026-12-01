@@ -320,7 +320,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 304. 33.10 That unbelievers know God and hold back the truth has not been shown
 - [x] 305. 33.11 That a belief has good or bad consequences is not evidence that it is true
 - [x] 306. 33.12 That some who did not believe in God did great wrongs is not evidence that God exists
-- [ ] 307. 34.1 That Islam is true requires that the Quran is the word of Allah
+- [x] 307. 34.1 That Islam is true requires that the Quran is the word of Allah
 - [ ] 308. 34.2 That Islam is true requires that every proposition the Quran states is true
 - [ ] 309. 34.3 The Quran we have cannot tell us which of its differing readings are original
 - [ ] 310. 34.4 The Quran cannot tell us which suras belong in it
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 306 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 307 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1610,3 +1610,6 @@ Sections done: 306 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ### 33.12 That some who did not believe in God did great wrongs is not evidence that God exists
 - Reviewed; no change. Gulag figure (Applebaum 2003) and Stephens's Cornerstone speech already cited.
+
+### 34.1 That Islam is true requires that the Quran is the word of Allah
+- Reviewed; no change. Bukhari 8 is the hadith of the five pillars, which opens with the profession.
