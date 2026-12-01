@@ -208,8 +208,7 @@ P2: If nothing would be different if a proposition were false, then nothing is m
 P3: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)
 C1: So we have no evidence for an unfalsifiable proposition. (P1, P2, P3)
 P4: If we have no evidence for a proposition, the evidence for it is not stronger than the evidence for its negation.
-    P4.1: That an unfalsifiable proposition is true is possible.
-    P4.2: That a proposition about the world is possible is not evidence that it is true. (1.17)
+    P4.1: That a proposition about the world is possible is not evidence that it is true. (1.17)
 P5: We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation. (1.14)
 C: Therefore, we should not believe an unfalsifiable proposition. (C1, P4, P5)
 
