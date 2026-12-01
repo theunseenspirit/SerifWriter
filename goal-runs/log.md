@@ -395,7 +395,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 379. 63.14 The argument from the growth of the human population does not show that beings are not reborn
 - [x] 380. 64.1 That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true
 - [x] 381. 64.4 The Hindu scriptures state at least one false proposition
-- [ ] 382. 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
+- [x] 382. 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
 - [ ] 383. 69.1 The time scales of the Puranas do not show that they came from knowledge beyond their time
 - [ ] 384. 69.2 The figure of Sayana does not show that the Vedas knew the speed of light
 - [ ] 385. 69.3 The argument that the Vedas have no author does not show that what they state is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 381 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
+Sections done: 382 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ## Open questions
 
@@ -1834,4 +1834,7 @@ Sections done: 381 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 - P2 lacked the comma closing "as its orthodox schools hold it"; fixed.
 
 ### 64.4 The Hindu scriptures state at least one false proposition
+- Reviewed; no change.
+
+### 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
 - Reviewed; no change.
