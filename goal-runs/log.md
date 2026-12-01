@@ -215,7 +215,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 199. 4.26 That a creator exists would not be evidence for one religion that claims a creator over another
 - [x] 200. 4.27 The argument from cosmic coincidences does not show that God exists
 - [x] 201. 4.28 The argument from personal coincidences does not show that God exists
-- [ ] 202. 4.29 The argument from the improbable self does not show that God exists
+- [x] 202. 4.29 The argument from the improbable self does not show that God exists
 - [ ] 203. 4.30 The argument from altruism does not show that God exists
 - [ ] 204. 4.31 The argument from free will does not show that God exists
 - [ ] 205. 4.32 The argument from perfect justice does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 201 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 202 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1293,4 +1293,7 @@ Sections done: 201 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 4.28 The argument from personal coincidences does not show that God exists
+- Reviewed; no change.
+
+### 4.29 The argument from the improbable self does not show that God exists
 - Reviewed; no change.
