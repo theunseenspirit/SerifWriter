@@ -378,7 +378,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 362. 61.6 What we should believe about the religion of the Latter-day Saints would change if the evidence changed
 - [x] 363. 62.1 That evidence for the Book of Mormon has not yet been found is not why its propositions are unlikely
 - [x] 364. 62.2 That the translation used the wording of the King James Version does not answer when the chapters of Isaiah were written
-- [ ] 365. 62.3 That a spiritual witness outweighs evidence has not been shown
+- [x] 365. 62.3 That a spiritual witness outweighs evidence has not been shown
 - [ ] 366. 63.1 That beings are reborn is a proposition about the world
 - [ ] 367. 63.2 That scriptures state that beings are reborn is not evidence that they are
 - [ ] 368. 63.3 Reports of memories of past lives are not evidence that beings are reborn
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 364 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 365 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1783,4 +1783,7 @@ Sections done: 364 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 - Reviewed; no change.
 
 ### 62.2 That the translation used the wording of the King James Version does not answer when the chapters of Isaiah were written
+- Reviewed; no change.
+
+### 62.3 That a spiritual witness outweighs evidence has not been shown
 - Reviewed; no change.
