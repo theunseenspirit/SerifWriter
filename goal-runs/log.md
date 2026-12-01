@@ -340,7 +340,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 324. 46.11 The Big Bang does not show that the Quran came from knowledge beyond its time
 - [x] 325. 46.12 The expanding universe does not show that the Quran came from knowledge beyond its time
 - [x] 326. 46.13 The barrier between the seas does not show that the Quran came from knowledge beyond its time
-- [ ] 327. 46.14 The moon's light does not show that the Quran came from knowledge beyond its time
+- [x] 327. 46.14 The moon's light does not show that the Quran came from knowledge beyond its time
 - [ ] 328. 46.15 The restoring of fingers does not show that the Quran knew of fingerprints
 - [ ] 329. 46.16 The exchange of burned skins does not show that the Quran knew where pain is felt
 - [ ] 330. 46.17 The stages of the embryo in the Quran do not show that it came from knowledge beyond its time
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 326 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
+Sections done: 327 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 
 ## Open questions
 
@@ -1669,4 +1669,7 @@ Sections done: 326 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 - P3.1 asserted, with no source, that the verse speaks of a heaven built wide and not one growing wider; a defender reads the participle musi'una as ongoing. Now it rests on the early commentators: al-Tabari glosses it as Allah's power to create (reporting Ibn Zayd's "made it spacious"), and Ibn Kathir as the heaven made vast; none reads it as growing wider.
 
 ### 46.13 The barrier between the seas does not show that the Quran came from knowledge beyond its time
+- Reviewed; no change.
+
+### 46.14 The moon's light does not show that the Quran came from knowledge beyond its time
 - Reviewed; no change.
