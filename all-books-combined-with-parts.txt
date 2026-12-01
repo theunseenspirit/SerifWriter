@@ -4936,7 +4936,7 @@ P2: The propositions of 34.5 and of 35.1 to 42.1 are reports of what happened or
 C: Therefore, that some verses are abrogated does not answer the propositions the Quran states about what happened. (P1, P2)
 
 ### 48.3 That the hadith are not the Quran does not change what the Quran states
-P1: That Islam is true is unlikely by the Quran alone. (P1.2)
+P1: That Islam is true is unlikely by the Quran alone. (P1.1, P1.2)
     P1.1: The propositions of 35.1 and 36.1 are stated in the Quran, and that the Quran states them plainly is shown from the Quran itself, without the hadith. (35.1, P2.1.1; 36.1, P2.10.1, P2.10.2, P2.10.3, P2.10.4)
     P1.2: That Islam is true is unlikely. (47.1)
 P2: How the hadith are judged does not change what the Quran states.
@@ -4948,7 +4948,7 @@ P1: Checked evidence is stronger than the Quran stating a claim about the world.
 P2: That another text was changed does not change what the Quran states, or the evidence for and against it.
     P2.1: The Quran states that Allah revealed the Torah and the Gospel before it, as guidance. (Quran 3:3–4)
     P2.2: The Quran tells the Christians of Muhammad's day to judge by their Gospel: "Let the People of the Gospel judge by that which Allah hath revealed therein." (Quran 5:47)
-    P2.3: The Gospels in copies made three centuries before Muhammad, as Codex Sinaiticus, state that Jesus was crucified, as the Gospels we have do. (Mark 15:24; Metzger and Ehrman 2005)
+    P2.3: The Gospels in copies made more than two centuries before Muhammad, as Codex Sinaiticus, state that Jesus was crucified, as the Gospels we have do. (Mark 15:24; Metzger and Ehrman 2005)
     P2.4: So either the Gospel the Christians of Muhammad's day had was sound, and it states that Jesus was crucified, which the Quran denies, or the Quran tells them to judge by a Gospel that had been changed. (P2.2, P2.3)
 C: Therefore, that the scriptures before the Quran were changed does not make the Quran stating a claim stronger evidence than checked evidence. (P1, P2)
 
@@ -4979,7 +4979,7 @@ P1: The editions of the Book of Mormon differ in what they state.
     P1.2: The edition of 1830 has "the Lamb of God, yea, even the Eternal Father," and the current edition "even the Son of the Eternal Father." (1 Nephi 11:21; Book of Mormon 1830, p. 25)
     P1.3: The edition of 1830 states that "king Benjamin had a gift from God" to interpret engravings, after it states that "king Benjamin lived three years and he died," and later editions read "king Mosiah." (Mosiah 21:28, 6:5; Book of Mormon 1830, p. 200)
     P1.4: Editions before 1981 state that the Lamanites will become "a white and a delightsome people," and the current edition "a pure and a delightsome people." (2 Nephi 30:6)
-    P1.5: Joseph Smith made nearly three thousand changes for the edition of 1837. (Religious Studies Center, Brigham Young University)
+    P1.5: Joseph Smith made more than a thousand changes for the edition of 1837. (Religious Studies Center, Brigham Young University; Church History Topics, "Changes to the Book of Mormon")
 P2: A text can tell us which of its readings are original only by stating which are original. (7.4, P3)
 P3: The Book of Mormon we have does not state which of its readings are original.
 C: Therefore, the Book of Mormon we have cannot tell us which of its readings are original. (P1, P2, P3)
@@ -5039,7 +5039,6 @@ C: Therefore, Joseph Smith's accounts state two propositions about what he knew 
 P1: The scriptures of the Latter-day Saints state two propositions that cannot both be true. (any one of 49.3, 49.4, 49.5, 49.6)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
-P4: The Book of Mormon states that it may have faults: "if there are faults they are the mistakes of men." (Book of Mormon, title page)
 C: Therefore, the scriptures of the Latter-day Saints state at least one false proposition. (P1, P2, P3)
 
 ### 49.8 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
