@@ -181,7 +181,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 165. 2.32 If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it
 - [x] 166. 2.33 We should determine whether what a religious text states is true by evidence or reason
 - [x] 167. 2.34 We should believe what a religious text states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
-- [ ] 168. 2.35 If a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely
+- [x] 168. 2.35 If a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely
 - [ ] 169. 2.36 A mark of plain statement is evidence that a text states a proposition, and does not say it only as a figure
 - [ ] 170. 3.1 That people are inclined to see agents behind events is not evidence that a god exists
 - [ ] 171. 3.2 That people are inclined from childhood to see purpose in nature is not evidence that a god made it
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 167 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 168 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1190,4 +1190,7 @@ Sections done: 167 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Each step follows from what it cites.
 
 ### 2.34 We should believe what a religious text states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
+- Reviewed; no change. Each step follows from what it cites.
+
+### 2.35 If a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely
 - Reviewed; no change. Each step follows from what it cites.
