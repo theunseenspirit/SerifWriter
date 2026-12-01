@@ -97,7 +97,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 84. 67.1 The Hindu scriptures state at least one proposition about the earth, the rivers, and the flood that is unlikely
 - [x] 85. 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
 - [x] 86. 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
-- [ ] 87. 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
+- [x] 87. 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
 - [ ] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
 - [ ] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
 - [ ] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 86 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 87 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -534,6 +534,7 @@ Sections done: 86 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 - 103.2: confirm the Nihongi's age of 127 for Jimmu in Aston's translation (Book III), which could not be reached here; reference works give 127.
 - 39.1, the Mary case (now P2.4–P2.6): weigh it against the reading of the Quran's charges as deliberate polemical exaggeration (as some scholars of the Quran and the Bible argue), on which 5:116 would not report what Christians held; not checked in this run.
 - 59.1, P3: whether "one who translates by the power of God would not give a modern hoax as the history of an ancient man, by whatever means he read it" holds against the Latter-day Saint teaching that a prophet speaks as a prophet only at some times; if not, the section should say what weight the evidence has on that teaching.
+- 73.2, the five-hundred-years case: weigh the reading of saddhamma as the realization of the teaching (its fruits in practice), on which its decline is not the end of its being taught; scholarship on the decline prophecies (for example Nattier 1991) was not checked in this run.
 
 ## Section notes
 
@@ -930,3 +931,6 @@ Sections done: 86 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
 - Reviewed; no change. Sineru 84,000 leagues; the earth on water on air, with great winds as the first cause of earthquakes; the sun and moon appearing after self-luminous beings. Each is given as a premise of a teaching or an answer to a question (2.36), and the "terms of his day" reply is answered: to speak in those terms is to state what was then held.
+
+### 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
+- Reviewed; no change. Vipassī's 80,000 years; lifespans falling from 80,000 to ten; the true teaching lasting five hundred years once women went forth (with Buddhaghosa's later reading of it as the first of five periods already set out and answered). Added to the open questions whether "the true teaching" (saddhamma) in Anguttara Nikaya 8.51 is better read as the realization of the teaching rather than its being taught, which would weaken the third case.
