@@ -2011,7 +2011,7 @@ C: Therefore, the Bible is not inerrant. (P1, C2)
 ### 7.7 The Bible is not infallible
 P1: A text is infallible when it states no false proposition about faith or practice.
 P2: When a text states something of God as what God is, or because of what God is, it states it as true of God at all times.
-P3: The Bible states two propositions about what God does, one requiring the negation of the other. (any one of P3.1–P3.4, P3.5–P3.8, P3.9–P3.12, P3.13–P3.16, P3.17–P3.20, P3.21–P3.24, P3.25–P3.28, P3.29–P3.32, P3.33–P3.36, P3.37–P3.40, P3.41–P3.44, P3.45–P3.48)
+P3: The Bible states two propositions about what God does, one requiring the negation of the other. (any one of P3.1–P3.4, P3.5–P3.8, P3.9–P3.12, P3.13–P3.16, P3.17–P3.20, P3.21–P3.24, P3.25–P3.28, P3.29–P3.32, P3.33–P3.36, P3.37–P3.40, P3.41–P3.44)
     P3.1: The Bible states that God never regrets. (P2, P3.1.1, P3.1.2)
         P3.1.1: The Bible states that God does not regret, because "he is not a man." (1 Samuel 15:29)
         P3.1.2: "He is not a man" is about what God is.
@@ -2023,6 +2023,7 @@ P3: The Bible states two propositions about what God does, one requiring the neg
     P3.5: The Bible states that God punishes children for their fathers' sins at all times. (P2, P3.5.1, P3.5.2)
         P3.5.1: The Bible states that God is "visiting the iniquity of the fathers on the children," as what God is, when he proclaims his name. (Exodus 34:6–7)
         P3.5.2: "Visiting the iniquity of the fathers on the children" is to punish children for their fathers' sins, and in Exodus 34:7 it is not limited to "those who hate me." (compare Exodus 20:5)
+            P3.5.2.1: "Visiting" is the Hebrew paqad, the verb God uses of punishing sin: "in the day when I visit, I will visit their sin upon them." (Exodus 32:34, 34:7)
     P3.6: The Bible states that at some time God does not punish children for their fathers' sins. (P3.6.1, P3.6.2)
         P3.6.1: The Bible states that God does not punish a son for his father's sins: "The son shall not suffer for the iniquity of the father." (Ezekiel 18:20)
         P3.6.2: "The son" is any son, since "all souls are mine," and "suffer for the iniquity" is to "die for his father's iniquity." (Ezekiel 18:4, 18:17)
@@ -2039,89 +2040,83 @@ P3: The Bible states two propositions about what God does, one requiring the neg
     P3.11: The second requires the negation of the first.
     P3.12: Both are propositions about what God does.
     P3.13: The Bible states that God justified Abraham by works: "justified by works when he offered up his son Isaac." (James 2:21)
-    P3.14: The Bible states that God did not justify Abraham by works: "justified by works ... but not before God." (Romans 4:2)
+    P3.14: The Bible states that God did not justify Abraham by works: "if Abraham was justified by works, he has something to boast about, but not before God," and his faith is "counted as righteousness" "to the one who does not work but believes." (Romans 4:2–5)
         P3.14.1: "Justified by works" is the same Greek phrase in both, and "justified" in both is to have faith "counted ... as righteousness," as in Genesis 15:6. (James 2:21–23; Romans 4:2–3)
         P3.14.2: "Offered up his son Isaac" is among the works Romans excludes, since Romans excludes works because faith was counted before them, and faith was counted before Isaac was offered. (Romans 4:9–11; Genesis 15:6, 22:9–10)
+        P3.14.3: That James's "justified" is to be shown righteous before people, not counted righteous before God, is less likely than the plain reading: James ties it to the same verse, "and the Scripture was fulfilled that says, 'Abraham believed God, and it was counted to him as righteousness,'" and concludes, "a person is justified by works and not by faith alone." (James 2:23–24; P3.14.1; 7.2)
     P3.15: The second requires the negation of the first.
     P3.16: Both are propositions about what God does.
     P3.17: The Bible states that God did not command Israel about sacrifices in the day he brought them out of Egypt: "I did not ... command them," "in the day that I brought them out." (Jeremiah 7:22)
         P3.17.1: "I did not ... command them" is to not command, not to care less about sacrifice than obedience. (Jeremiah 7:22–23)
+            P3.17.1.1: That "I did not ... command them" means "I did not command sacrifice so much as obedience" is less likely than the plain reading: Jeremiah denies both speaking and commanding, "I did not speak to your fathers or command them concerning burnt offerings and sacrifices," and then names what he did command: "But this command I gave them: 'Obey my voice.'" (Jeremiah 7:22–23; 7.2)
+            P3.17.1.2: An earlier prophet asks the question that the plain reading answers, expecting the answer no: "Did you bring to me sacrifices and offerings during the forty years in the wilderness, O house of Israel?" (Amos 5:25; 2.36)
     P3.18: The Bible states that God commanded Israel about sacrifices on the day he brought them out of Egypt, and at Sinai: "the sacrifice of the LORD's Passover" on "that very day," and "sacrifice on it your burnt offerings." (Exodus 12:27, 12:43–51, 20:24)
         P3.18.1: "In the day" is either that very day or the time of the exodus, and in Jeremiah it includes the covenant at Sinai, since Jeremiah uses the same Hebrew phrase for the laws of that covenant. (Jeremiah 11:4, 34:13–14)
         P3.18.2: "Burnt offerings" and "sacrifice" in Exodus 20:24 are the two Hebrew words of "burnt offerings and sacrifices" in Jeremiah 7:22.
     P3.19: The second requires the negation of the first.
     P3.20: Both are propositions about what God does.
-    P3.21: The Bible states that God's forgiveness of our debt of sin cannot be revoked. (P3.21.1, P3.21.2, P3.21.3)
-        P3.21.1: The Bible states that God forgave "all our trespasses" by "canceling the record of debt," "nailing it to the cross." (Colossians 2:13–14)
-        P3.21.2: "Canceling" is to wipe out, as sins are "blotted out," and "set aside" is in the perfect tense, a completed act whose result continues. (Colossians 2:14; Acts 3:19)
-        P3.21.3: Christ's death cannot be undone, and a debtor cannot be held again to a debt wiped out and set aside by an act that cannot be undone.
-    P3.22: The Bible states that God's forgiveness of a debt of sin can be revoked. (P3.22.1, P3.22.2, P3.22.3, P3.22.4)
-        P3.22.1: The Bible states that the king "forgave" the servant "all that debt," then held him to it "until he should pay all his debt." (Matthew 18:32, 18:34)
-        P3.22.2: The Bible states that God "will do" the same "to every one of you" who does not forgive his brother. (Matthew 18:35)
-        P3.22.3: "Debts" is sins, since "forgive us our debts" is "forgive us our sins" in Luke. (Matthew 6:12; Luke 11:4)
-        P3.22.4: What God will do, God can do.
-        P3.22.5: To revoke the forgiveness of a debt is to hold the debtor to it again.
-        P3.22.6: Those forgiven in both are Jesus' disciples, and the debt in both is their sins. (Colossians 2:13; Matthew 18:21, 18:35)
+    P3.21: The Bible states that God never lies. (P2, P3.21.1, P3.21.2)
+        P3.21.1: The Bible states that God does not lie, because he is "not man, that he should lie." (Numbers 23:19)
+        P3.21.2: "Not man" is about what God is.
+    P3.22: The Bible states that God lies. (P3.22.1, P3.22.2)
+        P3.22.1: The Bible states that God put a lying spirit in his prophets to "entice Ahab": "put a lying spirit in the mouth." (1 Kings 22:20–23)
+            P3.22.1.1: The Bible presents this as "the word of the LORD" through Micaiah, and it came true. (1 Kings 22:19, 22:28, 22:35)
+        P3.22.2: "Entice" is to bring someone to act on what is false, and to state what is false so that someone will believe it is to lie.
+            P3.22.2.1: "Put ... in the mouth" is to speak through, as in "I will put my words in his mouth." (Deuteronomy 18:18)
+            P3.22.2.2: The prophets said, "Thus says the LORD ... triumph," and Ahab died, so what God spoke through them was false. (1 Kings 22:11–12, 22:35–36)
+            P3.22.2.3: That God only allowed the spirit to lie is less likely than the plain reading: God sends it, "You are to entice him, and you shall succeed; go out and do so," and Micaiah states that "the LORD has put a lying spirit in the mouth of all these your prophets." (1 Kings 22:22–23; 7.2)
+            P3.22.2.4: The Bible states it again of another prophet: "I, the LORD, have deceived that prophet." (Ezekiel 14:9; 2.36)
     P3.23: The second requires the negation of the first.
     P3.24: Both are propositions about what God does.
-    P3.25: The Bible states that God never lies. (P2, P3.25.1, P3.25.2)
-        P3.25.1: The Bible states that God does not lie, because he is "not man, that he should lie." (Numbers 23:19)
-        P3.25.2: "Not man" is about what God is.
-    P3.26: The Bible states that God lies. (P3.26.1, P3.26.2)
-        P3.26.1: The Bible states that God put a lying spirit in his prophets to "entice Ahab": "put a lying spirit in the mouth." (1 Kings 22:20–23)
-            P3.26.1.1: The Bible presents this as "the word of the LORD" through Micaiah, and it came true. (1 Kings 22:19, 22:28, 22:35)
-        P3.26.2: "Entice" is to bring someone to act on what is false, and to state what is false so that someone will believe it is to lie.
-            P3.26.2.1: "Put ... in the mouth" is to speak through, as in "I will put my words in his mouth." (Deuteronomy 18:18)
-            P3.26.2.2: The prophets said, "Thus says the LORD ... triumph," and Ahab died, so what God spoke through them was false. (1 Kings 22:11–12, 22:35–36)
+    P3.25: The Bible states that God always knows all that is in every person's heart. (P3.25.1, P3.25.2)
+        P3.25.1: The Bible states that God, "you only, know the hearts," and "understands every plan and thought." (2 Chronicles 6:30; 1 Chronicles 28:9)
+        P3.25.2: "Whatever prayer, whatever plea is made by any man" makes it the ground of answering any prayer at any time, so it is stated of any time. (2 Chronicles 6:29–30)
+    P3.26: The Bible states that God does not always know all that is in every person's heart. (P3.26.1, P3.26.2)
+        P3.26.1: The Bible states that God tested Hezekiah to learn his heart: "to test him and to know all that was in his heart." (2 Chronicles 32:31)
+        P3.26.2: "To test him and to know" is to find out, and to find out a thing is not yet to know it.
+            P3.26.2.1: "To know" has God as its subject, and is the simple stem, to know, not the causative, to make known.
+            P3.26.2.2: "To test ... to know" is the pair of verbs used of God finding out "whether you would keep his commandments or not." (Deuteronomy 8:2)
     P3.27: The second requires the negation of the first.
     P3.28: Both are propositions about what God does.
-    P3.29: The Bible states that God always knows all that is in every person's heart. (P3.29.1, P3.29.2)
-        P3.29.1: The Bible states that God, "you only, know the hearts," and "understands every plan and thought." (2 Chronicles 6:30; 1 Chronicles 28:9)
-        P3.29.2: "Whatever prayer, whatever plea is made by any man" makes it the ground of answering any prayer at any time, so it is stated of any time. (2 Chronicles 6:29–30)
-    P3.30: The Bible states that God does not always know all that is in every person's heart. (P3.30.1, P3.30.2)
-        P3.30.1: The Bible states that God tested Hezekiah to learn his heart: "to test him and to know all that was in his heart." (2 Chronicles 32:31)
-        P3.30.2: "To test him and to know" is to find out, and to find out a thing is not yet to know it.
-            P3.30.2.1: "To know" has God as its subject, and is the simple stem, to know, not the causative, to make known.
-            P3.30.2.2: "To test ... to know" is the pair of verbs used of God finding out "whether you would keep his commandments or not." (Deuteronomy 8:2)
+    P3.29: The Bible states that God never desires the death of the wicked. (P2, P3.29.1, P3.29.2)
+        P3.29.1: The Bible states, under the oath "As I live," that God has "no pleasure in the death of the wicked." (Ezekiel 33:11, 18:32)
+        P3.29.2: "As I live" swears by what God is: he lives "forever." (Deuteronomy 32:40)
+    P3.30: The Bible states that God desires the death of the wicked. (P3.30.1)
+        P3.30.1: The Bible states that God desired the death of wicked men: the sons of Eli were "worthless men," and "it was the will of the LORD to put them to death." (1 Samuel 2:12, 2:25)
+        P3.30.2: "No pleasure" in Ezekiel and "it was the will of" in 1 Samuel 2:25 are the same Hebrew verb, chaphets, the verb of "I desire steadfast love." (Hosea 6:6)
+        P3.30.3: "For it was the will of the LORD" gives God's desire as the reason they would not listen, not as a response to it. (1 Samuel 2:25)
+        P3.30.4: "Worthless men" whose sin was "very great" are wicked. (1 Samuel 2:17)
     P3.31: The second requires the negation of the first.
     P3.32: Both are propositions about what God does.
-    P3.33: The Bible states that God never desires the death of the wicked. (P2, P3.33.1, P3.33.2)
-        P3.33.1: The Bible states, under the oath "As I live," that God has "no pleasure in the death of the wicked." (Ezekiel 33:11, 18:32)
-        P3.33.2: "As I live" swears by what God is: he lives "forever." (Deuteronomy 32:40)
-    P3.34: The Bible states that God desires the death of the wicked. (P3.34.1)
-        P3.34.1: The Bible states that God desired the death of wicked men: the sons of Eli were "worthless men," and "it was the will of the LORD to put them to death." (1 Samuel 2:12, 2:25)
-        P3.34.2: "No pleasure" in Ezekiel and "it was the will of" in 1 Samuel 2:25 are the same Hebrew verb, chaphets, the verb of "I desire steadfast love." (Hosea 6:6)
-        P3.34.3: "For it was the will of the LORD" gives God's desire as the reason they would not listen, not as a response to it. (1 Samuel 2:25)
-        P3.34.4: "Worthless men" whose sin was "very great" are wicked. (1 Samuel 2:17)
+    P3.33: The Bible states that God never commanded Israel to offer their children by fire: "which I did not command, nor did it come into my mind." (Jeremiah 7:31, 19:5; P3.33.1)
+        P3.33.1: What never "came into" God's "mind," God never commanded.
+    P3.34: The Bible states that God commanded Israel to offer their children by fire. (P3.34.1, P3.34.2)
+        P3.34.1: The Bible states that God gave Israel statutes that were not good and defiled them through offering their firstborn: "I gave them statutes that were not good," and "I defiled them ... in their offering up all their firstborn." (Ezekiel 20:25–26)
+        P3.34.2: "I gave them statutes" is God's own commanding, with the verb of "I gave them my statutes" and the word Ezekiel uses for "my statutes." (Ezekiel 20:11, 11:12, 36:27)
+            P3.34.2.1: "I defiled them ... in their offering up all their firstborn" is what the statutes that were not good brought about, since it follows from God's giving them.
+            P3.34.2.2: "Offering up" with "gifts" is to "offer up your children in fire." (Ezekiel 20:31)
+            P3.34.2.3: "Burn ... in the fire" and "offer up" are the same practice in Jeremiah. (Jeremiah 7:31, 32:35)
+            P3.34.2.4: "Offering up all their firstborn" is the Hebrew be-ha'avir kol peter racham, the words of God's law of the firstborn: "you shall set apart to the LORD all that first opens the womb," ve-ha'avarta kol peter rechem. (Ezekiel 20:26; Exodus 13:12)
+            P3.34.2.5: That God only handed Israel over to statutes of their own making is less likely than the plain reading: Ezekiel makes God the giver, "I gave them," with the word he uses for "my statutes," and the one who defiled them, "that I might devastate them," in the words of God's own law of the firstborn. (Ezekiel 20:25–26; P3.34.2; P3.34.2.4; 7.2)
     P3.35: The second requires the negation of the first.
     P3.36: Both are propositions about what God does.
-    P3.37: The Bible states that God never commanded Israel to offer their children by fire: "which I did not command, nor did it come into my mind." (Jeremiah 7:31, 19:5; P3.37.1)
-        P3.37.1: What never "came into" God's "mind," God never commanded.
-    P3.38: The Bible states that God commanded Israel to offer their children by fire. (P3.38.1, P3.38.2)
-        P3.38.1: The Bible states that God gave Israel statutes that were not good and defiled them through offering their firstborn: "I gave them statutes that were not good," and "I defiled them ... in their offering up all their firstborn." (Ezekiel 20:25–26)
-        P3.38.2: "I gave them statutes" is God's own commanding, with the verb of "I gave them my statutes" and the word Ezekiel uses for "my statutes." (Ezekiel 20:11, 11:12, 36:27)
-            P3.38.2.1: "I defiled them ... in their offering up all their firstborn" is what the statutes that were not good brought about, since it follows from God's giving them.
-            P3.38.2.2: "Offering up" with "gifts" is to "offer up your children in fire." (Ezekiel 20:31)
-            P3.38.2.3: "Burn ... in the fire" and "offer up" are the same practice in Jeremiah. (Jeremiah 7:31, 32:35)
+    P3.37: The Bible states that God never grows weary. (P2, P3.37.1, P3.37.2)
+        P3.37.1: The Bible states that God "does not faint or grow weary," as "the everlasting God, the Creator." (Isaiah 40:28)
+        P3.37.2: "The everlasting God, the Creator" is about what God is.
+    P3.38: The Bible states that God grows weary. (P3.38.1, P3.38.2)
+        P3.38.1: The Bible states that God "rested and was refreshed" after six days of making heaven and earth. (Exodus 31:17)
+        P3.38.2: To catch one's breath after work is to recover from weariness, and to recover from weariness is to have grown weary.
+            P3.38.2.1: "Was refreshed" is the Hebrew verb naphash, used only twice elsewhere, both of catching one's breath after work or travel: after "six days" of work, and when the king "arrived weary." (Exodus 23:12; 2 Samuel 16:14)
     P3.39: The second requires the negation of the first.
     P3.40: Both are propositions about what God does.
-    P3.41: The Bible states that God never grows weary. (P2, P3.41.1, P3.41.2)
-        P3.41.1: The Bible states that God "does not faint or grow weary," as "the everlasting God, the Creator." (Isaiah 40:28)
-        P3.41.2: "The everlasting God, the Creator" is about what God is.
-    P3.42: The Bible states that God grows weary. (P3.42.1, P3.42.2)
-        P3.42.1: The Bible states that God "rested and was refreshed" after six days of making heaven and earth. (Exodus 31:17)
-        P3.42.2: To catch one's breath after work is to recover from weariness, and to recover from weariness is to have grown weary.
-            P3.42.2.1: "Was refreshed" is the Hebrew verb naphash, used only twice elsewhere, both of catching one's breath after work or travel: after "six days" of work, and when the king "arrived weary." (Exodus 23:12; 2 Samuel 16:14)
+    P3.41: The Bible states that God will always keep a Levitical priest offering sacrifices before him: the Levitical priests "shall never lack a man" to "make sacrifices forever," a promise as firm as God's "covenant with the day." (Jeremiah 33:18, 33:20–21)
+    P3.42: The Bible states that God will not always keep a Levitical priest offering sacrifices before him. (P3.42.1, P3.42.2)
+        P3.42.1: The Bible states that God set aside the Levitical priesthood and its offerings: "a change in the priesthood," "a former commandment is set aside," and "he does away with the first." (Hebrews 7:11–12, 7:18, 10:8–9)
+            P3.42.1.1: "He" who does away with the offerings is the Son, whom Hebrews calls "God," and God swore in the new priest. (Hebrews 1:8, 7:21, 10:5–9)
+        P3.42.2: To set aside the Levitical priesthood and its offerings is not to keep a Levitical priest offering sacrifices.
+            P3.42.2.1: "Burnt offerings ... grain offerings ... sacrifices" in Jeremiah 33:18 are offerings "offered according to the law" in Hebrews 10:8, offered by the Levitical priests. (Leviticus 1–3)
     P3.43: The second requires the negation of the first.
     P3.44: Both are propositions about what God does.
-    P3.45: The Bible states that God will always keep a Levitical priest offering sacrifices before him: the Levitical priests "shall never lack a man" to "make sacrifices forever," a promise as firm as God's "covenant with the day." (Jeremiah 33:18, 33:20–21)
-    P3.46: The Bible states that God will not always keep a Levitical priest offering sacrifices before him. (P3.46.1, P3.46.2)
-        P3.46.1: The Bible states that God set aside the Levitical priesthood and its offerings: "a change in the priesthood," "a former commandment is set aside," and "he does away with the first." (Hebrews 7:11–12, 7:18, 10:8–9)
-            P3.46.1.1: "He" who does away with the offerings is the Son, whom Hebrews calls "God," and God swore in the new priest. (Hebrews 1:8, 7:21, 10:5–9)
-        P3.46.2: To set aside the Levitical priesthood and its offerings is not to keep a Levitical priest offering sacrifices.
-            P3.46.2.1: "Burnt offerings ... grain offerings ... sacrifices" in Jeremiah 33:18 are offerings "offered according to the law" in Hebrews 10:8, offered by the Levitical priests. (Leviticus 1–3)
-    P3.47: The second requires the negation of the first.
-    P3.48: Both are propositions about what God does.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C1: So the Bible states two propositions about what God does that cannot both be true. (P3, P4)
 P5: If two propositions cannot both be true, at least one of them is not true.

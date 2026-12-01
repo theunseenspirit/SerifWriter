@@ -9,7 +9,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 ### Phase A: contradiction sections (A in one passage, not-A in another), every Part
 
 - [x] 1. 7.6 The Bible is not inerrant
-- [ ] 2. 7.7 The Bible is not infallible
+- [x] 2. 7.7 The Bible is not infallible
 - [ ] 3. 7.8 The Bible states two propositions about God's ways, one requiring the negation of the other
 - [ ] 4. 7.9 The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
 - [ ] 5. 7.10 The Bible states propositions about God and Jesus that cannot all be true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 1 of 500. Cases removed: 2. Cases added: 0. Sources added: 4.
+Sections done: 2 of 500. Cases removed: 3. Cases added: 0. Sources added: 9.
 
 ## Open questions
 
@@ -532,3 +532,9 @@ Sections done: 1 of 500. Cases removed: 2. Cases added: 0. Sources added: 4.
 - Removed: the Galilee case (Matthew 28:10, 16 against Luke 24:49). Luke's own second volume spreads the appearances over forty days and puts the command "not to depart from Jerusalem" in that period (Acts 1:3–4), so the reading that Luke 24 compresses weeks is supported by more than its making the texts agree.
 - Removed: the seeing-God case (John 1:18 against Genesis 32:30 and Exodus 24:10). John's own usage makes "God" in 1:18 the Father ("not that anyone has seen the Father", John 6:46), Exodus 33:20–23 forbids seeing God's face while allowing his back, and Hosea 12:4 calls Jacob's opponent "the angel"; the plain reading does not clearly beat this.
 - Labels P2.73–P2.102 renumbered to P2.67–P2.96, and the "any one of" list rebuilt. No other section cited the renumbered labels (3569 cites P2.55–P2.57, unchanged).
+
+### 7.7 The Bible is not infallible
+- Before: 12 cases. P3.14 quoted Romans 4:2 with an ellipsis that turned a conditional ("if Abraham was justified by works, he has something to boast about, but not before God") into a flat statement. Several standard harmonizations went unanswered.
+- After: 11 cases. Romans 4:2–5 is now quoted whole. Replies under 7.2 added for "justified" as "shown righteous" in James, the relative-negation reading of Jeremiah 7:22, the permissive reading of 1 Kings 22, and the "handed over to their own statutes" reading of Ezekiel 20:25. "Visiting" iniquity is tied to paqad as punishment (Exodus 32:34). Ezekiel 20:26 is shown to repeat the Hebrew words of the law of the firstborn, Exodus 13:12 (checked in the Westminster Leningrad Codex), and the masculine chuqqim of 20:25 is the word Ezekiel uses for "my statutes" (11:12, 36:27), which answers the masculine/feminine argument of Hahn and Bergsma (JBL 123, 2004).
+- Sources added: Exodus 32:34; Exodus 13:12 (Hebrew); Amos 5:25; Ezekiel 14:9; James 2:23–24 (5 primary texts).
+- Removed: the forgiveness case (Colossians 2:13–14 against Matthew 18:32–35). Its first proposition, that forgiveness "cannot be revoked", is the book's inference from a past act, not something Colossians states, and Christian traditions that hold forgiveness can be lost read Colossians without it; the case did not survive a defender's reading. P3.25–P3.48 renumbered to P3.21–P3.44; no other section cited them.
