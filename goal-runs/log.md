@@ -305,7 +305,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 289. 31.1 On both conservative and liberal readings of the Bible, that Christianity is true is unlikely
 - [x] 290. 31.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
 - [x] 291. 31.3 A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires
-- [ ] 292. 32.1 We should not believe that Christianity is true
+- [x] 292. 32.1 We should not believe that Christianity is true
 - [ ] 293. 32.2 Not believing that Christianity is true is neither believing nor knowing that it is false
 - [ ] 294. 32.3 What we should believe about Christianity would change if the evidence changed
 - [ ] 295. 33.1 Not believing that God exists does not require faith
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 291 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 292 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1564,4 +1564,7 @@ Sections done: 291 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 - Reviewed; no change. Each line follows from what it cites.
 
 ### 31.3 A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires
+- Reviewed; no change. Each line follows from what it cites.
+
+### 32.1 We should not believe that Christianity is true
 - Reviewed; no change. Each line follows from what it cites.
