@@ -58,7 +58,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 45. 14.1 The Bible states a proposition about the sky that is unlikely
 - [x] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
 - [x] 47. 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
-- [ ] 48. 17.1 The Bible states at least one proposition about the flood that is unlikely
+- [x] 48. 17.1 The Bible states at least one proposition about the flood that is unlikely
 - [ ] 49. 18.1 The Bible states at least one proposition about Babel that is unlikely
 - [ ] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
 - [ ] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 47 of 500. Cases removed: 20. Cases added: 0. Sources added: 45.
+Sections done: 48 of 500. Cases removed: 20. Cases added: 0. Sources added: 47.
 
 ## Open questions
 
@@ -780,3 +780,9 @@ Sections done: 47 of 500. Cases removed: 20. Cases added: 0. Sources added: 45.
 - Added: new P2.1.5 (seizures) answers the reply that the Bible counts only some seizures as demonic (Matthew 4:24 lists them apart): Matthew uses the same word, selēniazetai, of this boy and ties the end of his seizures to the demon's leaving (Greek checked in SBLGNT).
 - Labels P2.4–P2.12 renumbered to P2.1–P2.9; no other section cited them.
 - Sources added: Matthew 4:24 and the Greek of 17:15 (1).
+
+### 17.1 The Bible states at least one proposition about the flood that is unlikely
+- Before: 5 cases (a flood over the whole earth; every land animal from the ark; every person outside the ark dying, against Egypt's unbroken line; every man from Noah, against the Y chromosome; a wooden ark of 300 cubits). The geology rested on one source, and the local-flood reply drawn from Deuteronomy 2:25 was not answered.
+- After: new P2.1.6 answers that reply: the account gives the depth above the mountains and keeps it for months (Genesis 7:19–24, 8:5). New P2.2.1.1 adds a second source of a different leaning: Young and Stearley, The Bible, Rocks and Time (IVP Academic 2008), two Christian geologists at Calvin College arguing from the rock record against a recent global flood (confirmed in reviews).
+- Kept as they were: the animals' distribution (Beck 2008), Egypt (Shaw 2000; Bronk Ramsey 2010), the Y chromosome (Poznik 2013; Karmin 2015; Fu 2014), the ark (the schooner Wyoming).
+- Sources added: Young and Stearley 2008; Deuteronomy 2:25 (2).
