@@ -208,7 +208,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 192. 4.19 The argument from the information in DNA does not show that God exists
 - [x] 193. 4.20 The argument from the origin of life does not show that God exists
 - [x] 194. 4.21 The argument from the fit of mathematics to the world does not show that God exists
-- [ ] 195. 4.22 The argument from meaning does not show that God exists
+- [x] 195. 4.22 The argument from meaning does not show that God exists
 - [ ] 196. 4.23 The claim that belief in God is properly basic does not show that God exists
 - [ ] 197. 4.24 The will to believe does not show that God exists
 - [ ] 198. 4.25 Pascal's wager is not evidence that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 194 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 195 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1272,4 +1272,7 @@ Sections done: 194 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 4.21 The argument from the fit of mathematics to the world does not show that God exists
+- Reviewed; no change.
+
+### 4.22 The argument from meaning does not show that God exists
 - Reviewed; no change.
