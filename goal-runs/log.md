@@ -39,7 +39,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 29. 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
 - [x] 30. 49.6-removed The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
 - [x] 31. 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
-- [ ] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
+- [x] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
 - [ ] 33. 64.3 The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
 - [ ] 34. 64.4 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
 - [ ] 35. 72.2 The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 31 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
+Sections done: 32 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
 
 ## Open questions
 
@@ -528,6 +528,7 @@ Sections done: 31 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
 - 9.2: whether the plain reading clearly beats the identification of Galatians 2 with the relief visit of Acts 11:30 (the South Galatian view). If a reviewer judges that reading as well supported, the case should be removed under step (4). Scholarly sources on both sides were not checked in this run.
 - Chapter 10 is now empty: its one section was removed, and the later chapters keep their numbers (11.1 onward) rather than being renumbered across the whole book, which would touch hundreds of citations for no gain in the argument. If continuous numbering is wanted, it can be done in one mechanical pass at the end.
 - 49.5: the Latter-day Saint reading of "the Father" in Mosiah 15 as a title of Christ (the First Presidency's exposition of 1916, and 3 Nephi 19, where Jesus prays to the Father) needs weighing against the plain reading; neither the 1916 text nor 3 Nephi 19 was checked in this run.
+- 64.2: confirm that Chandogya 3.19.1 and 6.2.1 use the same Sanskrit (asad evedam agra asit); if they do, add it to the section as a mark of plain statement.
 
 ## Section notes
 
@@ -701,3 +702,6 @@ Sections done: 31 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
 ### 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
 - Before: said the history of 1832 is "in his own hand"; the Joseph Smith Papers describe it as written partly by Smith and partly by Frederick G. Williams. The conclusion began "Therefore, joseph Smith's".
 - After: "written partly in his own hand"; the capital restored. The quoted words ("apostatised from the true and liveing faith," "no society or denomination that built upon the gospel") confirmed against transcriptions of the manuscript. Kept: the reply that he had found the churches strayed without thinking all wrong is answered by the 1832 words themselves.
+
+### 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
+- Reviewed; no change. Commentators who defend the texts read Chandogya 6.2.1's rejected view as the Buddhist void (Madhva) or read the "non-existent" of 3.19.1 and Taittiriya 2.7 as the unmanifest (Shankara), but the same Upanishad states "In the beginning this was non-existent" as its own teaching in 3.19.1 and rejects it as what "others say" in 6.2.1, so the plain reading is not beaten. Whether the Sanskrit of 3.19.1 and 6.2.1 is word for word the same could not be confirmed here; added to the open questions.
