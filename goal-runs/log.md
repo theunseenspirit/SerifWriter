@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 500 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 500 of 500. Cases removed: 23. Cases added: 3. Sources added: 70.
 
 ## Open questions
 
@@ -2226,4 +2226,20 @@ See the list under "Open questions" above; the ones that could change a case are
 
 ### Where a next run should start
 The plan is finished. A next run should start with the open questions, in the order above, then the claims worth spot-checking.
+
+## Phase D: Christian contradictions (from 2026-12-01, at the user's request)
+
+The user asked to work only on Christian contradictions for now. Scope: 7.6–7.22, 8.1–8.2, 9.1–9.2. Same rules: a new case only if its passages are confirmed and its plain reading clearly beats every known harmonization (step 5); a case removed only if another reading is better supported (step 4).
+
+### Plan
+- [x] D1. Screen well-known Bible contradictions not yet in the book; add those that pass step 5.
+- [ ] D2. Re-test the cases of 7.6 and 7.7 against the strongest defender replies in print (Archer 1982; Geisler and Howe 1992; Blomberg 2016), adding replies where one is missing.
+- [ ] D3. Re-test 7.8–7.22, 8.1–8.2, 9.1–9.2 the same way.
+
+### D1. 7.6: three cases added (P2.97–P2.105)
+- Added, the day of the temple driving-out (Matthew 21:10–18 against Mark 11:11–15). Greek checked in SBLGNT: Matthew has the driving out, then "he went out of the city to Bethany and lodged there" (ēulisthē), then "In the morning" (prōi) the fig tree; Mark has the first day end with looking around "as it was already late," and the driving out "on the following day" (tē epaurion). Replies under 7.2: two drivings-out (both tell the same acts and the same saying; Mark has him "begin" on the second day; Matthew's second day has none) and Matthew's order by subject (Matthew ties it to a named night and morning, a mark of plain statement, 2.36).
+- Added, the sons of Azgad (Ezra 2:12, 1,222, against Nehemiah 7:17, 2,322). Hebrew checked in the Westminster Leningrad Codex. Both lists have the same heading and the same total, 42,360 (Ezra 2:64; Nehemiah 7:66), and Nehemiah says he copied "the book of the genealogy of those who came up at the first" (7:5). Replies: departure list against arrival list (the same total, as copies of one record would give); copyist error (the Bible we have states it, as for the stalls, P2.37.1).
+- Added, Cainan (Genesis 11:12 and 1 Chronicles 1:24 against Luke 3:35–36). Hebrew and Greek checked; SBLGNT prints Kainam with no variant mark. Conservative scholars disagree on the cause, not on the fact: Steinmann (JETS 60.4, 2017) holds that a copyist added Cainan to Luke, and Smith and Udd (DBSJ 2019) that Cainan is original in Luke and in the Greek Genesis and was lost from the Hebrew. Either way the Bible we have states both. Reply to the gap reading: Genesis gives Arpachshad's age at Shelah's birth and the 403 years after it (2.36).
+- Screened and not added (the defender's reading is not clearly beaten): the inciting of David's census (2 Samuel 24:1 against 1 Chronicles 21:1; Job 1–2 gives Satan acting by God's leave); Jacob's seventy against Stephen's seventy-five (Genesis 46:27 against Acts 7:14; the Greek Genesis counts seventy-five, a different reckoning); Terah's death and Abram's leaving (Acts 7:4; the three-son formula does not fix the first-named son's birth, as with Noah's 500 years and Shem, Genesis 5:32, 11:10); Matthew 27:9's "Jeremiah" (the quotation joins Jeremiah's field and potter with Zechariah's silver, a composite as in Mark 1:2, which the book already has); the blind men at Jericho (two Jerichos, about two kilometers apart in the first century); John's early temple scene (two drivings-out, three years apart, is a reading many hold); Solomon's officers (550 and 3,300 against 250 and 3,600, which add to the same 3,850); the twenty-four and twenty-three thousand (1 Corinthians 10:8 adds "in a single day"); Exodus 6:3 and the name YHWH (to "know" the name as in 6:7); the day Nebuzaradan came (2 Kings 25:8 against Jeremiah 52:12, "came" against "came into"); Josiah's death place (the Hebrew met can mean dying); John 3:22 against 4:2 (baptizing by his disciples, which 4:2 itself states); John 5:31 against 8:14 (the ESV itself renders 5:31 "not deemed true").
+- Not yet weighed: 2 Samuel 23:8 against 1 Chronicles 11:11 (800 against 300 killed "at one time"); the Hebrew of 2 Samuel 23:8 is damaged and the ESV fills it from Chronicles, which needs care before quoting it.
 

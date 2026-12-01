@@ -1794,7 +1794,7 @@ C: Therefore, the Bible cannot tell us which books belong in it. (P1, P2, P3)
 
 ### 7.6 The Bible is not inerrant
 P1: A text is inerrant when it states no false proposition. (7.3, P1)
-P2: The Bible states two propositions, one requiring the negation of the other. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9, P2.10–P2.12, P2.13–P2.15, P2.16–P2.18, P2.19–P2.21, P2.22–P2.24, P2.25–P2.27, P2.28–P2.30, P2.31–P2.33, P2.34–P2.36, P2.37–P2.39, P2.40–P2.42, P2.43–P2.45, P2.46–P2.48, P2.49–P2.51, P2.52–P2.54, P2.55–P2.57, P2.58–P2.60, P2.61–P2.63, P2.64–P2.66, P2.67–P2.69, P2.70–P2.72, P2.73–P2.75, P2.76–P2.78, P2.79–P2.81, P2.82–P2.84, P2.85–P2.87, P2.88–P2.90, P2.91–P2.93, P2.94–P2.96)
+P2: The Bible states two propositions, one requiring the negation of the other. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9, P2.10–P2.12, P2.13–P2.15, P2.16–P2.18, P2.19–P2.21, P2.22–P2.24, P2.25–P2.27, P2.28–P2.30, P2.31–P2.33, P2.34–P2.36, P2.37–P2.39, P2.40–P2.42, P2.43–P2.45, P2.46–P2.48, P2.49–P2.51, P2.52–P2.54, P2.55–P2.57, P2.58–P2.60, P2.61–P2.63, P2.64–P2.66, P2.67–P2.69, P2.70–P2.72, P2.73–P2.75, P2.76–P2.78, P2.79–P2.81, P2.82–P2.84, P2.85–P2.87, P2.88–P2.90, P2.91–P2.93, P2.94–P2.96, P2.97–P2.99, P2.100–P2.102, P2.103–P2.105)
     P2.1: The Bible states that the Passover meal had been eaten when Jesus was crucified, since the evening before, "they prepared the Passover" and were "eating." (Mark 14:16–18, 15:25)
     P2.2: The Bible states that the Passover meal had not been eaten when Jesus was crucified, since that morning the priests kept out of the governor's headquarters so they "could eat the Passover." (John 18:28, 19:14–16)
         P2.2.1: "The Passover" in Mark 14:16 and "the Passover" in John 18:28 are the same meal, eaten on the evening the Passover lamb is sacrificed. (Mark 14:12; Exodus 12:6–8)
@@ -2068,6 +2068,37 @@ P2: The Bible states two propositions, one requiring the negation of the other. 
             P2.95.2.3: That they set out in the dark and arrived after sunrise is unlikely. (P2.95.2.3.1; 7.2)
                 P2.95.2.3.1: Each sets its time on the coming to the tomb, with the same Greek verb, erchomai, and John has Mary see on arriving, in the dark, that the stone had been taken away. (Mark 16:2; John 20:1)
     P2.96: The second requires the negation of the first.
+    P2.97: The Bible states that Jesus drove the sellers out of the temple on the day he entered Jerusalem: "when he entered Jerusalem ... Jesus entered the temple and drove out all who sold and bought in the temple." (Matthew 21:10–12)
+        P2.97.1: The driving out comes before a night at Bethany, and the next morning follows that night: "he went out of the city to Bethany and lodged there. In the morning, as he was returning to the city, he became hungry." (Matthew 21:17–18)
+    P2.98: The Bible states that Jesus did not drive the sellers out of the temple on the day he entered Jerusalem. (P2.98.1, P2.98.2)
+        P2.98.1: The Bible states that on the day he entered he looked around in the temple and left, and that he drove the sellers out on the following day: "when he had looked around at everything, as it was already late, he went out to Bethany," and "On the following day ... he entered the temple and began to drive out those who sold and those who bought in the temple." (Mark 11:11–15)
+        P2.98.2: Both tell the same driving out.
+            P2.98.2.1: Both tell the same acts and the same saying: the tables of the money-changers and the seats of those who sold pigeons overturned, and "My house shall be called a house of prayer," made "a den of robbers." (Matthew 21:12–13; Mark 11:15–17)
+            P2.98.2.2: That he drove the sellers out on both days is unlikely. (P2.98.2.2.1; 7.2)
+                P2.98.2.2.1: Mark gives the first day only the looking around and has him "begin" to drive them out on the second, and Matthew gives the second day the fig tree and the question of his authority, with no driving out. (Mark 11:11, 11:15; Matthew 21:18–23)
+            P2.98.2.3: That Matthew sets the events in order of subject, not of time, is unlikely. (P2.98.2.3.1; 7.2)
+                P2.98.2.3.1: Matthew sets the driving out before a night named by its place, "he went out of the city to Bethany and lodged there," and the fig tree in "the morning" after it, and writers tell events among named places and times when they report what they hold to have happened. (Matthew 21:17–18; 2.36)
+    P2.99: The second requires the negation of the first.
+    P2.100: The Bible states that 1,222 of the sons of Azgad came up out of the captivity with Zerubbabel: "The sons of Azgad, 1,222." (Ezra 2:1–2, 2:12)
+    P2.101: The Bible states that it was not 1,222 of the sons of Azgad who came up out of the captivity with Zerubbabel. (P2.101.1, P2.101.2)
+        P2.101.1: The Bible states that 2,322 of them came up: "The sons of Azgad, 2,322." (Nehemiah 7:6–7, 7:17)
+        P2.101.2: Both are counts of the same people at the same going up.
+            P2.101.2.1: Both lists are of "the people of the province who came up out of the captivity," who "came with Zerubbabel." (Ezra 2:1–2; Nehemiah 7:6–7)
+            P2.101.2.2: Nehemiah gives his list as copied from the record of that going up: "I found the book of the genealogy of those who came up at the first, and I found written in it." (Nehemiah 7:5)
+            P2.101.2.3: That one list counts those who set out and the other those who arrived is unlikely. (P2.101.2.3.1; 7.2)
+                P2.101.2.3.1: Both give the same total for the whole, "The whole assembly together was 42,360," as copies of one record would. (Ezra 2:64; Nehemiah 7:66)
+            P2.101.2.4: If a copyist made an error in either number, the Bible we have still states it.
+    P2.102: The second requires the negation of the first.
+    P2.103: The Bible states that Shelah was the son of Arpachshad: "When Arpachshad had lived 35 years, he fathered Shelah." (Genesis 11:12)
+        P2.103.1: The list of the same line puts no one between them: "Shem, Arpachshad, Shelah." (1 Chronicles 1:24)
+    P2.104: The Bible states that Shelah was not the son of Arpachshad. (P2.104.1, P2.104.2)
+        P2.104.1: The Bible states that Shelah was the son of Cainan, and Cainan the son of Arphaxad: "the son of Shelah, the son of Cainan, the son of Arphaxad." (Luke 3:35–36)
+        P2.104.2: The son of Cainan, the son of Arphaxad, is not the son of Arpachshad.
+            P2.104.2.1: Arphaxad is the Greek form of Arpachshad, and both name the same line: Shem, Arpachshad, Shelah, Eber. (Genesis 11:10–16; Luke 3:35–36)
+            P2.104.2.2: That "fathered" means "became the ancestor of," with Cainan left out, is unlikely. (P2.104.2.2.1; 7.2)
+                P2.104.2.2.1: Genesis gives Arpachshad's age at Shelah's birth, 35, and the years he lived after it, "403 years," and writers give counts and dates when they report what they hold to be so. (Genesis 11:12–13; 2.36)
+            P2.104.2.3: That a copyist added Cainan to Luke, or left him out of Genesis, does not make the two agree, since the Bible we have states both. (Luke 3:36; Genesis 11:12)
+    P2.105: The second requires the negation of the first.
 P3: A proposition and its negation cannot both be true. (1.0, A2)
 C1: So the Bible states two propositions that cannot both be true. (P2, P3)
 P4: If two propositions cannot both be true, at least one of them is not true.
