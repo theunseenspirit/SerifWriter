@@ -350,7 +350,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 334. 47.3 A figurative reading of the Quran either holds an unlikely proposition or does not hold what Islam requires
 - [x] 335. 47.4 We should not believe that Islam is true
 - [x] 336. 47.5 Not believing that Islam is true is neither believing nor knowing that it is false
-- [ ] 337. 47.6 What we should believe about Islam would change if the evidence changed
+- [x] 337. 47.6 What we should believe about Islam would change if the evidence changed
 - [ ] 338. 48.1 That the Quran must be read in Arabic does not change what it states about the world
 - [ ] 339. 48.2 That some verses are abrogated does not answer the propositions the Quran states about what happened
 - [ ] 340. 48.3 That the hadith are not the Quran does not change what the Quran states
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 336 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
+Sections done: 337 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 
 ## Open questions
 
@@ -1699,4 +1699,7 @@ Sections done: 336 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 - Reviewed; no change.
 
 ### 47.5 Not believing that Islam is true is neither believing nor knowing that it is false
+- Reviewed; no change.
+
+### 47.6 What we should believe about Islam would change if the evidence changed
 - Reviewed; no change.
