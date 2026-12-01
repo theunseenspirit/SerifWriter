@@ -88,7 +88,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 75. 54.1 The Pearl of Great Price states a proposition about the Book of Abraham that is unlikely
 - [x] 76. 55.1 The Doctrine and Covenants states a proposition about what would happen that is unlikely
 - [x] 77. 56.1 The scriptures of the Latter-day Saints state at least one proposition about the past that is unlikely
-- [ ] 78. 57.1 The Book of Mormon states at least one proposition about wonders and the past that is unlikely
+- [x] 78. 57.1 The Book of Mormon states at least one proposition about wonders and the past that is unlikely
 - [ ] 79. 58.1 The scriptures of the Latter-day Saints state at least one proposition about the earth, names, and the city of Enoch that is unlikely
 - [ ] 80. 59.1 That Joseph Smith translated part of the Kinderhook plates is evidence that he did not translate by the power of God
 - [ ] 81. 65.1 The Hindu scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 77 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 78 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -899,3 +899,8 @@ Sections done: 77 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 56.1 The scriptures of the Latter-day Saints state at least one proposition about the past that is unlikely
 - Reviewed; no change. Adam-ondi-Ahman in Missouri (against Hublin et al. 2017 and the peopling of the Americas) and Facsimile 1, Fig. 3 (against the funeral scene of the papyrus of Hor); each answers the reading that the name or drawing was given a new meaning.
+
+### 57.1 The Book of Mormon states at least one proposition about wonders and the past that is unlikely
+- Before: P2.14 (languages did not part at a tower) cited 18.1's conclusion alone, whose wording ("the Bible states at least one proposition about Babel that is unlikely") is not the claim it was cited for, and stated a claim, "over tens of thousands of years," that 18.1 does not show.
+- After: P2.14 states the evidence 18.1 does give, Egyptian and Sumerian written without a break through the years the Bible gives for the tower, and cites the lines that give it (18.1, P2.2.1–P2.2.3) with 12.3 for the dates; P2.14.1 states what the proposition rules out accordingly. The other four cases (Shiz, the three days' darkness, no death before Adam, the skin of blackness) kept as they were.
+- Sources added: none.
