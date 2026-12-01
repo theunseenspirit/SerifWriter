@@ -365,7 +365,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 349. 60.3 Chiasmus in the Book of Mormon does not show that it is an ancient record
 - [x] 350. 60.4 The name Nahom does not show that the Book of Mormon is an ancient record
 - [x] 351. 60.5 The speed of the dictation of the Book of Mormon does not show that it is from God
-- [ ] 352. 60.6 The prophecy of the Civil War does not show that the Doctrine and Covenants came from knowledge of the future
+- [x] 352. 60.6 The prophecy of the Civil War does not show that the Doctrine and Covenants came from knowledge of the future
 - [ ] 353. 60.7 The place called Bountiful does not show that the Book of Mormon is an ancient record
 - [ ] 354. 60.8 Wordprints do not show that the Book of Mormon had many ancient authors
 - [ ] 355. 60.9 Hebraisms do not show that the Book of Mormon was translated from an ancient record
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 351 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 352 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1745,3 +1745,6 @@ Sections done: 351 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ### 60.5 The speed of the dictation of the Book of Mormon does not show that it is from God
 - Reviewed; no change.
+
+### 60.6 The prophecy of the Civil War does not show that the Doctrine and Covenants came from knowledge of the future
+- P3.2 quoted "war shall be poured out upon all nations" from 87:3; the words are "war will be poured out upon all nations," in 87:2. Quotation and citation corrected (87:2–3).
