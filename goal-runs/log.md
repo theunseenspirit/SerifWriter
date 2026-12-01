@@ -61,7 +61,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 48. 17.1 The Bible states at least one proposition about the flood that is unlikely
 - [x] 49. 18.1 The Bible states at least one proposition about Babel that is unlikely
 - [x] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
-- [ ] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
+- [x] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
 - [ ] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
 - [ ] 53. 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
 - [ ] 54. 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 50 of 500. Cases removed: 20. Cases added: 0. Sources added: 49.
+Sections done: 51 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
 
 ## Open questions
 
@@ -796,3 +796,9 @@ Sections done: 50 of 500. Cases removed: 20. Cases added: 0. Sources added: 49.
 - Before: the camel case rested on one study (Sapir-Hen and Ben-Yosef 2013, on the Aravah).
 - After: new P2.5.3 adds an independent second line of evidence by another method: ancient and modern DNA trace the domestic dromedary to southeast Arabia (Almathen et al., PNAS 113, 2016), where domestication is placed about the end of the second millennium BC (confirmed in the paper and reports of it; the timing is still debated, Curci, Carletti and Tosi 2014). The Philistine case kept as it was (Medinet Habu; Killebrew 2005; Feldman et al. 2019).
 - Sources added: Almathen et al. 2016 (1).
+
+### 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
+- Before: 3 cases (600,000 men in the wilderness; Jericho's wall about 1406 BC; Ai about 1406 BC). The wilderness case rested on Finkelstein and Silberman 2001.
+- After: new P2.2.2.1 adds a second source of a different leaning: William Dever, an opponent of the "minimalists," finds no corroborating archaeological data for the Exodus and the wilderness years (Who Were the Early Israelites and Where Did They Come From?, Eerdmans 2003; confirmed in reviews by Hess and others). Jericho already has two methods (Kenyon's pottery and Bruins and van der Plicht's radiocarbon), and Ai two excavations decades apart.
+- Kept: the defenders' proposed alternative site for Ai, Khirbet el-Maqatir, is the "another site" answered by P2.9.1.1; it is not better supported than et-Tell.
+- Sources added: Dever 2003 (1).

@@ -2941,6 +2941,7 @@ P2: The Bible states at least one proposition about the Exodus and the conquest 
     P2.2: Evidence independent of the Bible supports its negation: no remains of such a people are found in the wilderness from that time.
         P2.2.1: Repeated surveys of every region of the Sinai found no camp, house, or sherd from that time. (Finkelstein and Silberman 2001)
         P2.2.2: The same surveys found remains of much smaller groups of herders from earlier and later times. (Finkelstein and Silberman 2001)
+            P2.2.2.1: An archaeologist who opposes those he calls minimalists finds the same lack of corroborating archaeological evidence for the Exodus and the wilderness years. (Dever 2003)
         P2.2.3: The Bible states that Israel "remained at Kadesh many days." (Deuteronomy 1:46)
         P2.2.4: Kadesh-barnea is taken by most archaeologists to be Tell el-Qudeirat. (Cohen and Bernick-Greenberg 2007)
         P2.2.5: Tell el-Qudeirat shows no remains earlier than the Iron Age. (Cohen and Bernick-Greenberg 2007; Finkelstein 2010)
