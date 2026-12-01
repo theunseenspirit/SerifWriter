@@ -200,7 +200,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 184. 4.11 The argument from logic does not show that God exists
 - [x] 185. 4.12 The argument from reason does not show that God exists
 - [x] 186. 4.13 The argument from desire does not show that God exists
-- [ ] 187. 4.14 The argument from beauty does not show that God exists
+- [x] 187. 4.14 The argument from beauty does not show that God exists
 - [ ] 188. 4.15 The argument from the idea of God does not show that God exists
 - [ ] 189. 4.16 The argument from immaterialism does not show that God exists
 - [ ] 190. 4.17 The argument from change does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 186 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 187 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1248,4 +1248,7 @@ Sections done: 186 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Added P3.3, answering Plantinga's reply (Warrant and Proper Function, 1993) that false beliefs paired with the right desires could be as adaptive as true ones: one true belief serves every desire that bears on it across the tasks an animal meets, which a false belief-desire pairing must match task by task.
 
 ### 4.13 The argument from desire does not show that God exists
+- Reviewed; no change.
+
+### 4.14 The argument from beauty does not show that God exists
 - Reviewed; no change.
