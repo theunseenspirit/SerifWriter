@@ -27,7 +27,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 17. 9.2 The Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other
 - [x] 18. 10.1-removed The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
 - [x] 19. 34.5 The Quran is not free of contradiction
-- [ ] 20. 34.6 The Quran states two propositions about Allah's justice, one requiring the negation of the other
+- [x] 20. 34.6 The Quran states two propositions about Allah's justice, one requiring the negation of the other
 - [ ] 21. 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
 - [ ] 22. 34.8 The Quran states propositions about Allah's decree and people's choices that cannot all be true
 - [ ] 23. 34.9 The Quran states two propositions about changing Allah's words, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 19 of 500. Cases removed: 13. Cases added: 0. Sources added: 24.
+Sections done: 20 of 500. Cases removed: 13. Cases added: 0. Sources added: 27.
 
 ## Open questions
 
@@ -640,3 +640,8 @@ Sections done: 19 of 500. Cases removed: 13. Cases added: 0. Sources added: 24.
 - Removed: no intercession against intercession by leave (2:254 against 20:109). The next verse limits it: "Who is he that intercedeth with Him save by His leave?" (2:255).
 - Kept, with a new reply: the earth's contents before the heaven (2:29 against 79:30). The Quran does use thumma for the order of telling ("Again, We gave the Scripture unto Moses," 6:154), but it tells the same works as steps in days in 41:9–11, so the temporal reading is not beaten. New P2.5.2.2. P2.2.1.2 (thumma in 41:11) was dropped as not needed for the count of days. The citation in the section on the Arabic of the Quran (P2) now points to the Lot case's Arabic, P2.11.1.1.
 - Sources added: Quran 2:255, 6:154, 18:50, 70:1, 4:157, as the grounds for the removals; 41:9–11 for the reply (counted as 2: the Pickthall and Hafs texts).
+
+### 34.6 The Quran states two propositions about Allah's justice, one requiring the negation of the other
+- Before: P2.1.2 quoted 7:179 as "We have brought forth for hell many," which is not Pickthall's wording ("Already have We urged unto hell many"), though the book names Pickthall as its edition.
+- After: P2.1.2 quotes Pickthall and gives the Arabic, and new P2.1.2.1 shows from Pickthall's own renderings that dhara'a is the verb of making living things ("which He created," 6:136; "hath sown you broadcast," 23:79). P2.2.1 now meets the defender's best text, "So when they went astray Allah sent their hearts astray" (61:5): it tells of some, not of all. All quotations checked against Pickthall and the Arabic of Hafs.
+- Sources added: Quran 6:136, 23:79, 61:5 (3).

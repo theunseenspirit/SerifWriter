@@ -3980,9 +3980,10 @@ P1: The Quran states that Allah wrongs no one, and that each soul bears only its
 P2: The Quran states that a soul bears a load that is not its own. (P2.1, P2.2)
     P2.1: The Quran states that Allah sends astray whom He will, and punishes those He sends astray: "Allah sendeth whom He will astray, and guideth whom He will," and "Allah hath sealed their hearing and their hearts ... Theirs will be an awful doom." (Quran 14:4; 2:7)
         P2.1.1: The Quran states that Allah could have guided every soul, and that His word is to fill hell: "If We had so willed, We could have given every soul its guidance, but the word from Me concerning evildoers took effect: that I will fill hell with the jinn and mankind together." (Quran 32:13)
-        P2.1.2: The Quran states that Allah made many for hell: "dhara'na li-jahannama kathiran," "We have brought forth for hell many," of the jinn and of mankind. (Quran 7:179)
+        P2.1.2: The Quran states that Allah made many for hell: "Already have We urged unto hell many of the jinn and humankind," in Arabic dhara'na li-jahannama kathiran. (Quran 7:179)
+            P2.1.2.1: Dhara'a is the verb of making living things: Pickthall gives it as "the crops and cattle which He created" and "He it is Who hath sown you broadcast in the earth." (Quran 6:136, 23:79)
     P2.2: To punish someone for a straying that one caused, and could have prevented, is to make him bear a load that is one's own.
-        P2.2.1: That Allah sends astray only those who first chose to stray is less likely than the plain reading: the Quran states that He brought forth many "for hell," dhara'na li-jahannama, which is said of their making, before any choosing, and that He could have guided every soul and did not. (Quran 7:179, 32:13; 7.2)
+        P2.2.1: That Allah sends astray only those who first chose to stray, as in "So when they went astray Allah sent their hearts astray," is less likely than the plain reading: that verse tells of some, and the Quran states that He made many "for hell," dhara'na li-jahannama, which is said of their making, before any choosing, and that He could have guided every soul and did not. (Quran 61:5, 7:179, 32:13; P2.1.2.1; 7.2)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Quran states two propositions about Allah's justice, one requiring the negation of the other. (P1, P2, P3, P4)
