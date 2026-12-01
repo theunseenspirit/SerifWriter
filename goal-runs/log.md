@@ -197,7 +197,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 181. 4.8 Gödel's ontological argument does not show that God exists
 - [x] 182. 4.9 The moral argument does not show that God exists
 - [x] 183. 4.10 The argument from consciousness does not show that God exists
-- [ ] 184. 4.11 The argument from logic does not show that God exists
+- [x] 184. 4.11 The argument from logic does not show that God exists
 - [ ] 185. 4.12 The argument from reason does not show that God exists
 - [ ] 186. 4.13 The argument from desire does not show that God exists
 - [ ] 187. 4.14 The argument from beauty does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 183 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 184 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1240,3 +1240,6 @@ Sections done: 183 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 4.10 The argument from consciousness does not show that God exists
 - Reviewed; no change.
+
+### 4.11 The argument from logic does not show that God exists
+- Reviewed. P3.1 now cites the axioms it names (1.0, A1, A2, A3), from the cross-cutting change.
