@@ -142,7 +142,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 126. 1.23 If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true
 - [x] 127. 1.24 If we cannot know whether a proposition is true, we should not believe we know whether it is true
 - [x] 128. 1.25 An argument shows its conclusion is true only if it is valid and its premises are true
-- [ ] 129. 1.26 We should question our beliefs about the world
+- [x] 129. 1.26 We should question our beliefs about the world
 - [ ] 130. 1.27 Finding what a proposition rules out is evidence for its negation
 - [ ] 131. 1.28 To test what a text states is to test the text as we have it
 - [ ] 132. 1.29 Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 128 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 129 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1073,4 +1073,7 @@ Sections done: 128 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
 
 ### 1.25 An argument shows its conclusion is true only if it is valid and its premises are true
+- Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
+
+### 1.26 We should question our beliefs about the world
 - Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
