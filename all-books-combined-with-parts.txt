@@ -4810,7 +4810,7 @@ C: Therefore, the Big Bang does not show that the Quran came from knowledge beyo
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
 P2: The argument from the expanding universe is that the Quran states, "We have built the heaven with might, and We it is Who make the vast extent (thereof)," and so that it foretold that the universe expands. (Quran 51:47; Naik 2000)
 P3: That the verse states that the universe is expanding has not been shown.
-    P3.1: The verse states that the heaven was built wide, and does not state that it is growing wider.
+    P3.1: The early commentators read "make the vast extent" as that Allah has power to create, or that he made the heaven wide, and not as that it grows wider. (al-Tabari, Tafsir, on Quran 51:47; Ibn Kathir, Tafsir, on Quran 51:47)
     P3.2: A religious text's claimed scientific foreknowledge is not evidence that it is true. (2.23)
 C: Therefore, the expanding universe does not show that the Quran came from knowledge beyond its time. (P1, P2, P3)
 

@@ -337,7 +337,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 321. 46.8 The argument that the Bible foretold Muhammad does not show that the Quran is from Allah
 - [x] 322. 46.9 The number nineteen in the Quran is not evidence that it is from Allah
 - [x] 323. 46.10 The sayings of the hadith said to have come true do not show that the Quran is from Allah
-- [ ] 324. 46.11 The Big Bang does not show that the Quran came from knowledge beyond its time
+- [x] 324. 46.11 The Big Bang does not show that the Quran came from knowledge beyond its time
 - [ ] 325. 46.12 The expanding universe does not show that the Quran came from knowledge beyond its time
 - [ ] 326. 46.13 The barrier between the seas does not show that the Quran came from knowledge beyond its time
 - [ ] 327. 46.14 The moon's light does not show that the Quran came from knowledge beyond its time
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 323 of 500. Cases removed: 23. Cases added: 0. Sources added: 64.
+Sections done: 324 of 500. Cases removed: 23. Cases added: 0. Sources added: 64.
 
 ## Open questions
 
@@ -1660,4 +1660,7 @@ Sections done: 323 of 500. Cases removed: 23. Cases added: 0. Sources added: 64.
 - P1.3 cited McKay et al. 1999 for patterns in War and Peace and Moby Dick; the 1999 Statistical Science paper used War and Peace, and the Moby Dick "assassinations" are McKay's 1997 reply to Drosnin's challenge. Added McKay 1997.
 
 ### 46.10 The sayings of the hadith said to have come true do not show that the Quran is from Allah
+- Reviewed; no change.
+
+### 46.11 The Big Bang does not show that the Quran came from knowledge beyond its time
 - Reviewed; no change.
