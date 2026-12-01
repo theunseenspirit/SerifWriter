@@ -162,7 +162,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 146. 2.13 A religious text's being unlike other books is not evidence that it is true
 - [x] 147. 2.14 A religion's age is not evidence that it is true
 - [x] 148. 2.15 A prayer coming true is not evidence that prayers are answered
-- [ ] 149. 2.16 A religion's warning against not believing it is not evidence that it is true
+- [x] 149. 2.16 A religion's warning against not believing it is not evidence that it is true
 - [ ] 150. 2.17 Holding a religious belief as needing no argument is not evidence that a religion is true
 - [ ] 151. 2.18 A near-death experience is not evidence that a religion is true
 - [ ] 152. 2.19 A religious text naming real places is not evidence that it is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 148 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 149 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1133,4 +1133,7 @@ Sections done: 148 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 2.15 A prayer coming true is not evidence that prayers are answered
+- Reviewed; no change. The section draws its examples from several religions alike, and each step follows from what it cites.
+
+### 2.16 A religion's warning against not believing it is not evidence that it is true
 - Reviewed; no change. The section draws its examples from several religions alike, and each step follows from what it cites.
