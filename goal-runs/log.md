@@ -501,7 +501,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 485. 108.4 Not believing that Shinto, as the Kojiki and the Nihongi teach it, is true is neither believing nor knowing that it is false
 - [x] 486. 108.5 What we should believe about Shinto, as the Kojiki and the Nihongi teach it, would change if the evidence changed
 - [x] 487. 109.1 A reading of the Kojiki as myth does not hold what Shinto, as the Kojiki and the Nihongi teach it, requires
-- [ ] 488. 110.2 Each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe
+- [x] 488. 110.2 Each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe
 - [ ] 489. 110.3 The arguments for the religions examined are of the same kinds, and fail for the same reasons
 - [ ] 490. 110.4 We should not believe that any religion examined is true
 - [ ] 491. 110.5 That the religions examined are unlikely does not show that no religion is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 487 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 488 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2152,4 +2152,7 @@ Sections done: 487 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 109.1 A reading of the Kojiki as myth does not hold what Shinto, as the Kojiki and the Nihongi teach it, requires
+- Reviewed; no change.
+
+### 110.2 Each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe
 - Reviewed; no change.

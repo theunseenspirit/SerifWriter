@@ -7318,11 +7318,11 @@ P10: That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely. (
 C: Therefore, each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe. (P1, P2, P3, P4, P5, P6, P7, P8, P9, P10)
 
 ### 110.3 The arguments for the religions examined are of the same kinds, and fail for the same reasons
-P1: Each religion examined is argued for from inner experience, and a religious experience is not evidence that a religion is true. (2.5; 2.27; 60.1; 69.5; 77.1; 107.1)
-P2: Each is argued for from prophecy, and a prophecy matching an event is evidence only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7; 46.3; 60.6; 90.1)
-P3: Each is argued for from the careful keeping of its text, and a text's surviving is not evidence that what it states is true. (2.20; 46.4; 69.4)
-P4: Each is argued for from science it is said to have known before its time, and such claims are not evidence that a religion is true. (2.23; 46.2; 69.1; 69.8; 84.1; 94.2)
-P5: Each is argued for from miracles or powers reported by its followers, and such testimony is not evidence that a religion is true. (2.9; 69.7; 110.1)
+P1: Several of the religions examined are argued for from inner experience, and a religious experience is not evidence that a religion is true. (2.5; 2.27; 60.1; 69.5; 77.1; 107.1)
+P2: Several are argued for from prophecy, and a prophecy matching an event is evidence only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7; 46.3; 60.6; 90.1)
+P3: Several are argued for from the careful keeping of its text, and a text's surviving is not evidence that what it states is true. (2.20; 46.4; 69.4)
+P4: Several are argued for from science it is said to have known before its time, and such claims are not evidence that a religion is true. (2.23; 46.2; 69.1; 69.8; 84.1; 94.2)
+P5: Several are argued for from miracles or powers reported by its followers, and such testimony is not evidence that a religion is true. (2.9; 69.7; 110.1)
 P6: The common arguments for each do not show that it is true, even together. (30.20; 46.18; 60.10; 69.13; 77.5; 84.3; 90.4; 94.3; 100.3; 107.3)
 C: Therefore, the arguments for the religions examined are of the same kinds, and fail for the same reasons. (P1, P2, P3, P4, P5, P6)
 
