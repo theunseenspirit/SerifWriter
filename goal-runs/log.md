@@ -175,7 +175,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 159. 2.26 A religion's good works in history are not evidence that it is true
 - [x] 160. 2.27 An inner witness of the Spirit is not evidence that a religion is true
 - [x] 161. 2.28 A religion's account of human wrongdoing is not evidence that it is true
-- [ ] 162. 2.29 A religion's teaching that salvation is by grace is not evidence that it is true
+- [x] 162. 2.29 A religion's teaching that salvation is by grace is not evidence that it is true
 - [ ] 163. 2.30 The common arguments for a religion are not evidence that it is true, even together
 - [ ] 164. 2.31 If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false
 - [ ] 165. 2.32 If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 161 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 162 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1172,4 +1172,7 @@ Sections done: 161 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. Each step follows from what it cites.
 
 ### 2.28 A religion's account of human wrongdoing is not evidence that it is true
+- Reviewed; no change. Each step follows from what it cites.
+
+### 2.29 A religion's teaching that salvation is by grace is not evidence that it is true
 - Reviewed; no change. Each step follows from what it cites.
