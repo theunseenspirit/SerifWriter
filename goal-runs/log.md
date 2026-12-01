@@ -469,7 +469,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 453. 94.1 The effects of acupuncture do not show that qi flows in channels in the body
 - [x] 454. 94.2 That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time
 - [x] 455. 94.3 The common arguments for Daoism do not show that it is true, even together
-- [ ] 456. 95.1 That Daoism, as its religious schools hold it, is true is unlikely
+- [x] 456. 95.1 That Daoism, as its religious schools hold it, is true is unlikely
 - [ ] 457. 95.2 A practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments
 - [ ] 458. 95.3 We should not believe that Daoism, as its religious schools hold it, is true
 - [ ] 459. 95.4 Not believing that Daoism, as its religious schools hold it, is true is neither believing nor knowing that it is false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 456 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 457 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2059,4 +2059,7 @@ Sections done: 456 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 94.3 The common arguments for Daoism do not show that it is true, even together
+- Reviewed; no change.
+
+### 95.1 That Daoism, as its religious schools hold it, is true is unlikely
 - Reviewed; no change.
