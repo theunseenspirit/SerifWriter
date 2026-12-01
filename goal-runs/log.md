@@ -131,7 +131,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 115. 1.12 We should not believe dogmas
 - [x] 116. 1.13 Our confidence in a proposition about the world should match the strength of the evidence for it
 - [x] 117. 1.14 We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation
-- [ ] 118. 1.15 The more unlikely a proposition about the world is, the more evidence for it we need before we should believe it
+- [x] 118. 1.15 The more unlikely a proposition about the world is, the more evidence for it we need before we should believe it
 - [ ] 119. 1.16 We should not believe an unlikely proposition about the world
 - [ ] 120. 1.17 That a proposition about the world is possible is not evidence that it is true
 - [ ] 121. 1.18 We should not believe a proposition about the world unless it is likely, not merely possible
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 117 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 118 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1037,3 +1037,6 @@ Sections done: 117 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 1.14 We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation
 - P1.1 cited 1.7 for a reply in other words. Now P1.1 restates 1.7, the testimony reply (P1.2) cites it, and the basic-belief reply is P1.3. No other section cited these labels.
+
+### 1.15 The more unlikely a proposition about the world is, the more evidence for it we need before we should believe it
+- Reviewed; no change.
