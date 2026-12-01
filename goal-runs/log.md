@@ -427,7 +427,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 411. 77.4 The thousandfold world system does not show that the Buddha knew of galaxies
 - [x] 412. 77.5 The common arguments for Buddhism do not show that it is true, even together
 - [x] 413. 78.1 That Buddhism, as the early discourses teach it, is true is unlikely
-- [ ] 414. 78.2 A Buddhism without rebirth does not hold what the early discourses require
+- [x] 414. 78.2 A Buddhism without rebirth does not hold what the early discourses require
 - [ ] 415. 78.3 We should not believe that Buddhism, as the early discourses teach it, is true
 - [ ] 416. 78.4 Not believing that Buddhism, as the early discourses teach it, is true is neither believing nor knowing that it is false
 - [ ] 417. 78.5 What we should believe about Buddhism, as the early discourses teach it, would change if the evidence changed
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 413 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 414 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1930,4 +1930,7 @@ Sections done: 413 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 78.1 That Buddhism, as the early discourses teach it, is true is unlikely
+- Reviewed; no change.
+
+### 78.2 A Buddhism without rebirth does not hold what the early discourses require
 - Reviewed; no change.
