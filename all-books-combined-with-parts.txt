@@ -3823,7 +3823,7 @@ P2: The argument from embarrassment is that the Gospels report things that shame
 P3: That an embarrassing detail is true does not show that the other details in the same text are true. (P3.1)
     P3.1: A text can name real places and state what did not happen in them, as novels do. (2.19, P1.4)
 P4: Texts of religions that contradict each other report details that shamed their own side alike.
-    P4.1: Early Muslim historians report that Muhammad once recited verses praising the goddesses of Mecca, and later said that Satan had put them on his tongue. (al-Tabari, History, vol. 6, trans. Watt and McDonald 1988, 107–112)
+    P4.1: Early Muslim historians report that Muhammad once recited verses praising the goddesses of Mecca, and later said that Satan had put them on his tongue. (al-Tabari, History, vol. 6, trans. Watt and McDonald 1988, 107–112; Ahmed 2017)
     P4.2: A proposition and its negation cannot both be true. (1.0, A2)
 P5: That a detail shamed its writer has not been shown, since a detail can serve the writer's purpose.
     P5.1: The Bible states that the doubt was overcome: "Do not disbelieve, but believe," and Thomas answered, "My Lord and my God!" (John 20:27–28)

@@ -294,7 +294,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 278. 30.10 The argument that the Gospels are eyewitness testimony does not show that the resurrection happened
 - [x] 279. 30.11 Daniel's seventy weeks do not show that the Bible's prophecies came from knowledge of the future
 - [x] 280. 30.12 The servant of Isaiah 53 does not show that the Bible's prophecies came from knowledge of the future
-- [ ] 281. 30.13 The Bayesian case for the resurrection does not show that the resurrection happened
+- [x] 281. 30.13 The Bayesian case for the resurrection does not show that the resurrection happened
 - [ ] 282. 30.14 Mentions of Jesus outside the Bible do not show that the resurrection happened
 - [ ] 283. 30.15 Embarrassing details in the Gospels do not show that their miracles happened
 - [ ] 284. 30.16 What Jesus taught about the Bible does not show that the Bible is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 280 of 500. Cases removed: 23. Cases added: 0. Sources added: 62.
+Sections done: 281 of 500. Cases removed: 23. Cases added: 0. Sources added: 62.
 
 ## Open questions
 
@@ -1532,3 +1532,6 @@ Sections done: 280 of 500. Cases removed: 23. Cases added: 0. Sources added: 62.
 
 ### 30.12 The servant of Isaiah 53 does not show that the Bible's prophecies came from knowledge of the future
 - Reviewed; no change. Start dates and the Masoretic break (Daniel 9:25), Onias III (2 Maccabees 4:33–34), and the servant named Israel (Isaiah 41:8, 49:3) are cited to the texts.
+
+### 30.13 The Bayesian case for the resurrection does not show that the resurrection happened
+- Reviewed; no change. The 10^44 factor and the authors' refusal to set a prior (McGrew and McGrew 2009), and Origen on Josephus (Against Celsus 1.47), are cited as known.
