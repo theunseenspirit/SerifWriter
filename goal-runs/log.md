@@ -41,7 +41,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 31. 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
 - [x] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
 - [x] 33. 64.3-removed The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
-- [ ] 34. 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
+- [x] 34. 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
 - [ ] 35. 72.2 The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
 - [ ] 36. 72.3 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
 - [ ] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 33 of 500. Cases removed: 16. Cases added: 0. Sources added: 37.
+Sections done: 34 of 500. Cases removed: 16. Cases added: 0. Sources added: 37.
 
 ## Open questions
 
@@ -710,3 +710,6 @@ Sections done: 33 of 500. Cases removed: 16. Cases added: 0. Sources added: 37.
 - Before: "the injury ... which the Veda has prescribed ... is no injury at all" (Manu 5.44) against "Meat can never be obtained without injury to living creatures" (Manu 5.48).
 - Removed, with the reason: Manu's own framing makes the first a judgment about guilt, not a denial that harm is done: "killing in sacrifice is not killing" (5.39), and the verses that follow speak of what the injurer earns (5.45–47). The older form of the saying that the section itself cites ends "the killing for sacrifice is not killing" (Vasishtha 4.7, as Bühler notes), which grants the killing and denies the guilt. On that better-supported reading the two verses use "injury" in two senses and do not meet.
 - Renumbered: 64.4–64.6 are now 64.3–64.5; the "any one of" list in the new 64.4 is rebuilt (64.2, 64.3), and every citation of 64.5 and 64.6 in chapters 65–71 updated.
+
+### 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
+- Reviewed; no change. The count of the fallen, 1,660,020,000 with 24,165 missing, given by Yudhishthira in the Stri Parva, is confirmed; the eighteen akshauhinis and their make-up are the standard figures of the Adi Parva. The reply that the count covers other wars is answered by its being given in answer to how many fell in this battle.
