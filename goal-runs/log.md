@@ -401,7 +401,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 385. 69.3 The argument that the Vedas have no author does not show that what they state is true
 - [x] 386. 69.4 The keeping of the Vedas word for word does not show that what they state is true
 - [x] 387. 69.5 An experience in meditation that the self is Brahman is not evidence that it is
-- [ ] 388. 69.6 The shoals between India and Sri Lanka do not show that the Ramayana is true
+- [x] 388. 69.6 The shoals between India and Sri Lanka do not show that the Ramayana is true
 - [ ] 389. 69.7 The reports of yogic powers do not show that the Yoga Sutras are true
 - [ ] 390. 69.8 The count of 8.4 million kinds of beings does not show knowledge beyond its time
 - [ ] 391. 69.9 The Vaimanika Shastra does not show that ancient India had aircraft
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 387 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
+Sections done: 388 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ## Open questions
 
@@ -1852,4 +1852,7 @@ Sections done: 387 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 - Reviewed; no change.
 
 ### 69.5 An experience in meditation that the self is Brahman is not evidence that it is
+- Reviewed; no change.
+
+### 69.6 The shoals between India and Sri Lanka do not show that the Ramayana is true
 - Reviewed; no change.
