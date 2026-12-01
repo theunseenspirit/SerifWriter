@@ -348,7 +348,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 332. 47.1 That Islam is true is unlikely
 - [x] 333. 47.2 A literal reading of the Quran holds unlikely propositions that Islam requires to be true
 - [x] 334. 47.3 A figurative reading of the Quran either holds an unlikely proposition or does not hold what Islam requires
-- [ ] 335. 47.4 We should not believe that Islam is true
+- [x] 335. 47.4 We should not believe that Islam is true
 - [ ] 336. 47.5 Not believing that Islam is true is neither believing nor knowing that it is false
 - [ ] 337. 47.6 What we should believe about Islam would change if the evidence changed
 - [ ] 338. 48.1 That the Quran must be read in Arabic does not change what it states about the world
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 334 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
+Sections done: 335 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 
 ## Open questions
 
@@ -1693,4 +1693,7 @@ Sections done: 334 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 - Reviewed; no change.
 
 ### 47.3 A figurative reading of the Quran either holds an unlikely proposition or does not hold what Islam requires
+- Reviewed; no change.
+
+### 47.4 We should not believe that Islam is true
 - Reviewed; no change.
