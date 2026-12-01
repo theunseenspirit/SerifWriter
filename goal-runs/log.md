@@ -447,7 +447,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 431. 85.4 What we should believe about Jainism would change if the evidence changed
 - [x] 432. 86.1 The Jain teaching of many-sidedness does not make the Jain claims about the world true
 - [x] 433. 87.1 That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true
-- [ ] 434. 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
+- [x] 434. 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
 - [x] 435. 87.4 The Guru Granth Sahib states at least one false proposition
 - [ ] 436. 87.5 Checked evidence is stronger than the Guru Granth Sahib stating a claim about the world
 - [ ] 437. 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 436 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 437 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -2000,3 +2000,6 @@ Sections done: 436 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ### 87.1 That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true
 - Reviewed; no change.
+
+### 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
+- P1.2 dated the adding of Guru Tegh Bahadur's hymns to "about 1704"; the date is disputed (tradition puts it at Damdama about 1706, Mann finds them in copies of the 1680s). Now states only what is certain: his hymns, he having died in 1675, are not in the Adi Granth of 1604 and are in the text we have.
