@@ -116,7 +116,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ### Phase C: remaining argument sections, in book order
 
-- [ ] 103. 1.0 Axioms
+- [x] 103. 1.0 Axioms
 - [ ] 104. 1.1 Truth exists
 - [ ] 105. 1.2 Anyone who argues believes that believing what is true is good
 - [ ] 106. 1.3 We should believe what is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 102 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 103 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -992,3 +992,6 @@ Sections done: 102 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 110.1 Reports of miracles since the Bible state at least one proposition about the world that is unlikely
 - Reviewed; no change. The Fatima sun (with the bishop of Leiria's own statement, in his pastoral letter of 1930, that no astronomical observatory registered it; confirmed in substance from secondary English renderings, the Portuguese original not seen) and the milk miracle of 1995 (Butler 1995). The section quotes the bishop's words in one English rendering; others differ slightly.
+
+### 1.0 Axioms
+- Reviewed; no change. Each line follows from what it cites, and no line cites a single earlier label in other words.
