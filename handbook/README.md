@@ -1,10 +1,13 @@
 # A Handbook of Religious Argument: Christianity
 
-Manuscript of the book, kept as one Markdown file: `Systematic.md`.
+- `Christianity.md` is the manuscript of this volume: the Introduction and
+  Parts I–III.
+- `later-volumes.md` holds Parts IV–XIV (the other religions and the closing
+  part on agnosticism), set aside for later volumes. Its references to
+  sections of Parts I–III use this volume's numbering.
 
 Each section is one syllogism: P1, P2, and so on are premises, indented lines
 support the premise above them, C is the conclusion, and the parentheses give
 what each line rests on.
 
-The commit history records each round of changes. `tools/` holds the scripts
-used to edit and check the manuscript.
+`tools/` holds the scripts used to edit and check the manuscript.
