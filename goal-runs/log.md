@@ -254,7 +254,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 238. 5.10 The soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die
 - [x] 239. 5.11 That living things are built in ways that descent explains and no engineer would choose is evidence that an all-wise designer did not make each kind as it is
 - [x] 240. 5.12 That events once explained by gods have been explained by natural causes, and none the other way, is evidence that the events of the world have natural causes
-- [ ] 241. 6.1 The argument that a designer would be more improbable than what it designs does not show that no God exists
+- [x] 241. 6.1 The argument that a designer would be more improbable than what it designs does not show that no God exists
 - [ ] 242. 6.2 Asking what made God does not show that no God exists
 - [ ] 243. 6.3 The transcendental argument for the nonexistence of God does not show that no God exists
 - [ ] 244. 6.4 The argument that talk of God is meaningless does not show that "God exists" is neither true nor false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 240 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 241 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1411,3 +1411,6 @@ Sections done: 240 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 5.12 That events once explained by gods have been explained by natural causes, and none the other way, is evidence that the events of the world have natural causes
 - Reviewed; no change.
+
+### 6.1 The argument that a designer would be more improbable than what it designs does not show that no God exists
+- Reviewed; no change. The book holds the arguments against God to the same test as those for God: each is found not to show its conclusion where its premises have not been shown.
