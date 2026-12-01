@@ -237,7 +237,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 221. 4.48 The argument from efficient causes does not show that God exists
 - [x] 222. 4.49 The argument from time and contingency does not show that God exists
 - [x] 223. 4.50 The argument from final causes does not show that God exists
-- [ ] 224. 4.51 The argument from the world as an interacting whole does not show that God exists
+- [x] 224. 4.51 The argument from the world as an interacting whole does not show that God exists
 - [ ] 225. 4.52 The argument from truth does not show that God exists
 - [ ] 226. 4.53 The argument from conscience does not show that God exists
 - [ ] 227. 4.54 The argument from karma does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 223 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 224 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1359,4 +1359,7 @@ Sections done: 223 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 4.50 The argument from final causes does not show that God exists
+- Reviewed; no change.
+
+### 4.51 The argument from the world as an interacting whole does not show that God exists
 - Reviewed; no change.
