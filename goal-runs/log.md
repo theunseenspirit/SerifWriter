@@ -20,7 +20,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 10. 7.16-removed The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
 - [x] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
 - [x] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
-- [ ] 13. 7.17 The Bible states prophecies, and states that what they foretold did not happen
+- [x] 13. 7.17 The Bible states prophecies, and states that what they foretold did not happen
 - [ ] 14. 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
 - [ ] 15. 8.2 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
 - [ ] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 12 of 500. Cases removed: 8. Cases added: 0. Sources added: 18.
+Sections done: 13 of 500. Cases removed: 8. Cases added: 0. Sources added: 18.
 
 ## Open questions
 
@@ -593,3 +593,7 @@ Sections done: 12 of 500. Cases removed: 8. Cases added: 0. Sources added: 18.
 - After: 3 cases. Greek of Matthew 2:15, 2:23, 5:17 checked in SBLGNT.
 - Removed: the Hosea 11:1 case. It rested on "to fulfill" meaning "to foretell", but Matthew uses the same verb, plēroō, of the Law, which foretells nothing: "I have not come to abolish them but to fulfill them" (Matthew 5:17). Read with Matthew's own usage, "This was to fulfill what the Lord had spoken" does not state that Hosea spoke of Jesus, and Hosea's past tense makes that the better reading. P1.4–P1.12 renumbered to P1.1–P1.9; no other section cited them.
 - Kept, and added to the open questions: the Isaiah 7:14 case, whose first proposition also reads "to fulfill" as "foretold". It is kept because Isaiah 7:14 is itself a future-tense sign and Matthew gives the virgin conception as what it spoke of, but Matthew 5:17 weakens it.
+
+### 7.17 The Bible states prophecies, and states that what they foretold did not happen
+- Reviewed; no change. Both cases (Tyre, Ezekiel 26 against 29:18; Jehoiakim's heir, Jeremiah 36:30 against 2 Kings 24:6–8) rest on the Bible's own words, and each already answers the standard harmonization (other nations as "they"; a three-month reign not counting).
+- Not added: outside evidence for Nebuchadnezzar's siege of Tyre. Josephus gives it as thirteen years (Against Apion 1.156), but that figure is disputed (Dixon, Journal of Ancient History 2022), and the case does not need it.
