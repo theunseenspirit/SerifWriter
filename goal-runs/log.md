@@ -100,7 +100,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 87. 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
 - [x] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
 - [x] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
-- [ ] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
+- [x] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
 - [ ] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
 - [ ] 92. 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
 - [ ] 93. 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 89 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 90 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -940,3 +940,6 @@ Sections done: 89 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
 - Reviewed; no change. Husk-less rice in the early world and the late appearance of the sexes (Digha Nikaya 27), each tied by the discourse to the appearing of the sun and moon or to a custom of this world (the dirt thrown at a bride), which answers the parable reading; sources as cited (Fuller et al. 2009; Butterfield 2000) were not each re-confirmed by search in this run.
+
+### 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
+- Reviewed; no change. Psychic powers (with the rule given after Pindola's display, Cullavagga 5.8), the galaxy shaking at the birth, the thousandfold world system of suns circling Sinerus, and future lifespans of 80,000 years. The last is a statement about the future, which the section weighs by what is known of the limits of human ageing (Dong, Milholland, and Vijg 2016), not by its not having happened yet, which would prove nothing (as 28.1, P2.7.5 notes for the Bible).
