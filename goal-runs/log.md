@@ -143,7 +143,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 127. 1.24 If we cannot know whether a proposition is true, we should not believe we know whether it is true
 - [x] 128. 1.25 An argument shows its conclusion is true only if it is valid and its premises are true
 - [x] 129. 1.26 We should question our beliefs about the world
-- [ ] 130. 1.27 Finding what a proposition rules out is evidence for its negation
+- [x] 130. 1.27 Finding what a proposition rules out is evidence for its negation
 - [ ] 131. 1.28 To test what a text states is to test the text as we have it
 - [ ] 132. 1.29 Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is
 - [ ] 133. 1.30 If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 129 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 130 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1076,4 +1076,7 @@ Sections done: 129 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
 
 ### 1.26 We should question our beliefs about the world
+- Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
+
+### 1.27 Finding what a proposition rules out is evidence for its negation
 - Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
