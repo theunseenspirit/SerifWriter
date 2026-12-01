@@ -38,7 +38,8 @@ P1: If we argue, then we should do what is possible and what anyone who argues b
     P1.1: The reply that we should believe what is useful or comforting, and not what is true, is offered as true, and so asks us to believe it because it is true.
 P2: Anyone who argues believes that believing what is true is good. (1.2)
 P3: We argue.
-    P3.1: To deny that we argue is to offer the denial as true, which is to argue. (1.2, P1)
+    P3.1: To argue is to offer a conclusion as true. (1.2, P1)
+    P3.2: To deny that we argue is to offer the denial as true, and so to argue. (P3.1)
 P4: Truth exists. (1.1)
 P5: If truth exists, then believing what is true is possible.
     P5.1: If truth exists, some proposition is true, and to believe that proposition is to believe what is true.

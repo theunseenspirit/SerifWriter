@@ -119,7 +119,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 103. 1.0 Axioms
 - [x] 104. 1.1 Truth exists
 - [x] 105. 1.2 Anyone who argues believes that believing what is true is good
-- [ ] 106. 1.3 We should believe what is true
+- [x] 106. 1.3 We should believe what is true
 - [ ] 107. 1.4 Believing a proposition does not depend on whether it is true
 - [ ] 108. 1.5 We should determine what is true by something other than believing
 - [ ] 109. 1.6 We should determine what is true about the world by evidence
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 105 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 106 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1001,3 +1001,6 @@ Sections done: 105 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 1.2 Anyone who argues believes that believing what is true is good
 - Reviewed; no change. Each line follows from what it cites, and no line cites a single earlier label in other words.
+
+### 1.3 We should believe what is true
+- P3.1 cited 1.2, P1 in other words. Now P3.1 restates 1.2, P1 word for word, and the new P3.2 draws the step from it: to deny that we argue is to offer the denial as true, and so to argue.
