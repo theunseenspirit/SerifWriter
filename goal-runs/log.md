@@ -488,7 +488,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 472. 101.2 The teaching of Confucius about how to live is not judged by these arguments
 - [x] 473. 101.3 Not believing that Confucianism, as the classics teach it, is true is neither believing nor knowing that it is false
 - [x] 474. 101.4 What we should believe about Confucianism, as the classics teach it, would change if the evidence changed
-- [ ] 475. 102.1 A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires
+- [x] 475. 102.1 A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires
 - [ ] 476. 103.1 That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun
 - [x] 477. 103.3 The Kojiki and the Nihongi state at least one false proposition
 - [ ] 478. 103.4 Checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 475 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 476 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2116,4 +2116,7 @@ Sections done: 475 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 101.4 What we should believe about Confucianism, as the classics teach it, would change if the evidence changed
+- Reviewed; no change.
+
+### 102.1 A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires
 - Reviewed; no change.
