@@ -84,7 +84,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 71. 50.1 The Book of Mormon states at least one proposition about the animals and plants of the Americas that is unlikely
 - [x] 72. 51.1 The Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely
 - [x] 73. 52.1 The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely
-- [ ] 74. 53.1 The Book of Mormon states at least one proposition about where its words came from that is unlikely
+- [x] 74. 53.1 The Book of Mormon states at least one proposition about where its words came from that is unlikely
 - [ ] 75. 54.1 The Pearl of Great Price states a proposition about the Book of Abraham that is unlikely
 - [ ] 76. 55.1 The Doctrine and Covenants states a proposition about what would happen that is unlikely
 - [ ] 77. 56.1 The scriptures of the Latter-day Saints state at least one proposition about the past that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 73 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
+Sections done: 74 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
 
 ## Open questions
 
@@ -885,3 +885,6 @@ Sections done: 73 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
 - Before: the DNA case rested on genome studies only.
 - After: new P2.3.2.1 adds a source of a different leaning: the church's Gospel Topics essay "Book of Mormon and DNA Studies" grants that the majority of Native Americans carry largely Asian DNA, while holding that DNA cannot decide the question (confirmed). The section already answers the essay's position, that the people from Jerusalem were few and their genes lost, from the book's "as numerous almost, as it were the sand of the sea" in a land "kept as yet from the knowledge of other nations." The Cumorah case kept as it was.
 - Sources added: the Gospel Topics essay on DNA (1).
+
+### 53.1 The Book of Mormon states at least one proposition about where its words came from that is unlikely
+- Reviewed; no change. Isaiah 48–49 on brass plates of about 597 BC, against the dating of Isaiah 40–55 to the exile, held across religious lines; the reply that Isaiah wrote to the exiles before the exile is answered from the chapters' address to hearers already in Babylon and their naming of Cyrus.
