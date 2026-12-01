@@ -139,7 +139,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 123. 1.20 Not believing a proposition is not the same as believing it is false
 - [x] 124. 1.21 Not believing a proposition is not the same as knowing it is false
 - [x] 125. 1.22 We should not believe an unfalsifiable proposition
-- [ ] 126. 1.23 If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true
+- [x] 126. 1.23 If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true
 - [ ] 127. 1.24 If we cannot know whether a proposition is true, we should not believe we know whether it is true
 - [ ] 128. 1.25 An argument shows its conclusion is true only if it is valid and its premises are true
 - [ ] 129. 1.26 We should question our beliefs about the world
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 125 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 126 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1065,3 +1065,6 @@ Sections done: 125 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 ### Cross-cutting change: lines that cite one earlier label now match it
 - Before: 135 lines cited a single earlier section or label while saying something else, against the rule that such a line matches the cited label word for word (for example "That a god exists is a proposition about the world, since it could be true and could be false. (2.1, P1)").
 - After: each such line now cites a new line beneath it, and that line states the cited label word for word with the citation, for example "P4.1: A proposition about the world is a proposition that could be true and could be false. (2.1, P1)". Where the line already had sub-premises, the new one takes the next number. Two were fixed by hand: 4.11, P3.1 now cites the axioms it names (1.0, A1, A2, A3), and 33.1, P2.1 cites the restated example of 1.20, P2.1. The checker's wording diagnostic is now 0, and the three required counts are 0.
+
+### 1.23 If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true
+- Reviewed. Each step follows from what it cites; any line that cited an earlier label in other words now rests on a line stating it word for word (see the cross-cutting change above). Louis 1835 on bloodletting and Wittgenstein's newspaper example (Philosophical Investigations §265) cited as known.
