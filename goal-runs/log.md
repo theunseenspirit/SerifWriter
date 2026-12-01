@@ -324,7 +324,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 308. 34.2 That Islam is true requires that every proposition the Quran states is true
 - [x] 309. 34.3 The Quran we have cannot tell us which of its differing readings are original
 - [x] 310. 34.4 The Quran cannot tell us which suras belong in it
-- [ ] 311. 34.11 The Quran stating a claim about the world cannot tell us whether the claim is false
+- [x] 311. 34.11 The Quran stating a claim about the world cannot tell us whether the claim is false
 - [ ] 312. 34.12 Checked evidence is stronger than the Quran stating a claim about the world
 - [ ] 313. 45.2 Checked evidence is stronger than the sound hadith stating a claim about the world
 - [ ] 314. 46.1 The challenge to produce a sura like the Quran does not show that the Quran is from Allah
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 310 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 311 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1622,3 +1622,6 @@ Sections done: 310 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ### 34.4 The Quran cannot tell us which suras belong in it
 - Reviewed; no change. Bukhari 4977 (Ibn Mas'ud and the last two suras), Bukhari 4987 (Uthman's burning), al-Suyuti on Ubayy's codex already cited.
+
+### 34.11 The Quran stating a claim about the world cannot tell us whether the claim is false
+- Reviewed; no change.
