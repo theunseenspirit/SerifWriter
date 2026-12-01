@@ -4006,6 +4006,7 @@ P1: The Quran states that Allah's word has gone forth that some will not believe
     P1.2: Islam requires that what Allah states is true. (34.2, P2)
 P2: Allah's word that they will not believe is in the past, since it "hath effect" before they die disbelieving.
 P3: What is in the past is fixed: no one can now make it not have happened. (7.14, P3)
+    P3.1: That they had the power to act so that Allah's word would never have taken effect does not make the propositions agree: that is a power over what Allah has already said, and the Quran states that no one has it: "There is naught that can change His words." (Quran 6:115, 10:64; 7.2)
 P4: What Allah says will happen does happen, so if Allah's word is that they will not believe, they will not believe. (P1, P1.2)
 P5: If something fixed requires something else, no one can make the second not happen. (7.14, P5)
 C1: So once Allah's word has gone forth that they will not believe, they cannot do otherwise. (P1, P2, P3, P4, P5)
