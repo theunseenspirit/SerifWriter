@@ -402,7 +402,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 386. 69.4 The keeping of the Vedas word for word does not show that what they state is true
 - [x] 387. 69.5 An experience in meditation that the self is Brahman is not evidence that it is
 - [x] 388. 69.6 The shoals between India and Sri Lanka do not show that the Ramayana is true
-- [ ] 389. 69.7 The reports of yogic powers do not show that the Yoga Sutras are true
+- [x] 389. 69.7 The reports of yogic powers do not show that the Yoga Sutras are true
 - [ ] 390. 69.8 The count of 8.4 million kinds of beings does not show knowledge beyond its time
 - [ ] 391. 69.9 The Vaimanika Shastra does not show that ancient India had aircraft
 - [ ] 392. 69.10 The birth of the Kauravas does not show that ancient India knew of test-tube births
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 388 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
+Sections done: 389 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1856,3 +1856,6 @@ Sections done: 388 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ### 69.6 The shoals between India and Sri Lanka do not show that the Ramayana is true
 - Reviewed; no change.
+
+### 69.7 The reports of yogic powers do not show that the Yoga Sutras are true
+- P3.1 said a million-dollar prize was offered from 1964; the prize began at $1,000 in 1964 and became a million dollars in 1996. Corrected, and added the Society for Psychical Research's Psi Encyclopedia, a source sympathetic to psychical claims, as a second source that no one won it.
