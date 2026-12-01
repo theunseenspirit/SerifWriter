@@ -424,7 +424,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 408. 77.1 That meditation helps the mind is not evidence that the Buddha's teaching about rebirth is true
 - [x] 409. 77.2 The recognition of reborn teachers is not evidence that beings are reborn
 - [x] 410. 77.3 That parts of the Buddha's teaching agree with science does not show that Buddhism is true
-- [ ] 411. 77.4 The thousandfold world system does not show that the Buddha knew of galaxies
+- [x] 411. 77.4 The thousandfold world system does not show that the Buddha knew of galaxies
 - [ ] 412. 77.5 The common arguments for Buddhism do not show that it is true, even together
 - [ ] 413. 78.1 That Buddhism, as the early discourses teach it, is true is unlikely
 - [ ] 414. 78.2 A Buddhism without rebirth does not hold what the early discourses require
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 410 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 411 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1922,3 +1922,6 @@ Sections done: 410 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ### 77.3 That parts of the Buddha's teaching agree with science does not show that Buddhism is true
 - Reviewed; no change.
+
+### 77.4 The thousandfold world system does not show that the Buddha knew of galaxies
+- Reviewed; no change. Checked Sujato's AN 3.80 (SuttaCentral bilara-data): it has "a thousand Sinerus king of mountains" and "This is called a thousandfold lesser world system, a 'galaxy'," as P3.1 and P3.3 state.
