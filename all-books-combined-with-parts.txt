@@ -1587,9 +1587,8 @@ C: Therefore, the contrast theodicy does not explain the suffering in the world.
 ### 5.9 The arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God
 P1: The cosmological, contingency, and fine-tuning arguments, if they showed anything, would show a maker, not that the maker is good. (4.2, 4.3, 4.4)
 P2: For each answer offered for why a good God allows evil, a like answer can be given for why an evil God allows good. (Law 2010)
-    P2.1: That an evil God gives free will so that people may choose evil, and suffer the more, is as possible as that a good God gives it so that people may choose good.
-    P2.2: That an evil God allows beauty so that its loss hurts more is as possible as that a good God allows ugliness so that beauty is seen.
-    P2.3: That a proposition about the world is possible is not evidence that it is true. (1.17)
+    P2.1: That an evil God gives free will so that people may choose evil, and suffer the more, answers why an evil God allows good choices in the same way that a good God's giving it so that people may choose good answers why a good God allows evil ones.
+    P2.2: That an evil God allows beauty so that its loss hurts more answers why an evil God allows beauty in the same way that a good God's allowing ugliness so that beauty is seen answers why a good God allows ugliness.
 P3: Most people reject an evil God because of the good in the world.
 P4: If the good in the world is evidence against an evil God, the suffering in the world is evidence against a good God, by the same reasoning.
 C: Therefore, the arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God. (P1, P2, P3, P4)
