@@ -290,7 +290,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 274. 30.6 Undesigned coincidences do not show that the miracles of the Gospels happened
 - [x] 275. 30.7 The argument from the apostles' deaths does not show that the resurrection happened
 - [x] 276. 30.8 The Shroud of Turin does not show that the resurrection happened
-- [ ] 277. 30.9 The founding of the state of Israel in 1948 does not show that the Bible's prophecies came from knowledge of the future
+- [x] 277. 30.9 The founding of the state of Israel in 1948 does not show that the Bible's prophecies came from knowledge of the future
 - [ ] 278. 30.10 The argument that the Gospels are eyewitness testimony does not show that the resurrection happened
 - [ ] 279. 30.11 Daniel's seventy weeks do not show that the Bible's prophecies came from knowledge of the future
 - [ ] 280. 30.12 The servant of Isaiah 53 does not show that the Bible's prophecies came from knowledge of the future
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 276 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 277 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1519,4 +1519,7 @@ Sections done: 276 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 - Reviewed; no change. Each premise follows from what it cites; the copied-from-Mark changes (donkey and colt, thirty pieces of silver, gall) are already cited to the Gospel texts.
 
 ### 30.8 The Shroud of Turin does not show that the resurrection happened
+- Reviewed; no change. Carbon dates (Damon et al. 1989), d'Arcis memorandum, and the Freer-Waters & Jull 2010 thread study already cited.
+
+### 30.9 The founding of the state of Israel in 1948 does not show that the Bible's prophecies came from knowledge of the future
 - Reviewed; no change. Carbon dates (Damon et al. 1989), d'Arcis memorandum, and the Freer-Waters & Jull 2010 thread study already cited.
