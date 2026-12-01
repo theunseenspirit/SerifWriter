@@ -396,7 +396,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 380. 64.1 That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true
 - [x] 381. 64.4 The Hindu scriptures state at least one false proposition
 - [x] 382. 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
-- [ ] 383. 69.1 The time scales of the Puranas do not show that they came from knowledge beyond their time
+- [x] 383. 69.1 The time scales of the Puranas do not show that they came from knowledge beyond their time
 - [ ] 384. 69.2 The figure of Sayana does not show that the Vedas knew the speed of light
 - [ ] 385. 69.3 The argument that the Vedas have no author does not show that what they state is true
 - [ ] 386. 69.4 The keeping of the Vedas word for word does not show that what they state is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 382 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
+Sections done: 383 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 
 ## Open questions
 
@@ -1837,4 +1837,7 @@ Sections done: 382 of 500. Cases removed: 23. Cases added: 0. Sources added: 68.
 - Reviewed; no change.
 
 ### 64.5 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
+- Reviewed; no change.
+
+### 69.1 The time scales of the Puranas do not show that they came from knowledge beyond their time
 - Reviewed; no change.

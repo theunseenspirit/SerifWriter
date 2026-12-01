@@ -5976,7 +5976,7 @@ C: Therefore, the shoals between India and Sri Lanka do not show that the Ramaya
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
 P2: The argument from yogic powers is that yogis are reported to remember past lives, know the minds of others, and become unseen, as the Yoga Sutras state they can, and so that the Yoga Sutras are true. (Yoga Sutras, book 3, sutras 18, 19, and 21)
 P3: That anyone has these powers has not been shown under test.
-    P3.1: A prize of a million dollars was offered from 1964 to 2015 for any such power shown under agreed test, and no one won it. (James Randi Educational Foundation 2015)
+    P3.1: A prize of a million dollars was offered from 1996 to 2015, after smaller prizes from 1964, for any such power shown under agreed test, and no one won it. (James Randi Educational Foundation 2015; Psi Encyclopedia, "The One Million Dollar Paranormal Challenge")
     P3.2: Testimony that a miracle happened is not evidence that a religion is true. (2.9)
 C: Therefore, the reports of yogic powers do not show that the Yoga Sutras are true. (P1, P2, P3)
 
@@ -6085,7 +6085,7 @@ P4: Checked evidence is stronger than the Hindu scriptures stating a claim about
 C: Therefore, that scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence. (P1, P2, P3, P4)
 
 ### 71.2 That the numbers of the Puranas are symbols has not been shown
-P1: The Puranas give their numbers as counts, as of the leagues from the earth to the sun. (P1.2)
+P1: The Puranas give their numbers as counts, as of the leagues from the earth to the sun. (P1.1, P1.2)
     P1.1: Indian astronomers reckoned with the numbers as counts: Aryabhata wrote that 3,600 years of the Kali age had passed when he was twenty-three, which puts its start at 3102 BC. (Aryabhata 499)
     P1.2: The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun." (65.1, P2.1)
 P2: The reply that the numbers are symbols is supported only by its making the Puranas agree with the evidence.
