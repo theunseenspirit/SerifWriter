@@ -506,7 +506,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 490. 110.4 We should not believe that any religion examined is true
 - [x] 491. 110.5 That the religions examined are unlikely does not show that no religion is true
 - [x] 492. 111.1 We should not believe that God exists
-- [ ] 493. 111.2 A god whose existence makes a difference in the world can be judged by evidence, and one whose existence makes none cannot
+- [x] 493. 111.2 A god whose existence makes a difference in the world can be judged by evidence, and one whose existence makes none cannot
 - [ ] 494. 111.3 That a god whose existence makes a difference in the world exists is unlikely
 - [ ] 495. 112.1 We cannot know whether a god whose existence makes no difference in the world exists
 - [ ] 496. 112.2 We do not know why anything exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 492 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 493 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2167,4 +2167,7 @@ Sections done: 492 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 111.1 We should not believe that God exists
+- Reviewed; no change.
+
+### 111.2 A god whose existence makes a difference in the world can be judged by evidence, and one whose existence makes none cannot
 - Reviewed; no change.
