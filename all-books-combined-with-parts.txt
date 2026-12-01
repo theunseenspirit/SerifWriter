@@ -4705,7 +4705,7 @@ P3: That the verse is a specific prophecy, written before the event, has not bee
     P3.1: "Within ten years" is the Arabic fi bid'i sinina, "in a few years," bid' being three to nine. (Quran 30:4; Lane 1863)
     P3.2: The Persians took Jerusalem in 614, and the Romans' victory that ended the war came at Nineveh in 627, thirteen years later. (Kaegi 2003)
     P3.3: The early copies were written without vowels, and the verbs can be read the other way, with the Romans victorious first and to be defeated later, a reading reported from early Muslims. (al-Tabari, Tafsir, on Quran 30:2–3)
-    P3.4: A war between two empires had two outcomes, and the Romans won battles in many of the years after 614, so that some victory would come within any few years.
+    P3.4: A war between two empires had two outcomes, and the Romans won battles in most years from 622 to 627, so that some victory would come within a few years of many dates. (Kaegi 2003)
 P4: A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7)
 C: Therefore, the prophecy of the Romans' victory does not show that the Quran is from Allah. (P1, P2, P3, P4)
 
@@ -4777,7 +4777,7 @@ C: Therefore, the argument that the Bible foretold Muhammad does not show that t
 P1: Patterns of numbers are found alike in the texts of religions that contradict each other, and in texts that no one holds revealed.
     P1.1: It is claimed that the Quran is built on the number nineteen, after "Above it are nineteen." (Quran 74:30; Khalifa 1981)
     P1.2: It is claimed that the Hebrew Bible hides words spelled at equal spacings of its letters. (Witztum, Rips, and Rosenberg 1994)
-    P1.3: The same kinds of patterns have been found in a Hebrew translation of War and Peace, and in Moby Dick. (McKay et al. 1999)
+    P1.3: The same kinds of patterns have been found in a Hebrew translation of War and Peace, and in Moby Dick. (McKay et al. 1999; McKay 1997)
     P1.4: To keep the count of nineteen, Khalifa removed the last two verses of sura 9. (Khalifa 1989)
 P2: A proposition and its negation cannot both be true. (1.0, A2)
 C1: So a pattern of numbers in a text is alike whether the Quran is from Allah or not. (P1, P2)

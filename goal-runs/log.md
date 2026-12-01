@@ -326,7 +326,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 310. 34.4 The Quran cannot tell us which suras belong in it
 - [x] 311. 34.11 The Quran stating a claim about the world cannot tell us whether the claim is false
 - [x] 312. 34.12 Checked evidence is stronger than the Quran stating a claim about the world
-- [ ] 313. 45.2 Checked evidence is stronger than the sound hadith stating a claim about the world
+- [x] 313. 45.2 Checked evidence is stronger than the sound hadith stating a claim about the world
 - [ ] 314. 46.1 The challenge to produce a sura like the Quran does not show that the Quran is from Allah
 - [ ] 315. 46.2 Claims that the Quran foretold modern science are not evidence that it is from Allah
 - [ ] 316. 46.3 The prophecy of the Romans' victory does not show that the Quran is from Allah
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 312 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 313 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1627,4 +1627,7 @@ Sections done: 312 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 - Reviewed; no change.
 
 ### 34.12 Checked evidence is stronger than the Quran stating a claim about the world
+- Reviewed; no change.
+
+### 45.2 Checked evidence is stronger than the sound hadith stating a claim about the world
 - Reviewed; no change.
