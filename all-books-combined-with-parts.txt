@@ -6458,7 +6458,8 @@ P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other. (P1, P2, P3, P4)
 
 ### 80.4 The Jain scriptures state at least one false proposition
-P1: The Jain scriptures state two propositions that cannot both be true. (any one of 80.3)
+P1: The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other. (80.3)
+    P1.1: A proposition and its negation cannot both be true. (1.0, A2)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
 C: Therefore, the Jain scriptures state at least one false proposition. (P1, P2, P3)

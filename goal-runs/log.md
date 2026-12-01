@@ -436,7 +436,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 420. 79.3 That the Buddha spoke in the terms of his day does not tell us which of his words are true
 - [x] 421. 80.1 That Jainism is true requires that beings are reborn by their karma, and that what Mahavira taught is true
 - [x] 422. 80.2 The Jain scriptures we have cannot tell us which of their teachings are Mahavira's
-- [ ] 423. 80.4 The Jain scriptures state at least one false proposition
+- [x] 423. 80.4 The Jain scriptures state at least one false proposition
 - [ ] 424. 80.5 Checked evidence is stronger than the Jain scriptures stating a claim about the world
 - [ ] 425. 84.1 The Jain teaching of atoms does not show knowledge beyond its time
 - [ ] 426. 84.2 That Mahavira was called omniscient does not show that what he taught is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 422 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 423 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1958,3 +1958,6 @@ Sections done: 422 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ### 80.2 The Jain scriptures we have cannot tell us which of their teachings are Mahavira's
 - P1.3 said the Kalpa Sutra "states that it was written down 980 years after" Mahavira's death; it states that 980 years have passed, at its writing. Reworded and Jacobi's words quoted.
+
+### 80.4 The Jain scriptures state at least one false proposition
+- P1 cited "any one of 80.3," a list of one, with wording unlike 80.3's. It now restates 80.3 word for word, with P1.1 (a proposition and its negation cannot both be true), as 72.3 does.
