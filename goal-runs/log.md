@@ -422,7 +422,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 406. 72.3 The Buddhist scriptures state at least one false proposition
 - [x] 407. 72.4 Checked evidence is stronger than the Buddhist scriptures stating a claim about the world
 - [x] 408. 77.1 That meditation helps the mind is not evidence that the Buddha's teaching about rebirth is true
-- [ ] 409. 77.2 The recognition of reborn teachers is not evidence that beings are reborn
+- [x] 409. 77.2 The recognition of reborn teachers is not evidence that beings are reborn
 - [ ] 410. 77.3 That parts of the Buddha's teaching agree with science does not show that Buddhism is true
 - [ ] 411. 77.4 The thousandfold world system does not show that the Buddha knew of galaxies
 - [ ] 412. 77.5 The common arguments for Buddhism do not show that it is true, even together
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 408 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 409 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1915,4 +1915,7 @@ Sections done: 408 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 77.1 That meditation helps the mind is not evidence that the Buddha's teaching about rebirth is true
+- Reviewed; no change.
+
+### 77.2 The recognition of reborn teachers is not evidence that beings are reborn
 - Reviewed; no change.
