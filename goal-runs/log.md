@@ -38,7 +38,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
 - [x] 29. 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
 - [x] 30. 49.6-removed The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
-- [ ] 31. 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
+- [x] 31. 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
 - [ ] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
 - [ ] 33. 64.3 The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
 - [ ] 34. 64.4 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 30 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
+Sections done: 31 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
 
 ## Open questions
 
@@ -697,3 +697,7 @@ Sections done: 30 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
 - Before: "he denieth none that come unto him, black and white" (2 Nephi 26:33) against the priesthood restriction ended in 1978 (Official Declaration 2).
 - Removed, with the reason: the second proposition was that the Doctrine and Covenants states the Lord denied some who came to him, but Official Declaration 2 does not state that the restriction was the Lord's; the Church's own account traces it to its leaders' practice from 1852, and the Church cites 2 Nephi 26:33 for the declaration itself. Black members were baptized throughout, and 2 Nephi 26 is an invitation to come to salvation. The reading on which the two do not meet is better supported.
 - Renumbered: 49.7–49.9 are now 49.6–49.8, and the "any one of" list in the new 49.7 was rebuilt (49.3, 49.4, 49.5, 49.6); every citation of 49.8 and 49.9 across chapters 50–58 updated.
+
+### 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
+- Before: said the history of 1832 is "in his own hand"; the Joseph Smith Papers describe it as written partly by Smith and partly by Frederick G. Williams. The conclusion began "Therefore, joseph Smith's".
+- After: "written partly in his own hand"; the capital restored. The quoted words ("apostatised from the true and liveing faith," "no society or denomination that built upon the gospel") confirmed against transcriptions of the manuscript. Kept: the reply that he had found the churches strayed without thinking all wrong is answered by the 1832 words themselves.

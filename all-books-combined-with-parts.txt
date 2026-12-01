@@ -4767,14 +4767,14 @@ C: Therefore, the scriptures of the Latter-day Saints state two propositions abo
 
 ### 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
 P1: The Pearl of Great Price states that before his first vision Joseph Smith did not think that all the churches were wrong: "(for at this time it had never entered into my heart that all were wrong)." (Joseph Smith—History 1:18)
-P2: Joseph Smith's history of 1832, in his own hand, states that before his first vision he thought that all the churches were wrong. (P2.1, P2.2)
-    P2.1: Joseph Smith's history of 1832, in his own hand, states that before his first vision he had found from the scriptures that no church was built on the gospel: mankind "had apostatised from the true and liveing faith," and "there was no society or denomination that built upon the gospel." (History, circa Summer 1832, Joseph Smith Papers)
+P2: Joseph Smith's history of 1832, written partly in his own hand, states that before his first vision he thought that all the churches were wrong. (P2.1, P2.2)
+    P2.1: Joseph Smith's history of 1832, written partly in his own hand, states that before his first vision he had found from the scriptures that no church was built on the gospel: mankind "had apostatised from the true and liveing faith," and "there was no society or denomination that built upon the gospel." (History, circa Summer 1832, Joseph Smith Papers)
         P2.1.1: The Church publishes the history of 1832 among Joseph Smith's papers, and names it the earliest account of the vision. (Gospel Topics, "First Vision Accounts")
     P2.2: "No society or denomination that built upon the gospel" leaves out every church.
         P2.2.1: That he had found that the churches had strayed, without yet thinking that all were wrong, is less likely than the plain reading: "no society or denomination that built upon the gospel" is said of all of them, and to hold that none is built on the gospel is to think all are wrong. (Joseph Smith, History, 1832; 7.2)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other. (P1, P2, P3, P4)
+C: Therefore, Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other. (P1, P2, P3, P4)
 
 ### 49.7 The scriptures of the Latter-day Saints state at least one false proposition
 P1: The scriptures of the Latter-day Saints state two propositions that cannot both be true. (any one of 49.3, 49.4, 49.5, 49.6)
