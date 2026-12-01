@@ -321,7 +321,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 305. 33.11 That a belief has good or bad consequences is not evidence that it is true
 - [x] 306. 33.12 That some who did not believe in God did great wrongs is not evidence that God exists
 - [x] 307. 34.1 That Islam is true requires that the Quran is the word of Allah
-- [ ] 308. 34.2 That Islam is true requires that every proposition the Quran states is true
+- [x] 308. 34.2 That Islam is true requires that every proposition the Quran states is true
 - [ ] 309. 34.3 The Quran we have cannot tell us which of its differing readings are original
 - [ ] 310. 34.4 The Quran cannot tell us which suras belong in it
 - [ ] 311. 34.11 The Quran stating a claim about the world cannot tell us whether the claim is false
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 307 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 308 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1613,3 +1613,6 @@ Sections done: 307 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ### 34.1 That Islam is true requires that the Quran is the word of Allah
 - Reviewed; no change. Bukhari 8 is the hadith of the five pillars, which opens with the profession.
+
+### 34.2 That Islam is true requires that every proposition the Quran states is true
+- Reviewed; no change.
