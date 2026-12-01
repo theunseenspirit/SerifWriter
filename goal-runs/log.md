@@ -464,7 +464,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 448. 93.3 The Daoist scriptures state at least one false proposition
 - [x] 449. 93.4 Checked evidence is stronger than the Daoist scriptures stating a claim about the world
 - [x] 450. 93.6 That the Dao produced all things, as the Daodejing describes it, is unfalsifiable
-- [ ] 451. 93.7 We should not believe that the Dao produced all things, as the Daodejing describes it
+- [x] 451. 93.7 We should not believe that the Dao produced all things, as the Daodejing describes it
 - [ ] 452. 93.8 That people can become immortals by the arts of the Dao is unlikely
 - [ ] 453. 94.1 The effects of acupuncture do not show that qi flows in channels in the body
 - [ ] 454. 94.2 That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 451 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 452 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -2044,4 +2044,7 @@ Sections done: 451 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 93.6 That the Dao produced all things, as the Daodejing describes it, is unfalsifiable
+- Reviewed; no change.
+
+### 93.7 We should not believe that the Dao produced all things, as the Daodejing describes it
 - Reviewed; no change.
