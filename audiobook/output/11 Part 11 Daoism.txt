@@ -1,0 +1,263 @@
+Part 11. Daoism.
+
+Chapter 93. Daoism.
+
+Quotations of the Daodejing and of the Chinese classics are from the translations of James Legge.
+
+Section 93 point 1. That Daoism, as its religious schools hold it, is true requires that people can become immortals by the arts of the Dao.
+
+Premise 1. Daoism, as its religious schools hold it, requires that people can become immortals, or xian, by the arts of the Dao, and the Baopuzi argues at length that immortals exist and can be made.
+
+The Shiji reports that Laozi lived "over 160 years old, or even more than 200," because he cultivated the Dao.
+
+Many who follow the Daodejing hold no doctrine of immortals; this section is about Daoism as its religious schools hold it.
+
+Premise 2. Daoism, as its religious schools hold it, is a religion.
+
+Premise 3. If a religion is true, then what it requires is true.
+
+Final conclusion. Therefore, that Daoism, as its religious schools hold it, is true requires that people can become immortals by the arts of the Dao.
+
+Section 93 point 2. The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other.
+
+Premise 1. The Daodejing states that one who speaks about the Dao does not know it: "He who knows (the Tao) does not (care to) speak (about it); he who is (ever ready to) speak about it does not know it."
+
+Premise 2. The Daodejing states that someone who speaks about the Dao knows it.
+
+The Daodejing states that its author speaks about the Dao from knowing it: "There is an originating and all-comprehending (principle) in my words," and "It is because they do not know these, that men do not know me."
+
+It speaks of the Dao at length, as "There was something undefined and complete, coming into existence before Heaven and Earth."
+
+The Shiji states that Laozi wrote more than 5,000 words on the meaning of the Dao and its virtue.
+
+The second states one who speaks about the Dao and knows it, and the first states that no one who speaks about it knows it.
+
+That the first means only that the Dao cannot be told in full is unlikely.
+
+The Daodejing states again that the sage teaches without speaking, "conveys his instructions without the use of speech," and praises "the teaching without words," which is said of not speaking, not of speaking in part.
+
+Early readers took the first as stating that the one who speaks does not know: the Tang poet Bai Juyi, quoting "those who speak do not know, those who know are silent," asked why, if Laozi knew, he wrote five thousand words.
+
+Premise 3. The second requires the negation of the first.
+
+Premise 4. A proposition and its negation cannot both be true.
+
+Final conclusion. Therefore, the Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other.
+
+Section 93 point 3. The Daoist scriptures state at least one false proposition.
+
+Premise 1. The Daoist scriptures state two propositions that cannot both be true.
+
+Premise 2. If two propositions cannot both be true, at least one of them is not true.
+
+Premise 3. A proposition is false when it is not true.
+
+Final conclusion. Therefore, the Daoist scriptures state at least one false proposition.
+
+Section 93 point 4. Checked evidence is stronger than the Daoist scriptures stating a claim about the world.
+
+Premise 1. The Daoist scriptures state at least one false proposition.
+
+Premise 2. The Daoist scriptures do not state, of any proposition they state, that it is false.
+
+Premise 3. If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false.
+
+Conclusion 1. So the Daoist scriptures stating a claim about the world cannot tell us whether the claim is false.
+
+Premise 4. If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it.
+
+Final conclusion. Therefore, checked evidence is stronger than the Daoist scriptures stating a claim about the world.
+
+Section 93 point 5. The Daoist scriptures state a proposition about long life that is unlikely.
+
+Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Premise 2. The Daoist scriptures state at least one proposition about long life for which the evidence for its negation is stronger than the evidence for it.
+
+The Daoist scriptures state that one who takes the great elixir, made from cinnabar and gold, will not die, but will live as long as heaven and earth.
+
+The Baopuzi is kept among the scriptures of the Daoist canon.
+
+It is given as a recipe, with its ingredients and the steps for making it.
+
+It was taken as the reason for a practice: emperors of the Tang took such elixirs to become immortal, and several died of them.
+
+That the elixir works only for one whose heart is pure does not make the two agree: the elixir is made from cinnabar, a sulfide of mercury, which poisons the body whatever the heart of the one who takes it, and those who took it died of it.
+
+Evidence independent of the Daoist scriptures supports its negation: cinnabar is a sulfide of mercury, mercury poisons the body, and several emperors of the Tang are recorded to have died after taking elixirs.
+
+If it were true, those who took the elixirs would have lived on, and would not have died of them.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Daoist scriptures stating it.
+
+The evidence for its negation is checked evidence: the poisoning of the body by mercury has been studied and found again in many people.
+
+Final conclusion. Therefore, the Daoist scriptures state a proposition about long life that is unlikely.
+
+Section 93 point 6. That the Dao produced all things, as the Daodejing describes it, is unfalsifiable.
+
+Premise 1. The Daodejing states that the Dao cannot be seen, heard, or grasped, "We look at it, and we do not see it," and that it produced all things: "Three produced All things."
+
+The Daodejing states that "the Dao that can be trodden is not the enduring and unchanging Dao."
+
+Premise 2. What cannot be seen, heard, or grasped, and is said to be the source of all that is, rules out nothing that could be seen.
+
+The reply that the Dao is seen in how things go, as in the soft overcoming the hard, makes the Dao a name for how things go, which is not that it produced them.
+
+Conclusion 1. So nothing that could be seen would be different if it were false.
+
+Premise 3. An unfalsifiable proposition is a proposition about the world where nothing would be different if it were false.
+
+Final conclusion. Therefore, that the Dao produced all things, as the Daodejing describes it, is unfalsifiable.
+
+Section 93 point 7. We should not believe that the Dao produced all things, as the Daodejing describes it.
+
+Premise 1. That the Dao produced all things, as the Daodejing describes it, is unfalsifiable.
+
+Premise 2. We should not believe an unfalsifiable proposition.
+
+The reply that the Daodejing is poetry, and states nothing about the world, reads it as holding no proposition about the world, and such a reading is not judged by these arguments.
+
+Final conclusion. Therefore, we should not believe that the Dao produced all things, as the Daodejing describes it.
+
+Section 93 point 8. That people can become immortals by the arts of the Dao is unlikely.
+
+Premise 1. To become an immortal is to go on living without dying of age.
+
+Premise 2. No one has been shown to live beyond about 122 years.
+
+Premise 3. The elixirs of the Daoist scriptures poisoned those who took them.
+
+Conclusion 1. So much evidence supports that people cannot become immortals by the arts of the Dao.
+
+Premise 4. The evidence that people can become immortals is the Daoist scriptures stating it, and stories of immortals.
+
+Premise 5. Checked evidence is stronger than the Daoist scriptures stating a claim about the world.
+
+Conclusion 2. So the evidence that people can become immortals by the arts of the Dao is weaker than the evidence for its negation.
+
+Premise 6. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Final conclusion. Therefore, that people can become immortals by the arts of the Dao is unlikely.
+
+Chapter 94. Arguments for Daoism.
+
+Section 94 point 1. The effects of acupuncture do not show that qi flows in channels in the body.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from acupuncture is that needling the body at points on the channels of qi eases pain, and so that qi flows in those channels, as Daoist teaching holds.
+
+Premise 3. That needling at the points of the channels works better than needling elsewhere, or than pretending to needle, has not been shown.
+
+A review of trials found that acupuncture had a small effect on pain that could not be told apart from bias, and that pretended needling did nearly as well.
+
+No structure that carries qi has been found in the body.
+
+Final conclusion. Therefore, the effects of acupuncture do not show that qi flows in channels in the body.
+
+Section 94 point 2. That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from physics is that the sayings of the Daodejing about the Dao, and the pairing of yin and yang, match modern physics, and so that Daoism came from knowledge beyond its time.
+
+Premise 3. That the sayings came from knowledge of physics has not been shown.
+
+The sayings are general enough to match many views of the world, and the match is found only after the physics is known.
+
+A religious text's claimed scientific foreknowledge is not evidence that it is true.
+
+Final conclusion. Therefore, that the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time.
+
+Section 94 point 3. The common arguments for Daoism do not show that it is true, even together.
+
+Premise 1. The common arguments for Daoism are the common arguments for a religion, the effects of acupuncture, the match with modern physics, and the reports of yogic and other powers.
+
+Premise 2. The common arguments for a religion are not evidence that it is true, even together.
+
+Premise 3. The arguments from acupuncture, from physics, and from reported powers each do not show what they conclude.
+
+Premise 4. Joining arguments together does not show a premise that none of them shows.
+
+Premise 5. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 6. That people can become immortals by the arts of the Dao, which Daoism as its religious schools hold it requires, is unlikely.
+
+Final conclusion. Therefore, the common arguments for Daoism do not show that it is true, even together.
+
+Chapter 95. Is Daoism true?.
+
+Section 95 point 1. That Daoism, as its religious schools hold it, is true is unlikely.
+
+Premise 1. That Daoism, as its religious schools hold it, is true requires that people can become immortals by the arts of the Dao.
+
+Premise 2. That people can become immortals by the arts of the Dao is unlikely.
+
+Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
+
+Final conclusion. Therefore, that Daoism, as its religious schools hold it, is true is unlikely.
+
+Section 95 point 2. A practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments.
+
+Premise 1. The arguments about Daoism judge propositions about the world: about immortals, and about the Dao as the source of all things.
+
+Premise 2. A practice of the Daodejing as a way of living, such as yielding and keeping simple, that holds no proposition about the world holds nothing that these arguments judge.
+
+Final conclusion. Therefore, a practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments.
+
+Section 95 point 3. We should not believe that Daoism, as its religious schools hold it, is true.
+
+Premise 1. Daoism, as its religious schools hold it, is a religion.
+
+Premise 2. That a religion is true is a proposition about the world.
+
+Conclusion 1. So that Daoism, as its religious schools hold it, is true is a proposition about the world.
+
+Premise 3. That Daoism, as its religious schools hold it, is true is unlikely.
+
+Premise 4. We should not believe an unlikely proposition about the world.
+
+Final conclusion. Therefore, we should not believe that Daoism, as its religious schools hold it, is true.
+
+Section 95 point 4. Not believing that Daoism, as its religious schools hold it, is true is neither believing nor knowing that it is false.
+
+Premise 1. Not believing a proposition is not the same as believing it is false.
+
+Premise 2. Not believing a proposition is not the same as knowing it is false.
+
+Final conclusion. Therefore, not believing that Daoism, as its religious schools hold it, is true is neither believing nor knowing that it is false.
+
+Section 95 point 5. What we should believe about Daoism, as its religious schools hold it, would change if the evidence changed.
+
+Premise 1. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Premise 2. We should question our beliefs about the world.
+
+Premise 3. That Daoism, as its religious schools hold it, is true is a proposition about the world.
+
+Premise 4. If the strength of the evidence for a proposition changes, the confidence that matches it changes.
+
+Final conclusion. Therefore, what we should believe about Daoism, as its religious schools hold it, would change if the evidence changed.
+
+Chapter 96. Objections about Daoism.
+
+Section 96 point 1. That the Dao cannot be put into words does not exempt what the Daodejing states about it from evidence.
+
+Premise 1. The Daodejing states propositions about the Dao: that it came into existence before Heaven and Earth, and that it produced all things.
+
+Premise 2. A proposition that a text states in words is a proposition, whatever the text states about words.
+
+Premise 3. We should determine whether what a religious text states is true by evidence or reason.
+
+Final conclusion. Therefore, that the Dao cannot be put into words does not exempt what the Daodejing states about it from evidence.
+
+Section 96 point 2. A reading of immortality as a figure for a calm mind does not hold what Daoism, as its religious schools hold it, requires.
+
+Premise 1. A reading of immortality as a figure for a calm mind holds that people do not become immortals in the body.
+
+Premise 2. That Daoism, as its religious schools hold it, is true requires that people can become immortals by the arts of the Dao.
+
+Final conclusion. Therefore, a reading of immortality as a figure for a calm mind does not hold what Daoism, as its religious schools hold it, requires.

@@ -1,0 +1,225 @@
+Part 12. Confucianism.
+
+Chapter 97. Confucianism.
+
+Quotations of the Chinese classics are from the translations of James Legge.
+
+Section 97 point 1. That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule.
+
+Premise 1. Confucianism, as the classics teach it, requires that Heaven gives the right to rule to the worthy: of the throne of Shun, "Heaven gave it to him," and "Heaven does not speak. It simply showed its will by his personal conduct and his conduct of affairs."
+
+The Book of Documents states that the founder of Shang was "honouring and obeying the appointment of Heaven," and that the king of Xia "was an offender."
+
+Many who follow Confucius hold no doctrine about Heaven; this section is about Confucianism as the classics teach it.
+
+Premise 2. Confucianism, as the classics teach it, is a religion.
+
+Premise 3. If a religion is true, then what it requires is true.
+
+Final conclusion. Therefore, that Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule.
+
+Section 97 point 2. The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other.
+
+Premise 1. The Analects state that Confucius did not talk of spirits: "The subjects on which the Master did not talk, were—extraordinary things, feats of strength, disorder, and spiritual beings."
+
+Premise 2. The Doctrine of the Mean states that Confucius talked of spirits: "The Master said, 'How abundantly do spiritual beings display the powers that belong to them!'"
+
+Both are among the Four Books, which Zhu Xi set as the core of Confucian learning.
+
+That "did not talk" means that he seldom talked of them is unlikely.
+
+Where the Analects has him asked about serving the spirits, he turns the question aside, "While you are not able to serve men, how can you serve their spirits?", and the Doctrine of the Mean has him praise their powers at length.
+
+Premise 3. The second requires the negation of the first.
+
+Premise 4. A proposition and its negation cannot both be true.
+
+Final conclusion. Therefore, the Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other.
+
+Section 97 point 3. The Confucian texts state at least one false proposition.
+
+Premise 1. The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
+
+Premise 2. If two propositions cannot both be true, at least one of them is not true.
+
+Premise 3. A proposition is false when it is not true.
+
+Final conclusion. Therefore, the Confucian texts state at least one false proposition.
+
+Section 97 point 4. Checked evidence is stronger than the Confucian texts stating a claim about the world.
+
+Premise 1. The Confucian texts state at least one false proposition.
+
+Premise 2. The Confucian texts do not state, of any proposition they state, that it is false.
+
+Premise 3. If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false.
+
+Conclusion 1. So the Confucian texts stating a claim about the world cannot tell us whether the claim is false.
+
+Premise 4. If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it.
+
+Final conclusion. Therefore, checked evidence is stronger than the Confucian texts stating a claim about the world.
+
+Section 97 point 5. That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable.
+
+Premise 1. Mencius teaches that Heaven does not speak, and that its will is known only from a ruler's conduct and affairs, and from whether the people accept him.
+
+Premise 2. Whoever comes to rule and is accepted is taken to have Heaven's will, and whoever loses the throne is taken to have lost it, after the event.
+
+When the Zhou overthrew the Shang, they declared that Heaven had taken its mandate from the Shang for its wickedness and given it to them.
+
+Each later house that won the throne said the same of itself, and none that lost the throne was held to have kept the mandate.
+
+Conclusion 1. So nothing that could happen would be different if Heaven gave no right to rule.
+
+Premise 3. An unfalsifiable proposition is a proposition about the world where nothing would be different if it were false.
+
+Final conclusion. Therefore, that Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable.
+
+Section 97 point 6. We should not believe that Heaven gives and takes away the right to rule.
+
+Premise 1. That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable.
+
+Premise 2. We should not believe an unfalsifiable proposition.
+
+The reply that the teaching makes rulers rule well is about what believing it does, not about whether Heaven gives the right to rule.
+
+Final conclusion. Therefore, we should not believe that Heaven gives and takes away the right to rule.
+
+Chapter 99. The Confucian texts on kings and the weather.
+
+Section 99 point 1. The Confucian texts state at least one proposition about kings and the weather that is unlikely.
+
+Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+
+Premise 2. The Confucian texts state at least one proposition about kings and the weather for which the evidence for its negation is stronger than the evidence for it.
+
+The Confucian texts state that "a true royal sovereign should arise in the course of five hundred years."
+
+Mencius reckons with it as a count: from the start of the Zhou "more than seven hundred years have elapsed," and "Judging numerically, the date is past."
+
+That the five hundred years are a round number does not make the two agree: a round five hundred does not stretch to more than seven hundred, as Mencius himself said: "Judging numerically, the date is past."
+
+Evidence independent of the Confucian texts supports its negation: the founders of China's dynasties did not arise at spans of five hundred years, as Mencius himself said that more than seven hundred years had passed since the rise of Zhou.
+
+If it were true, the founders of dynasties would arise about every five hundred years.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Confucian texts stating it.
+
+The evidence for its negation is checked evidence: the dates of China's dynasties are known from records kept by many hands.
+
+The Confucian texts state that if a ruler carried out the ordinances of summer in the first month of spring, "the rain would fall unseasonably," and plants would decay.
+
+It is given month by month, with the harm that follows each wrong ordinance, as the rule by which rulers kept the calendar.
+
+That the words teach rulers to keep the seasons does not make the two agree: a teaching to keep the seasons that gives as its reason the harm that would follow states that the harm would follow.
+
+Evidence independent of the Confucian texts supports its negation: rain and the seasons follow the motions of the earth and the air, and do not change with the orders of rulers.
+
+If it were true, the records of the weather would follow the edicts of the court.
+
+The evidence for it is weaker than the evidence for its negation.
+
+The evidence for it is the Confucian texts stating it.
+
+The evidence for its negation is checked evidence: the weather has been recorded for centuries, in China and elsewhere.
+
+Final conclusion. Therefore, the Confucian texts state at least one proposition about kings and the weather that is unlikely.
+
+Chapter 100. Arguments for Confucianism.
+
+Section 100 point 1. The order that Confucian teaching brought to societies does not show that Heaven gives the right to rule.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from order is that societies that followed Confucian teaching were long and orderly, and so that its teaching about Heaven is true.
+
+Premise 3. That the order came from Heaven, and not from the teaching itself, has not been shown.
+
+The same order is explained by the teaching's rules for families and rulers, whether or not Heaven gives the right to rule.
+
+A religion's moral teaching is not evidence that it is true.
+
+Final conclusion. Therefore, the order that Confucian teaching brought to societies does not show that Heaven gives the right to rule.
+
+Section 100 point 2. The comfort of the rites for the ancestors does not show that the dead receive them.
+
+Premise 1. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 2. The argument from the rites is that the rites for the ancestors give comfort and order to families, and so that the spirits of the dead receive them.
+
+Premise 3. That the dead receive the rites has not been shown.
+
+The comfort of believing is not evidence.
+
+Final conclusion. Therefore, the comfort of the rites for the ancestors does not show that the dead receive them.
+
+Section 100 point 3. The common arguments for Confucianism do not show that it is true, even together.
+
+Premise 1. The common arguments for Confucianism are the common arguments for a religion, the order of Confucian societies and the comfort of the rites.
+
+Premise 2. The common arguments for a religion are not evidence that it is true, even together.
+
+Premise 3. The arguments from order and from the rites each do not show what they conclude.
+
+Premise 4. Joining arguments together does not show a premise that none of them shows.
+
+Premise 5. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
+
+Premise 6. That Heaven gives and takes away the right to rule, which Confucianism as the classics teach it requires, should not be believed.
+
+Final conclusion. Therefore, the common arguments for Confucianism do not show that it is true, even together.
+
+Chapter 101. Is Confucianism true?.
+
+Section 101 point 1. We should not believe that Confucianism, as the classics teach it, is true.
+
+Premise 1. That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule.
+
+Premise 2. We should not believe that Heaven gives and takes away the right to rule.
+
+Premise 3. If we should not believe a proposition, we should not believe another that requires it, since the evidence for the second can be no stronger than the evidence for the first.
+
+Final conclusion. Therefore, we should not believe that Confucianism, as the classics teach it, is true.
+
+Section 101 point 2. The teaching of Confucius about how to live is not judged by these arguments.
+
+Premise 1. The arguments about Confucianism judge its propositions about the world: about Heaven and about spirits.
+
+Premise 2. A teaching of how to live, such as "What you do not want done to yourself, do not do to others," is not a proposition about the world.
+
+Final conclusion. Therefore, the teaching of Confucius about how to live is not judged by these arguments.
+
+Section 101 point 3. Not believing that Confucianism, as the classics teach it, is true is neither believing nor knowing that it is false.
+
+Premise 1. Not believing a proposition is not the same as believing it is false.
+
+Premise 2. Not believing a proposition is not the same as knowing it is false.
+
+Final conclusion. Therefore, not believing that Confucianism, as the classics teach it, is true is neither believing nor knowing that it is false.
+
+Section 101 point 4. What we should believe about Confucianism, as the classics teach it, would change if the evidence changed.
+
+Premise 1. Our confidence in a proposition about the world should match the strength of the evidence for it.
+
+Premise 2. We should question our beliefs about the world.
+
+Premise 3. That Confucianism, as the classics teach it, is true is a proposition about the world.
+
+Premise 4. If the strength of the evidence for a proposition changes, the confidence that matches it changes.
+
+Final conclusion. Therefore, what we should believe about Confucianism, as the classics teach it, would change if the evidence changed.
+
+Chapter 102. Objections about Confucianism.
+
+Section 102 point 1. A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires.
+
+Premise 1. A reading of Heaven as nature, as Xunzi gives it, holds that Heaven does not give or take away the throne by the conduct of kings: its course "does not survive because of the actions of a Yao; it does not perish because of the actions of a Jie."
+
+Premise 2. That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule.
+
+Final conclusion. Therefore, a reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires.
