@@ -362,7 +362,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 346. 49.8 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
 - [x] 347. 60.1 A feeling that the Book of Mormon is true, after praying about it, is not evidence that it is from God
 - [x] 348. 60.2 The testimony of the witnesses to the plates is not evidence that the Book of Mormon is from God
-- [ ] 349. 60.3 Chiasmus in the Book of Mormon does not show that it is an ancient record
+- [x] 349. 60.3 Chiasmus in the Book of Mormon does not show that it is an ancient record
 - [ ] 350. 60.4 The name Nahom does not show that the Book of Mormon is an ancient record
 - [ ] 351. 60.5 The speed of the dictation of the Book of Mormon does not show that it is from God
 - [ ] 352. 60.6 The prophecy of the Civil War does not show that the Doctrine and Covenants came from knowledge of the future
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 348 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 349 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1735,4 +1735,7 @@ Sections done: 348 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 - Reviewed; no change.
 
 ### 60.2 The testimony of the witnesses to the plates is not evidence that the Book of Mormon is from God
+- Reviewed; no change.
+
+### 60.3 Chiasmus in the Book of Mormon does not show that it is an ancient record
 - Reviewed; no change.
