@@ -724,7 +724,9 @@ A man whose tumor grew in the front of his brain began to have sexual urges towa
 
 If his choices were not subject to brain events, removing a tumor would not change them.
 
-That a soul chooses through the brain, as a hand writes with a pen, is less likely than its negation: a broken pen changes what is written, not what the writer wants to write, while the tumor changed what the man wanted, though he knew it was wrong.
+That a soul chooses through the brain, as a hand writes with a pen, is unlikely.
+
+A broken pen changes what is written, not what the writer wants to write, while the tumor changed what the man wanted, though he knew it was wrong.
 
 That a choice has no cause would make it happen by chance, and what happens by chance is not more the chooser's own.
 
@@ -1008,7 +1010,9 @@ Premise 3. That a thing's existing is something added to what it is, which needs
 
 Existing is not a quality that a thing has in addition to what it is, since a hundred real coins are no more coins than a hundred possible ones.
 
-That a thing's existing needs a cause at every moment, and not only at its start, is less likely than its negation: what nothing acts on goes on as it is, as a body moving at a steady speed goes on moving with nothing moving it.
+That a thing's existing needs a cause at every moment, and not only at its start, is unlikely.
+
+What nothing acts on goes on as it is, as a body moving at a steady speed goes on moving with nothing moving it.
 
 Premise 4. That something exists whose nature is to exist does not show that it is all-good or that it knows anything.
 
@@ -1322,7 +1326,9 @@ If the mind survives the death of the brain, it can work without the brain, and 
 
 If the mind does not survive the death of the brain, damage to the brain must change the mind.
 
-That the brain only receives the mind, as a radio receives a signal, is less likely than its negation: damage to a radio makes noise or silence, and does not make it play another program, while damage to the brain made Gage a different man, and takes away memories that the mind, if it worked without the brain, would keep.
+That the brain only receives the mind, as a radio receives a signal, is unlikely.
+
+Damage to a radio makes noise or silence, and does not make it play another program, while damage to the brain made Gage a different man, and takes away memories that the mind, if it worked without the brain, would keep.
 
 Premise 3. Something is evidence for a proposition's negation when it is less likely if the proposition is true than if it is false.
 

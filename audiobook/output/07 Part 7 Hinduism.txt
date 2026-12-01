@@ -32,7 +32,9 @@ The Chandogya Upanishad states that in the beginning there was only what is, and
 
 It names the other view as what "Others say": "in the beginning there was that only which is not."
 
-That "non-existent" means "not yet defined by form and name," as the translator's gloss has it, is less likely than the plain reading: the gloss is the translator's, and Chandogya 6.2 does not reject a reading of words; it rejects, as what "others say," the view that what is was born of what is not.
+That "non-existent" means "not yet defined by form and name," as the translator's gloss has it, is unlikely.
+
+The gloss is the translator's, and Chandogya 6.2 does not reject a reading of words; it rejects, as what "others say," the view that what is was born of what is not.
 
 Premise 3. The second requires the negation of the first.
 
@@ -40,29 +42,7 @@ Premise 4. A proposition and its negation cannot both be true.
 
 Final conclusion. Therefore, the Upanishads state two propositions about what was in the beginning, one requiring the negation of the other.
 
-Section 64 point 3. The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other.
-
-Premise 1. The Laws of Manu state that injury the Veda prescribes is no injury: "the injury to moving creatures and to those destitute of motion, which the Veda has prescribed for certain occasions, is no injury at all."
-
-Manu states that the Self-existent made animals for the sake of sacrifice, so that killing in sacrifice is not killing.
-
-Premise 2. The Laws of Manu state that injury the Veda prescribes is injury.
-
-The Laws of Manu state that no meat is obtained without injury: "Meat can never be obtained without injury to living creatures."
-
-Meat obtained by a sacrifice the Veda prescribes is obtained by the injury the Veda prescribes.
-
-The meat of a sacrifice the Veda prescribes is meat obtained by an injury that, by the first, is no injury, so the first requires that some meat is obtained without injury.
-
-That "no injury at all" means no injury that brings sin is less likely than the plain reading: both verses use the same word, himsa, with no word for sin, and Buhler held that 5.48 reworks an older verse, kept in the law book of Vasishtha, that ends: the killing for sacrifice is not killing.
-
-Premise 3. The second requires the negation of the first.
-
-Premise 4. A proposition and its negation cannot both be true.
-
-Final conclusion. Therefore, the Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other.
-
-Section 64 point 4. The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other.
+Section 64 point 3. The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other.
 
 Premise 1. The Mahabharata states that the armies at Kurukshetra were eighteen akshauhinis, each of 21,870 chariots, 21,870 elephants, 65,610 horse, and 109,350 foot.
 
@@ -74,7 +54,9 @@ The Mahabharata states that 1,660,020,000 men fell in the battle, and that 24,16
 
 More than 1,660 million men cannot fall from armies of fewer than four million.
 
-That the number of the fallen counts those killed in all the wars of that age is less likely than the plain reading: it is given in answer to the king's question how many fell in the battle, and is set beside the count of those who escaped from it.
+That the number of the fallen counts those killed in all the wars of that age is unlikely.
+
+It is given in answer to the king's question how many fell in the battle, and is set beside the count of those who escaped from it.
 
 Premise 3. The second requires the negation of the first.
 
@@ -82,7 +64,7 @@ Premise 4. A proposition and its negation cannot both be true.
 
 Final conclusion. Therefore, the Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other.
 
-Section 64 point 5. The Hindu scriptures state at least one false proposition.
+Section 64 point 4. The Hindu scriptures state at least one false proposition.
 
 Premise 1. The Hindu scriptures state two propositions that cannot both be true.
 
@@ -92,7 +74,7 @@ Premise 3. A proposition is false when it is not true.
 
 Final conclusion. Therefore, the Hindu scriptures state at least one false proposition.
 
-Section 64 point 6. Checked evidence is stronger than the Hindu scriptures stating a claim about the world.
+Section 64 point 5. Checked evidence is stronger than the Hindu scriptures stating a claim about the world.
 
 Premise 1. The Hindu scriptures state at least one false proposition.
 
@@ -120,7 +102,9 @@ A league, or yojana, is given in Indian texts as from about 8 to about 15 kilome
 
 It is given as one of a series of distances, each in leagues, from the earth to the sun, the moon, the lunar mansions, and the planets.
 
-That the leagues are of a world seen in meditation, and not of the world we see, is less likely than the plain reading: the distances are given to the sun and the moon that rise over the land where we live, and the same Purana gives the sun's course as the cause of our day and night.
+That the leagues are of a world seen in meditation, and not of the world we see, is unlikely.
+
+The distances are given to the sun and the moon that rise over the land where we live, and the same Purana gives the sun's course as the cause of our day and night.
 
 Evidence independent of the Hindu scriptures supports its negation: the sun is about 150 million kilometers from the earth, and the moon about 384,000 kilometers, so that the moon is nearer to the earth than the sun, and not farther.
 
@@ -138,7 +122,9 @@ The Hindu scriptures state that Mount Meru, at the middle of the earth, is "eigh
 
 It gives the depth of Meru below the ground as well as its height, and the same account places Bharata, the land where we live, "north of the ocean, and south of the snowy mountains," in the same world as Meru.
 
-That Meru is a mountain of another plane, and not on the earth we map, is less likely than the plain reading: the same account places Bharata, the land where we live, in the same world as Meru, with the snowy mountains as its northern edge, and measures the lands between them.
+That Meru is a mountain of another plane, and not on the earth we map, is unlikely.
+
+The same account places Bharata, the land where we live, in the same world as Meru, with the snowy mountains as its northern edge, and measures the lands between them.
 
 Evidence independent of the Hindu scriptures supports its negation: the earth has been mapped from orbit, and its highest mountain, Everest, is about 8.8 kilometers high.
 
@@ -154,7 +140,9 @@ The Hindu scriptures state that the lands of the earth are ringed by seas of sal
 
 The series begins with the land where we live, Jambudvipa, and the sea of salt water around it, and goes on outward.
 
-That the seas are of other worlds is less likely than the plain reading: the series begins with the land where we live and the sea of salt water around it, a sea of our world, and goes outward from it in one count, with no sign of passing into another world.
+That the seas are of other worlds is unlikely.
+
+The series begins with the land where we live and the sea of salt water around it, a sea of our world, and goes outward from it in one count, with no sign of passing into another world.
 
 Evidence independent of the Hindu scriptures supports its negation: the seas of the earth are of salt water, and have been sailed and mapped all around the earth.
 
@@ -170,7 +158,9 @@ The Hindu scriptures state that the demon Rahu "to this day, swalloweth Surya an
 
 It is given as the cause of what still happens: from the churning of the ocean "hath arisen a long-standing quarrel between Rahu's head and Surya and Soma."
 
-That Rahu is a name for a shadow, and the story is a figure, is less likely than the plain reading: the Mahabharata tells how Rahu's head came to be cut off as he drank the ambrosia, and gives the quarrel that arose from it as the reason he still swallows the sun and the moon, and Indian astronomers argued against it as a belief that was held.
+That Rahu is a name for a shadow, and the story is a figure, is unlikely.
+
+The Mahabharata tells how Rahu's head came to be cut off as he drank the ambrosia, and gives the quarrel that arose from it as the reason he still swallows the sun and the moon, and Indian astronomers argued against it as a belief that was held.
 
 Evidence independent of the Hindu scriptures supports its negation: an eclipse of the sun is the moon passing between the sun and the earth, and an eclipse of the moon is the earth's shadow falling on the moon, and both are foretold to the second from the motions of the earth and the moon.
 
@@ -186,7 +176,9 @@ The Hindu scriptures state that the gods drink the ambrosia of the moon in the h
 
 It is given as the cause of the waning, through the days of the dark half of the month.
 
-That the drinking is a figure for the waning is less likely than the plain reading: the Purana gives it as the cause of the waning, day by day, and gives the waxing a cause of its own, the sun filling the moon again with a ray, as one cause is set against another.
+That the drinking is a figure for the waning is unlikely.
+
+The Purana gives it as the cause of the waning, day by day, and gives the waxing a cause of its own, the sun filling the moon again with a ray, as one cause is set against another.
 
 Evidence independent of the Hindu scriptures supports its negation: the phases of the moon are the part of its sunlit half that faces the earth, which changes as the moon goes around the earth.
 
@@ -212,7 +204,9 @@ The Mahabharata states the same.
 
 The same law book says when its years are years of the gods, "A year is a day and a night of the gods," and does not say it here.
 
-That the years are not years of the sun is less likely than the plain reading: the same law book says when its years are years of the gods, and does not say it here, and these are the years of men's lives, which are lived in the years of the sun.
+That the years are not years of the sun is unlikely.
+
+The same law book says when its years are years of the gods, and does not say it here, and these are the years of men's lives, which are lived in the years of the sun.
 
 Evidence independent of the Hindu scriptures supports its negation: the longest human life whose dates are recorded is 122 years, and the remains of people from every age show no one who lived longer than people live now.
 
@@ -228,7 +222,9 @@ The Hindu scriptures state that Rama ruled for eleven thousand years.
 
 The Ramayana gives the eleven thousand years in two places, at its opening and at its close.
 
-That the years are years of the gods, or a figure for a long reign, is less likely than the plain reading: years of the gods would make the reign longer, since a year of men is a day and a night of the gods, and the Ramayana gives the eleven thousand years twice, as a count.
+That the years are years of the gods, or a figure for a long reign, is unlikely.
+
+Years of the gods would make the reign longer, since a year of men is a day and a night of the gods, and the Ramayana gives the eleven thousand years twice, as a count.
 
 Evidence independent of the Hindu scriptures supports its negation: the longest human life whose dates are recorded is 122 years, and the remains of people from every age show no one who lived longer than people live now.
 
@@ -246,7 +242,9 @@ Many Hindus hold Lanka to be Sri Lanka, and the bridge to be the shoals called R
 
 It is told day by day, with the length built on each of five days, fourteen, twenty, twenty-one, twenty-two, and twenty-three yojanas, which come to a hundred.
 
-That Lanka lay far out in the sea, and is now lost, is less likely than its negation: the sea south of India is deep ocean apart from Sri Lanka and the small coral islands of the Maldives, and holds no sunken land of a size to bear a kingdom.
+That Lanka lay far out in the sea, and is now lost, is unlikely.
+
+The sea south of India is deep ocean apart from Sri Lanka and the small coral islands of the Maldives, and holds no sunken land of a size to bear a kingdom.
 
 Evidence independent of the Hindu scriptures supports its negation: the shoals between India and Sri Lanka are about 48 kilometers long, and the narrowest sea between the two is about 50 kilometers wide, while a hundred yojanas is from about 800 to about 1,500 kilometers.
 
@@ -262,7 +260,9 @@ The Hindu scriptures state that 1,660,020,000 men fell in the battle of Kurukshe
 
 It is given as a count, to the ten thousand, in answer to the king's question how many fell, with a second count of those who escaped.
 
-That the number is a figure for a great many is less likely than the plain reading: it is given to the ten thousand, 1,660,020,000, with a second count of those who escaped, in answer to a king's question how many fell, and a figure for a great many is not given to its last places.
+That the number is a figure for a great many is unlikely.
+
+It is given to the ten thousand, 1,660,020,000, with a second count of those who escaped, in answer to a king's question how many fell, and a figure for a great many is not given to its last places.
 
 Evidence independent of the Hindu scriptures supports its negation: the whole human population of the world about 1000 BC is estimated at about 50 million, so that more than thirty times the people of the world would have died.
 
@@ -278,7 +278,9 @@ The Hindu scriptures state that the four classes came from the body of Purusha, 
 
 The Laws of Manu state it again as creation, and give it as the reason for the duties of each class: he "assigned separate (duties and) occupations to those who sprang from his mouth, arms, thighs, and feet."
 
-That the hymn is a figure for the order of society, and not an account of where the classes came from, is less likely than the plain reading: the hymn is an account of creation, in which the moon, the sun, the sky, and the earth also come from Purusha's body, and the Laws of Manu read it as creation and ground the duties of the classes on it.
+That the hymn is a figure for the order of society, and not an account of where the classes came from, is unlikely.
+
+The hymn is an account of creation, in which the moon, the sun, the sky, and the earth also come from Purusha's body, and the Laws of Manu read it as creation and ground the duties of the classes on it.
 
 Evidence independent of the Hindu scriptures supports its negation: the genomes of the peoples of India show that their groups formed from the mixing of two ancestral peoples between about 4,200 and 1,900 years ago, after which marriage within each group became the rule.
 
@@ -330,7 +332,9 @@ The evidence for its negation is checked evidence: the ridge is of rock in place
 
 The Hindu scriptures state that the sage Vyasa composed the Mahabharata and taught it to his disciples.
 
-That Vyasa is a name for the line of those who handed it down is less likely than the plain reading: the epic gives Vyasa a birth and a family, the son of Satyavati and the father of Dhritarashtra and Pandu, and tells of him teaching the epic to named disciples, as one man does.
+That Vyasa is a name for the line of those who handed it down is unlikely.
+
+The epic gives Vyasa a birth and a family, the son of Satyavati and the father of Dhritarashtra and Pandu, and tells of him teaching the epic to named disciples, as one man does.
 
 Evidence independent of the Hindu scriptures supports its negation: the Mahabharata was composed and added to over many centuries, from about 400 BC to about AD 400, as the layers of its language and its many versions show.
 
@@ -356,7 +360,9 @@ The Hindu scriptures state that the serpent Shesha bears the earth upon his head
 
 It is given as the cause of earthquakes: "When Ananta, his eyes rolling with intoxication, yawns, then earth, with all her woods, and mountains, and seas, and rivers, trembles."
 
-That Shesha is a figure for what upholds the world is less likely than the plain reading: the Purana gives his yawning as the cause of earthquakes, which gives the serpent a body that moves and shakes what it holds.
+That Shesha is a figure for what upholds the world is unlikely.
+
+The Purana gives his yawning as the cause of earthquakes, which gives the serpent a body that moves and shakes what it holds.
 
 Evidence independent of the Hindu scriptures supports its negation: the earth is held up by no body; it moves in orbit around the sun, and has been seen from space with nothing beneath it.
 
@@ -372,7 +378,9 @@ The Hindu scriptures state that the Ganges flows from the foot of Vishnu, falls 
 
 It names the lands the four rivers flow into, and has the Alakananda flow south into Bharata, the land where we live.
 
-That the account speaks of a heavenly Ganges is less likely than the plain reading: it has one of the four rivers, the Alakananda, flow south into Bharata, the land where we live, where the Alakananda is a river that joins the Ganges in the Himalaya.
+That the account speaks of a heavenly Ganges is unlikely.
+
+It has one of the four rivers, the Alakananda, flow south into Bharata, the land where we live, where the Alakananda is a river that joins the Ganges in the Himalaya.
 
 Evidence independent of the Hindu scriptures supports its negation: the Ganges rises from the Gangotri glacier in the Himalaya, and is fed by snow and rain.
 
@@ -388,7 +396,9 @@ The Hindu scriptures state that a fish warned Manu, "A flood will carry away all
 
 It is given as the start of the people after it: "Through her he generated this race, which is this race of Manu."
 
-That the flood was in one region is less likely than the plain reading: the fish says the flood "will carry away all these creatures," and the account gives Manu, the one survivor, as the father of "this race of Manu," which no flood of one region would make him.
+That the flood was in one region is unlikely.
+
+The fish says the flood "will carry away all these creatures," and the account gives Manu, the one survivor, as the father of "this race of Manu," which no flood of one region would make him.
 
 Evidence independent of the Hindu scriptures supports its negation: no layer of a flood that covered the earth is found, and the peoples of the earth go back unbroken through any time it could be set.
 
@@ -404,7 +414,9 @@ The Hindu scriptures state that the earth is a disc of seven island-continents r
 
 The first of its island-continents is Jambudvipa, with Bharata, the land where we live, in it.
 
-That the disc is a map of the heavens, and not of the earth, is less likely than the plain reading: its first island-continent is Jambudvipa, with Bharata, the land where we live, in it, and the Puranas set the sun and the moon above it at distances of their own.
+That the disc is a map of the heavens, and not of the earth, is unlikely.
+
+Its first island-continent is Jambudvipa, with Bharata, the land where we live, in it, and the Puranas set the sun and the moon above it at distances of their own.
 
 Evidence independent of the Hindu scriptures supports its negation: the earth is a ball about 12,742 kilometers across, and its lands and seas have been mapped.
 
@@ -420,7 +432,9 @@ The Hindu scriptures state that Indra slew Vritra and "let loose to flow the Sev
 
 It is told as a deed, the first of the deeds the hymn declares: "I will declare the manly deeds of Indra, the first that he achieved."
 
-That the hymn is a figure for the coming of the rains is less likely than the plain reading: it declares the slaying of Vritra as a deed, the first that Indra achieved, done by a god to whom the hymns are offered so that he will act for those who offer them.
+That the hymn is a figure for the coming of the rains is unlikely.
+
+It declares the slaying of Vritra as a deed, the first that Indra achieved, done by a god to whom the hymns are offered so that he will act for those who offer them.
 
 Evidence independent of the Hindu scriptures supports its negation: rivers flow from rain and melting snow by the water cycle, and their flow follows the monsoon and the seasons.
 
@@ -460,7 +474,9 @@ The Hindu scriptures state that Drona was born from a pot in which his father's 
 
 It is given as the reason for his name, Drona, "the pot."
 
-That the pot is a figure for a womb is less likely than the plain reading: the epic gives the pot as the reason for his name, Drona, "the pot," and tells that his father's seed was kept in a pot, as in a vessel, not a woman.
+That the pot is a figure for a womb is unlikely.
+
+The epic gives the pot as the reason for his name, Drona, "the pot," and tells that his father's seed was kept in a pot, as in a vessel, not a woman.
 
 Evidence independent of the Hindu scriptures supports its negation: a human child grows only in a womb, and how events usually go is supported by much evidence.
 
@@ -476,7 +492,9 @@ The Hindu scriptures state that Gandhari brought forth "a hard mass of flesh lik
 
 It is told with its measures and times: the mass was divided into a hundred and one parts, and these were kept in pots of clarified butter for two years.
 
-That the pots are a figure for wombs is less likely than the plain reading: the account tells how the mass was divided into a hundred and one parts, set in pots of clarified butter, and kept for two years, which is said of pots, after Gandhari's own womb had borne the mass.
+That the pots are a figure for wombs is unlikely.
+
+The account tells how the mass was divided into a hundred and one parts, set in pots of clarified butter, and kept for two years, which is said of pots, after Gandhari's own womb had borne the mass.
 
 Evidence independent of the Hindu scriptures supports its negation: a mass of flesh cut into parts does not grow into children, and how events usually go is supported by much evidence.
 

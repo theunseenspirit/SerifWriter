@@ -42,7 +42,11 @@ Premise 2. The Digambara scriptures state that Mahavira did not marry.
 
 The Digambara scriptures state that Mahavira refused to marry, and never married.
 
-That each is true in some respect, as the Jain teaching of many-sidedness holds, is less likely than the plain reading: that a man married and that he never married are not true in different respects of the same man.
+Svetambara and Digambara Jains each hold their own scriptures and not the other's, so the two accounts are the traditions of the two branches of Jainism about the same man.
+
+That each is true in some respect, as the Jain teaching of many-sidedness holds, is unlikely.
+
+That a man married and that he never married are not true in different respects of the same man.
 
 Premise 3. The second requires the negation of the first.
 
@@ -108,7 +112,9 @@ The Kalpa Sutra states that a later Tirthankara, Arishtanemi, lived a thousand y
 
 It is given as a sum of counts, of the years he lived as a prince, as a king, and as a monk.
 
-That the years are of another age, unlike the years of the sun, is less likely than the plain reading: a former year is defined as a multiple of years, and the Kalpa Sutra counts the lives of the Tirthankaras in one series, down to Arishtanemi's thousand years and Mahavira's seventy-two.
+That the years are of another age, unlike the years of the sun, is unlikely.
+
+A former year is defined as a multiple of years, and the Kalpa Sutra counts the lives of the Tirthankaras in one series, down to Arishtanemi's thousand years and Mahavira's seventy-two.
 
 Evidence independent of the Jain scriptures supports its negation: the universe is about 13.8 billion years old, and people have existed for about 300,000 years.
 
@@ -119,24 +125,6 @@ The evidence for it is weaker than the evidence for its negation.
 The evidence for it is the Jain scriptures stating it.
 
 The evidence for its negation is checked evidence: the age of the universe is found by several methods that agree.
-
-The Jain scriptures state that water, earth, fire, and wind are bodies of living beings, as "the world of (water-bodies)" that a monk should not harm.
-
-Jacobi notes that Jain monks strain water before use, so that only senseless lives remain in it.
-
-That the lives in water and fire are of a kind that no instrument can find makes their existence a proposition where nothing would be different if it were false.
-
-We should not believe an unfalsifiable proposition.
-
-Evidence independent of the Jain scriptures supports its negation: water that has been boiled or distilled holds no living cells, and fire is the chemical reaction of fuel with oxygen, which does not grow, feed, or pass on genes as living things do.
-
-If it were true, pure water and fire would show the marks of life: cells, growth, and genes.
-
-The evidence for it is weaker than the evidence for its negation.
-
-The evidence for it is the Jain scriptures stating it.
-
-The evidence for its negation is checked evidence: water and flame have been examined by microscopes and chemistry in many laboratories.
 
 Final conclusion. Therefore, the Jain scriptures state at least one proposition about the world that is unlikely.
 
@@ -152,7 +140,9 @@ The Jain scriptures state that Rishabha, the first Tirthankara, "taught, for the
 
 The Jain scriptures place Rishabha uncountable years before Mahavira.
 
-That writing was taught and lost, and found again, is less likely than its negation: the earliest writing grows step by step out of tokens used for counting, as a craft found for the first time would, and writing once taught for the benefit of the people would have left writing behind.
+That writing was taught and lost, and found again, is unlikely.
+
+The earliest writing grows step by step out of tokens used for counting, as a craft found for the first time would, and writing once taught for the benefit of the people would have left writing behind.
 
 Evidence independent of the Jain scriptures supports its negation: writing was first made about 3200 BC in Mesopotamia, and later, on its own, in Egypt, China, and the Americas, and no writing is older.
 
@@ -166,7 +156,9 @@ The evidence for its negation is checked evidence: the oldest writings are dated
 
 The Jain scriptures state that the Kalpa Sutra was composed 84,950 years after the death of Arishtanemi.
 
-That the years are of another reckoning is less likely than the plain reading: the Kalpa Sutra dates itself from the deaths of Mahavira, of Parshva, and of Arishtanemi in the same words, the eightieth year of the tenth century after Mahavira's death among them, which is a count in years of the sun.
+That the years are of another reckoning is unlikely.
+
+The Kalpa Sutra dates itself from the deaths of Mahavira, of Parshva, and of Arishtanemi in the same words, the eightieth year of the tenth century after Mahavira's death among them, which is a count in years of the sun.
 
 Evidence independent of the Jain scriptures supports its negation: there were no towns or kingdoms anywhere 85,000 years ago, when people lived by hunting and gathering, and the oldest towns are about 10,000 years old.
 
@@ -192,7 +184,9 @@ The Jain scriptures state that Jambudvipa, the land of humans, is round and 100,
 
 Bharata, the land where we live, is named as the southernmost region of Jambudvipa, bounded by the Himavat.
 
-That Jambudvipa is a map of another plane is less likely than the plain reading: it places Bharata, the land where we live, at its south, bounded by the Himavat, and the land of humans is where humans live.
+That Jambudvipa is a map of another plane is unlikely.
+
+It places Bharata, the land where we live, at its south, bounded by the Himavat, and the land of humans is where humans live.
 
 Evidence independent of the Jain scriptures supports its negation: the earth is a ball about 12,742 kilometers across, with no mountain at its middle.
 

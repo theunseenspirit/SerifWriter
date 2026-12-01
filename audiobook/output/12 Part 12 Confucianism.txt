@@ -26,7 +26,9 @@ Premise 2. The Doctrine of the Mean states that Confucius talked of spirits: "Th
 
 Both are among the Four Books, which Zhu Xi set as the core of Confucian learning.
 
-That "did not talk" means that he seldom talked of them is less likely than the plain reading: where the Analects has him asked about serving the spirits, he turns the question aside, "While you are not able to serve men, how can you serve their spirits?", and the Doctrine of the Mean has him praise their powers at length.
+That "did not talk" means that he seldom talked of them is unlikely.
+
+Where the Analects has him asked about serving the spirits, he turns the question aside, "While you are not able to serve men, how can you serve their spirits?", and the Doctrine of the Mean has him praise their powers at length.
 
 Premise 3. The second requires the negation of the first.
 
@@ -34,31 +36,11 @@ Premise 4. A proposition and its negation cannot both be true.
 
 Final conclusion. Therefore, the Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other.
 
-Section 97 point 3. The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other.
+Section 97 point 3. The Confucian texts state at least one false proposition.
 
-Premise 1. The Book of Documents states that Heaven acted against the king of Xia because he "was an offender," and that Heaven "gifted (our) king with valour and prudence."
+Premise 1. The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other.
 
-Premise 2. Xunzi states that Heaven did not act against the king of Xia because he was an offender.
-
-Xunzi states that the course of Heaven is constant: "it does not survive because of the actions of a Yao; it does not perish because of the actions of a Jie," and rain after a prayer for rain is no different from rain when no one prays.
-
-Xunzi is one of the three great teachers of early Confucianism, with Confucius and Mencius.
-
-A course that does not change by the conduct of kings did not act against the king of Xia because of his conduct.
-
-The first states that Heaven acts for and against kings by their conduct; the second, that its course does not change by the conduct of kings.
-
-That Heaven gives and takes the throne through the order that good rulers make and bad rulers lose is less likely than the plain reading: the Book of Documents tells Heaven as one who acts on a king for his offense and gifts another with valour, and a course that does not change by the conduct of kings neither acts on a king nor gives gifts.
-
-Premise 3. The second requires the negation of the first.
-
-Premise 4. A proposition and its negation cannot both be true.
-
-Final conclusion. Therefore, the Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other.
-
-Section 97 point 4. The Confucian texts state at least one false proposition.
-
-Premise 1. The Confucian texts state two propositions that cannot both be true.
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -66,7 +48,7 @@ Premise 3. A proposition is false when it is not true.
 
 Final conclusion. Therefore, the Confucian texts state at least one false proposition.
 
-Section 97 point 5. Checked evidence is stronger than the Confucian texts stating a claim about the world.
+Section 97 point 4. Checked evidence is stronger than the Confucian texts stating a claim about the world.
 
 Premise 1. The Confucian texts state at least one false proposition.
 
@@ -80,7 +62,7 @@ Premise 4. If a religious text stating a claim about the world cannot tell us wh
 
 Final conclusion. Therefore, checked evidence is stronger than the Confucian texts stating a claim about the world.
 
-Section 97 point 6. That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable.
+Section 97 point 5. That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable.
 
 Premise 1. Mencius teaches that Heaven does not speak, and that its will is known only from a ruler's conduct and affairs, and from whether the people accept him.
 
@@ -96,7 +78,7 @@ Premise 3. An unfalsifiable proposition is a proposition about the world where n
 
 Final conclusion. Therefore, that Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable.
 
-Section 97 point 7. We should not believe that Heaven gives and takes away the right to rule.
+Section 97 point 6. We should not believe that Heaven gives and takes away the right to rule.
 
 Premise 1. That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable.
 
@@ -105,32 +87,6 @@ Premise 2. We should not believe an unfalsifiable proposition.
 The reply that the teaching makes rulers rule well is about what believing it does, not about whether Heaven gives the right to rule.
 
 Final conclusion. Therefore, we should not believe that Heaven gives and takes away the right to rule.
-
-Chapter 98. The Confucian texts and the evidence.
-
-Section 98 point 1. The Confucian texts state a proposition about what things are made of that is unlikely.
-
-Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
-
-Premise 2. The Confucian texts state at least one proposition about what things are made of for which the evidence for its negation is stronger than the evidence for it.
-
-The Confucian texts state that the elements are five: "The first is water; the second is fire; the third, wood; the fourth, metal; and the fifth, earth."
-
-It gives each with what it does and the taste it makes, as kinds of stuff: water soaks and descends, fire blazes and ascends, and the five make the salt, the bitter, the sour, the acrid, and the sweet.
-
-That the five are phases of change, and not kinds of stuff, is less likely than the plain reading: the Great Plan names them as the things themselves, water, fire, wood, metal, and earth, and gives each its nature, as that metal yields and changes, and the reading of them as phases was made centuries later.
-
-Evidence independent of the Confucian texts supports its negation: matter is made of about ninety chemical elements found in nature, and water, wood, and earth are compounds or mixtures of them, while fire is a chemical reaction.
-
-If it were true, water, wood, and earth could not be split into other substances.
-
-The evidence for it is weaker than the evidence for its negation.
-
-The evidence for it is the Confucian texts stating it.
-
-The evidence for its negation is checked evidence: water is split into hydrogen and oxygen in laboratories every day.
-
-Final conclusion. Therefore, the Confucian texts state a proposition about what things are made of that is unlikely.
 
 Chapter 99. The Confucian texts on kings and the weather.
 
@@ -262,7 +218,7 @@ Chapter 102. Objections about Confucianism.
 
 Section 102 point 1. A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires.
 
-Premise 1. A reading of Heaven as nature, as Xunzi gives it, holds that Heaven does not give or take away the throne by the conduct of kings.
+Premise 1. A reading of Heaven as nature, as Xunzi gives it, holds that Heaven does not give or take away the throne by the conduct of kings: its course "does not survive because of the actions of a Yao; it does not perish because of the actions of a Jie."
 
 Premise 2. That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule.
 

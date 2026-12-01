@@ -84,7 +84,9 @@ The Quran states that they were created in eight days: the earth "in two Days," 
 
 Eight days are not six days.
 
-That the four days include the first two is less likely than the plain reading: the same words count the days of each work, the earth "in two Days" and the seven heavens "in two Days," and the earliest reading of the four as including the two, Ibn Abbas's, is given in answer to a man who asked how such verses can agree.
+That the four days include the first two is unlikely.
+
+The same words count the days of each work, the earth "in two Days" and the seven heavens "in two Days," and the earliest reading of the four as including the two, Ibn Abbas's, is given in answer to a man who asked how such verses can agree.
 
 The second requires the negation of the first.
 
@@ -98,9 +100,13 @@ The Quran states that the earth was spread out, and its water and pasture brough
 
 The water and pasture of the earth are among all that is in the earth.
 
-That "after that" means "moreover," and not later in time, is less likely than the plain reading: the Quran uses ba'da dhalika of what comes later in time, as in "Then, even after that, We pardoned you."
+That "after that" means "moreover," and not later in time, is unlikely.
 
-That thumma in 2, verse 29 joins in the order of telling and not of time, as in "Again, We gave the Scripture unto Moses," is less likely than the plain reading: the Quran tells the same two works elsewhere as steps in time, counted in days, the earth "in two Days" and its sustenance "in four Days," and then "Then turned He to the heaven."
+The Quran uses ba'da dhalika of what comes later in time, as in "Then, even after that, We pardoned you."
+
+That thumma in 2, verse 29 joins in the order of telling and not of time, as in "Again, We gave the Scripture unto Moses," is unlikely.
+
+The Quran tells the same two works elsewhere as steps in time, counted in days, the earth "in two Days" and its sustenance "in four Days," and then "Then turned He to the heaven."
 
 The second requires the negation of the first.
 
@@ -114,7 +120,9 @@ The Quran states that they have no food but filth, and that they eat of the tree
 
 Filth and the fruit of the tree of Zaqqum are not bitter thorn-fruit.
 
-That different people of the fire are given different food is less likely than the plain reading: each verse says "no food save" of the people of the fire as such, those whose faces are downcast on that day, with no group named apart.
+That different people of the fire are given different food is unlikely.
+
+Each verse says "no food save" of the people of the fire as such, those whose faces are downcast on that day, with no group named apart.
 
 The second requires the negation of the first.
 
@@ -128,7 +136,9 @@ The Quran states that the only answer of Lot's people was to say, "Bring Allah's
 
 "Bring Allah's doom upon us" is not "Turn them out of your township."
 
-That they gave each answer at a different time is less likely than the plain reading: each is their answer to Lot's rebuke of their lewdness, in the same words, "the answer of his people was only that they said," and "only" leaves no second answer.
+That they gave each answer at a different time is unlikely.
+
+Each is their answer to Lot's rebuke of their lewdness, in the same words, "the answer of his people was only that they said," and "only" leaves no second answer.
 
 The second requires the negation of the first.
 
@@ -154,11 +164,15 @@ The Quran states that Allah sends astray whom He will, and punishes those He sen
 
 The Quran states that Allah could have guided every soul, and that His word is to fill hell: "If We had so willed, We could have given every soul its guidance, but the word from Me concerning evildoers took effect: that I will fill hell with the jinn and mankind together."
 
-The Quran states that Allah made many for hell: "dhara'na li-jahannama kathiran," "We have brought forth for hell many," of the jinn and of mankind.
+The Quran states that Allah made many for hell: "Already have We urged unto hell many of the jinn and humankind," in Arabic dhara'na li-jahannama kathiran.
+
+Dhara'a is the verb of making living things: Pickthall gives it as "the crops and cattle which He created" and "He it is Who hath sown you broadcast in the earth."
 
 To punish someone for a straying that one caused, and could have prevented, is to make him bear a load that is one's own.
 
-That Allah sends astray only those who first chose to stray is less likely than the plain reading: the Quran states that He brought forth many "for hell," dhara'na li-jahannama, which is said of their making, before any choosing, and that He could have guided every soul and did not.
+That Allah sends astray only those who first chose to stray, as in "So when they went astray Allah sent their hearts astray," is unlikely.
+
+That verse tells of some, and the Quran states that He made many "for hell," dhara'na li-jahannama, which is said of their making, before any choosing, and that He could have guided every soul and did not.
 
 Premise 3. The second requires the negation of the first.
 
@@ -176,9 +190,13 @@ The Quran states that Allah does things so that He may come to know: "only that 
 
 "That We might know" is the Arabic li-na'lama, and "that Allah may know" is li-ya'lama Allahu.
 
+The Quran states it again, with a test that runs until the knowing: "We shall try you till We know those of you who strive hard," hatta na'lama.
+
 To do something so that one may know a thing is to not yet know it.
 
-That "know" here means "make known," or "mark out," is less likely than the plain reading: "make known" is another form of the verb, a'lama, and li-na'lama is the form the Quran uses for knowing, as in "Allah knoweth, ye know not."
+That "know" here means "make known," or "mark out," is unlikely.
+
+"make known" is another form of the verb, a'lama, and li-na'lama is the form the Quran uses for knowing, as in "Allah knoweth, ye know not."
 
 Premise 3. The second requires the negation of the first.
 
@@ -198,6 +216,8 @@ Premise 2. Allah's word that they will not believe is in the past, since it "hat
 
 Premise 3. What is in the past is fixed: no one can now make it not have happened.
 
+That they had the power to act so that Allah's word would never have taken effect does not make the propositions agree: that is a power over what Allah has already said, and the Quran states that no one has it: "There is naught that can change His words."
+
 Premise 4. What Allah says will happen does happen, so if Allah's word is that they will not believe, they will not believe.
 
 Premise 5. If something fixed requires something else, no one can make the second not happen.
@@ -214,31 +234,7 @@ Premise 7. A proposition and its negation cannot both be true.
 
 Final conclusion. Therefore, the Quran states propositions about Allah's decree and people's choices that cannot all be true.
 
-Section 34 point 9. The Quran states two propositions about changing Allah's words, one requiring the negation of the other.
-
-Premise 1. The Quran states that no one can change Allah's words: "There is naught that can change His words," and "There is no changing the Words of Allah."
-
-"Naught that can change" is the Arabic la mubaddila, from the root b-d-l, "to exchange."
-
-Premise 2. The Quran states that Allah's words can be changed.
-
-The Quran states that Allah exchanges one verse for another: "When We put a revelation in place of (another) revelation," and "Nothing of our revelation (even a single verse) do we abrogate or cause be forgotten, but we bring (in place) one better or the like thereof."
-
-"Put in place of" is the Arabic baddalna, from the same root, b-d-l.
-
-To put one revelation in place of another is to change Allah's words.
-
-That "none can change His words" is of creatures, and not of Allah, is less likely than the plain reading: the Quran states it also with no changer named, "There is no changing the Words of Allah," la tabdila, from the same root as baddalna.
-
-That "revelation," aya, in 2, verse 106 and 16, verse 101 is an earlier scripture or a sign, and not a verse of the Quran, is less likely than the plain reading: in 16, verse 101 those who hear of the change answer, "Lo! thou art but inventing," which is said of what Muhammad recited, and the teaching of abrogation, naskh, read these verses as of verses of the Quran from its earliest commentators.
-
-Premise 3. The second requires the negation of the first.
-
-Premise 4. A proposition and its negation cannot both be true.
-
-Final conclusion. Therefore, the Quran states two propositions about changing Allah's words, one requiring the negation of the other.
-
-Section 34 point 10. The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other.
+Section 34 point 9. The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other.
 
 Premise 1. The Quran states that the Torah and the Gospel that the Jews and Christians had in Muhammad's day held Allah's revelation, and should be judged by: "they have the Torah, wherein Allah hath delivered judgment," and "Let the People of the Gospel judge by that which Allah hath revealed therein."
 
@@ -254,9 +250,17 @@ The Gospels the Christians had in Muhammad's day are the Gospels we have, since 
 
 The Gospels we have state that Jesus was crucified: "And they crucified him."
 
-That "the Gospel" is a book given to Jesus and since lost, and not the Gospels the Christians had, is less likely than the plain reading: "Let the People of the Gospel judge by that which Allah hath revealed therein" is to a Gospel that the People of the Gospel then had, since no one can judge by a book he does not have.
+That "the Gospel" is a book given to Jesus and since lost, and not the Gospels the Christians had, is unlikely.
 
-That the passages on the crucifixion are among words that some changed is less likely than the plain reading: the verses on changing words speak of "those who are Jews" and of those "who write the Scripture with their hands," and the Quran tells the People of the Gospel to judge by what Allah revealed "therein," in the Gospel they had.
+"Let the People of the Gospel judge by that which Allah hath revealed therein" is to a Gospel that the People of the Gospel then had, since no one can judge by a book he does not have.
+
+That "Let the People of the Gospel judge" was said to the Christians of Jesus's own day is unlikely.
+
+The Quran says the same of the Jews who came to Muhammad, "How come they unto thee for judgment when they have the Torah, wherein Allah hath delivered judgment," and speaks of "the Torah and the Gospel (which are) with them."
+
+That the passages on the crucifixion are among words that some changed is unlikely.
+
+The verses on changing words speak of "those who are Jews" and of those "who write the Scripture with their hands," and the Quran tells the People of the Gospel to judge by what Allah revealed "therein," in the Gospel they had.
 
 Premise 3. The second requires the negation of the first.
 
@@ -264,7 +268,7 @@ Premise 4. A proposition and its negation cannot both be true.
 
 Final conclusion. Therefore, the Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other.
 
-Section 34 point 11. The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other.
+Section 34 point 10. The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other.
 
 Premise 1. The Quran we have states that Allah keeps the Quran: "Lo! We, even We, reveal the Reminder, and lo! We verily are its Guardian."
 
@@ -284,7 +288,11 @@ Neither verse is in the Quran we have.
 
 A Quran from which verses recited as Quran are missing has not been kept.
 
-That Allah took these verses out of recitation, and kept their rulings, is less likely than the plain reading: Aisha's report places the verse of five sucklings in the Quran as it was recited when Muhammad died, and revelation ended with his death: "This day have I perfected your religion for you."
+That Allah took these verses out of recitation, and kept their rulings, is unlikely.
+
+Aisha's report places the verse of five sucklings in the Quran as it was recited when Muhammad died, and revelation ended with his death: "This day have I perfected your religion for you."
+
+That the Quran itself allows Allah to cause verses to be forgotten, "Nothing of our revelation, do we abrogate or cause be forgotten," and "thou shalt not forget, save that which Allah willeth," does not make the two agree: the verse of five sucklings was still recited as Quran when Muhammad died, after which nothing could be revealed or abrogated, and Umar speaks of the verse of stoning as something Allah revealed and people might later fail to find, not as something Allah had taken back.
 
 Premise 3. The second requires the negation of the first.
 
@@ -292,7 +300,7 @@ Premise 4. A proposition and its negation cannot both be true.
 
 Final conclusion. Therefore, the Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other.
 
-Section 34 point 12. The Quran stating a claim about the world cannot tell us whether the claim is false.
+Section 34 point 11. The Quran stating a claim about the world cannot tell us whether the claim is false.
 
 Premise 1. The Quran states at least one false proposition.
 
@@ -304,7 +312,7 @@ Premise 3. If a religious text states at least one false proposition, and does n
 
 Final conclusion. Therefore, the Quran stating a claim about the world cannot tell us whether the claim is false.
 
-Section 34 point 13. Checked evidence is stronger than the Quran stating a claim about the world.
+Section 34 point 12. Checked evidence is stronger than the Quran stating a claim about the world.
 
 Premise 1. The Quran stating a claim about the world cannot tell us whether the claim is false.
 
@@ -326,7 +334,9 @@ The Quran states that all people come from a single soul and its mate: "Who crea
 
 The hadith Sunni Islam holds sound tell of Adam as one man, with his height: "Allah created Adam, making him 60 cubits tall."
 
-That "a single soul" is a kind, and not one man, is less likely than the plain reading: the verse says that from it was created "its mate," and from "them twain" men and women spread, which is said of two, and the Quran names the first man and his wife: "O Adam! Dwell thou and thy wife in the Garden."
+That "a single soul" is a kind, and not one man, is unlikely.
+
+The verse says that from it was created "its mate," and from "them twain" men and women spread, which is said of two, and the Quran names the first man and his wife: "O Adam! Dwell thou and thy wife in the Garden."
 
 Evidence independent of the Quran supports its negation: the people of the earth descend from a population that was never as small as two.
 
@@ -342,7 +352,9 @@ The Quran states that the first man was made directly from clay: "He created him
 
 The Quran draws a likeness from it, as from a fact: "Lo! the likeness of Jesus with Allah is as the likeness of Adam. He created him of dust."
 
-That this is said of the matter of which man is made, through other kinds, is less likely than the plain reading: the Quran likens it to the making of Jesus with no father, by a word, "Be! and he is," and tells of Iblis refusing to bow to the mortal made "out of potter's clay," as to one man made then.
+That this is said of the matter of which man is made, through other kinds, is unlikely.
+
+The Quran likens it to the making of Jesus with no father, by a word, "Be! and he is," and tells of Iblis refusing to bow to the mortal made "out of potter's clay," as to one man made then.
 
 Evidence independent of the Quran supports its negation: humans descend, with other apes, from earlier animals.
 
@@ -360,7 +372,9 @@ The Quran states that the earth was made before the heaven was fashioned and dec
 
 It is told in order, with a count of days for each work: the earth "in two Days," its sustenance "in four Days," and the seven heavens "in two Days."
 
-That the stars were made first, and only placed in view later, is less likely than the plain reading: the Quran has Allah turn to the heaven "when it was smoke," after the earth, and then ordain "seven heavens" and deck the lowest with lamps, which is the making of the heavens and their lamps, and not their coming into view.
+That the stars were made first, and only placed in view later, is unlikely.
+
+The Quran has Allah turn to the heaven "when it was smoke," after the earth, and then ordain "seven heavens" and deck the lowest with lamps, which is the making of the heavens and their lamps, and not their coming into view.
 
 Evidence independent of the Quran supports its negation: the earth formed about 4.5 billion years ago, and the oldest stars are more than 12 billion years old.
 
@@ -384,7 +398,9 @@ The Quran states that the fluid man is made from issues from between the backbon
 
 It is given as a sign for man to look at: "So let man consider from what he is created."
 
-That it is said of where the testes first form in the embryo is less likely than the plain reading: the verse speaks of the fluid as it "issued," as it comes out, and not of where organs formed before birth, and the fluid that gushes is the fluid of a grown man.
+That it is said of where the testes first form in the embryo is unlikely.
+
+The verse speaks of the fluid as it "issued," as it comes out, and not of where organs formed before birth, and the fluid that gushes is the fluid of a grown man.
 
 That al-sulb is the backbone of the man, and al-tara'ib the ribs of the woman, does not make the two agree: neither the man's backbone nor the woman's ribs is where any fluid of conception is made.
 
@@ -414,9 +430,13 @@ The Quran states that the heavens were raised "without visible supports."
 
 Its first hearers took it as a claim, and asked for it to be shown: "Or thou cause the heaven to fall upon us piecemeal, as thou hast pretended."
 
-That "roof" is said of the air that shields the earth is less likely than the plain reading: the Quran states that the heaven is held back "from falling on the earth," and that it was raised "without visible supports," which is said of a body that could fall and is held up, as its first hearers took it.
+That "roof" is said of the air that shields the earth is unlikely.
 
-That the heaven is the rain, or the stones that fall from the sky, is less likely than the plain reading: the Quran says of the same heaven that Allah "built" it and "raised the height thereof," which is not said of rain or stones.
+The Quran states that the heaven is held back "from falling on the earth," and that it was raised "without visible supports," which is said of a body that could fall and is held up, as its first hearers took it.
+
+That the heaven is the rain, or the stones that fall from the sky, is unlikely.
+
+The Quran says of the same heaven that Allah "built" it and "raised the height thereof," which is not said of rain or stones.
 
 Evidence independent of the Quran supports its negation: the sky is not a body that could fall on the earth: past the air there is space, which spacecraft have crossed to the edge of the sun's reach.
 
@@ -434,7 +454,9 @@ The Quran states that a devil who "snatcheth a fragment" is pursued by "a pierci
 
 The hadith Sunni Islam holds sound give it as what shooting stars are, against what the Arabs had said of them: they "are shot neither at the death of anyone nor on the birth of anyone," and the angels attack with them the jinn who listen.
 
-That devils are struck by meteors that also fall for other causes is less likely than the plain reading: the hadith gives the devils as what shooting stars are shot at, when asked what they are, and names no other cause.
+That devils are struck by meteors that also fall for other causes is unlikely.
+
+The hadith gives the devils as what shooting stars are shot at, when asked what they are, and names no other cause.
 
 Evidence independent of the Quran supports its negation: shooting stars are bits of rock and dust burning up in the air, many of them shed by comets, and they come in showers on the same dates each year, when the earth crosses a comet's path.
 
@@ -456,7 +478,9 @@ The Quran calls the mountains "bulwarks," awtadan, "pegs."
 
 It is given as the reason the mountains were set, in the same terms in three places.
 
-That mountains steady the earth in a way that does not stop earthquakes is less likely than the plain reading: the Quran gives the reason as "that it quake not with you," the shaking of the earth under those who live on it, which is what an earthquake is.
+That mountains steady the earth in a way that does not stop earthquakes is unlikely.
+
+The Quran gives the reason as "that it quake not with you," the shaking of the earth under those who live on it, which is what an earthquake is.
 
 Evidence independent of the Quran supports its negation: the earth shakes most where its great mountains are, since mountains are raised by the same movements of the plates that cause earthquakes.
 
@@ -480,9 +504,11 @@ It is told as a journey to places: he "followed a road" till he "reached the set
 
 The account is given as the answer to a question about a man: "They will ask thee of Dhu'l-Qarneyn. Say: I shall recite unto you a remembrance of him."
 
-Abu Dawud reports from Abu Dharr that Muhammad, as the sun was setting, asked him where it sets, and said: "It sets in a spring of warm water."
+Abu Dawud reports from Abu Dharr that Muhammad, as the sun was setting, asked him where it sets, and said: "It sets in a spring of warm water," and al-Albani graded its chain sound.
 
-That the verse states only how it looked to him is less likely than the plain reading: the sun sets at the edge of the sea for anyone who looks west from a shore, which needs no journey to "the setting-place of the sun," and Muhammad, asked where it sets, said "in a spring of warm water," as of where it is.
+That the verse states only how it looked to him is unlikely.
+
+The sun sets at the edge of the sea for anyone who looks west from a shore, which needs no journey to "the setting-place of the sun," and Muhammad, asked where it sets, said "in a spring of warm water," as of where it is.
 
 Evidence independent of the Quran supports its negation: the sun is about 150 million kilometers away and more than a million times the volume of the earth, and its setting is the earth's turning, so it sets in no place.
 
@@ -508,7 +534,9 @@ The Quran states that Noah lived among his people nine hundred and fifty years: 
 
 It is given as a count, a thousand years less fifty, and it is the count the Bible gives: "All the days of Noah were 950 years."
 
-That the years were shorter years is less likely than the plain reading: the Quran counts them with the two words for a year, sanah and 'am, and the Bible, which gives the same count, gives the flood's month and day within one of the same years: "In the six hundredth year of Noah's life, in the second month, on the seventeenth day."
+That the years were shorter years is unlikely.
+
+The Quran counts them with the two words for a year, sanah and 'am, and the Bible, which gives the same count, gives the flood's month and day within one of the same years: "In the six hundredth year of Noah's life, in the second month, on the seventeenth day."
 
 Evidence independent of the Quran supports its negation: no human life has been shown to last more than about 122 years.
 
@@ -524,7 +552,9 @@ The Quran states that a pair of every kind was loaded on the ark: "Load therein 
 
 It is told as a command and its doing, in two places, in the same terms.
 
-That "every kind" is every kind of the animals Noah kept is less likely than the plain reading: the Quran states that Noah's seed alone survived, "And made his seed the survivors," and so that the flood reached all the people of the earth and the animals among them.
+That "every kind" is every kind of the animals Noah kept is unlikely.
+
+The Quran states that Noah's seed alone survived, "And made his seed the survivors," and so that the flood reached all the people of the earth and the animals among them.
 
 Evidence independent of the Quran supports its negation: the animals of the earth did not come from pairs saved on one boat.
 
@@ -546,27 +576,13 @@ Premise 1. A proposition is unlikely when the evidence for its negation is stron
 
 Premise 2. The Quran states at least one proposition about people and places of the past for which the evidence for its negation is stronger than the evidence for it.
 
-The Quran states that Mary, the mother of Jesus, was the sister of Aaron and the daughter of Imran: "O sister of Aaron!" and "Mary, daughter of 'Imran."
-
-The Bible names Amram as the father of Aaron, Moses, and Miriam, which is Maryam in Arabic.
-
-That Mary had a brother named after Aaron, as Muhammad is reported to have said of such names, is less likely than the plain reading: the Quran gives her both the brother and the father of Miriam, whose name is hers, and the earliest account that names Mary's father, from the 2nd century, names him Joachim.
-
-Evidence independent of the Quran supports its negation: Aaron lived at the Exodus, about 1446 BC by the dates of the Bible, and the mother of Jesus about fourteen centuries later.
-
-If it were true, Mary, the mother of Jesus, would have been born before Aaron died.
-
-The evidence for it is weaker than the evidence for its negation.
-
-The evidence for it is the Quran stating it.
-
-The evidence for its negation is checked evidence: the dates of the Bible, which give Aaron's time, are worked out in 12.1, and the time of Jesus from Roman records.
-
 The Quran states that a Samaritan led the Israelites to make the golden calf while Moses was away: "As-Samiri hath misled them."
 
 "As-Samiri" is the Arabic al-samiri, "the Samaritan."
 
-That "al-Samiri" names a man or a tribe, and not someone from Samaria, is less likely than the plain reading: al-samiri has the form of an Arabic name of origin, as al-Makki names one from Mecca, and the Bible links a golden calf with Samaria, "I have spurned your calf, O Samaria," centuries after Moses.
+That "al-Samiri" names a man or a tribe, and not someone from Samaria, is unlikely.
+
+Al-samiri has the form of an Arabic name of origin, as al-Makki names one from Mecca, and the Bible links a golden calf with Samaria, "I have spurned your calf, O Samaria," centuries after Moses.
 
 Evidence independent of the Quran supports its negation: Samaria was founded by Omri, king of Israel, about 880 BC, more than five centuries after the Exodus by the dates of the Bible, and the Samaritans are named for it.
 
@@ -598,7 +614,9 @@ The Quran states that the people of al-Hijr, Thamud, hewed dwellings out of the 
 
 The hadith Sunni Islam holds sound name the site: Muhammad passed "the land of Thamud called Al-Hijr" and told his men not to enter "the dwelling places" there.
 
-That the dwellings of Thamud were elsewhere at al-Hijr, and are lost, is less likely than the plain reading: the Quran states that they hewed their dwellings "from the hills," and the dwelling places Muhammad told his men not to enter were there to be seen when he passed, as the rock-cut tombs are.
+That the dwellings of Thamud were elsewhere at al-Hijr, and are lost, is unlikely.
+
+The Quran states that they hewed their dwellings "from the hills," and the dwelling places Muhammad told his men not to enter were there to be seen when he passed, as the rock-cut tombs are.
 
 Evidence independent of the Quran supports its negation: the rock-cut buildings of al-Hijr, ancient Hegra, are tombs, not dwellings, carved by the Nabataeans in the 1st century BC and the 1st century AD.
 
@@ -624,7 +642,9 @@ Premise 2. The Quran states at least one proposition about what Jews and Christi
 
 The Quran states that the Jews say Ezra is the son of Allah: "And the Jews say: Ezra is the son of Allah."
 
-That a small group of Jews in Arabia said it is less likely than the plain reading: the verse sets "the Jews say" beside "the Christians say: The Messiah is the son of Allah," which is said of Christians in general, and no report from Arabia or elsewhere names such a group.
+That a small group of Jews in Arabia said it is unlikely.
+
+The verse sets "the Jews say" beside "the Christians say: The Messiah is the son of Allah," which is said of Christians in general, and no report from Arabia or elsewhere names such a group.
 
 Evidence independent of the Quran supports its negation: no Jewish writing, and no other report of what Jews held, calls Ezra the son of God; Jewish writings honor him as a scribe.
 
@@ -638,7 +658,9 @@ The evidence for its negation is checked evidence: the writings of the Jews of a
 
 The Quran states that Christians take Jesus and his mother as two gods besides Allah, and that they say Allah is "the third of three": "Didst thou say unto mankind: Take me and my mother for two gods beside Allah?"
 
-That the Quran speaks of a small sect that worshipped Mary is less likely than the plain reading: the Quran puts the charge to "the People of the Scripture" as a whole, "Say not 'Three,'" and answers it by saying of Jesus and his mother alike that "they both used to eat (earthly) food," as against a doctrine that made both divine.
+That the Quran speaks of a small sect that worshipped Mary is unlikely.
+
+The Quran puts the charge to "the People of the Scripture" as a whole, "Say not 'Three,'" and answers it by saying of Jesus and his mother alike that "they both used to eat (earthly) food," as against a doctrine that made both divine.
 
 Evidence independent of the Quran supports its negation: the creeds of the churches name the three of the Trinity as the Father, the Son, and the Holy Spirit, not Mary.
 
@@ -668,7 +690,9 @@ The Quran states that Jesus was not crucified: "they slew him not nor crucified 
 
 The Quran was given in the 7th century AD, about six hundred years after Jesus's death.
 
-That another man was crucified in his likeness is less likely than its negation: the reports nearest the event give no sign of a substitute, Paul, who met Peter and James the brother of Jesus, preached Jesus crucified, and the first report of a substitute is from the 2nd century, from Basilides, who held that Christ could not suffer.
+That another man was crucified in his likeness is unlikely.
+
+The reports nearest the event give no sign of a substitute, Paul, who met Peter and James the brother of Jesus, preached Jesus crucified, and the first report of a substitute is from the 2nd century, from Basilides, who held that Christ could not suffer.
 
 Evidence independent of the Quran supports its negation: writers of the first and second centuries, who do not depend on each other, report that Jesus was crucified.
 
@@ -688,7 +712,9 @@ The evidence for its negation is checked evidence: a Roman historian, a Jewish h
 
 The Quran states that Jesus spoke as an infant in the cradle, and made birds of clay that came to life: "How can we talk to one who is in the cradle, He spake: Lo! I am the slave of Allah," and "I fashion for you out of clay the likeness of a bird, and I breathe into it and it is a bird."
 
-That these happened and were left out of the earliest accounts is less likely than its negation: John, written so that its readers "may believe," states that the wine at Cana was "the first of his signs," and Mark tells that the people of his own town wondered where he got his powers, as they would not if he had worked wonders as a child.
+That these happened and were left out of the earliest accounts is unlikely.
+
+John, written so that its readers "may believe," states that the wine at Cana was "the first of his signs," and Mark tells that the people of his own town wondered where he got his powers, as they would not if he had worked wonders as a child.
 
 Evidence independent of the Quran supports its negation: the earliest accounts of Jesus record no sign before his ministry, and state that his first sign was at Cana; the clay birds first appear in a gospel of the 2nd century, and the speech in the cradle in a later one, which scholars hold to be legends.
 
@@ -716,7 +742,9 @@ The Quran we have states that Allah keeps the Quran: "Lo! We, even We, reveal th
 
 Muslims commonly hold this to mean that the Quran we have is, letter for letter, the Quran as Muhammad recited it.
 
-That "keeps" means that the Quran is kept from being lost, and not from all change, is less likely than the plain reading: the Quran says of itself that "Falsehood cannot come at it from before it or behind it," and charges others with changing their scripture, "they change words from their context," which it would not set against itself if its own words could change.
+That "keeps" means that the Quran is kept from being lost, and not from all change, is unlikely.
+
+The Quran says of itself that "Falsehood cannot come at it from before it or behind it," and charges others with changing their scripture, "they change words from their context," which it would not set against itself if its own words could change.
 
 Evidence independent of the Quran we have supports its negation: the Quran was recited and written in more than one form after Muhammad, and the forms differ in their words.
 
@@ -725,6 +753,8 @@ The lower text of the Sana'a palimpsest, written before AD 671, differs from the
 The readings of the Quran that Muslims recite differ in their letters, and not only in their vowels.
 
 Uthman had all copies but his own burnt.
+
+That the forms that differed were among the seven ways in which the Quran was revealed does not make the two agree: on that reading, revealed forms of it were burnt at Uthman's order, and their words are now known only in part, which is not their being kept.
 
 If it were true, no early copy of the Quran would differ from the Quran we have in its words.
 
@@ -782,7 +812,9 @@ It is told as an event at a place, with its cause: "the township that was by the
 
 The hadith Sunni Islam holds sound state that Allah gave no offspring to those he turned into apes and swine, and that apes and swine were there before them.
 
-That the apes are a figure for their shame is less likely than the plain reading: the hadith states that those turned into apes and swine left no offspring, and that apes and swine were there before them, which is said of animals, and the Quran makes the punishment "an example to their own and to succeeding generations."
+That the apes are a figure for their shame is unlikely.
+
+The hadith states that those turned into apes and swine left no offspring, and that apes and swine were there before them, which is said of animals, and the Quran makes the punishment "an example to their own and to succeeding generations."
 
 Evidence independent of the Quran supports its negation: apes and humans have been separate lines for millions of years, and the genomes of living apes show no descent from people of the last few thousand years.
 
@@ -844,7 +876,9 @@ The same story is told in a Syriac legend of Alexander from about AD 630.
 
 The hadith Sunni Islam holds sound state that the wall stood in Muhammad's day, with a hole in it: "An opening has been made in the wall of Gog and Magog like this."
 
-That the wall is hidden, or lies where no one has searched, is less likely than its negation: the whole earth has been mapped from orbit, and every people on it is known and in reach of the others, so that no people is shut off behind any wall.
+That the wall is hidden, or lies where no one has searched, is unlikely.
+
+The whole earth has been mapped from orbit, and every people on it is known and in reach of the others, so that no people is shut off behind any wall.
 
 Evidence independent of the Quran supports its negation: the earth has been mapped from orbit, and no wall of iron and copper shuts off any people between two mountains.
 
@@ -880,7 +914,9 @@ The hadith Sunni Islam holds sound tell of Muhammad going up through the seven h
 
 It is given as the reason for another event: the lamps are made "missiles for the devils."
 
-That the heavens are not places in space is less likely than the plain reading: the hadith tells of Muhammad going up through them one after another, with a gate at each, and the Quran makes the lamps of the lowest heaven missiles for devils who climb to listen, which is said of places reached by going up.
+That the heavens are not places in space is unlikely.
+
+The hadith tells of Muhammad going up through them one after another, with a gate at each, and the Quran makes the lamps of the lowest heaven missiles for devils who climb to listen, which is said of places reached by going up.
 
 Evidence independent of the Quran supports its negation: the stars are suns at distances from about 4 to billions of light years, far beyond the moon and the planets, and not in a lowest layer.
 
@@ -906,9 +942,13 @@ The hadith Sunni Islam holds sound state that Muhammad died at sixty-five: Ibn A
 
 40 plus 13 plus 10 equals 63, and 40 plus 15 plus 10 equals 65.
 
+Muslim's collection gives the fifteen years again, from Ibn Abbas: fifteen years in Mecca and ten in Medina.
+
 A man dies at one age.
 
-That sixty-five counts the year of his birth and the year of his death as whole years is less likely than the plain reading: the two counts, both from Ibn Abbas, differ in the years in Mecca, thirteen and fifteen, and not in how the ends are counted, and the one who asked had asked because people "differed" about it.
+That sixty-five counts the year of his birth and the year of his death as whole years is unlikely.
+
+The two counts, both from Ibn Abbas, differ in the years in Mecca, thirteen and fifteen, and not in how the ends are counted.
 
 Premise 3. The second requires the negation of the first.
 
@@ -942,7 +982,9 @@ The Quran states that "the sun runneth on unto a resting-place for him."
 
 It is given in answer to a question about where the sun goes, asked at sunset, and as the reason for a sign of the Hour, when the sun "will be ordered to return whence it has come and so it will rise in the west."
 
-That this is said of the sun's obedience, and not of a place it goes, is less likely than the plain reading: the hadith says that it "goes (that is travels)" until it is beneath the Throne, answers a question about where it goes, and says that at the end it will be told to return "whence it has come," which are said of a place.
+That this is said of the sun's obedience, and not of a place it goes, is unlikely.
+
+The hadith says that it "goes (that is travels)" until it is beneath the Throne, answers a question about where it goes, and says that at the end it will be told to return "whence it has come," which are said of a place.
 
 Evidence independent of the sound hadith supports its negation: the sun does not go anywhere at sunset: it shines on half the earth at every moment, and is setting somewhere at every moment, as the earth turns.
 
@@ -958,7 +1000,9 @@ The sound hadith state that the heat of summer and the cold of winter come from 
 
 It is given as the reason for a practice: "In very hot weather delay the Zuhr prayer till it becomes (a bit) cooler because the severity of heat is from the raging of the Hell-fire."
 
-That this is said as a likeness, and not as a cause, is less likely than the plain reading: the hadith states that "this is the reason for the severe heat," and gives it as the reason for delaying a prayer, which a likeness would not be.
+That this is said as a likeness, and not as a cause, is unlikely.
+
+The hadith states that "this is the reason for the severe heat," and gives it as the reason for delaying a prayer, which a likeness would not be.
 
 Evidence independent of the sound hadith supports its negation: summer and winter come from the tilt of the earth's axis, so that it is summer in the north when it is winter in the south.
 
@@ -990,7 +1034,9 @@ The sound hadith state that black cumin heals every disease except death: "There
 
 It is given as the reason for a practice: a sick man was treated with black cumin, dropped into his nose, on the strength of it.
 
-That "healing for all diseases" means some benefit in many is less likely than the plain reading: the hadith makes one exception, "except death," which would not be needed if it meant only many, and a sick man was treated with it on its strength.
+That "healing for all diseases" means some benefit in many is unlikely.
+
+The hadith makes one exception, "except death," which would not be needed if it meant only many, and a sick man was treated with it on its strength.
 
 Evidence independent of the sound hadith supports its negation: some diseases are not healed by black cumin or by anything yet known, such as rabies once its signs appear, which is almost always fatal.
 
@@ -1110,7 +1156,9 @@ The stories of the Quran were told by Jews and Christians in Arabia, and the Qur
 
 Premise 4. That Muhammad could not write has not been shown: the hadith Sunni Islam holds sound report that he "took the document and wrote."
 
-That he wrote by a miracle, or that "wrote" means that he had it written, is less likely than the plain reading: the report tells that he took the document himself, when Ali would not erase his title, and wrote, which it tells as done by his own hand.
+That he wrote by a miracle, or that "wrote" means that he had it written, is unlikely.
+
+The report tells that he took the document himself, when Ali would not erase his title, and wrote, which it tells as done by his own hand.
 
 Final conclusion. Therefore, the argument from the unlettered prophet does not show that the Quran is from Allah.
 

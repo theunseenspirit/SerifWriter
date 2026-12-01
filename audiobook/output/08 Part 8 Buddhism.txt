@@ -20,25 +20,7 @@ Premise 3. If a religion is true, then what it requires is true.
 
 Final conclusion. Therefore, that Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true.
 
-Section 72 point 2. The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other.
-
-Premise 1. The Buddhist scriptures state that some feelings come from causes other than past deeds: "some feelings stem from bile disorders," and those who hold that "everything an individual person experiences is because of past deeds" go "beyond what is generally deemed to be true."
-
-Premise 2. The Buddhist scriptures state that feelings from disorders of the body come from past deeds.
-
-The Buddhist scriptures state that being sickly is the fruit of past deeds: one who hurts living creatures, if reborn as a human, is "sickly," and "It is deeds that divide beings into inferior and superior."
-
-The pains of a sickly person are feelings from bile and other disorders of the body.
-
-That past deeds give the sickly body, and the body gives the feelings, is less likely than the plain reading: the discourse counts the result of past deeds as one cause of feeling among eight, apart from bile and the others, and says that those who hold all feeling to come from past deeds go beyond what is known.
-
-Premise 3. The second requires the negation of the first.
-
-Premise 4. A proposition and its negation cannot both be true.
-
-Final conclusion. Therefore, the Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other.
-
-Section 72 point 3. The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other.
+Section 72 point 2. The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other.
 
 Premise 1. The early discourses state that the Buddha was unawakened until he left home and sought awakening at Uruvela: "before my awakening—when I was still unawakened," he sought, and found, "that which is free of rebirth."
 
@@ -50,7 +32,9 @@ Mahayana Buddhists hold both the early discourses and the Lotus Sutra as scriptu
 
 Many hundred thousand myriads of kotis of Aeons ago is before he left home.
 
-That the leaving of home and the seeking at Uruvela were shown as a skillful means is less likely than the plain reading: "When I was still unawakened" is said by the Buddha of himself, as what was so, and on that reading what he said of himself was not so.
+That the leaving of home and the seeking at Uruvela were shown as a skillful means is unlikely.
+
+"When I was still unawakened" is said by the Buddha of himself, as what was so, and on that reading what he said of himself was not so.
 
 Premise 3. The second requires the negation of the first.
 
@@ -58,9 +42,11 @@ Premise 4. A proposition and its negation cannot both be true.
 
 Final conclusion. Therefore, the Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other.
 
-Section 72 point 4. The Buddhist scriptures state at least one false proposition.
+Section 72 point 3. The Buddhist scriptures state at least one false proposition.
 
-Premise 1. The Buddhist scriptures state two propositions that cannot both be true.
+Premise 1. The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other.
+
+A proposition and its negation cannot both be true.
 
 Premise 2. If two propositions cannot both be true, at least one of them is not true.
 
@@ -68,7 +54,7 @@ Premise 3. A proposition is false when it is not true.
 
 Final conclusion. Therefore, the Buddhist scriptures state at least one false proposition.
 
-Section 72 point 5. Checked evidence is stronger than the Buddhist scriptures stating a claim about the world.
+Section 72 point 4. Checked evidence is stronger than the Buddhist scriptures stating a claim about the world.
 
 Premise 1. The Buddhist scriptures state at least one false proposition.
 
@@ -94,7 +80,9 @@ The Buddhist scriptures state that Sineru, the king of mountains, is "84,000 lea
 
 Its measure is given as a premise of the teaching: even a mountain so great burns when the seventh sun arises, and so all conditions are impermanent.
 
-That Sineru is a mountain of another world, and not on the earth we map, is less likely than the plain reading: the same discourse tells of this great earth and Sineru burning together when the seventh sun arises, as parts of one world.
+That Sineru is a mountain of another world, and not on the earth we map, is unlikely.
+
+The same discourse tells of this great earth and Sineru burning together when the seventh sun arises, as parts of one world.
 
 Evidence independent of the Buddhist scriptures supports its negation: the earth has been mapped from orbit, and its highest mountain, Everest, is about 8.8 kilometers high.
 
@@ -130,7 +118,9 @@ It is told as what happens each time the world, after a long time, contracts and
 
 The discourse marks its likenesses with "just as," as when the earth's savour is likened to the skin on cooling milk, and tells the rest as what happened.
 
-That the discourse is a parable against the pride of the brahmins, and not an account of the sun and the moon, is less likely than the plain reading: its answer to the brahmins is an account of how the world and the classes came to be, which it marks off from its likenesses, and Buddhaghosa and Vasubandhu set it out as the history of the world.
+That the discourse is a parable against the pride of the brahmins, and not an account of the sun and the moon, is unlikely.
+
+Its answer to the brahmins is an account of how the world and the classes came to be, which it marks off from its likenesses, and Buddhaghosa and Vasubandhu set it out as the history of the world.
 
 Evidence independent of the Buddhist scriptures supports its negation: the sun formed about 4.6 billion years ago, before the earth, and the moon soon after the earth, hundreds of millions of years before there was life on it.
 
@@ -154,7 +144,9 @@ The Buddhist scriptures state that "for Vipassī, the lifespan was 80,000 years.
 
 It is told in a list of the past Buddhas, each with his clan, his city, his chief disciples, and his lifespan.
 
-That the years of past ages were not years of the sun is less likely than the plain reading: the discourse gives, in the same list, the lifespan of the Buddha's own time, about a hundred years, which is in years of the sun, and gives no sign that the word changes its sense along the list.
+That the years of past ages were not years of the sun is unlikely.
+
+The discourse gives, in the same list, the lifespan of the Buddha's own time, about a hundred years, which is in years of the sun, and gives no sign that the word changes its sense along the list.
 
 Evidence independent of the Buddhist scriptures supports its negation: people have existed for about 300,000 years, and in all that time no one whose remains or records are known lived beyond about 122 years.
 
@@ -170,7 +162,9 @@ The Buddhist scriptures state that lifespans were once 80,000 years and fell as 
 
 It is told as the result of deeds, each fall in lifespan following a new wrong, and the length at each step is counted.
 
-That the fall happens over spans of time longer than recorded history is less likely than the plain reading: the discourse tells each fall as one from parents to their children, the children of those who lived 80,000 years living 40,000, and so as a change seen within a generation.
+That the fall happens over spans of time longer than recorded history is unlikely.
+
+The discourse tells each fall as one from parents to their children, the children of those who lived 80,000 years living 40,000, and so as a change seen within a generation.
 
 Evidence independent of the Buddhist scriptures supports its negation: lifespans have grown longer over recorded history, and the expected length of life has risen in nearly every country since 1800.
 
@@ -188,7 +182,9 @@ It is given with a count and a cause: had women not gone forth, the true teachin
 
 Buddhaghosa read the five hundred years as the first of five periods of a thousand years.
 
-That "the true teaching" means a purer teaching that did end after five hundred years is less likely than the plain reading: the discourse sets the five hundred years against the thousand that the same teaching would have lasted without the nuns, and Buddhaghosa's reading, which stretches it to five thousand years, was made when more than five hundred years had passed.
+That "the true teaching" means a purer teaching that did end after five hundred years is unlikely.
+
+The discourse sets the five hundred years against the thousand that the same teaching would have lasted without the nuns, and Buddhaghosa's reading, which stretches it to five thousand years, was made when more than five hundred years had passed.
 
 Evidence independent of the Buddhist scriptures supports its negation: the Buddha's teaching, with orders of monks and nuns, has been taught for about 2,400 years since his death.
 
@@ -226,7 +222,9 @@ The evidence for its negation is checked evidence: the growth of infants has bee
 
 The Buddhist scriptures state that the Lotus Sutra was spoken by the Buddha himself, on the Vulture Peak at Rajagriha.
 
-That the Buddha spoke it, and it was kept hidden until later, is less likely than its negation: it was taught as the Buddha's words in the centuries when it was composed, in their language and their teaching, and its own story of five thousand hearers walking out before it was spoken explains why the older collections lack it, as a later writer would.
+That the Buddha spoke it, and it was kept hidden until later, is unlikely.
+
+It was taught as the Buddha's words in the centuries when it was composed, in their language and their teaching, and its own story of five thousand hearers walking out before it was spoken explains why the older collections lack it, as a later writer would.
 
 Evidence independent of the Buddhist scriptures supports its negation: the Lotus Sutra was composed in stages from about the 1st century BC to the 2nd century AD, centuries after the Buddha's death.
 
@@ -252,7 +250,9 @@ The Buddhist scriptures state that in the early world "ripe untilled rice appear
 
 It is told in the same account as the appearing of the sun and the moon, as what happened next.
 
-That the discourse is a parable against the pride of the brahmins is less likely than the plain reading: it tells of the rice in the same account as the appearing of the sun and the moon, as what happened next, and its readers set that account out as the history of the world.
+That the discourse is a parable against the pride of the brahmins is unlikely.
+
+It tells of the rice in the same account as the appearing of the sun and the moon, as what happened next, and its readers set that account out as the history of the world.
 
 Evidence independent of the Buddhist scriptures supports its negation: rice was made a crop from wild grasses, which have husks, by people who farmed it in China from about 9,000 years ago.
 
@@ -268,7 +268,9 @@ The Buddhist scriptures state that the first beings had no sex, and that as they
 
 It is given as the reason for a custom: when the sexes appeared, those who saw others couple threw dirt at them, and so, the discourse says, people still throw dirt at a bride as she is led away.
 
-That the discourse speaks of beings of another world is less likely than the plain reading: it gives the appearing of the sexes as the reason for a custom of this world, the throwing of dirt at a bride, and its account ends in the classes of people the Buddha's hearers knew.
+That the discourse speaks of beings of another world is unlikely.
+
+It gives the appearing of the sexes as the reason for a custom of this world, the throwing of dirt at a bride, and its account ends in the classes of people the Buddha's hearers knew.
 
 Evidence independent of the Buddhist scriptures supports its negation: sex arose in living things more than a billion years ago, long before there were humans, and the ancestors of humans were male and female.
 
@@ -294,7 +296,9 @@ The Buddhist scriptures state that monks with psychic powers go "unobstructed th
 
 It is given as the reason for a rule: after Pindola rose into the air to take down a bowl hung on a pole, the Buddha forbade monks to show such powers to lay people.
 
-That the powers are of a mind in meditation, and not of the body, is less likely than the plain reading: the rule against showing them was given after Pindola rose into the air before lay people to take down a bowl, which they saw, as no one sees a mind in meditation.
+That the powers are of a mind in meditation, and not of the body, is unlikely.
+
+The rule against showing them was given after Pindola rose into the air before lay people to take down a bowl, which they saw, as no one sees a mind in meditation.
 
 Evidence independent of the Buddhist scriptures supports its negation: no one has been shown under test to pass through walls or walk on water, and a prize of a million dollars offered for any such power was never won.
 
@@ -310,7 +314,9 @@ The Buddhist scriptures state that at the birth of the one intent on awakening "
 
 It is told among other events of the birth, with a light by which beings in the dark spaces between worlds see one another.
 
-That the shaking is a figure for the greatness of the event is less likely than the plain reading: it is told among the other events of the birth, and the discourses give the birth of a Buddha as a cause of a great earthquake, beside the wind that stirs the waters under the earth.
+That the shaking is a figure for the greatness of the event is unlikely.
+
+It is told among the other events of the birth, and the discourses give the birth of a Buddha as a cause of a great earthquake, beside the wind that stirs the waters under the earth.
 
 Evidence independent of the Buddhist scriptures supports its negation: earthquakes come from the slip of faults, and shake one region and not the whole earth, still less a thousand worlds.
 
@@ -326,7 +332,9 @@ The Buddhist scriptures state that a world system holds "a thousand moons, a tho
 
 It is given in answer to Ananda's question how far the Buddha's voice can reach, as the measure of that reach.
 
-That the system is of other planes, and not of space, is less likely than the plain reading: each world in it is a world like ours, with its own sun and moon and its own Jambudipa, the land where we live, and ours is one of them.
+That the system is of other planes, and not of space, is unlikely.
+
+Each world in it is a world like ours, with its own sun and moon and its own Jambudipa, the land where we live, and ours is one of them.
 
 Evidence independent of the Buddhist scriptures supports its negation: the sun does not go around a mountain; the earth turns, and goes around the sun.
 
@@ -342,7 +350,9 @@ The Buddhist scriptures state that people will come to live 80,000 years, when "
 
 It is told with a place on the earth we know: Benares will then be the royal city of Ketumati.
 
-That the years are of another reckoning is less likely than the plain reading: the discourse counts up to them from lives of ten years, doubling with each generation that does good, in the same years throughout, and sets the time at Benares.
+That the years are of another reckoning is unlikely.
+
+The discourse counts up to them from lives of ten years, doubling with each generation that does good, in the same years throughout, and sets the time at Benares.
 
 Evidence independent of the Buddhist scriptures supports its negation: the human body ages and dies within about 122 years, and studies of the oldest people find a limit to human life near that age.
 
