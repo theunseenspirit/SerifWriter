@@ -367,7 +367,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 351. 60.5 The speed of the dictation of the Book of Mormon does not show that it is from God
 - [x] 352. 60.6 The prophecy of the Civil War does not show that the Doctrine and Covenants came from knowledge of the future
 - [x] 353. 60.7 The place called Bountiful does not show that the Book of Mormon is an ancient record
-- [ ] 354. 60.8 Wordprints do not show that the Book of Mormon had many ancient authors
+- [x] 354. 60.8 Wordprints do not show that the Book of Mormon had many ancient authors
 - [ ] 355. 60.9 Hebraisms do not show that the Book of Mormon was translated from an ancient record
 - [ ] 356. 60.10 The common arguments for the religion of the Latter-day Saints do not show that it is true, even together
 - [ ] 357. 61.1 That the religion of the Latter-day Saints is true is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 353 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 354 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1750,4 +1750,7 @@ Sections done: 353 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 - P3.2 quoted "war shall be poured out upon all nations" from 87:3; the words are "war will be poured out upon all nations," in 87:2. Quotation and citation corrected (87:2–3).
 
 ### 60.7 The place called Bountiful does not show that the Book of Mormon is an ancient record
+- Reviewed; no change.
+
+### 60.8 Wordprints do not show that the Book of Mormon had many ancient authors
 - Reviewed; no change.
