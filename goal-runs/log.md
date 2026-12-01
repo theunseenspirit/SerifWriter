@@ -476,7 +476,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 460. 95.5 What we should believe about Daoism, as its religious schools hold it, would change if the evidence changed
 - [x] 461. 96.1 That the Dao cannot be put into words does not exempt what the Daodejing states about it from evidence
 - [x] 462. 96.2 A reading of immortality as a figure for a calm mind does not hold what Daoism, as its religious schools hold it, requires
-- [ ] 463. 97.1 That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule
+- [x] 463. 97.1 That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule
 - [ ] 464. 97.3 The Confucian texts state at least one false proposition
 - [ ] 465. 97.4 Checked evidence is stronger than the Confucian texts stating a claim about the world
 - [ ] 466. 97.5 That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 463 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 464 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2080,4 +2080,7 @@ Sections done: 463 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - Reviewed; no change.
 
 ### 96.2 A reading of immortality as a figure for a calm mind does not hold what Daoism, as its religious schools hold it, requires
+- Reviewed; no change.
+
+### 97.1 That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule
 - Reviewed; no change.
