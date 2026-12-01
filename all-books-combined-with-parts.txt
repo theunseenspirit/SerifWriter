@@ -1224,8 +1224,7 @@ C: Therefore, the argument from free will does not show that God exists. (P1, P2
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
 P2: The argument from perfect justice is that justice in this world is imperfect, that this goes against our sense of justice, and so that there is a realm of perfect justice with a perfect judge, who is God. (Kant 1788; Goldstein 2010)
 P3: That what goes against our sense of justice cannot be so has not been shown.
-    P3.1: That we want justice to be done does not make it done. (P3.1.1)
-        P3.1.1: The comfort of believing is not evidence. (1.10)
+    P3.1: That we want justice to be done does not make it done.
     P3.2: That many wrongs go unpunished in this world is what would be expected if no God gives justice in this world.
     P3.3: Infants of nineteen and twenty-one months look longer when goods are shared unequally between two, or when one who did no work is rewarded like one who did. (Sloane, Baillargeon, and Premack 2012)
     P3.4: That people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it. (3.3)

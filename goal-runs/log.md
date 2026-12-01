@@ -213,7 +213,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 197. 4.24 The will to believe does not show that God exists
 - [x] 198. 4.25 Pascal's wager is not evidence that God exists
 - [x] 199. 4.26 That a creator exists would not be evidence for one religion that claims a creator over another
-- [ ] 200. 4.27 The argument from cosmic coincidences does not show that God exists
+- [x] 200. 4.27 The argument from cosmic coincidences does not show that God exists
 - [ ] 201. 4.28 The argument from personal coincidences does not show that God exists
 - [ ] 202. 4.29 The argument from the improbable self does not show that God exists
 - [ ] 203. 4.30 The argument from altruism does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 199 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 200 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1288,3 +1288,6 @@ Sections done: 199 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 4.26 That a creator exists would not be evidence for one religion that claims a creator over another
 - Before: titled "That a creator exists would not be evidence that a religion is true," and argued it from creator-religions alone, though a creator's existence would count against religions that hold there is none (as Jainism does), and so would be evidence for the creator-religions as a group. After: the section claims only what its premises show, that a creator's existence does not favor one religion that claims a creator over another (new title, C1, C2, C, and P1.1); the two sections that cite it (30.20, P4; 46.18, P4) now quote the new title word for word, and use it only for that point.
+
+### 4.27 The argument from cosmic coincidences does not show that God exists
+- Reviewed; no change.
