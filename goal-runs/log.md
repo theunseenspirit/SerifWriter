@@ -37,8 +37,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 27. 49.3 The scriptures of the Latter-day Saints state two propositions about the many wives of David and Solomon, one requiring the negation of the other
 - [x] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
 - [x] 29. 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
-- [ ] 30. 49.6 The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
-- [ ] 31. 49.7 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
+- [x] 30. 49.6-removed The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
+- [ ] 31. 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
 - [ ] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
 - [ ] 33. 64.3 The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
 - [ ] 34. 64.4 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
@@ -358,8 +358,8 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 342. 48.5 That those who study the history of the Quran are not all Muslims does not change whether what they find is true
 - [ ] 343. 49.1 That the religion of the Latter-day Saints is true requires that the Book of Mormon is a true record of peoples who lived in the Americas
 - [ ] 344. 49.2 The Book of Mormon we have cannot tell us which of its readings are original
-- [ ] 345. 49.8 The scriptures of the Latter-day Saints state at least one false proposition
-- [ ] 346. 49.9 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
+- [ ] 345. 49.7 The scriptures of the Latter-day Saints state at least one false proposition
+- [ ] 346. 49.8 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
 - [ ] 347. 60.1 A feeling that the Book of Mormon is true, after praying about it, is not evidence that it is from God
 - [ ] 348. 60.2 The testimony of the witnesses to the plates is not evidence that the Book of Mormon is from God
 - [ ] 349. 60.3 Chiasmus in the Book of Mormon does not show that it is an ancient record
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 29 of 500. Cases removed: 14. Cases added: 0. Sources added: 37.
+Sections done: 30 of 500. Cases removed: 15. Cases added: 0. Sources added: 37.
 
 ## Open questions
 
@@ -692,3 +692,8 @@ Sections done: 29 of 500. Cases removed: 14. Cases added: 0. Sources added: 37.
 - After: new P1.2 adds Mosiah 15:5, "The flesh becoming subject to the Spirit, or the Son to the Father, being one God," which states the same again (wording confirmed). Latter-day Saint commentary reads the passage as the plain reading does, one being who is both Father and Son (Scripture Central's gloss on Mosiah 15).
 - Kept, and added to the open questions: the Latter-day Saint reply that "the Father" in Mosiah 15 is a title of Christ, not the Father of Doctrine and Covenants 130:22, has support in the Book of Mormon itself, where Jesus prays to the Father (3 Nephi 19). The case should be weighed again against that reading.
 - Sources added: Mosiah 15:5 (1).
+
+### 49.6 (old numbering) The scriptures of the Latter-day Saints state two propositions about whom the Lord denies: section removed
+- Before: "he denieth none that come unto him, black and white" (2 Nephi 26:33) against the priesthood restriction ended in 1978 (Official Declaration 2).
+- Removed, with the reason: the second proposition was that the Doctrine and Covenants states the Lord denied some who came to him, but Official Declaration 2 does not state that the restriction was the Lord's; the Church's own account traces it to its leaders' practice from 1852, and the Church cites 2 Nephi 26:33 for the declaration itself. Black members were baptized throughout, and 2 Nephi 26 is an invitation to come to salvation. The reading on which the two do not meet is better supported.
+- Renumbered: 49.7–49.9 are now 49.6–49.8, and the "any one of" list in the new 49.7 was rebuilt (49.3, 49.4, 49.5, 49.6); every citation of 49.8 and 49.9 across chapters 50–58 updated.

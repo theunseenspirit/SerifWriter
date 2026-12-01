@@ -4765,18 +4765,7 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 49.6 The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
-P1: The Book of Mormon states that the Lord denies none who come to him: "he denieth none that come unto him, black and white, bond and free, male and female ... and all are alike unto God." (2 Nephi 26:33)
-P2: The Doctrine and Covenants states that the Lord denied some who came to him. (P2.1, P2.2)
-    P2.1: The Doctrine and Covenants states that only in 1978 did the day come when "every faithful, worthy man in the Church may receive the holy priesthood." (Doctrine and Covenants, Official Declaration 2)
-        P2.1.1: The Church states that from 1852 men of black African descent were not ordained to the priesthood. (Gospel Topics, "Race and the Priesthood")
-    P2.2: To keep men who come to him from the priesthood is to deny them.
-        P2.2.1: That to be kept from the priesthood is not to be denied in coming unto him is less likely than the plain reading: the same verse says why none are denied, "all are alike unto God," and men kept from the priesthood for their descent are not held alike. (2 Nephi 26:33; 7.2)
-P3: The second requires the negation of the first.
-P4: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, the scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other. (P1, P2, P3, P4)
-
-### 49.7 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
+### 49.6 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
 P1: The Pearl of Great Price states that before his first vision Joseph Smith did not think that all the churches were wrong: "(for at this time it had never entered into my heart that all were wrong)." (Joseph Smith—History 1:18)
 P2: Joseph Smith's history of 1832, in his own hand, states that before his first vision he thought that all the churches were wrong. (P2.1, P2.2)
     P2.1: Joseph Smith's history of 1832, in his own hand, states that before his first vision he had found from the scriptures that no church was built on the gospel: mankind "had apostatised from the true and liveing faith," and "there was no society or denomination that built upon the gospel." (History, circa Summer 1832, Joseph Smith Papers)
@@ -4787,15 +4776,15 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 49.8 The scriptures of the Latter-day Saints state at least one false proposition
-P1: The scriptures of the Latter-day Saints state two propositions that cannot both be true. (any one of 49.3, 49.4, 49.5, 49.6, 49.7)
+### 49.7 The scriptures of the Latter-day Saints state at least one false proposition
+P1: The scriptures of the Latter-day Saints state two propositions that cannot both be true. (any one of 49.3, 49.4, 49.5, 49.6)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
 P4: The Book of Mormon states that it may have faults: "if there are faults they are the mistakes of men." (Book of Mormon, title page)
 C: Therefore, the scriptures of the Latter-day Saints state at least one false proposition. (P1, P2, P3)
 
-### 49.9 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
-P1: The scriptures of the Latter-day Saints state at least one false proposition. (49.8)
+### 49.8 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
+P1: The scriptures of the Latter-day Saints state at least one false proposition. (49.7)
 P2: The scriptures of the Latter-day Saints do not state, of any proposition they state, that it is false.
     P2.1: "If there are faults" does not state which propositions are faults. (Book of Mormon, title page)
 P3: If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false. (2.31)
@@ -4813,7 +4802,7 @@ P2: The Book of Mormon states at least one proposition about the animals and pla
         P2.1.2: That "horse" names another animal, such as the tapir, is less likely than the plain reading: the book leaves untranslated the names of animals it had no English word for, "cureloms and cumoms," and names the horse as a horse, fed and made ready with chariots, which no tapir has ever drawn. (Ether 9:19; Alma 18:9–12; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: horses died out in the Americas about 10,000 years ago, and were brought back by the Spanish in the 16th century AD. (MacFadden 2005)
         P2.2.1: If it were true, the bones of horses would be found in the Americas from the centuries the Book of Mormon names. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: even defenders of the Book of Mormon grant that "most scholars continue to believe that horses became extinct at the end of the Pleistocene period." (FAIR, "Horses in the Book of Mormon")
     P2.4: The Book of Mormon states that the Jaredites, who came from the great tower, had elephants: "there were elephants and cureloms and cumoms; all of which were useful unto man." (Ether 9:19, 1:33)
@@ -4821,28 +4810,28 @@ P2: The Book of Mormon states at least one proposition about the animals and pla
         P2.4.2: That "elephants" names another animal is less likely than the plain reading: the book names them in the same list as the cureloms and cumoms, which it leaves untranslated, and so names elephants as elephants. (Ether 9:19; P2.1.2; 7.2)
     P2.5: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the mammoths and mastodons of the Americas died out on the mainland about 11,000 years ago, and the last, on an island off Alaska, about 5,600 years ago. (Graham et al. 2016)
         P2.5.1: If it were true, the remains of elephants would be found in the Americas from after the time of the tower. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (49.9; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (49.8; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.6.2: The evidence for its negation is checked evidence: the remains of mammoths and mastodons are dated by radiocarbon at many sites.
     P2.7: The Book of Mormon states that the Jaredites had "all manner of cattle, of oxen, and cows, and of sheep, and of swine, and of goats." (Ether 9:18)
         P2.7.1: That these names are of other animals of the Americas is less likely than the plain reading: the next verse names the cureloms and cumoms and leaves them untranslated, so the book names these animals as the animals it takes them to be. (Ether 9:18–19; P2.1.2; 7.2)
     P2.8: Evidence independent of the scriptures of the Latter-day Saints supports its negation: cattle, sheep, pigs, and goats were first brought to the Americas by Europeans after 1492. (Crosby 1972)
         P2.8.1: If it were true, the bones of these animals would be found in the Americas from before 1492, among the bones of the animals people ate. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (49.9; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (49.8; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.9.2: The evidence for its negation is checked evidence: the bones in the food remains of ancient sites in the Americas have been studied at many sites, and are of deer, turkeys, dogs, and other native animals.
     P2.10: The Book of Mormon states that Nephites sowed wheat: "with seeds of corn, and of wheat, and of barley." (Mosiah 9:9)
         P2.10.1: That "wheat" names another grain is less likely than the plain reading: the same verse leaves two grains untranslated, "neas" and "sheum," and names corn, wheat, and barley in English. (Mosiah 9:9; 7.2)
     P2.11: Evidence independent of the scriptures of the Latter-day Saints supports its negation: wheat was first brought to the Americas by Europeans after 1492. (Crosby 1972)
         P2.11.1: If it were true, the grains or pollen of wheat would be found in the Americas from before 1492. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (49.9; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (49.8; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.12.2: The evidence for its negation is checked evidence: the plant remains of ancient sites in the Americas have been studied at many sites.
     P2.13: The Book of Mormon states that Nephites and Jaredites had silk: "their fine silks, and their fine-twined linen," and "of silks, and of fine linen." (Alma 4:6; Ether 9:17)
         P2.13.1: That "silk" names another fine cloth is less likely than the plain reading: the book leaves untranslated what it had no English word for, as the grains neas and sheum and the metal ziff, and names silk in English. (Mosiah 9:9, 11:3; 7.2)
     P2.14: Evidence independent of the scriptures of the Latter-day Saints supports its negation: silk is made from the cocoons of silkworms first kept in China, and no silk was made in the Americas before Europeans came. (Vainker 2004)
         P2.14.1: If it were true, silk cloth, or the keeping of silkworms, would be found in the Americas from before 1492. (1.27)
-    P2.15: The evidence for it is weaker than the evidence for its negation. (49.9; P2.15.1, P2.15.2)
+    P2.15: The evidence for it is weaker than the evidence for its negation. (49.8; P2.15.1, P2.15.2)
         P2.15.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.15.2: The evidence for its negation is checked evidence: ancient cloth from the Americas survives in dry places, and its fibers are of cotton and other native plants and of animal hair.
 C: Therefore, the Book of Mormon states at least one proposition about the animals and plants of the Americas that is unlikely. (P1, P2)
@@ -4856,21 +4845,21 @@ P2: The Book of Mormon states at least one proposition about metals, wheels, and
         P2.1.1: That "steel" names a hard metal other than steel is less likely than the plain reading: the book leaves untranslated a metal it had no English word for, "ziff," and names steel beside iron, copper, and brass in English. (Mosiah 11:3, 11:8; 2 Nephi 5:15; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: metalworking in the Americas before Europeans came was in gold, silver, copper, and their alloys, apart from iron from meteorites hammered cold, and no iron smelted there before then has been found. (Hosler 1994)
         P2.2.1: If it were true, the slag and tools of smelted iron would be found in the Americas from the centuries the Book of Mormon names. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: the metalwork of the Americas has been studied at many sites, and its copper and gold working is well known.
     P2.4: The Book of Mormon states that kings and peoples had chariots: the king had his servants "prepare his horses and chariots," and the people marched forth with "their horses, and their chariots." (Alma 18:9; 3 Nephi 3:22)
         P2.4.1: That "chariots" names something other than wheeled carts is less likely than the plain reading: the chariots are made ready with horses, and the book itself, quoting Isaiah, speaks of horses and their "wheels like a whirlwind." (Alma 18:9–12; 2 Nephi 15:28; 7.2)
     P2.5: Evidence independent of the scriptures of the Latter-day Saints supports its negation: no wheeled vehicle was used in the Americas before Europeans came, and wheels are found only on small clay figures. (Ekholm 1946)
         P2.5.1: If it were true, wheeled vehicles, and the roads and draft animals for them, would be found from the centuries the Book of Mormon names. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (49.9; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (49.8; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.6.2: The evidence for its negation is checked evidence: the wheeled clay figures of Mexico show that the wheel was known, and their study has found no vehicles.
     P2.7: The Book of Mormon states that the Nephites wrote "in the characters which are called among us the reformed Egyptian." (Mormon 9:32)
         P2.7.1: That every inscription in the script was lost is less likely than its negation: the book states that the Nephites kept "many books and many records of every kind," among a people that filled the land, while the writing of their neighbors, the Maya, survives in thousands of inscriptions on stone. (Helaman 3:15; Coe 1999; 7.2)
     P2.8: Evidence independent of the scriptures of the Latter-day Saints supports its negation: no inscription in any script from Egyptian has been found in the Americas, and the scripts of ancient Mexico and Central America, such as the Maya, are not from Egyptian. (Coe 1992)
         P2.8.1: If it were true, inscriptions in a script from Egyptian would be found where the Nephites lived and wrote. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (49.9; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (49.8; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.9.2: The evidence for its negation is checked evidence: the scripts of the Americas have been read, and thousands of their inscriptions are known.
 C: Therefore, the Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely. (P1, P2)
@@ -4885,7 +4874,7 @@ P2: The Book of Mormon states at least one proposition about the peoples of the 
         P2.1.2: That the people from Jerusalem were few, and their genes were lost among others, is less likely than the plain reading: the book states that their descendants became "as numerous almost, as it were the sand of the sea," in a land kept "from the knowledge of other nations," which leaves no others for them to be lost among. (P2.1, P2.1.1; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the genomes of the peoples of the Americas, ancient and living, show descent from peoples of Siberia and East Asia who came more than 15,000 years ago, and no ancestry from the Near East before 1492. (Raghavan et al. 2015; Moreno-Mayar et al. 2018)
         P2.2.1: If it were true, a people "as numerous almost, as it were the sand of the sea," descended from people of Jerusalem, would have left Near Eastern ancestry in the genomes of the Americas. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: ancient genomes from many sites across the Americas have been read by different laboratories, and agree.
     P2.4: The Book of Mormon states that about 230,000 Nephites were killed in battle at the hill Cumorah, and that the Jaredites lost "nearly two millions" of men in war: "my ten thousand" and "ten more who did fall by the sword, with their ten thousand each," whose "flesh, and bones, and blood lay upon the face of the earth." (Mormon 6:6–15; Ether 15:2)
@@ -4893,7 +4882,7 @@ P2: The Book of Mormon states at least one proposition about the peoples of the 
         P2.4.2: That the bones and weapons of the battles were all lost is less likely than its negation: the book gives the armies swords, breastplates, and shields, and battles far smaller and older have left their weapons and bones to be found, as in the Tollense valley in Germany, about 1250 BC. (Alma 43:18–19; Jantzen et al. 2011; 7.2)
     P2.5: Evidence independent of the scriptures of the Latter-day Saints supports its negation: no battlefield with the remains that battles of this size would leave has been found in the Americas, from the 4th century AD or any other time.
         P2.5.1: If it were true, the weapons and bones of hundreds of thousands killed in one place would be found, as those of far smaller battles are found. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (49.9; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (49.8; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.6.2: The evidence for its negation is checked evidence: the archaeology of the Americas is known from many excavated sites of the centuries the Book of Mormon names.
 C: Therefore, the Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely. (P1, P2)
@@ -4908,7 +4897,7 @@ P2: The Book of Mormon states at least one proposition about where its words cam
         P2.1.2: That Isaiah foretold the exile and wrote to the exiles before it is less likely than its negation: the chapters speak to their hearers as people already in Babylon, "Go out from Babylon," and name Cyrus as one the LORD has already taken by the hand, as a writer of the exile, and not one writing a century and a half before, would speak. (Isaiah 44:28, 45:1, 48:20; Blenkinsopp 2002; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: Isaiah 40 to 55 were written during the exile in Babylon, after 550 BC, since they name Cyrus as the one who will rebuild Jerusalem, and call to the exiles to go out from Babylon. (Isaiah 44:28, 45:1, 48:20; Blenkinsopp 2002)
         P2.2.1: If it were true, these chapters would have been written before 597 BC. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: the dating of these chapters is held by most scholars of the Bible, of many religions.
 C: Therefore, the Book of Mormon states at least one proposition about where its words came from that is unlikely. (P1, P2)
@@ -4922,7 +4911,7 @@ P2: The Pearl of Great Price states at least one proposition about the Book of A
         P2.1.1: That the book came from a part of the papyri now lost is less likely than its negation: Facsimile 1, which the book gives as part of the same record, is the start of the surviving papyrus of Hor, and the notebooks of Smith's scribes set the text of the Book of Abraham beside characters copied from that same papyrus. (Ritner 2013; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the papyri, found again in the 20th century, are Egyptian funeral texts from between the 3rd century BC and the 1st century AD, and do not name Abraham. (Ritner 2013)
         P2.2.1: If it were true, the papyri would hold writing of Abraham's time that tells of him. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: Egyptologists who are Latter-day Saints and those who are not read the fragments alike.
 C: Therefore, the Pearl of Great Price states a proposition about the Book of Abraham that is unlikely. (P1, P2)
@@ -4938,7 +4927,7 @@ P2: The Doctrine and Covenants states at least one proposition about what would 
         P2.1.3: That "this generation" means an age of the church, and not the people then living, is less likely than the plain reading: the verse says "this generation shall not all pass away," which is said of people who die, and the revelation of 1841 excuses those "hindered" from building it, as of a promise made to them. (P2.1, P2.1.2; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the generation living in 1832 has passed away, and no temple of the Latter-day Saints has been built at the temple lot in Independence, which is held by another church. (Church of Christ, Temple Lot)
         P2.2.1: If it were true, a house of the Lord would have stood at the temple lot before the people living in 1832 had all died. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: the temple lot is a known place, whose buildings and owners are recorded.
 C: Therefore, the Doctrine and Covenants states a proposition about what would happen that is unlikely. (P1, P2)
@@ -4952,14 +4941,14 @@ P2: The scriptures of the Latter-day Saints state at least one proposition about
         P2.1.1: That the place in Missouri is named for a place elsewhere is less likely than the plain reading: the revelations give the reason for the name, "it is the place where Adam shall come to visit his people," and call the plains there "the land where Adam dwelt." (Doctrine and Covenants 116, 117:8; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the earliest humans lived in Africa about 300,000 years ago, and people first reached the Americas more than 15,000 years ago. (Hublin et al. 2017; Raghavan et al. 2015)
         P2.2.1: If it were true, the first man and his children would have lived in Missouri, and human remains in the Americas would be as old as any. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: human remains and genomes from every continent have been dated and compared.
     P2.4: The scriptures of the Latter-day Saints state that Figure 3 of the first facsimile of the Book of Abraham "is the idolatrous priest of Elkenah attempting to offer up Abraham as a sacrifice." (Book of Abraham, Facsimile 1, Fig. 3)
         P2.4.1: That the drawing was given a new meaning by Abraham's people does not make the two agree: the drawing is from the papyrus of Hor, made more than a thousand years after Abraham's death by the dates of the Bible, so that Abraham's people could give it no meaning. (54.1, P2.2; Ritner 2013; 7.2)
     P2.5: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the drawing is a common Egyptian funeral scene of a dead man on a lion couch, attended by a priest or the god Anubis, from the papyrus of a man named Hor. (Ritner 2013)
         P2.5.1: If it were true, the drawing would show Abraham and a priest of Elkenah, and not a common funeral scene of a later age. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (49.9; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (49.8; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.6.2: The evidence for its negation is checked evidence: the papyrus survives and is read alike by Egyptologists of many faiths.
 C: Therefore, the scriptures of the Latter-day Saints state at least one proposition about the past that is unlikely. (P1, P2)
@@ -4973,14 +4962,14 @@ P2: The Book of Mormon states at least one proposition about wonders and the pas
         P2.1.1: That the body moved by reflex does not make the two agree: a reflex does not raise a headless body on its hands, and the struggle for breath the verse tells is driven from the brainstem, in the head that was cut off. (Ether 15:31; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: a body whose head is cut off cannot raise itself on its hands or struggle for breath, since breathing is driven from the brainstem, in the head.
         P2.2.1: If it were true, a body without a head would rise and breathe. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: the control of breathing by the brainstem is found in every body studied.
     P2.4: The Book of Mormon states that at Christ's death "there was thick darkness upon all the face of the land," for three days, and great cities were sunk and burned. (3 Nephi 8:20–23)
         P2.4.1: That the darkness was in one small land does not make the two agree: a darkness of three days and the burning and sinking of more than a dozen named cities would leave those cities, burned and sunken, in the ground of whatever land they were in, and the book tells of the land northward as well as the land southward. (3 Nephi 8:11–12, 9:3–12; 7.2)
     P2.5: Evidence independent of the scriptures of the Latter-day Saints supports its negation: no record of the peoples of the Americas, and no layer of the earth, shows three days of darkness and the fall of many cities in the years about AD 33.
         P2.5.1: If it were true, the records and the layers of that time would show it. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (49.9; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (49.8; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.6.2: The evidence for its negation is checked evidence: the archaeology and the volcanic layers of the Americas of that time have been dated.
     P2.7: The Book of Mormon states that if Adam had not transgressed, "all things which were created must have remained in the same state in which they were after they were created," with no death. (2 Nephi 2:22)
@@ -4988,7 +4977,7 @@ P2: The Book of Mormon states at least one proposition about wonders and the pas
         P2.7.2: That the death meant is a death of the spirit is less likely than the plain reading: the verse says that "all things which were created," and not man alone, would have stayed as they were, and gives as its outcome that "they would have had no children," which is said of bodies. (2 Nephi 2:22; P2.7.1; 7.2)
     P2.8: Evidence independent of the scriptures of the Latter-day Saints supports its negation: living things lived and died for billions of years before there were humans, as the fossils show. (Schopf 2006)
         P2.8.1: If it were true, there would have been no death before the first humans. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (49.9; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (49.8; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.9.2: The evidence for its negation is checked evidence: the fossils are dated by many methods that agree.
     P2.10: The Book of Mormon states that "the Lord God did cause a skin of blackness to come upon" the Lamanites as a cursing. (2 Nephi 5:21)
@@ -4997,7 +4986,7 @@ P2: The Book of Mormon states at least one proposition about wonders and the pas
         P2.10.3: That the skin is a figure for their state is less likely than the plain reading: the book tells the curse's removal as a change in the body, "their skin became white," and makes it the reason for a rule against mixing seed, which is said of bodies and their offspring. (P2.10.1, P2.10.2; 7.2)
     P2.11: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the color of skin is set by genes that vary among peoples over tens of thousands of years, and the skin of Native Americans matches that of the East Asian peoples they descend from. (Jablonski and Chaplin 2000)
         P2.11.1: If it were true, the skin of a people would come from a curse in the 6th century BC, and would not follow their descent. (1.27)
-    P2.12: The evidence for it is weaker than the evidence for its negation. (49.9; P2.12.1, P2.12.2)
+    P2.12: The evidence for it is weaker than the evidence for its negation. (49.8; P2.12.1, P2.12.2)
         P2.12.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.12.2: The evidence for its negation is checked evidence: the genes of skin color have been found and studied in many peoples.
     P2.13: The Book of Mormon states that the Jaredites came "from the great tower, at the time the Lord confounded the language of the people." (Ether 1:33)
@@ -5005,7 +4994,7 @@ P2: The Book of Mormon states at least one proposition about wonders and the pas
         P2.13.2: That the tower stands for a time of many languages is less likely than the plain reading: the book has Jared and his brother leave "from the great tower," and cry to the Lord that he not confound their own language, which is said of one place and one time. (Ether 1:33–35; P2.13.1; 7.2)
     P2.14: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the languages of the world split from one another over tens of thousands of years, and not at one time at a tower. (18.1, C)
         P2.14.1: If it were true, the languages of the world would date from one event a few thousand years ago. (1.27)
-    P2.15: The evidence for it is weaker than the evidence for its negation. (49.9; P2.15.1, P2.15.2)
+    P2.15: The evidence for it is weaker than the evidence for its negation. (49.8; P2.15.1, P2.15.2)
         P2.15.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.15.2: The evidence for its negation is checked evidence: the history of languages is traced by comparing them and their oldest writings.
 C: Therefore, the Book of Mormon states at least one proposition about wonders and the past that is unlikely. (P1, P2)
@@ -5020,21 +5009,21 @@ P2: The scriptures of the Latter-day Saints state at least one proposition about
         P2.1.2: That the years count only from the fall of Adam does not make the two agree: by these scriptures, the earth's temporal existence, with death in it, began at the fall, and the fossils show death on the earth for billions of years. (57.1, P2.7; Schopf 2006; 7.2)
     P2.2: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the earth is about 4.54 billion years old. (Dalrymple 2001)
         P2.2.1: If it were true, the earth's rocks would be thousands of years old. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (49.9; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (49.8; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.3.2: The evidence for its negation is checked evidence: the age of the earth is found by several methods of dating that agree.
     P2.4: The scriptures of the Latter-day Saints state that Egypt was "first discovered by a woman, who was the daughter of Ham, and the daughter of Egyptus, which in the Chaldean signifies Egypt." (Abraham 1:23)
         P2.4.1: That Egyptus is a later name given to her does not make the two agree: the verse states that Egyptus "in the Chaldean signifies Egypt," as a word of the Chaldean tongue, and the word is the Latin form of the Greek Aigyptos. (Abraham 1:23; 7.2)
     P2.5: Evidence independent of the scriptures of the Latter-day Saints supports its negation: the name Egypt comes from the Greek Aigyptos, from an Egyptian name of the temple of Ptah at Memphis, and the Egyptians called their land Kemet. (Gardiner 1947)
         P2.5.1: If it were true, the name would be older than the Greek language. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (49.9; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (49.8; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.6.2: The evidence for its negation is checked evidence: the Egyptian and Greek names are found in inscriptions of their own times.
     P2.7: The scriptures of the Latter-day Saints state that the city of Enoch was taken from the earth: "Zion was not, for God received it up into his own bosom." (Moses 7:69)
         P2.7.1: That the city was taken in a way that left no trace does not make the account agree with the evidence: it grants that a city of people left the earth, which is what the evidence of how events usually go stands against. (Moses 7:69; 2.6, P3; 7.2)
     P2.8: Evidence independent of the scriptures of the Latter-day Saints supports its negation: a city does not rise from the earth, and how events usually go is supported by much evidence. (2.6, P3)
         P2.8.1: If it were true, a city of people would have left the earth whole. (1.27)
-    P2.9: The evidence for it is weaker than the evidence for its negation. (49.9; P2.9.1, P2.9.2)
+    P2.9: The evidence for it is weaker than the evidence for its negation. (49.8; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the scriptures of the Latter-day Saints stating it.
         P2.9.2: The evidence for its negation is checked evidence: the earth's surface shows no place from which a city was lifted.
 C: Therefore, the scriptures of the Latter-day Saints state at least one proposition about the earth, names, and the city of Enoch that is unlikely. (P1, P2)
