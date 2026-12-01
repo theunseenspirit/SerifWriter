@@ -93,7 +93,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 80. 59.1 That Joseph Smith translated part of the Kinderhook plates is evidence that he did not translate by the power of God
 - [x] 81. 65.1 The Hindu scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
 - [x] 82. 65.2 The Hindu scriptures state at least one proposition about the past that is unlikely
-- [ ] 83. 66.1 The Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely
+- [x] 83. 66.1 The Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely
 - [ ] 84. 67.1 The Hindu scriptures state at least one proposition about the earth, the rivers, and the flood that is unlikely
 - [ ] 85. 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
 - [ ] 86. 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 82 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 83 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -917,3 +917,6 @@ Sections done: 82 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 65.2 The Hindu scriptures state at least one proposition about the past that is unlikely
 - Reviewed; no change. Five cases (lives of 400 years in the Krita age; Rama's reign of 11,000 years; a bridge of 100 yojanas to Lanka; 1,660,020,000 fallen at Kurukshetra; the classes from Purusha's body). Each answers the "years of the gods" or figurative reading from the texts themselves. The Kurukshetra count is confirmed (see 64.3). Sources as cited (Robine and Allard 1998; McEvedy and Jones; Moorjani et al. 2013 and Narasimhan et al. 2019 on the genomes of India) were not each re-confirmed by search in this run.
+
+### 66.1 The Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely
+- Reviewed; no change. Hanuman's leap and Govardhana are weighed under 2.6, as the other religions' wonders are; Vyasa as sole author is set against the layers of the epic and the critical edition (Sukthankar 1933).
