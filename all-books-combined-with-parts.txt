@@ -455,8 +455,9 @@ P2: A proposition and its negation cannot both be true. (1.0, A2)
 C1: So a religious text's being unlike other books is alike whether it is true or false. (P1, P2)
 P3: If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false. (1.4, P4)
 C2: So a religious text's being unlike other books is no more likely if it is true than if it is false. (C1, P3)
-P4: That a religious text is true is a proposition about the world. (P4.1)
-    P4.1: That a religion is true is a proposition about the world. (2.1)
+P4: That a religious text is true is a proposition about the world. (P4.1, P4.2)
+    P4.1: A proposition about the world is a proposition that could be true and could be false. (1.6, P3)
+    P4.2: That a religious text is true could be true and could be false.
 P5: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)
 C: Therefore, a religious text's being unlike other books is not evidence that it is true. (C2, P4, P5)
 
