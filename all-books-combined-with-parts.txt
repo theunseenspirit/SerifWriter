@@ -3996,7 +3996,7 @@ P2: Not believing that God exists is not the same as believing that God does not
     P2.1: One who does not believe that the number of stars is even does not need faith that it is odd. (P2.1.1)
         P2.1.1: Before the coins in a jar are counted, we can believe neither that their number is even nor that it is odd. (1.20, P2.1)
     P2.2: Not believing a proposition is not the same as believing it is false. (1.20)
-C1: So not believing that God exists does not require believing any proposition about God. (P2)
+C1: So not believing that God exists does not require believing that God does not exist. (P2)
 C: Therefore, not believing that God exists does not require faith. (P1, C1)
 
 ### 33.2 The method of these books does not assume that miracles cannot happen
@@ -4069,7 +4069,7 @@ C: Therefore, that we may not question God does not answer the moral arguments o
 P1: The argument from suffering asks whether a God that the believer holds to be all-good would prevent suffering that serves no purpose. (P1.1)
     P1.1: A God who is all-good would prevent any suffering that serves no purpose, if he could. (5.1, P1)
 P2: An argument that reasons from what the other side holds needs only that the other side hold it.
-    P2.1: An argument may take the other side's premises to show what follows from them without holding them, as the proof that there is no largest prime begins by supposing that there is one. (Euclid, Elements 9.20)
+    P2.1: An argument may take the other side's premises to show what follows from them without holding them, as a proof by contradiction supposes what it sets out to refute.
 P3: That God is all-good is held by the believer.
 C: Therefore, the argument from suffering does not require that the one who makes it hold that morality is objective. (P1, P2, P3)
 
