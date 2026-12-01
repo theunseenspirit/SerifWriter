@@ -1221,3 +1221,4 @@ Sections done: 177 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 4.4 The fine-tuning argument does not show that God exists
 - Reviewed; no change. The section answers the defenders' main replies (the composition of explanations, Hume; Leslie's firing squad; the normalization problem, McGrew, McGrew, and Vestrup 2001).
+- Four more lines of the same kind, comparing a rival account with descent or with another account ("is less likely than descent: ...", "is less likely than that the writers of Matthew and Luke copied from Mark: ..."), were rewritten the same way (4.5, P4.3; 5.11, P2.2; 26.2, P6; and the line on John's claims in Part III).

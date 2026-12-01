@@ -898,7 +898,8 @@ P3: That such things come only from a designer has been shown to be false.
 P4: Living things show marks of descent.
     P4.1: Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C, in the same place, with shared disabling mutations. (Ohta and Nishikimi 1999; Mansueto and Good 2024)
     P4.2: Descent from a common ancestor in which the gene broke explains the same breaks in each.
-    P4.3: That a designer put the same broken gene in each is less likely than descent: guinea pigs, which also cannot make vitamin C, carry the gene broken by other mutations, so that the breaks are shared where descent is shared and differ where it is not, as descent predicts. (P4.2; Nishikimi, Kawai, and Yagi 1992)
+    P4.3: That a designer put the same broken gene in each is unlikely. (P4.3.1)
+        P4.3.1: Guinea pigs, which also cannot make vitamin C, carry the gene broken by other mutations, so that the breaks are shared where descent is shared and differ where it is not, as descent predicts. (P4.2; Nishikimi, Kawai, and Yagi 1992)
 P5: That living things had a designer is not that God exists.
 P6: That a part of a living thing looks like a religion's sign is not evidence of a designer.
     P6.1: The protein laminin, offered as shaped like a cross, is seen under the electron microscope as a cross-shaped molecule. (Engel et al. 1981)
@@ -1617,7 +1618,8 @@ P1: Living things have parts laid out in ways that no engineer making each kind 
         P1.4.1: Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C, in the same place, with shared disabling mutations. (4.5, P4.1)
 P2: These are more likely if living things came by descent with change than if an all-wise designer made each kind as it is.
     P2.1: Descent from a common ancestor in which the nerve already passed behind these vessels explains the same path in each, lengthened as necks grew longer.
-    P2.2: That an all-wise designer had reasons for them that we do not know is less likely than descent: the layouts follow the lines of descent, the nerve's path shared by all four-limbed animals and the blind spot absent from the octopus, whose eye evolved apart, as descent predicts and reasons unknown to us do not. (P1.2, P1.3)
+    P2.2: That an all-wise designer had reasons for them that we do not know is unlikely. (P2.2.1)
+        P2.2.1: The layouts follow the lines of descent, the nerve's path shared by all four-limbed animals and the blind spot absent from the octopus, whose eye evolved apart, as descent predicts and reasons unknown to us do not. (P1.2, P1.3)
     P2.3: That cells in the retina guide light through it does not explain the blind spot, which the eyes of octopuses lack. (Franze et al. 2007)
 P3: That an all-wise designer made each kind of living thing as it is is a proposition about the world, since it could be true and could be false. (P3.1)
     P3.1: A proposition about the world is a proposition that could be true and could be false. (2.1, P1)
@@ -2372,7 +2374,7 @@ C: Therefore, the claim that God has middle knowledge does not show that God's f
 P1: The Bible states that Jesus said beforehand that Peter would deny him: "this very night, before the rooster crows, you will deny me three times." (Matthew 26:34)
     P1.1: "You will deny me" is to Peter denying him, not to Peter perhaps denying him.
     P1.2: The Bible states that Jesus is God. (P1.2.1)
-        P1.2.1: The Bible states that Jesus is God: "the Word was God," "the Word became flesh," and "My Lord and my God!". (7.9, P1)
+        P1.2.1: The Bible states that Jesus is God: "the Word was God," "the Word became flesh," and "My Lord and my God!" (7.9, P1)
     P1.3: The Bible states that God's words do not fail: "God is not man, that he should lie." (Numbers 23:19)
 P2: Jesus's saying it is in the past, since it was said before the rooster crowed.
     P2.1: That God knows from outside time does not put Jesus's saying it outside time.
@@ -3404,7 +3406,8 @@ P4: Where Matthew or Luke differs from Mark, Mark has the harder reading.
     P4.4: Matthew calls Herod "the tetrarch," and then, where he follows Mark's wording, "the king," as Mark does. (Matthew 14:1, 14:9; Mark 6:14, 6:26; Goodacre 1998)
 C2: So it is more likely that the writers of Matthew and Luke changed Mark than that the writer of Mark changed them. (P3, P4)
 P5: The Bible states that Luke wrote after "many have undertaken to compile a narrative." (Luke 1:1)
-P6: That all three copied from a third text, now lost, is less likely than that the writers of Matthew and Luke copied from Mark: such a text would have Mark's words, Mark's order, and Mark's word to his readers, and the harder readings that Matthew and Luke ease, and so would be Mark. (P2.1, P2.2, P2.4, C2)
+P6: That all three copied from a third text, now lost, is unlikely. (P6.1)
+    P6.1: Such a text would have Mark's words, Mark's order, and Mark's word to his readers, and the harder readings that Matthew and Luke ease, and so would be Mark. (P2.1, P2.2, P2.4, C2)
 C: Therefore, the writers of Matthew and Luke copied from Mark. (C1, C2, P5, P6)
 
 ## Unrecorded wonders
@@ -3628,7 +3631,8 @@ P4: That Jesus claimed to be God has not been shown.
     P4.1: In Mark, the earliest Gospel, Jesus says, "Why do you call me good? No one is good except God alone." (Mark 10:18; Brown 1997)
     P4.2: The claims in Mark that are offered as claims to be God are claims the Bible also gives to men: when Jesus forgives sins, the crowds "glorified God, who had given such authority to men," and Jesus tells the disciples, "If you forgive the sins of any, they are forgiven them." (Mark 2:5–10; Matthew 9:8; John 20:23)
     P4.3: The plainest claims, such as "before Abraham was, I am," are in John, the last Gospel written, and not in Mark. (John 8:58; Brown 1997)
-    P4.4: That the claims in John are Jesus's own words is less likely than that they are the writer's: the earlier Gospels, which tell of the same ministry, do not have them, and in John, Jesus speaks in the same style as the writer and as John the Baptist, so that where his words end and the writer's begin cannot be told. (John 3:10–21, 3:27–36; Brown 1997)
+    P4.4: That the claims in John are Jesus's own words is unlikely. (P4.4.1)
+        P4.4.1: The earlier Gospels, which tell of the same ministry, do not have them, and in John, Jesus speaks in the same style as the writer and as John the Baptist, so that where his words end and the writer's begin cannot be told. (John 3:10–21, 3:27–36; Brown 1997)
 C: Therefore, the trilemma does not show that Jesus is God. (P1, P2, P3, P4)
 
 ### 30.4 Fulfilled prophecy does not show that Christianity is true
@@ -3725,7 +3729,7 @@ P3: That the Gospels are based closely on the testimony of eyewitnesses has not 
         P3.2.3: The Bible states that Luke was not an eyewitness, but wrote what "those who from the beginning were eyewitnesses" handed down. (Luke 1:1–3)
     P3.3: The writers of Matthew and Luke copied from Mark. (26.2)
         P3.3.1: Matthew's account of the call of Matthew is Mark's account of the call of Levi, in Mark's words, with the name changed. (P3.3.1.1)
-            P3.3.1.1: Matthew's account of the call of Matthew is Mark's account of the call of Levi, in Mark's words, with the name changed: "he saw Levi the son of Alphaeus sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him," and "he saw a man called Matthew sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him.". (26.2, P2.3)
+            P3.3.1.1: Matthew's account of the call of Matthew is Mark's account of the call of Levi, in Mark's words, with the name changed: "he saw Levi the son of Alphaeus sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him," and "he saw a man called Matthew sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him." (26.2, P2.3)
         P3.3.2: An eyewitness does not need to take the account of his own call from the words of one who, by the earliest report, was not there. (P3.2.1)
     P3.4: The Gospels were written in Greek, forty to seventy years after Jesus's death.
         P3.4.1: Mark is dated about AD 70, Matthew and Luke about 80 to 90, and John about 90 to 110. (Brown 1997)
@@ -3907,7 +3911,7 @@ P6: The verses offered, read in their own words, state what was commonly held wh
     P6.3: The Bible has a word for a ball, kaddur, and uses it elsewhere: "and throw you like a ball into a wide land." (Isaiah 22:18)
     P6.4: The book that states that God "hangs the earth on nothing" also states that he "shakes the earth out of its place, and its pillars tremble," and asks, "On what were its bases sunk, or who laid its cornerstone?" (Job 26:7, 9:6, 38:6)
     P6.5: The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it. (P6.5.1)
-        P6.5.1: The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it: "separated the waters that were under the expanse from the waters that were above the expanse," and "God set them in the expanse of the heavens.". (14.1, P2.1)
+        P6.5.1: The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it: "separated the waters that were under the expanse from the waters that were above the expanse," and "God set them in the expanse of the heavens." (14.1, P2.1)
 P7: "Whatever passes along the paths of the seas" is said of the creatures of the sea, beside "the birds of the heavens, and the fish of the sea." (Psalm 8:8)
     P7.1: Sailors knew the great currents before any reading of the verse: Benjamin Franklin and Timothy Folger charted the Gulf Stream about 1770. (Franklin 1786)
 C: Therefore, claims that the Bible foretold modern science are not evidence that it is from God. (C2, P4, P5, P6, P7)
@@ -4018,7 +4022,7 @@ C: Therefore, the arguments of these books do not require that Jesus did not exi
 ### 33.4 That the Bible is not a science book does not change whether what it states about the world is true
 P1: Whether a proposition is true does not depend on why it was stated.
 P2: The Bible states propositions about the world. (P2.1)
-    P2.1: The Bible states that God made the earth before the sun: "the earth" in "the beginning," and "the two great lights" on "the fourth day.". (13.1, P2.1)
+    P2.1: The Bible states that God made the earth before the sun: "the earth" in "the beginning," and "the two great lights" on "the fourth day." (13.1, P2.1)
 P3: The Bible gives what God did in six days as the reason for the law of the seventh day, and so states it as what happened. (Exodus 20:11)
     P3.1: That the passages were meant to teach only what God is like, not what the world is like, is unlikely. (P3.1.1; 7.2)
         P3.1.1: The same verse uses "six days" for the days of the people's labor and for the days of God's making, and gives the second as the reason for the first. (Exodus 20:9–11; 2.36)
@@ -4089,7 +4093,7 @@ C: Therefore, that a belief has good or bad consequences is not evidence that it
 ### 33.12 That some who did not believe in God did great wrongs is not evidence that God exists
 P1: Some who did not believe that God exists did great wrongs: about 18 million people passed through the labor camps of Stalin's Soviet Union from 1929 to 1953. (Applebaum 2003)
 P2: Some who believed that God exists did great wrongs: the vice-president of the Confederacy defended slavery as "in conformity with the ordinance of the Creator." (P2.1)
-    P2.1: Some held slavery to be right as a moral truth: the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator.". (4.42, P3.2)
+    P2.1: Some held slavery to be right as a moral truth: the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator." (4.42, P3.2)
 C1: So great wrongs are done alike by some who believe that God exists and by some who do not. (P1, P2)
 P3: That a belief has good or bad consequences is not evidence that it is true. (33.11)
 P4: Whether God exists does not depend on what those who deny it do.
@@ -4212,7 +4216,7 @@ C: Therefore, the Quran states two propositions about Allah's knowledge, one req
 P1: The Quran states that Allah's word has gone forth that some will not believe: "Lo! those for whom the word of thy Lord (concerning sinners) hath effect will not believe, though every token come unto them." (Quran 10:96–97)
     P1.1: "Will not believe" is to their not believing, not to their perhaps not believing.
     P1.2: Islam requires that what Allah states is true. (P1.2.1)
-        P1.2.1: Islam requires that what Allah states is true: "Who is more true in statement than Allah?". (34.2, P2)
+        P1.2.1: Islam requires that what Allah states is true: "Who is more true in statement than Allah?" (34.2, P2)
 P2: Allah's word that they will not believe is in the past, since it "hath effect" before they die disbelieving.
 P3: What is in the past is fixed: no one can now make it not have happened. (7.14, P3)
     P3.1: That they had the power to act so that Allah's word would never have taken effect does not make the propositions agree: that is a power over what Allah has already said, and the Quran states that no one has it: "There is naught that can change His words." (Quran 6:115, 10:64; 7.2)
@@ -5905,7 +5909,7 @@ P3: That the number came from knowledge of the age of the earth has not been sho
     P3.1: The day of Brahma is a thousand cycles of the four ages, each cycle 4,320,000 years, a number built from the ages and not measured. (Vishnu Purana 1.3)
     P3.2: The Puranas state that Brahma has lived half his life, about 155 million million years, while the universe is about 13.8 billion years old. (Vishnu Purana 1.3; Planck Collaboration 2020)
     P3.3: The same Puranas state that the sun is a hundred thousand leagues from the earth. (P3.3.1)
-        P3.3.1: The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun.". (65.1, P2.1)
+        P3.3.1: The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun." (65.1, P2.1)
     P3.4: A religious text's claimed scientific foreknowledge is not evidence that it is true. (2.23)
 C: Therefore, the time scales of the Puranas do not show that they came from knowledge beyond their time. (P1, P2, P3)
 
@@ -6081,7 +6085,7 @@ C: Therefore, that scripture is a means of knowing does not make the Hindu scrip
 ### 71.2 That the numbers of the Puranas are symbols has not been shown
 P1: The Puranas give their numbers as counts, as of the leagues from the earth to the sun. (P1.2)
     P1.1: Indian astronomers reckoned with the numbers as counts: Aryabhata wrote that 3,600 years of the Kali age had passed when he was twenty-three, which puts its start at 3102 BC. (Aryabhata 499)
-    P1.2: The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun.". (65.1, P2.1)
+    P1.2: The Hindu scriptures state that "the solar orb is situated a hundred thousand leagues from the earth; and that of the moon an equal distance from the sun." (65.1, P2.1)
 P2: The reply that the numbers are symbols is supported only by its making the Puranas agree with the evidence.
     P2.1: The Puranas state no rule for reading their numbers as symbols, and the reply gives no way to tell which numbers are counts and which are not.
 P3: A harmonization supported only by its making a text agree is less likely than the text's plain reading. (7.2)
@@ -6330,7 +6334,7 @@ P3: That the parts of Buddhism that agree with science are the parts that Buddhi
         P3.1.1: That Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true. (72.1)
     P3.2: That beings are reborn is unlikely. (63.10)
     P3.3: The discourses also state that the earth rests on water and air. (P3.3.1)
-        P3.3.1: The Buddhist scriptures state that "this great earth is established on water, the water is established on air," and that "when a great wind blows, it stirs the water, and the water stirs the earth.". (73.1, P2.4)
+        P3.3.1: The Buddhist scriptures state that "this great earth is established on water, the water is established on air," and that "when a great wind blows, it stirs the water, and the water stirs the earth." (73.1, P2.4)
     P3.4: Agreeing with science in some propositions does not make a text's other propositions true.
 C: Therefore, that parts of the Buddha's teaching agree with science does not show that Buddhism is true. (P1, P2, P3)
 
@@ -6413,7 +6417,7 @@ C: Therefore, that what is reborn is not a self does not answer the evidence aga
 P1: If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false. (2.31)
 P2: The discourses do not state which of the Buddha's words are in the terms of his day.
     P2.1: The discourses give the cause of earthquakes, a great wind stirring the water on which the earth rests, as the Buddha's own words, and do not mark it as the terms of his day. (P2.1.1)
-        P2.1.1: The Buddhist scriptures state that "this great earth is established on water, the water is established on air," and that "when a great wind blows, it stirs the water, and the water stirs the earth.". (73.1, P2.4)
+        P2.1.1: The Buddhist scriptures state that "this great earth is established on water, the water is established on air," and that "when a great wind blows, it stirs the water, and the water stirs the earth." (73.1, P2.4)
     P2.2: The reply that the true words are those that agree with science picks out the true words by science, so that the evidence, and not the text, shows them true.
 C: Therefore, that the Buddha spoke in the terms of his day does not tell us which of his words are true. (P1, P2)
 
