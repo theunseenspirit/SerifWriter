@@ -62,7 +62,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 49. 18.1 The Bible states at least one proposition about Babel that is unlikely
 - [x] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
 - [x] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
-- [ ] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
+- [x] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
 - [ ] 53. 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
 - [ ] 54. 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
 - [ ] 55. 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 51 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
+Sections done: 52 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
 
 ## Open questions
 
@@ -802,3 +802,6 @@ Sections done: 51 of 500. Cases removed: 20. Cases added: 0. Sources added: 50.
 - After: new P2.2.2.1 adds a second source of a different leaning: William Dever, an opponent of the "minimalists," finds no corroborating archaeological data for the Exodus and the wilderness years (Who Were the Early Israelites and Where Did They Come From?, Eerdmans 2003; confirmed in reviews by Hess and others). Jericho already has two methods (Kenyon's pottery and Bruins and van der Plicht's radiocarbon), and Ai two excavations decades apart.
 - Kept: the defenders' proposed alternative site for Ai, Khirbet el-Maqatir, is the "another site" answered by P2.9.1.1; it is not better supported than et-Tell.
 - Sources added: Dever 2003 (1).
+
+### 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
+- Reviewed; no change. Both cases (Samaria and Sennacherib eight years apart; Pekahiah and Pekah twenty-two years after Menahem's tribute) rest on Assyrian records fixed by the eponym list and its eclipse, by several independent documents, and each already answers the co-regency or rival-reign reading that defenders of the chronology use. Sources as cited were not each re-confirmed by search in this run.
