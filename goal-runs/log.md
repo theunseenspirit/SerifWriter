@@ -243,7 +243,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 227. 4.54 The argument from karma does not show that God exists
 - [x] 228. 4.55 The common philosophical arguments for God do not show that God exists, even together
 - [x] 229. 5.1 Suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists
-- [ ] 230. 5.2 That some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists
+- [x] 230. 5.2 That some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists
 - [ ] 231. 5.3 Holding the religion of the place where one was raised is not evidence that it is true, and that people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists
 - [ ] 232. 5.4 That a God who is all-good, all-powerful, and wants all people to believe in him exists is unlikely
 - [ ] 233. 5.5 That the mind depends on the brain is evidence that the mind does not survive death
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 229 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 230 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1377,4 +1377,7 @@ Sections done: 229 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Added P3.1, answering the cumulative-case reply (Swinburne 2004): arguments too weak alone add up only if each is some evidence, and one resting on an unshown premise, or offering what is alike either way, adds nothing (1.7).
 
 ### 5.1 Suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists
+- Reviewed; no change. The skeptical-theist reply (purposes hidden from us), the free-will reply to hiddenness, and the birthplace reply are each answered under 1.29 and 1.22.
+
+### 5.2 That some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists
 - Reviewed; no change. The skeptical-theist reply (purposes hidden from us), the free-will reply to hiddenness, and the birthplace reply are each answered under 1.29 and 1.22.
