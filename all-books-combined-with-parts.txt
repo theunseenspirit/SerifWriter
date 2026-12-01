@@ -3267,7 +3267,8 @@ P2: The Bible states at least one proposition about wonders for which the eviden
         P2.3.1: The evidence for it is the Bible stating it.
         P2.3.2: The evidence for its negation is checked evidence: the records of Egypt and Mesopotamia from that century have been read by many scholars.
     P2.4: The Bible states that darkness covered the land for three hours while Jesus was crucified, as the sun failed: "darkness over the whole land until the ninth hour, while the sun's light failed." (Luke 23:44–45; Mark 15:33)
-        P2.4.1: "The sun's light failed" is in Greek tou heliou eklipontos, the word for an eclipse. (Luke 23:45)
+        P2.4.1: "The sun's light failed" is in Greek tou hēliou eklipontos, from ekleipō, "to fail," the verb Greek writers used of an eclipse, and some later manuscripts change it to "the sun was darkened." (Luke 23:45)
+        P2.4.1.1: "Over the whole land" is the Greek eph' holēn tēn gēn, which can be read "over the whole earth." (Luke 23:44)
         P2.4.2: The Bible states that Jesus was crucified at Passover. (Mark 14:12, 15:25)
         P2.4.3: Passover is on "the fourteenth day of the first month," and the months began at the new moon, so Passover falls at full moon. (Exodus 12:6; Leviticus 23:5)
         P2.4.4: It is told with its hours, among the events of the day: "It was now about the sixth hour, and there was darkness over the whole land until the ninth hour." (Luke 23:44; 2.36)

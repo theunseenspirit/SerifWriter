@@ -68,7 +68,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 55. 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
 - [x] 56. 25.1 The Bible states at least one proposition about the time of Jesus that is unlikely
 - [x] 57. 26.1 The Bible states at least one proposition about who wrote it that is unlikely
-- [ ] 58. 27.1 The Bible states at least one proposition about wonders that is unlikely
+- [x] 58. 27.1 The Bible states at least one proposition about wonders that is unlikely
 - [ ] 59. 28.1 The Bible states at least one proposition about what would happen that is unlikely
 - [ ] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
 - [ ] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 57 of 500. Cases removed: 20. Cases added: 0. Sources added: 54.
+Sections done: 58 of 500. Cases removed: 20. Cases added: 0. Sources added: 54.
 
 ## Open questions
 
@@ -824,3 +824,8 @@ Sections done: 57 of 500. Cases removed: 20. Cases added: 0. Sources added: 54.
 - Before: P2.2.1 cited all of 24.1 for "the book is wrong about Babylon in Daniel's own time," though 24.1 can be met by its Esther cases alone.
 - After: P2.2.1 cites the two Daniel cases in 24.1 (P2.1–P2.3, P2.4–P2.6). New P2.2.5 adds an ancient witness: Porphyry, Against the Christians book 12, preserved by Jerome's Commentary on Daniel, already dated the book to Antiochus IV in the 3rd century AD (confirmed). New P2.5.4.1 notes that Bauckham, the evangelical scholar the section cites, himself concludes that 2 Peter is a testament in Peter's name of about AD 80–90 (Word Biblical Commentary 50, 1983, confirmed in reviews), a second source of a different leaning from the critical consensus. The Pastorals case kept as it was.
 - Sources added: Porphyry in Jerome; Bauckham's conclusion (2).
+
+### 27.1 The Bible states at least one proposition about wonders that is unlikely
+- Before: P2.4.1 called eklipontos "the word for an eclipse," which overstates it: ekleipō means "to fail," and is used of eclipses among other things.
+- After: P2.4.1 says so, and notes the later manuscripts' change to "the sun was darkened"; new P2.4.1.1 gives the Greek of "over the whole land" (Greek checked in SBLGNT). The case does not depend on the darkness being an eclipse: it rests on the silence of Josephus, Philo, Pliny, and Seneca, and P2.5.1–2 answer only the eclipse reading. Kept: the sun standing still, the dead saints (the "picture" reading, defended by some evangelical scholars, is answered from the centurion's response), and the star.
+- Sources added: none.
