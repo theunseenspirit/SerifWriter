@@ -7049,7 +7049,7 @@ P3: That the dead receive the rites has not been shown.
 C: Therefore, the comfort of the rites for the ancestors does not show that the dead receive them. (P1, P2, P3)
 
 ### 100.3 The common arguments for Confucianism do not show that it is true, even together
-P1: The common arguments for Confucianism are the common arguments for a religion, the order of Confucian societies and the comfort of the rites.
+P1: The common arguments for Confucianism are the common arguments for a religion, the order of Confucian societies, and the comfort of the rites.
 P2: The common arguments for a religion are not evidence that it is true, even together. (2.30)
 P3: The arguments from order and from the rites each do not show what they conclude. (100.1, 100.2)
 P4: Joining arguments together does not show a premise that none of them shows. (4.55, P3)
