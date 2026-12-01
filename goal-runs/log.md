@@ -72,7 +72,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 59. 28.1 The Bible states at least one proposition about what would happen that is unlikely
 - [x] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
 - [x] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
-- [ ] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
+- [x] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
 - [ ] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
 - [ ] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
 - [ ] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 61 of 500. Cases removed: 20. Cases added: 0. Sources added: 56.
+Sections done: 62 of 500. Cases removed: 20. Cases added: 0. Sources added: 56.
 
 ## Open questions
 
@@ -841,3 +841,6 @@ Sections done: 61 of 500. Cases removed: 20. Cases added: 0. Sources added: 56.
 ### 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
 - Reviewed; one addition. The hadith cited are confirmed on sunnah.com: Muslim 2229 (shooting stars shot at jinn who eavesdrop, not for anyone's birth or death) and Abu Dawud 4002 ("It sets in a spring of warm water"); P2.10.5 now notes that al-Albani graded the chain of Abu Dawud 4002 sound. Some Muslim scholars prefer the version in which the sun prostrates beneath the Throne; that version does not help the defense of 18:86. Four cases kept (the sky held from falling; shooting stars as missiles at devils; mountains set so the earth does not shake; the sun setting in a muddy spring).
 - Sources added: al-Albani's grading of Abu Dawud 4002 (1).
+
+### 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
+- Reviewed; no change. Two cases (Noah among his people 950 years; a pair of every kind on the ark), each the counterpart of the Bible's flood cases in 17.1 and answered the same way.
