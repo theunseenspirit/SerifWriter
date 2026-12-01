@@ -284,7 +284,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 268. 29.3 That Christianity is true is unlikely
 - [x] 269. 30.1 The minimal facts argument does not show that the resurrection happened
 - [x] 270. 30.2 The creed in 1 Corinthians 15 does not show that the resurrection happened
-- [ ] 271. 30.3 The trilemma does not show that Jesus is God
+- [x] 271. 30.3 The trilemma does not show that Jesus is God
 - [ ] 272. 30.4 Fulfilled prophecy does not show that Christianity is true
 - [ ] 273. 30.5 The argument from the women at the tomb does not show that the resurrection happened
 - [ ] 274. 30.6 Undesigned coincidences do not show that the miracles of the Gospels happened
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 270 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 271 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1502,3 +1502,6 @@ Sections done: 270 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ### 30.2 The creed in 1 Corinthians 15 does not show that the resurrection happened
 - Reviewed; no change. Rees 1971 (grief visions in about half of widowed people) and the use of ophthe for Paul's vision are cited as known.
+
+### 30.3 The trilemma does not show that Jesus is God
+- P3.1 and P3.2 called the legend and sincere-mistake options "a fourth possibility" and "a fifth possibility"; they now say what the argument needs, that it does not rule them out (P3.3), so the case does not rest on calling anything merely possible.
