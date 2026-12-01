@@ -78,7 +78,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
 - [x] 66. 41.1 The Quran we have states a proposition about its own keeping that is unlikely
 - [x] 67. 42.1 The Quran states a proposition about a wonder that is unlikely
-- [ ] 68. 43.1 The Quran states at least one proposition about the living world that is unlikely
+- [x] 68. 43.1 The Quran states at least one proposition about the living world that is unlikely
 - [ ] 69. 44.1 The Quran states at least one proposition about wonders and the sky that is unlikely
 - [ ] 70. 45.3 The sound hadith state at least one proposition about the world that is unlikely
 - [ ] 71. 50.1 The Book of Mormon states at least one proposition about the animals and plants of the Americas that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 67 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
+Sections done: 68 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
 
 ## Open questions
 
@@ -865,3 +865,6 @@ Sections done: 67 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
 
 ### 42.1 The Quran states a proposition about a wonder that is unlikely
 - Reviewed; no change. The split moon (54:1, with Bukhari 3637) is set against the silence of those who kept records of the sky and the moon's surface (Needham 1959; NASA 2010). The reply that only Mecca saw it is answered. The reading of 54:1 as of the future is not the reading of the sound hadith the section cites, which report it as an event Muhammad showed.
+
+### 43.1 The Quran states at least one proposition about the living world that is unlikely
+- Reviewed; no change. Sabbath-breakers turned to apes (2:65, 5:60, 7:163, with Muslim 2663) against ape genomes (Scally et al. 2012); the ant's speech naming Solomon (27:18–19) against ant communication (Hölldobler and Wilson 1990). Both answer the figurative and "signals" readings.
