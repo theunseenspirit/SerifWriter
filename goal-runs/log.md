@@ -496,7 +496,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 480. 107.2 The length of the line of emperors does not show that it descends from the goddess of the sun
 - [x] 481. 107.3 The common arguments for Shinto do not show that it is true, even together
 - [x] 482. 108.1 That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely
-- [ ] 483. 108.2 A practice of Shinto that holds no proposition about the world is not judged by these arguments
+- [x] 483. 108.2 A practice of Shinto that holds no proposition about the world is not judged by these arguments
 - [ ] 484. 108.3 We should not believe that Shinto, as the Kojiki and the Nihongi teach it, is true
 - [ ] 485. 108.4 Not believing that Shinto, as the Kojiki and the Nihongi teach it, is true is neither believing nor knowing that it is false
 - [ ] 486. 108.5 What we should believe about Shinto, as the Kojiki and the Nihongi teach it, would change if the evidence changed
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 482 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
+Sections done: 483 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 
 ## Open questions
 
@@ -2137,4 +2137,7 @@ Sections done: 482 of 500. Cases removed: 23. Cases added: 0. Sources added: 70.
 - P6 said Shinto "requires" that Jimmu began the line in 660 BC, which 103.1 does not state; it now names what 103.1 requires and 104.1 P2.1–P2.3 shows unlikely, that the gods made the islands of Japan, as 108.1 does. List punctuation in P1 fixed.
 
 ### 108.1 That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely
+- Reviewed; no change.
+
+### 108.2 A practice of Shinto that holds no proposition about the world is not judged by these arguments
 - Reviewed; no change.
