@@ -439,7 +439,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 423. 80.4 The Jain scriptures state at least one false proposition
 - [x] 424. 80.5 Checked evidence is stronger than the Jain scriptures stating a claim about the world
 - [x] 425. 84.1 The Jain teaching of atoms does not show knowledge beyond its time
-- [ ] 426. 84.2 That Mahavira was called omniscient does not show that what he taught is true
+- [x] 426. 84.2 That Mahavira was called omniscient does not show that what he taught is true
 - [ ] 427. 84.3 The common arguments for Jainism do not show that it is true, even together
 - [ ] 428. 85.1 That Jainism is true is unlikely
 - [ ] 429. 85.2 We should not believe that Jainism is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 428 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 429 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1975,4 +1975,7 @@ Sections done: 428 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - P1 cited "any one of" a list of one section, with wording unlike that section's title. It now restates the cited section word for word, with P1.1 (a proposition and its negation cannot both be true), as 72.3 and 80.4 do.
 
 ### 84.1 The Jain teaching of atoms does not show knowledge beyond its time
+- Reviewed; no change.
+
+### 84.2 That Mahavira was called omniscient does not show that what he taught is true
 - Reviewed; no change.
