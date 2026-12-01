@@ -36,7 +36,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 26. 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
 - [x] 27. 49.3 The scriptures of the Latter-day Saints state two propositions about the many wives of David and Solomon, one requiring the negation of the other
 - [x] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
-- [ ] 29. 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
+- [x] 29. 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
 - [ ] 30. 49.6 The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
 - [ ] 31. 49.7 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
 - [ ] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 28 of 500. Cases removed: 14. Cases added: 0. Sources added: 36.
+Sections done: 29 of 500. Cases removed: 14. Cases added: 0. Sources added: 37.
 
 ## Open questions
 
@@ -527,6 +527,7 @@ Sections done: 28 of 500. Cases removed: 14. Cases added: 0. Sources added: 36.
 - 7.16, Isaiah 7:14 case (now P1.4–P1.6): Matthew uses "fulfill" for the Law, which foretells nothing (Matthew 5:17), so a defender can say Matthew 1:22 claims a fuller meaning, not a prediction. The case was kept because Isaiah 7:14 is a future-tense sign; it should be weighed again with the typological and double-fulfillment readings (for example Blomberg, Trinity Journal 2002, which was not checked here).
 - 9.2: whether the plain reading clearly beats the identification of Galatians 2 with the relief visit of Acts 11:30 (the South Galatian view). If a reviewer judges that reading as well supported, the case should be removed under step (4). Scholarly sources on both sides were not checked in this run.
 - Chapter 10 is now empty: its one section was removed, and the later chapters keep their numbers (11.1 onward) rather than being renumbered across the whole book, which would touch hundreds of citations for no gain in the argument. If continuous numbering is wanted, it can be done in one mechanical pass at the end.
+- 49.5: the Latter-day Saint reading of "the Father" in Mosiah 15 as a title of Christ (the First Presidency's exposition of 1916, and 3 Nephi 19, where Jesus prays to the Father) needs weighing against the plain reading; neither the 1916 text nor 3 Nephi 19 was checked in this run.
 
 ## Section notes
 
@@ -685,3 +686,9 @@ Sections done: 28 of 500. Cases removed: 14. Cases added: 0. Sources added: 36.
 - Before: answered "one God in purpose" but not the usual Latter-day Saint reply that there are many gods while only the Father is worshipped.
 - After: new P2.3: Amulek's question, "Is there more than one God?", counts Gods; it does not ask whom to worship. Kept: Abraham 4:1 ("the Gods") and Doctrine and Covenants 132:20 ("Then shall they be gods") count more than one.
 - Sources added: none.
+
+### 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
+- Before: rested on Mosiah 15:2–4.
+- After: new P1.2 adds Mosiah 15:5, "The flesh becoming subject to the Spirit, or the Son to the Father, being one God," which states the same again (wording confirmed). Latter-day Saint commentary reads the passage as the plain reading does, one being who is both Father and Son (Scripture Central's gloss on Mosiah 15).
+- Kept, and added to the open questions: the Latter-day Saint reply that "the Father" in Mosiah 15 is a title of Christ, not the Father of Doctrine and Covenants 130:22, has support in the Book of Mormon itself, where Jesus prays to the Father (3 Nephi 19). The case should be weighed again against that reading.
+- Sources added: Mosiah 15:5 (1).
