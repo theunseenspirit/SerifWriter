@@ -1,0 +1,527 @@
+# Goal run log: all-books-combined-with-parts.txt
+
+Branch: goal/whole-book. Book: all-books-combined-with-parts.txt (copied from the upload). Checker: `python3 goal-runs/check.py [-v]`.
+
+Each finished section is ticked in the plan with its commit; the before/after notes follow under "Section notes".
+
+## Plan
+
+### Phase A: contradiction sections (A in one passage, not-A in another), every Part
+
+- [ ] 1. 7.6 The Bible is not inerrant
+- [ ] 2. 7.7 The Bible is not infallible
+- [ ] 3. 7.8 The Bible states two propositions about God's ways, one requiring the negation of the other
+- [ ] 4. 7.9 The Bible states two propositions about forgiveness without blood, one requiring the negation of the other
+- [ ] 5. 7.10 The Bible states propositions about God and Jesus that cannot all be true
+- [ ] 6. 7.11 The Bible states two propositions about what is possible for God, one requiring the negation of the other
+- [ ] 7. 7.13 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
+- [ ] 8. 7.14 The doctrine of the Trinity states propositions that cannot all be true
+- [ ] 9. 7.16 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
+- [ ] 10. 7.17 The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
+- [ ] 11. 7.18 The Bible states propositions about God's will to save that cannot all be true
+- [ ] 12. 7.19 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
+- [ ] 13. 7.20 The Bible states prophecies, and states that what they foretold did not happen
+- [ ] 14. 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
+- [ ] 15. 8.2 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
+- [ ] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
+- [ ] 17. 9.2 The Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other
+- [ ] 18. 10.1 The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
+- [ ] 19. 34.5 The Quran is not free of contradiction
+- [ ] 20. 34.6 The Quran states two propositions about Allah's justice, one requiring the negation of the other
+- [ ] 21. 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
+- [ ] 22. 34.8 The Quran states propositions about Allah's decree and people's choices that cannot all be true
+- [ ] 23. 34.9 The Quran states two propositions about changing Allah's words, one requiring the negation of the other
+- [ ] 24. 34.10 The Quran states two propositions about the scriptures of the Jews and Christians, one requiring the negation of the other
+- [ ] 25. 34.11 The Quran we have and the sound hadith state two propositions about the Quran's preservation, one requiring the negation of the other
+- [ ] 26. 45.1 The sound hadith state two propositions about Muhammad's age at his death, one requiring the negation of the other
+- [ ] 27. 49.3 The scriptures of the Latter-day Saints state two propositions about the many wives of David and Solomon, one requiring the negation of the other
+- [ ] 28. 49.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
+- [ ] 29. 49.5 The scriptures of the Latter-day Saints state two propositions about the Father and the Son, one requiring the negation of the other
+- [ ] 30. 49.6 The scriptures of the Latter-day Saints state two propositions about whom the Lord denies, one requiring the negation of the other
+- [ ] 31. 49.7 Joseph Smith's accounts state two propositions about what he knew before his first vision, one requiring the negation of the other
+- [ ] 32. 64.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
+- [ ] 33. 64.3 The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
+- [ ] 34. 64.4 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
+- [ ] 35. 72.2 The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
+- [ ] 36. 72.3 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
+- [ ] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
+- [ ] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
+- [ ] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
+- [ ] 40. 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
+- [ ] 41. 97.3 The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other
+- [ ] 42. 103.2 The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other
+
+### Phase B: cases where outside evidence counts against what a text states
+
+- [ ] 43. 7.25 The Bible states a false proposition about when the end would come
+- [ ] 44. 13.1 The Bible states at least one proposition about creation that is unlikely
+- [ ] 45. 14.1 The Bible states a proposition about the sky that is unlikely
+- [ ] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
+- [ ] 47. 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
+- [ ] 48. 17.1 The Bible states at least one proposition about the flood that is unlikely
+- [ ] 49. 18.1 The Bible states at least one proposition about Babel that is unlikely
+- [ ] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
+- [ ] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
+- [ ] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
+- [ ] 53. 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
+- [ ] 54. 23.1 The Bible states a proposition about the Philistines at the Exodus that is unlikely
+- [ ] 55. 24.1 The Bible states at least one proposition about the ancient Near East that is unlikely
+- [ ] 56. 25.1 The Bible states at least one proposition about the time of Jesus that is unlikely
+- [ ] 57. 26.1 The Bible states at least one proposition about who wrote it that is unlikely
+- [ ] 58. 27.1 The Bible states at least one proposition about wonders that is unlikely
+- [ ] 59. 28.1 The Bible states at least one proposition about what would happen that is unlikely
+- [ ] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
+- [ ] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
+- [ ] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
+- [ ] 63. 38.1 The Quran states at least one proposition about people and places of the past that is unlikely
+- [ ] 64. 39.1 The Quran states at least one proposition about what Jews and Christians believed that is unlikely
+- [ ] 65. 40.1 The Quran states at least one proposition about Jesus that is unlikely
+- [ ] 66. 41.1 The Quran we have states a proposition about its own keeping that is unlikely
+- [ ] 67. 42.1 The Quran states a proposition about a wonder that is unlikely
+- [ ] 68. 43.1 The Quran states at least one proposition about the living world that is unlikely
+- [ ] 69. 44.1 The Quran states at least one proposition about wonders and the sky that is unlikely
+- [ ] 70. 45.3 The sound hadith state at least one proposition about the world that is unlikely
+- [ ] 71. 50.1 The Book of Mormon states at least one proposition about the animals and plants of the Americas that is unlikely
+- [ ] 72. 51.1 The Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely
+- [ ] 73. 52.1 The Book of Mormon states at least one proposition about the peoples of the Americas that is unlikely
+- [ ] 74. 53.1 The Book of Mormon states at least one proposition about where its words came from that is unlikely
+- [ ] 75. 54.1 The Pearl of Great Price states a proposition about the Book of Abraham that is unlikely
+- [ ] 76. 55.1 The Doctrine and Covenants states a proposition about what would happen that is unlikely
+- [ ] 77. 56.1 The scriptures of the Latter-day Saints state at least one proposition about the past that is unlikely
+- [ ] 78. 57.1 The Book of Mormon states at least one proposition about wonders and the past that is unlikely
+- [ ] 79. 58.1 The scriptures of the Latter-day Saints state at least one proposition about the earth, names, and the city of Enoch that is unlikely
+- [ ] 80. 59.1 That Joseph Smith translated part of the Kinderhook plates is evidence that he did not translate by the power of God
+- [ ] 81. 65.1 The Hindu scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
+- [ ] 82. 65.2 The Hindu scriptures state at least one proposition about the past that is unlikely
+- [ ] 83. 66.1 The Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely
+- [ ] 84. 67.1 The Hindu scriptures state at least one proposition about the earth, the rivers, and the flood that is unlikely
+- [ ] 85. 68.1 The Hindu scriptures state at least one proposition about births and feats that is unlikely
+- [ ] 86. 73.1 The Buddhist scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
+- [ ] 87. 73.2 The Buddhist scriptures state at least one proposition about lifespans and what would happen that is unlikely
+- [ ] 88. 74.1 The Buddhist scriptures state at least one proposition about wonders and who spoke them that is unlikely
+- [ ] 89. 75.1 The Buddhist scriptures state at least one proposition about the beginning of the world that is unlikely
+- [ ] 90. 76.1 The Buddhist scriptures state at least one proposition about powers, the sun, and what will happen that is unlikely
+- [ ] 91. 81.1 The Jain scriptures state at least one proposition about the world that is unlikely
+- [ ] 92. 82.1 The Jain scriptures state at least one proposition about the past that is unlikely
+- [ ] 93. 83.1 The Jain scriptures state at least one proposition about the shape of the world and a wonder that is unlikely
+- [ ] 94. 88.1 The Guru Granth Sahib states at least one proposition about living beings that is unlikely
+- [ ] 95. 89.1 The Guru Granth Sahib states a proposition about a wonder that is unlikely
+- [ ] 96. 93.5 The Daoist scriptures state a proposition about long life that is unlikely
+- [ ] 97. 98.1 The Confucian texts state a proposition about what things are made of that is unlikely
+- [ ] 98. 99.1 The Confucian texts state at least one proposition about kings and the weather that is unlikely
+- [ ] 99. 104.1 The Kojiki and the Nihongi state at least one proposition about the islands and the emperors of Japan that is unlikely
+- [ ] 100. 105.1 The Kojiki states at least one proposition about the early emperors that is unlikely
+- [ ] 101. 106.1 The Kojiki states at least one proposition about wonders that is unlikely
+- [ ] 102. 110.1 Reports of miracles since the Bible state at least one proposition about the world that is unlikely
+
+### Phase C: remaining argument sections, in book order
+
+- [ ] 103. 1.0 Axioms
+- [ ] 104. 1.1 Truth exists
+- [ ] 105. 1.2 Anyone who argues believes that believing what is true is good
+- [ ] 106. 1.3 We should believe what is true
+- [ ] 107. 1.4 Believing a proposition does not depend on whether it is true
+- [ ] 108. 1.5 We should determine what is true by something other than believing
+- [ ] 109. 1.6 We should determine what is true about the world by evidence
+- [ ] 110. 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
+- [ ] 111. 1.8 Certainty is not evidence
+- [ ] 112. 1.9 Faith is not evidence
+- [ ] 113. 1.10 The comfort of believing is not evidence
+- [ ] 114. 1.11 Not knowing what explains an event is not evidence
+- [ ] 115. 1.12 We should not believe dogmas
+- [ ] 116. 1.13 Our confidence in a proposition about the world should match the strength of the evidence for it
+- [ ] 117. 1.14 We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation
+- [ ] 118. 1.15 The more unlikely a proposition about the world is, the more evidence for it we need before we should believe it
+- [ ] 119. 1.16 We should not believe an unlikely proposition about the world
+- [ ] 120. 1.17 That a proposition about the world is possible is not evidence that it is true
+- [ ] 121. 1.18 We should not believe a proposition about the world unless it is likely, not merely possible
+- [ ] 122. 1.19 If a proposition requires another that is unlikely, it is unlikely too
+- [ ] 123. 1.20 Not believing a proposition is not the same as believing it is false
+- [ ] 124. 1.21 Not believing a proposition is not the same as knowing it is false
+- [ ] 125. 1.22 We should not believe an unfalsifiable proposition
+- [ ] 126. 1.23 If neither evidence nor reason can determine whether a proposition is true, we cannot know whether it is true
+- [ ] 127. 1.24 If we cannot know whether a proposition is true, we should not believe we know whether it is true
+- [ ] 128. 1.25 An argument shows its conclusion is true only if it is valid and its premises are true
+- [ ] 129. 1.26 We should question our beliefs about the world
+- [ ] 130. 1.27 Finding what a proposition rules out is evidence for its negation
+- [ ] 131. 1.28 To test what a text states is to test the text as we have it
+- [ ] 132. 1.29 Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is
+- [ ] 133. 1.30 If a cause produces something alike whether or not a proposition is true, that thing is evidence for the proposition only as far as the cause is
+- [ ] 134. 2.1 That a religion is true is a proposition about the world
+- [ ] 135. 2.2 A religious text saying a proposition is true does not guarantee that it is true
+- [ ] 136. 2.3 A religious text saying that it is true is not evidence that it is true
+- [ ] 137. 2.4 Holding that a religion can be judged only by its own standards does not exempt its claims about the world from evidence
+- [ ] 138. 2.5 A religious experience is not evidence that a religion is true
+- [ ] 139. 2.6 The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it
+- [ ] 140. 2.7 A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled
+- [ ] 141. 2.8 A changed life is not evidence that a religion is true
+- [ ] 142. 2.9 Testimony that a miracle happened is not evidence that a religion is true
+- [ ] 143. 2.10 Dying for a religion is not evidence that it is true
+- [ ] 144. 2.11 A religion's popularity is not evidence that it is true
+- [ ] 145. 2.12 That admired scientists believed a religion is not evidence that it is true
+- [ ] 146. 2.13 A religious text's being unlike other books is not evidence that it is true
+- [ ] 147. 2.14 A religion's age is not evidence that it is true
+- [ ] 148. 2.15 A prayer coming true is not evidence that prayers are answered
+- [ ] 149. 2.16 A religion's warning against not believing it is not evidence that it is true
+- [ ] 150. 2.17 Holding a religious belief as needing no argument is not evidence that a religion is true
+- [ ] 151. 2.18 A near-death experience is not evidence that a religion is true
+- [ ] 152. 2.19 A religious text naming real places is not evidence that it is true
+- [ ] 153. 2.20 A religious text surviving in many early manuscripts is not evidence that what it states is true
+- [ ] 154. 2.21 A religion's rapid spread is not evidence that it is true
+- [ ] 155. 2.22 A religious text's claimed fulfilled prophecies are not evidence that it is true
+- [ ] 156. 2.23 A religious text's claimed scientific foreknowledge is not evidence that it is true
+- [ ] 157. 2.24 A reported healing is not evidence that a religion is true
+- [ ] 158. 2.25 A religion's moral teaching is not evidence that it is true
+- [ ] 159. 2.26 A religion's good works in history are not evidence that it is true
+- [ ] 160. 2.27 An inner witness of the Spirit is not evidence that a religion is true
+- [ ] 161. 2.28 A religion's account of human wrongdoing is not evidence that it is true
+- [ ] 162. 2.29 A religion's teaching that salvation is by grace is not evidence that it is true
+- [ ] 163. 2.30 The common arguments for a religion are not evidence that it is true, even together
+- [ ] 164. 2.31 If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false
+- [ ] 165. 2.32 If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it
+- [ ] 166. 2.33 We should determine whether what a religious text states is true by evidence or reason
+- [ ] 167. 2.34 We should believe what a religious text states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
+- [ ] 168. 2.35 If a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely
+- [ ] 169. 2.36 A mark of plain statement is evidence that a text states a proposition, and does not say it only as a figure
+- [ ] 170. 3.1 That people are inclined to see agents behind events is not evidence that a god exists
+- [ ] 171. 3.2 That people are inclined from childhood to see purpose in nature is not evidence that a god made it
+- [ ] 172. 3.3 That people have a moral sense adds nothing, as evidence that God exists, to the natural causes that produce it
+- [ ] 173. 3.4 That people love, find beauty, long, and play adds nothing, as evidence that God exists, to the natural causes that produce these
+- [ ] 174. 4.1 An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason
+- [ ] 175. 4.2 The cosmological argument does not show that God exists
+- [ ] 176. 4.3 The contingency argument does not show that God exists
+- [ ] 177. 4.4 The fine-tuning argument does not show that God exists
+- [ ] 178. 4.5 The design argument from living things does not show that God exists
+- [ ] 179. 4.6 The argument from the laws of nature does not show that God exists
+- [ ] 180. 4.7 The ontological argument does not show that God exists
+- [ ] 181. 4.8 Gödel's ontological argument does not show that God exists
+- [ ] 182. 4.9 The moral argument does not show that God exists
+- [ ] 183. 4.10 The argument from consciousness does not show that God exists
+- [ ] 184. 4.11 The argument from logic does not show that God exists
+- [ ] 185. 4.12 The argument from reason does not show that God exists
+- [ ] 186. 4.13 The argument from desire does not show that God exists
+- [ ] 187. 4.14 The argument from beauty does not show that God exists
+- [ ] 188. 4.15 The argument from the idea of God does not show that God exists
+- [ ] 189. 4.16 The argument from immaterialism does not show that God exists
+- [ ] 190. 4.17 The argument from change does not show that God exists
+- [ ] 191. 4.18 The argument from degrees of goodness does not show that God exists
+- [ ] 192. 4.19 The argument from the information in DNA does not show that God exists
+- [ ] 193. 4.20 The argument from the origin of life does not show that God exists
+- [ ] 194. 4.21 The argument from the fit of mathematics to the world does not show that God exists
+- [ ] 195. 4.22 The argument from meaning does not show that God exists
+- [ ] 196. 4.23 The claim that belief in God is properly basic does not show that God exists
+- [ ] 197. 4.24 The will to believe does not show that God exists
+- [ ] 198. 4.25 Pascal's wager is not evidence that God exists
+- [ ] 199. 4.26 That a creator exists would not be evidence that a religion is true
+- [ ] 200. 4.27 The argument from cosmic coincidences does not show that God exists
+- [ ] 201. 4.28 The argument from personal coincidences does not show that God exists
+- [ ] 202. 4.29 The argument from the improbable self does not show that God exists
+- [ ] 203. 4.30 The argument from altruism does not show that God exists
+- [ ] 204. 4.31 The argument from free will does not show that God exists
+- [ ] 205. 4.32 The argument from perfect justice does not show that God exists
+- [ ] 206. 4.33 The argument from the survival of the Jewish people does not show that God exists
+- [ ] 207. 4.34 The argument from the upward curve of history does not show that God exists
+- [ ] 208. 4.35 The argument from genius does not show that God exists
+- [ ] 209. 4.36 The argument from the unreasonableness of reason does not show that faith in God is justified
+- [ ] 210. 4.37 The argument from abstract objects does not show that God exists
+- [ ] 211. 4.38 The argument from proper function does not show that God exists
+- [ ] 212. 4.39 The argument from simplicity does not show that God exists
+- [ ] 213. 4.40 The argument from induction does not show that God exists
+- [ ] 214. 4.41 The arguments from reference and meaning do not show that God exists
+- [ ] 215. 4.42 The argument from intuition does not show that God exists
+- [ ] 216. 4.43 The argument from love does not show that God exists
+- [ ] 217. 4.44 The argument from play and enjoyment does not show that God exists
+- [ ] 218. 4.45 The argument from the incompleteness of nature does not show that God exists
+- [ ] 219. 4.46 The argument from composition does not show that God exists
+- [ ] 220. 4.47 The argument from essence and existence does not show that God exists
+- [ ] 221. 4.48 The argument from efficient causes does not show that God exists
+- [ ] 222. 4.49 The argument from time and contingency does not show that God exists
+- [ ] 223. 4.50 The argument from final causes does not show that God exists
+- [ ] 224. 4.51 The argument from the world as an interacting whole does not show that God exists
+- [ ] 225. 4.52 The argument from truth does not show that God exists
+- [ ] 226. 4.53 The argument from conscience does not show that God exists
+- [ ] 227. 4.54 The argument from karma does not show that God exists
+- [ ] 228. 4.55 The common philosophical arguments for God do not show that God exists, even together
+- [ ] 229. 5.1 Suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists
+- [ ] 230. 5.2 That some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists
+- [ ] 231. 5.3 Holding the religion of the place where one was raised is not evidence that it is true, and that people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists
+- [ ] 232. 5.4 That a God who is all-good, all-powerful, and wants all people to believe in him exists is unlikely
+- [ ] 233. 5.5 That the mind depends on the brain is evidence that the mind does not survive death
+- [ ] 234. 5.6 The argument from the inconceivability of one's own annihilation does not show that the mind survives death
+- [ ] 235. 5.7 The design argument, if it showed a designer, would show one unlike God
+- [ ] 236. 5.8 The contrast theodicy does not explain the suffering in the world
+- [ ] 237. 5.9 The arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God
+- [ ] 238. 5.10 The soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die
+- [ ] 239. 5.11 That living things are built in ways that descent explains and no engineer would choose is evidence that an all-wise designer did not make each kind as it is
+- [ ] 240. 5.12 That events once explained by gods have been explained by natural causes, and none the other way, is evidence that the events of the world have natural causes
+- [ ] 241. 6.1 The argument that a designer would be more improbable than what it designs does not show that no God exists
+- [ ] 242. 6.2 Asking what made God does not show that no God exists
+- [ ] 243. 6.3 The transcendental argument for the nonexistence of God does not show that no God exists
+- [ ] 244. 6.4 The argument that talk of God is meaningless does not show that "God exists" is neither true nor false
+- [ ] 245. 6.5 The argument that human life is absurd does not show that no God exists
+- [ ] 246. 6.6 The argument that a God who needs nothing would have no reason to act does not show that no God exists
+- [ ] 247. 6.7 That many people testify that they do not believe in God does not show that no God exists
+- [ ] 248. 6.8 That most religions of the past came to be held false does not show that the religions of today are false
+- [ ] 249. 7.1 That Christianity is true requires that the resurrection happened
+- [ ] 250. 7.2 A harmonization supported only by its making a text agree is less likely than the text's plain reading
+- [ ] 251. 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
+- [ ] 252. 7.4 The Bible we have cannot tell us which of its differing readings are original
+- [ ] 253. 7.5 The Bible cannot tell us which books belong in it
+- [ ] 254. 7.12 If the Bible is true, the free will defense does not explain why there is evil
+- [ ] 255. 7.15 The claim that God has middle knowledge does not show that God's foreknowledge and people's free choices can both be true
+- [ ] 256. 7.21 The Bible stating a claim about the world does not guarantee that it is true
+- [ ] 257. 7.22 Neither the Bible nor the doctrine of inerrancy can tell us which of its propositions are false
+- [ ] 258. 7.23 We should determine whether what the Bible states is true from outside the Bible
+- [ ] 259. 7.24 We should determine whether what the Bible states is true by evidence or reason
+- [ ] 260. 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
+- [ ] 261. 11.2 Checked evidence is stronger than the Bible stating a claim about the world
+- [ ] 262. 12.1 By the dates of the Bible, the Exodus was about 1446 BC
+- [ ] 263. 12.2 By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier
+- [ ] 264. 12.3 By the dates of the Bible, the flood came between about 2593 and 2243 BC
+- [ ] 265. 26.2 The writers of Matthew and Luke copied from Mark
+- [ ] 266. 29.1 The resurrection that Christianity requires is a bodily resurrection
+- [ ] 267. 29.2 That the resurrection happened is unlikely
+- [ ] 268. 29.3 That Christianity is true is unlikely
+- [ ] 269. 30.1 The minimal facts argument does not show that the resurrection happened
+- [ ] 270. 30.2 The creed in 1 Corinthians 15 does not show that the resurrection happened
+- [ ] 271. 30.3 The trilemma does not show that Jesus is God
+- [ ] 272. 30.4 Fulfilled prophecy does not show that Christianity is true
+- [ ] 273. 30.5 The argument from the women at the tomb does not show that the resurrection happened
+- [ ] 274. 30.6 Undesigned coincidences do not show that the miracles of the Gospels happened
+- [ ] 275. 30.7 The argument from the apostles' deaths does not show that the resurrection happened
+- [ ] 276. 30.8 The Shroud of Turin does not show that the resurrection happened
+- [ ] 277. 30.9 The founding of the state of Israel in 1948 does not show that the Bible's prophecies came from knowledge of the future
+- [ ] 278. 30.10 The argument that the Gospels are eyewitness testimony does not show that the resurrection happened
+- [ ] 279. 30.11 Daniel's seventy weeks do not show that the Bible's prophecies came from knowledge of the future
+- [ ] 280. 30.12 The servant of Isaiah 53 does not show that the Bible's prophecies came from knowledge of the future
+- [ ] 281. 30.13 The Bayesian case for the resurrection does not show that the resurrection happened
+- [ ] 282. 30.14 Mentions of Jesus outside the Bible do not show that the resurrection happened
+- [ ] 283. 30.15 Embarrassing details in the Gospels do not show that their miracles happened
+- [ ] 284. 30.16 What Jesus taught about the Bible does not show that the Bible is true
+- [ ] 285. 30.17 The argument from a revelation to a whole nation does not show that the revelation at Sinai happened
+- [ ] 286. 30.18 The argument from the unity of the Bible does not show that the Bible is from God
+- [ ] 287. 30.19 Claims that the Bible foretold modern science are not evidence that it is from God
+- [ ] 288. 30.20 The common arguments for Christianity do not show that it is true, even together
+- [ ] 289. 31.1 On both conservative and liberal readings of the Bible, that Christianity is true is unlikely
+- [ ] 290. 31.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
+- [ ] 291. 31.3 A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires
+- [ ] 292. 32.1 We should not believe that Christianity is true
+- [ ] 293. 32.2 Not believing that Christianity is true is neither believing nor knowing that it is false
+- [ ] 294. 32.3 What we should believe about Christianity would change if the evidence changed
+- [ ] 295. 33.1 Not believing that God exists does not require faith
+- [ ] 296. 33.2 The method of these books does not assume that miracles cannot happen
+- [ ] 297. 33.3 The arguments of these books do not require that Jesus did not exist
+- [ ] 298. 33.4 That the Bible is not a science book does not change whether what it states about the world is true
+- [ ] 299. 33.5 That science has been wrong before does not make the Bible stating a claim stronger evidence than checked evidence
+- [ ] 300. 33.6 Who makes an argument does not change whether it is valid or whether its premises are true
+- [ ] 301. 33.7 The arguments of these books do not require that Christianity copied other religions
+- [ ] 302. 33.8 That we may not question God does not answer the moral arguments of these books
+- [ ] 303. 33.9 The argument from suffering does not require that the one who makes it hold that morality is objective
+- [ ] 304. 33.10 That unbelievers know God and hold back the truth has not been shown
+- [ ] 305. 33.11 That a belief has good or bad consequences is not evidence that it is true
+- [ ] 306. 33.12 That some who did not believe in God did great wrongs is not evidence that God exists
+- [ ] 307. 34.1 That Islam is true requires that the Quran is the word of Allah
+- [ ] 308. 34.2 That Islam is true requires that every proposition the Quran states is true
+- [ ] 309. 34.3 The Quran we have cannot tell us which of its differing readings are original
+- [ ] 310. 34.4 The Quran cannot tell us which suras belong in it
+- [ ] 311. 34.12 The Quran stating a claim about the world cannot tell us whether the claim is false
+- [ ] 312. 34.13 Checked evidence is stronger than the Quran stating a claim about the world
+- [ ] 313. 45.2 Checked evidence is stronger than the sound hadith stating a claim about the world
+- [ ] 314. 46.1 The challenge to produce a sura like the Quran does not show that the Quran is from Allah
+- [ ] 315. 46.2 Claims that the Quran foretold modern science are not evidence that it is from Allah
+- [ ] 316. 46.3 The prophecy of the Romans' victory does not show that the Quran is from Allah
+- [ ] 317. 46.4 The keeping of the Quran by heart and in writing is not evidence that it is from Allah
+- [ ] 318. 46.5 The argument from the unlettered prophet does not show that the Quran is from Allah
+- [ ] 319. 46.6 The argument from Muhammad's character does not show that the Quran is from Allah
+- [ ] 320. 46.7 The rapid spread of Islam is not evidence that the Quran is from Allah
+- [ ] 321. 46.8 The argument that the Bible foretold Muhammad does not show that the Quran is from Allah
+- [ ] 322. 46.9 The number nineteen in the Quran is not evidence that it is from Allah
+- [ ] 323. 46.10 The sayings of the hadith said to have come true do not show that the Quran is from Allah
+- [ ] 324. 46.11 The Big Bang does not show that the Quran came from knowledge beyond its time
+- [ ] 325. 46.12 The expanding universe does not show that the Quran came from knowledge beyond its time
+- [ ] 326. 46.13 The barrier between the seas does not show that the Quran came from knowledge beyond its time
+- [ ] 327. 46.14 The moon's light does not show that the Quran came from knowledge beyond its time
+- [ ] 328. 46.15 The restoring of fingers does not show that the Quran knew of fingerprints
+- [ ] 329. 46.16 The exchange of burned skins does not show that the Quran knew where pain is felt
+- [ ] 330. 46.17 The stages of the embryo in the Quran do not show that it came from knowledge beyond its time
+- [ ] 331. 46.18 The common arguments for Islam do not show that it is true, even together
+- [ ] 332. 47.1 That Islam is true is unlikely
+- [ ] 333. 47.2 A literal reading of the Quran holds unlikely propositions that Islam requires to be true
+- [ ] 334. 47.3 A figurative reading of the Quran either holds an unlikely proposition or does not hold what Islam requires
+- [ ] 335. 47.4 We should not believe that Islam is true
+- [ ] 336. 47.5 Not believing that Islam is true is neither believing nor knowing that it is false
+- [ ] 337. 47.6 What we should believe about Islam would change if the evidence changed
+- [ ] 338. 48.1 That the Quran must be read in Arabic does not change what it states about the world
+- [ ] 339. 48.2 That some verses are abrogated does not answer the propositions the Quran states about what happened
+- [ ] 340. 48.3 That the hadith are not the Quran does not change what the Quran states
+- [ ] 341. 48.4 That the scriptures before the Quran were changed does not make the Quran stating a claim stronger evidence than checked evidence
+- [ ] 342. 48.5 That those who study the history of the Quran are not all Muslims does not change whether what they find is true
+- [ ] 343. 49.1 That the religion of the Latter-day Saints is true requires that the Book of Mormon is a true record of peoples who lived in the Americas
+- [ ] 344. 49.2 The Book of Mormon we have cannot tell us which of its readings are original
+- [ ] 345. 49.8 The scriptures of the Latter-day Saints state at least one false proposition
+- [ ] 346. 49.9 Checked evidence is stronger than the scriptures of the Latter-day Saints stating a claim about the world
+- [ ] 347. 60.1 A feeling that the Book of Mormon is true, after praying about it, is not evidence that it is from God
+- [ ] 348. 60.2 The testimony of the witnesses to the plates is not evidence that the Book of Mormon is from God
+- [ ] 349. 60.3 Chiasmus in the Book of Mormon does not show that it is an ancient record
+- [ ] 350. 60.4 The name Nahom does not show that the Book of Mormon is an ancient record
+- [ ] 351. 60.5 The speed of the dictation of the Book of Mormon does not show that it is from God
+- [ ] 352. 60.6 The prophecy of the Civil War does not show that the Doctrine and Covenants came from knowledge of the future
+- [ ] 353. 60.7 The place called Bountiful does not show that the Book of Mormon is an ancient record
+- [ ] 354. 60.8 Wordprints do not show that the Book of Mormon had many ancient authors
+- [ ] 355. 60.9 Hebraisms do not show that the Book of Mormon was translated from an ancient record
+- [ ] 356. 60.10 The common arguments for the religion of the Latter-day Saints do not show that it is true, even together
+- [ ] 357. 61.1 That the religion of the Latter-day Saints is true is unlikely
+- [ ] 358. 61.2 A reading of the Book of Mormon as a history of a small part of the Americas holds the same unlikely propositions
+- [ ] 359. 61.3 A reading of the Book of Mormon as inspired fiction does not hold what the religion of the Latter-day Saints requires
+- [ ] 360. 61.4 We should not believe that the religion of the Latter-day Saints is true
+- [ ] 361. 61.5 Not believing that the religion of the Latter-day Saints is true is neither believing nor knowing that it is false
+- [ ] 362. 61.6 What we should believe about the religion of the Latter-day Saints would change if the evidence changed
+- [ ] 363. 62.1 That evidence for the Book of Mormon has not yet been found is not why its propositions are unlikely
+- [ ] 364. 62.2 That the translation used the wording of the King James Version does not answer when the chapters of Isaiah were written
+- [ ] 365. 62.3 That a spiritual witness outweighs evidence has not been shown
+- [ ] 366. 63.1 That beings are reborn is a proposition about the world
+- [ ] 367. 63.2 That scriptures state that beings are reborn is not evidence that they are
+- [ ] 368. 63.3 Reports of memories of past lives are not evidence that beings are reborn
+- [ ] 369. 63.4 The argument from the kinds of causes does not show that beings are reborn
+- [ ] 370. 63.5 The argument from prodigies does not show that beings are reborn
+- [ ] 371. 63.6 The argument from birthmarks does not show that beings are reborn
+- [ ] 372. 63.7 The argument from justice does not show that beings are reborn
+- [ ] 373. 63.8 The argument from phobias does not show that beings are reborn
+- [ ] 374. 63.9 The argument from xenoglossy does not show that beings are reborn
+- [ ] 375. 63.10 That beings are reborn is unlikely
+- [ ] 376. 63.11 That every suffering is the fruit of the sufferer's own past deeds is unfalsifiable
+- [ ] 377. 63.12 We should not believe that every suffering is the fruit of the sufferer's own past deeds
+- [ ] 378. 63.13 That deeds bear fruit in later lives is unlikely
+- [ ] 379. 63.14 The argument from the growth of the human population does not show that beings are not reborn
+- [ ] 380. 64.1 That Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true
+- [ ] 381. 64.5 The Hindu scriptures state at least one false proposition
+- [ ] 382. 64.6 Checked evidence is stronger than the Hindu scriptures stating a claim about the world
+- [ ] 383. 69.1 The time scales of the Puranas do not show that they came from knowledge beyond their time
+- [ ] 384. 69.2 The figure of Sayana does not show that the Vedas knew the speed of light
+- [ ] 385. 69.3 The argument that the Vedas have no author does not show that what they state is true
+- [ ] 386. 69.4 The keeping of the Vedas word for word does not show that what they state is true
+- [ ] 387. 69.5 An experience in meditation that the self is Brahman is not evidence that it is
+- [ ] 388. 69.6 The shoals between India and Sri Lanka do not show that the Ramayana is true
+- [ ] 389. 69.7 The reports of yogic powers do not show that the Yoga Sutras are true
+- [ ] 390. 69.8 The count of 8.4 million kinds of beings does not show knowledge beyond its time
+- [ ] 391. 69.9 The Vaimanika Shastra does not show that ancient India had aircraft
+- [ ] 392. 69.10 The birth of the Kauravas does not show that ancient India knew of test-tube births
+- [ ] 393. 69.11 The astras of the epics do not show that ancient India had guided missiles
+- [ ] 394. 69.12 The head of Ganesha does not show that ancient India had plastic surgery
+- [ ] 395. 69.13 The common arguments for Hinduism do not show that it is true, even together
+- [ ] 396. 70.1 That Hinduism, as its orthodox schools hold it, is true is unlikely
+- [ ] 397. 70.2 That Hinduism, as it is held by those who take the Puranas and epics as scripture, is true is unlikely
+- [ ] 398. 70.3 A practice of Hinduism that holds no proposition about the world is not judged by these arguments
+- [ ] 399. 70.4 We should not believe that Hinduism, as its orthodox schools hold it, is true
+- [ ] 400. 70.5 Not believing that Hinduism, as its orthodox schools hold it, is true is neither believing nor knowing that it is false
+- [ ] 401. 70.6 What we should believe about Hinduism, as its orthodox schools hold it, would change if the evidence changed
+- [ ] 402. 71.1 That scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence
+- [ ] 403. 71.2 That the numbers of the Puranas are symbols has not been shown
+- [ ] 404. 71.3 That a religion has its own means of knowing does not exempt the Hindu scriptures' claims about the world from evidence
+- [ ] 405. 72.1 That Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true
+- [ ] 406. 72.4 The Buddhist scriptures state at least one false proposition
+- [ ] 407. 72.5 Checked evidence is stronger than the Buddhist scriptures stating a claim about the world
+- [ ] 408. 77.1 That meditation helps the mind is not evidence that the Buddha's teaching about rebirth is true
+- [ ] 409. 77.2 The recognition of reborn teachers is not evidence that beings are reborn
+- [ ] 410. 77.3 That parts of the Buddha's teaching agree with science does not show that Buddhism is true
+- [ ] 411. 77.4 The thousandfold world system does not show that the Buddha knew of galaxies
+- [ ] 412. 77.5 The common arguments for Buddhism do not show that it is true, even together
+- [ ] 413. 78.1 That Buddhism, as the early discourses teach it, is true is unlikely
+- [ ] 414. 78.2 A Buddhism without rebirth does not hold what the early discourses require
+- [ ] 415. 78.3 We should not believe that Buddhism, as the early discourses teach it, is true
+- [ ] 416. 78.4 Not believing that Buddhism, as the early discourses teach it, is true is neither believing nor knowing that it is false
+- [ ] 417. 78.5 What we should believe about Buddhism, as the early discourses teach it, would change if the evidence changed
+- [ ] 418. 79.1 That the Buddha taught not to go by scripture does not make the propositions of the discourses likely
+- [ ] 419. 79.2 That what is reborn is not a self does not answer the evidence against rebirth
+- [ ] 420. 79.3 That the Buddha spoke in the terms of his day does not tell us which of his words are true
+- [ ] 421. 80.1 That Jainism is true requires that beings are reborn by their karma, and that what Mahavira taught is true
+- [ ] 422. 80.2 The Jain scriptures we have cannot tell us which of their teachings are Mahavira's
+- [ ] 423. 80.4 The Jain scriptures state at least one false proposition
+- [ ] 424. 80.5 Checked evidence is stronger than the Jain scriptures stating a claim about the world
+- [ ] 425. 84.1 The Jain teaching of atoms does not show knowledge beyond its time
+- [ ] 426. 84.2 That Mahavira was called omniscient does not show that what he taught is true
+- [ ] 427. 84.3 The common arguments for Jainism do not show that it is true, even together
+- [ ] 428. 85.1 That Jainism is true is unlikely
+- [ ] 429. 85.2 We should not believe that Jainism is true
+- [ ] 430. 85.3 Not believing that Jainism is true is neither believing nor knowing that it is false
+- [ ] 431. 85.4 What we should believe about Jainism would change if the evidence changed
+- [ ] 432. 86.1 The Jain teaching of many-sidedness does not make the Jain claims about the world true
+- [ ] 433. 87.1 That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true
+- [ ] 434. 87.2 The Guru Granth Sahib we have cannot tell us which hymns belong in it
+- [ ] 435. 87.4 The Guru Granth Sahib states at least one false proposition
+- [ ] 436. 87.5 Checked evidence is stronger than the Guru Granth Sahib stating a claim about the world
+- [ ] 437. 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
+- [ ] 438. 90.2 The count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time
+- [ ] 439. 90.3 The stories of Guru Nanak's wonders do not show that Sikhism is true
+- [ ] 440. 90.4 The common arguments for Sikhism do not show that it is true, even together
+- [ ] 441. 91.1 That Sikhism is true is unlikely
+- [ ] 442. 91.2 A reading of the Guru Granth Sahib without rebirth does not hold what Sikhism, as the Guru Granth Sahib states it, requires
+- [ ] 443. 91.3 We should not believe that Sikhism is true
+- [ ] 444. 91.4 Not believing that Sikhism is true is neither believing nor knowing that it is false
+- [ ] 445. 91.5 What we should believe about Sikhism would change if the evidence changed
+- [ ] 446. 92.1 A spiritual reading of the Guru Granth Sahib either holds an unlikely proposition or does not hold what Sikhism requires
+- [ ] 447. 93.1 That Daoism, as its religious schools hold it, is true requires that people can become immortals by the arts of the Dao
+- [ ] 448. 93.3 The Daoist scriptures state at least one false proposition
+- [ ] 449. 93.4 Checked evidence is stronger than the Daoist scriptures stating a claim about the world
+- [ ] 450. 93.6 That the Dao produced all things, as the Daodejing describes it, is unfalsifiable
+- [ ] 451. 93.7 We should not believe that the Dao produced all things, as the Daodejing describes it
+- [ ] 452. 93.8 That people can become immortals by the arts of the Dao is unlikely
+- [ ] 453. 94.1 The effects of acupuncture do not show that qi flows in channels in the body
+- [ ] 454. 94.2 That the sayings of the Daodejing can be matched to modern physics does not show knowledge beyond its time
+- [ ] 455. 94.3 The common arguments for Daoism do not show that it is true, even together
+- [ ] 456. 95.1 That Daoism, as its religious schools hold it, is true is unlikely
+- [ ] 457. 95.2 A practice of the Daodejing as a way of living, holding no proposition about the world, is not judged by these arguments
+- [ ] 458. 95.3 We should not believe that Daoism, as its religious schools hold it, is true
+- [ ] 459. 95.4 Not believing that Daoism, as its religious schools hold it, is true is neither believing nor knowing that it is false
+- [ ] 460. 95.5 What we should believe about Daoism, as its religious schools hold it, would change if the evidence changed
+- [ ] 461. 96.1 That the Dao cannot be put into words does not exempt what the Daodejing states about it from evidence
+- [ ] 462. 96.2 A reading of immortality as a figure for a calm mind does not hold what Daoism, as its religious schools hold it, requires
+- [ ] 463. 97.1 That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule
+- [ ] 464. 97.4 The Confucian texts state at least one false proposition
+- [ ] 465. 97.5 Checked evidence is stronger than the Confucian texts stating a claim about the world
+- [ ] 466. 97.6 That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable
+- [ ] 467. 97.7 We should not believe that Heaven gives and takes away the right to rule
+- [ ] 468. 100.1 The order that Confucian teaching brought to societies does not show that Heaven gives the right to rule
+- [ ] 469. 100.2 The comfort of the rites for the ancestors does not show that the dead receive them
+- [ ] 470. 100.3 The common arguments for Confucianism do not show that it is true, even together
+- [ ] 471. 101.1 We should not believe that Confucianism, as the classics teach it, is true
+- [ ] 472. 101.2 The teaching of Confucius about how to live is not judged by these arguments
+- [ ] 473. 101.3 Not believing that Confucianism, as the classics teach it, is true is neither believing nor knowing that it is false
+- [ ] 474. 101.4 What we should believe about Confucianism, as the classics teach it, would change if the evidence changed
+- [ ] 475. 102.1 A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires
+- [ ] 476. 103.1 That Shinto, as the Kojiki and the Nihongi teach it, is true requires that the gods made the islands of Japan, and that the emperors descend from the goddess of the sun
+- [ ] 477. 103.3 The Kojiki and the Nihongi state at least one false proposition
+- [ ] 478. 103.4 Checked evidence is stronger than the Kojiki and the Nihongi stating a claim about the world
+- [ ] 479. 107.1 A sense of the kami in nature is not evidence that the kami exist
+- [ ] 480. 107.2 The length of the line of emperors does not show that it descends from the goddess of the sun
+- [ ] 481. 107.3 The common arguments for Shinto do not show that it is true, even together
+- [ ] 482. 108.1 That Shinto, as the Kojiki and the Nihongi teach it, is true is unlikely
+- [ ] 483. 108.2 A practice of Shinto that holds no proposition about the world is not judged by these arguments
+- [ ] 484. 108.3 We should not believe that Shinto, as the Kojiki and the Nihongi teach it, is true
+- [ ] 485. 108.4 Not believing that Shinto, as the Kojiki and the Nihongi teach it, is true is neither believing nor knowing that it is false
+- [ ] 486. 108.5 What we should believe about Shinto, as the Kojiki and the Nihongi teach it, would change if the evidence changed
+- [ ] 487. 109.1 A reading of the Kojiki as myth does not hold what Shinto, as the Kojiki and the Nihongi teach it, requires
+- [ ] 488. 110.2 Each religion examined requires at least one proposition about the world that is unlikely, or that we should not believe
+- [ ] 489. 110.3 The arguments for the religions examined are of the same kinds, and fail for the same reasons
+- [ ] 490. 110.4 We should not believe that any religion examined is true
+- [ ] 491. 110.5 That the religions examined are unlikely does not show that no religion is true
+- [ ] 492. 111.1 We should not believe that God exists
+- [ ] 493. 111.2 A god whose existence makes a difference in the world can be judged by evidence, and one whose existence makes none cannot
+- [ ] 494. 111.3 That a god whose existence makes a difference in the world exists is unlikely
+- [ ] 495. 112.1 We cannot know whether a god whose existence makes no difference in the world exists
+- [ ] 496. 112.2 We do not know why anything exists
+- [ ] 497. 113.1 We should not believe that a god exists
+- [ ] 498. 113.2 We should not believe we know whether a god exists
+- [ ] 499. 113.3 We should be agnostic atheists
+- [ ] 500. 113.4 What we should believe about whether a god exists would change if the evidence changed
+
+## Totals
+
+Sections done: 0 of 500. Cases removed: 0. Cases added: 0. Sources added: 0.
+
+## Open questions
+
+- The rule "a line that cites a single label matches that label's wording word for word" is applied to lines that restate an earlier result. Lines that cite a section only as the warrant for a step (as "(1.27)" after "If it were true, ...", or "(7.2)" after a reply to a harmonization) are given their local or textual citations as well, so that they no longer cite a single label. The checker's wording count is a diagnostic for this.
+- The memory note that finished work is always merged into the default branch is overridden here by this run's instruction: never merge or push.
+
+## Section notes
