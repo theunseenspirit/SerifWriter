@@ -123,7 +123,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 107. 1.4 Believing a proposition does not depend on whether it is true
 - [x] 108. 1.5 We should determine what is true by something other than believing
 - [x] 109. 1.6 We should determine what is true about the world by evidence
-- [ ] 110. 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
+- [x] 110. 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
 - [ ] 111. 1.8 Certainty is not evidence
 - [ ] 112. 1.9 Faith is not evidence
 - [ ] 113. 1.10 The comfort of believing is not evidence
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 109 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 110 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1012,4 +1012,7 @@ Sections done: 109 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 1.6 We should determine what is true about the world by evidence
+- Reviewed; no change.
+
+### 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
 - Reviewed; no change.
