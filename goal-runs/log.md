@@ -369,7 +369,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 353. 60.7 The place called Bountiful does not show that the Book of Mormon is an ancient record
 - [x] 354. 60.8 Wordprints do not show that the Book of Mormon had many ancient authors
 - [x] 355. 60.9 Hebraisms do not show that the Book of Mormon was translated from an ancient record
-- [ ] 356. 60.10 The common arguments for the religion of the Latter-day Saints do not show that it is true, even together
+- [x] 356. 60.10 The common arguments for the religion of the Latter-day Saints do not show that it is true, even together
 - [ ] 357. 61.1 That the religion of the Latter-day Saints is true is unlikely
 - [ ] 358. 61.2 A reading of the Book of Mormon as a history of a small part of the Americas holds the same unlikely propositions
 - [ ] 359. 61.3 A reading of the Book of Mormon as inspired fiction does not hold what the religion of the Latter-day Saints requires
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 355 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
+Sections done: 356 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ## Open questions
 
@@ -1757,3 +1757,6 @@ Sections done: 355 of 500. Cases removed: 23. Cases added: 0. Sources added: 67.
 
 ### 60.9 Hebraisms do not show that the Book of Mormon was translated from an ancient record
 - C read "hebraisms"; capitalized to match the title.
+
+### 60.10 The common arguments for the religion of the Latter-day Saints do not show that it is true, even together
+- P8 (a true record is unlikely) rested on P8.1 alone (the book states an unlikely proposition), which does not by itself give it; added P8.2, the rule of 1.19, and P8.1 no longer opens with "Therefore."
