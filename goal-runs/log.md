@@ -16,7 +16,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 6. 7.10-removed The Bible states two propositions about what is possible for God, one requiring the negation of the other
 - [x] 7. 7.11 The Bible states propositions about God's knowledge and God's changelessness that cannot both be true
 - [x] 8. 7.12 The doctrine of the Trinity states propositions that cannot all be true
-- [ ] 9. 7.14 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
+- [x] 9. 7.14 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
 - [x] 10. 7.16-removed The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
 - [ ] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
 - [ ] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 9 of 500. Cases removed: 7. Cases added: 0. Sources added: 15.
+Sections done: 10 of 500. Cases removed: 7. Cases added: 0. Sources added: 17.
 
 ## Open questions
 
@@ -576,3 +576,8 @@ Sections done: 9 of 500. Cases removed: 7. Cases added: 0. Sources added: 15.
 - After: P1.1 quotes the creed's "every Person by himself to be God and Lord" (Latin singulatim), and P4.2 uses it to answer the shared-nature reading: what is God by itself is a God. P4.3 notes that the creed meets the objection by forbidding its conclusion ("three Gods, or three Lords"). Creed wording confirmed against the CCEL text.
 - Sources added: the Athanasian Creed, verses 19–20 (1).
 - Open question added below: whether the constitution model of the Trinity (Brower and Rea 2005), which claims an older source for "sameness without identity" than the twentieth century, weakens P4.1's dating.
+
+### 7.14 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
+- Before: the fixity of the past (P3) was stated without its source, and Plantinga's Ockhamist reply, counterfactual power over the past, went unanswered.
+- After: P3 cites Pike 1965 (Philosophical Review 74), where the argument was first set out. New P3.2.1 answers Plantinga 1986 ("On Ockham's Way Out", Faith and Philosophy): a power to act so that Jesus would never have said it is a power over what God did, which Isaiah 43:13, as the section already reads it, denies to anyone.
+- Sources added: Pike 1965; Plantinga 1986 (2).

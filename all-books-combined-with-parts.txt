@@ -2294,9 +2294,10 @@ P1: The Bible states that Jesus said beforehand that Peter would deny him: "this
     P1.3: The Bible states that God's words do not fail: "God is not man, that he should lie." (Numbers 23:19)
 P2: Jesus's saying it is in the past, since it was said before the rooster crowed.
     P2.1: That God knows from outside time does not put Jesus's saying it outside time.
-P3: What is in the past is fixed: no one can now make it not have happened.
+P3: What is in the past is fixed: no one can now make it not have happened. (Pike 1965)
     P3.1: That a past knowing of a future act is not fixed until the act is done does not make the propositions agree: Jesus's saying it is a spoken event, not only a knowing, so it was done when it was said. (William of Ockham; 7.2)
     P3.2: That God knew it by knowing what Peter would freely do in that situation does not make the propositions agree: that God has such knowledge has not been shown, and however God came to know it, Jesus's saying it is in the past. (Molina 1588; 7.13; P2)
+    P3.2.1: That Peter had the power to act so that Jesus would never have said it does not make the propositions agree: that is a power over what God did in the past, and the Bible states that no one has such a power over what God has done. (Plantinga 1986; P3.3; 7.2)
     P3.3: The Bible states that no one can reverse what God has done: "I work, and who can turn it back?" (Isaiah 43:13)
     P3.4: "Who can turn it back" is the Hebrew mi yeshivennah, the verb of "he has blessed, and I cannot revoke it." (Isaiah 43:13; Numbers 23:20)
     P3.5: Jesus's saying it is something God did. (P1.2)
