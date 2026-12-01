@@ -227,7 +227,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 211. 4.38 The argument from proper function does not show that God exists
 - [x] 212. 4.39 The argument from simplicity does not show that God exists
 - [x] 213. 4.40 The argument from induction does not show that God exists
-- [ ] 214. 4.41 The arguments from reference and meaning do not show that God exists
+- [x] 214. 4.41 The arguments from reference and meaning do not show that God exists
 - [ ] 215. 4.42 The argument from intuition does not show that God exists
 - [ ] 216. 4.43 The argument from love does not show that God exists
 - [ ] 217. 4.44 The argument from play and enjoyment does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 213 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 214 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1329,4 +1329,7 @@ Sections done: 213 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - P3.2 had been given, by the cross-cutting fix, a support line restating 1.6 (we should determine what is true about the world by evidence), which is not its support; P3.2 states a fact about how simpler theories have fared and now stands without a citation.
 
 ### 4.40 The argument from induction does not show that God exists
+- Reviewed; no change.
+
+### 4.41 The arguments from reference and meaning do not show that God exists
 - Reviewed; no change.
