@@ -280,7 +280,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 264. 12.3 By the dates of the Bible, the flood came between about 2593 and 2243 BC
 - [x] 265. 26.2 The writers of Matthew and Luke copied from Mark
 - [x] 266. 29.1 The resurrection that Christianity requires is a bodily resurrection
-- [ ] 267. 29.2 That the resurrection happened is unlikely
+- [x] 267. 29.2 That the resurrection happened is unlikely
 - [ ] 268. 29.3 That Christianity is true is unlikely
 - [ ] 269. 30.1 The minimal facts argument does not show that the resurrection happened
 - [ ] 270. 30.2 The creed in 1 Corinthians 15 does not show that the resurrection happened
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 266 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
+Sections done: 267 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ## Open questions
 
@@ -1490,3 +1490,6 @@ Sections done: 266 of 500. Cases removed: 23. Cases added: 0. Sources added: 60.
 
 ### 29.1 The resurrection that Christianity requires is a bodily resurrection
 - Reviewed; no change. 26.2 answers the lost-source reading and, through the harder readings (C2), the reading that Mark abridged Matthew and Luke.
+
+### 29.2 That the resurrection happened is unlikely
+- Reviewed; no change. The arguments offered for the resurrection are weighed in 30.1–30.20.
