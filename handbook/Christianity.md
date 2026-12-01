@@ -2,14 +2,14 @@
 
 # Introduction
 
-This book asks whether Christianity is true.
-It answers by evidence and reason.
-It examines Christianity from every side from which it is argued for or can be tested.
-Part I sets out how we know what is true, why the common arguments for any religion do not show that it is true, and why people believe.
-Part II examines the arguments for God, the arguments against God, and the arguments against God that do not succeed.
-Part III examines Christianity itself: the Bible on its own terms, where it states propositions that cannot all be true; the Bible against the evidence, from creation to prophecy; the resurrection; the arguments Christians give for their faith; and the conservative and liberal readings of the Bible.
-An argument shows that its conclusion is true only if it is valid and its premises are true, and of each argument for Christianity the book shows that it is invalid or rests on a premise that has not been shown to be true.
-Its conclusion is that we should not believe that Christianity is true, and that this would change if the evidence changed; it closes by answering objections to its method.
+The subject of this book is whether Christianity is true.
+Part I covers how we know what is true, the common arguments for any religion, and why people believe.
+Part II covers the arguments for God, the arguments against God, and the arguments against God that do not succeed.
+Part III covers Christianity: the Bible on its own terms, where it states propositions that cannot all be true; the Bible against the evidence, from creation to prophecy; the resurrection; the arguments Christians give for their faith; and the conservative and liberal readings of the Bible.
+An argument shows that its conclusion is true only if it is valid and its premises are true.
+Each argument for Christianity here is invalid or rests on a premise that has not been shown to be true.
+The conclusion is that we should not believe that Christianity is true, and that this would change if the evidence changed.
+The last chapter is on objections to the method.
 The book is one argument: each section draws one conclusion from premises that are self-evident, supported by evidence, or shown in another section.
 In each section, P1, P2, and so on are premises, the lines beneath a premise support it, C is the conclusion, and the parentheses give what each line rests on.
 
