@@ -353,7 +353,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 337. 47.6 What we should believe about Islam would change if the evidence changed
 - [x] 338. 48.1 That the Quran must be read in Arabic does not change what it states about the world
 - [x] 339. 48.2 That some verses are abrogated does not answer the propositions the Quran states about what happened
-- [ ] 340. 48.3 That the hadith are not the Quran does not change what the Quran states
+- [x] 340. 48.3 That the hadith are not the Quran does not change what the Quran states
 - [ ] 341. 48.4 That the scriptures before the Quran were changed does not make the Quran stating a claim stronger evidence than checked evidence
 - [ ] 342. 48.5 That those who study the history of the Quran are not all Muslims does not change whether what they find is true
 - [ ] 343. 49.1 That the religion of the Latter-day Saints is true requires that the Book of Mormon is a true record of peoples who lived in the Americas
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 339 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
+Sections done: 340 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 
 ## Open questions
 
@@ -1709,3 +1709,6 @@ Sections done: 339 of 500. Cases removed: 23. Cases added: 0. Sources added: 66.
 
 ### 48.2 That some verses are abrogated does not answer the propositions the Quran states about what happened
 - Reviewed; no change.
+
+### 48.3 That the hadith are not the Quran does not change what the Quran states
+- P1 (unlikely by the Quran alone) cited only P1.2 (unlikely); it now cites P1.1 too, which is what makes it "by the Quran alone."
