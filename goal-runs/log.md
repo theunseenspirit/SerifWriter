@@ -250,7 +250,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 234. 5.6 The argument from the inconceivability of one's own annihilation does not show that the mind survives death
 - [x] 235. 5.7 The design argument, if it showed a designer, would show one unlike God
 - [x] 236. 5.8 The contrast theodicy does not explain the suffering in the world
-- [ ] 237. 5.9 The arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God
+- [x] 237. 5.9 The arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God
 - [ ] 238. 5.10 The soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die
 - [ ] 239. 5.11 That living things are built in ways that descent explains and no engineer would choose is evidence that an all-wise designer did not make each kind as it is
 - [ ] 240. 5.12 That events once explained by gods have been explained by natural causes, and none the other way, is evidence that the events of the world have natural causes
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 236 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 237 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1399,3 +1399,6 @@ Sections done: 236 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 5.8 The contrast theodicy does not explain the suffering in the world
 - Reviewed; no change.
+
+### 5.9 The arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God
+- P2.1 and P2.2 said each evil-God answer "is as possible as" its good-God mirror, and leaned on 1.17; but the symmetry Law (2010) argues is not of possibility but of explanation. They now say that each answer explains its case in the same way as its mirror, and the line citing 1.17 is removed.
