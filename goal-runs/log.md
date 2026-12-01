@@ -312,7 +312,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 296. 33.2 The method of these books does not assume that miracles cannot happen
 - [x] 297. 33.3 The arguments of these books do not require that Jesus did not exist
 - [x] 298. 33.4 That the Bible is not a science book does not change whether what it states about the world is true
-- [ ] 299. 33.5 That science has been wrong before does not make the Bible stating a claim stronger evidence than checked evidence
+- [x] 299. 33.5 That science has been wrong before does not make the Bible stating a claim stronger evidence than checked evidence
 - [ ] 300. 33.6 Who makes an argument does not change whether it is valid or whether its premises are true
 - [ ] 301. 33.7 The arguments of these books do not require that Christianity copied other religions
 - [ ] 302. 33.8 That we may not question God does not answer the moral arguments of these books
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 298 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
+Sections done: 299 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 
 ## Open questions
 
@@ -1585,4 +1585,7 @@ Sections done: 298 of 500. Cases removed: 23. Cases added: 0. Sources added: 63.
 - Reviewed; no change.
 
 ### 33.4 That the Bible is not a science book does not change whether what it states about the world is true
+- Reviewed; no change.
+
+### 33.5 That science has been wrong before does not make the Bible stating a claim stronger evidence than checked evidence
 - Reviewed; no change.
