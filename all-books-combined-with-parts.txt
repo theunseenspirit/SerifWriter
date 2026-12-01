@@ -7229,12 +7229,12 @@ P3: That a long line of rulers comes from a god has not been shown.
 C: Therefore, the length of the line of emperors does not show that it descends from the goddess of the sun. (P1, P2, P3)
 
 ### 107.3 The common arguments for Shinto do not show that it is true, even together
-P1: The common arguments for Shinto are the common arguments for a religion, the sense of the kami in nature and the length of the line of emperors.
+P1: The common arguments for Shinto are the common arguments for a religion, the sense of the kami in nature, and the length of the line of emperors.
 P2: The common arguments for a religion are not evidence that it is true, even together. (2.30)
 P3: The arguments from the sense of the kami and from the line each do not show what they conclude. (107.1, 107.2)
 P4: Joining arguments together does not show a premise that none of them shows. (4.55, P3)
 P5: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
-P6: That Jimmu began the line of emperors in 660 BC, which Shinto as the Kojiki and the Nihongi teach it requires, is unlikely. (104.1, P1, P2.4–P2.6; 103.1)
+P6: That the gods made the islands of Japan, which Shinto as the Kojiki and the Nihongi teach it requires, is unlikely. (104.1, P1, P2.1–P2.3; 103.1)
 C: Therefore, the common arguments for Shinto do not show that it is true, even together. (P1, P2, P3, P4, P5, P6)
 
 ## Is Shinto true?
