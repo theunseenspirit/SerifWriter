@@ -415,7 +415,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 399. 70.4 We should not believe that Hinduism, as its orthodox schools hold it, is true
 - [x] 400. 70.5 Not believing that Hinduism, as its orthodox schools hold it, is true is neither believing nor knowing that it is false
 - [x] 401. 70.6 What we should believe about Hinduism, as its orthodox schools hold it, would change if the evidence changed
-- [ ] 402. 71.1 That scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence
+- [x] 402. 71.1 That scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence
 - [ ] 403. 71.2 That the numbers of the Puranas are symbols has not been shown
 - [ ] 404. 71.3 That a religion has its own means of knowing does not exempt the Hindu scriptures' claims about the world from evidence
 - [ ] 405. 72.1 That Buddhism, as the early discourses teach it, is true requires that beings are reborn, and that what the Buddha declared from his own knowledge is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 401 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 402 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1894,4 +1894,7 @@ Sections done: 401 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 70.6 What we should believe about Hinduism, as its orthodox schools hold it, would change if the evidence changed
+- Reviewed; no change.
+
+### 71.1 That scripture is a means of knowing does not make the Hindu scriptures stating a claim stronger than checked evidence
 - Reviewed; no change.
