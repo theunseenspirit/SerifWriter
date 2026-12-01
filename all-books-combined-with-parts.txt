@@ -3353,8 +3353,9 @@ P2: The Bible states at least one proposition about what would happen for which 
         P2.7.6: We should not believe an unfalsifiable proposition. (1.22)
     P2.8: Evidence independent of the Bible supports its negation: Damascus has been a city from before Isaiah's time to now.
         P2.8.1: Damascus was a city before Isaiah's time. (UNESCO 1979)
-        P2.8.2: Damascus is the capital of Syria today.
-        P2.8.3: If it were true, Damascus would not have been a city after Isaiah's time. (1.27)
+        P2.8.2: When Tiglath-pileser III took Damascus in 732 BC, he made it the seat of a new Assyrian province, under a governor. (Encyclopaedia Britannica, "The Neo-Assyrian Empire")
+        P2.8.3: Damascus is the capital of Syria today.
+        P2.8.4: If it were true, Damascus would have ceased to be a city when Assyria took it, or after. (1.27)
     P2.9: The evidence for it is weaker than the evidence for its negation. (11.2; P2.9.1, P2.9.2)
         P2.9.1: The evidence for it is the Bible stating it.
         P2.9.2: The evidence for its negation is checked evidence: the city's layers have been dug by archaeologists, and the city can be visited.

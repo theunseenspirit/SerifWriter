@@ -69,7 +69,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 56. 25.1 The Bible states at least one proposition about the time of Jesus that is unlikely
 - [x] 57. 26.1 The Bible states at least one proposition about who wrote it that is unlikely
 - [x] 58. 27.1 The Bible states at least one proposition about wonders that is unlikely
-- [ ] 59. 28.1 The Bible states at least one proposition about what would happen that is unlikely
+- [x] 59. 28.1 The Bible states at least one proposition about what would happen that is unlikely
 - [ ] 60. 35.1 The Quran states at least one proposition about creation that is unlikely
 - [ ] 61. 36.1 The Quran states at least one proposition about the heavens and the earth that is unlikely
 - [ ] 62. 37.1 The Quran states at least one proposition about Noah and the flood that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 58 of 500. Cases removed: 20. Cases added: 0. Sources added: 54.
+Sections done: 59 of 500. Cases removed: 20. Cases added: 0. Sources added: 55.
 
 ## Open questions
 
@@ -829,3 +829,8 @@ Sections done: 58 of 500. Cases removed: 20. Cases added: 0. Sources added: 54.
 - Before: P2.4.1 called eklipontos "the word for an eclipse," which overstates it: ekleipō means "to fail," and is used of eclipses among other things.
 - After: P2.4.1 says so, and notes the later manuscripts' change to "the sun was darkened"; new P2.4.1.1 gives the Greek of "over the whole land" (Greek checked in SBLGNT). The case does not depend on the darkness being an eclipse: it rests on the silence of Josephus, Philo, Pliny, and Seneca, and P2.5.1–2 answer only the eclipse reading. Kept: the sun standing still, the dead saints (the "picture" reading, defended by some evangelical scholars, is answered from the centurion's response), and the star.
 - Sources added: none.
+
+### 28.1 The Bible states at least one proposition about what would happen that is unlikely
+- Before: the Damascus case set Isaiah 17:1 against Damascus being a city before and after Isaiah, which a defender meets by reading the oracle as fulfilled, for a time, when Assyria took the city in 732 BC (the reading the section itself takes for the time of fulfillment).
+- After: new P2.8.2 adds that when Tiglath-pileser III took Damascus in 732 BC he made it the seat of a new Assyrian province under a governor (confirmed), so it did not cease to be a city even then; P2.8.4 now states what the proposition rules out accordingly. Tyre and Egypt kept as they were.
+- Sources added: the Assyrian province of Damascus (1).
