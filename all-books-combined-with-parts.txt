@@ -1050,6 +1050,7 @@ P3: That whatever is changed is changed by something else has not been shown.
     P3.3: If steady motion is not change in the argument's sense, then change in that sense is not just what we observe, and the premise has not been shown from observation.
 P4: That the chain of changers cannot go on without end has not been shown.
     P4.1: The puzzles offered against an infinite series, such as a hotel with infinitely many rooms, are strange but not contradictory. (4.2, P5.4)
+    P4.2: The reply that the chain meant is not one through time but one acting at once, each changer changing the next only as it is itself changed, as a hand moves a stick that moves a stone, and that such a chain needs a first, assumes that each thing in the world has no power of its own to change another, which is what has not been shown.
 P5: That a first changer is one, has a mind, or is God is not among the argument's premises.
 C: Therefore, the argument from change does not show that God exists. (P1, P2, P3, P4, P5)
 

@@ -201,7 +201,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 185. 4.12 The argument from reason does not show that God exists
 - [x] 186. 4.13 The argument from desire does not show that God exists
 - [x] 187. 4.14 The argument from beauty does not show that God exists
-- [ ] 188. 4.15 The argument from the idea of God does not show that God exists
+- [x] 188. 4.15 The argument from the idea of God does not show that God exists
 - [ ] 189. 4.16 The argument from immaterialism does not show that God exists
 - [ ] 190. 4.17 The argument from change does not show that God exists
 - [ ] 191. 4.18 The argument from degrees of goodness does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 187 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 188 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1251,4 +1251,7 @@ Sections done: 187 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 4.14 The argument from beauty does not show that God exists
+- Reviewed; no change.
+
+### 4.15 The argument from the idea of God does not show that God exists
 - Reviewed; no change.
