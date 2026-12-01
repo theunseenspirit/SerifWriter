@@ -25,7 +25,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 15. 8.1 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
 - [x] 16. 9.1 The Bible states two propositions about Paul's first visit to Jerusalem after his conversion, one requiring the negation of the other
 - [x] 17. 9.2 The Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other
-- [ ] 18. 10.1 The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
+- [x] 18. 10.1-removed The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
 - [ ] 19. 34.5 The Quran is not free of contradiction
 - [ ] 20. 34.6 The Quran states two propositions about Allah's justice, one requiring the negation of the other
 - [ ] 21. 34.7 The Quran states two propositions about Allah's knowledge, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 17 of 500. Cases removed: 9. Cases added: 0. Sources added: 20.
+Sections done: 18 of 500. Cases removed: 11. Cases added: 0. Sources added: 20.
 
 ## Open questions
 
@@ -526,6 +526,7 @@ Sections done: 17 of 500. Cases removed: 9. Cases added: 0. Sources added: 20.
 - 7.12, P4.1 dates the relation "the same God without being the same person" to twentieth-century philosophers. Brower and Rea (Faith and Philosophy 2005) claim a precedent in Aristotle's "accidental sameness" and in medieval writers; if that holds, P4.1 should say only that the creed and the Bible do not name the relation. Not yet checked.
 - 7.16, Isaiah 7:14 case (now P1.4–P1.6): Matthew uses "fulfill" for the Law, which foretells nothing (Matthew 5:17), so a defender can say Matthew 1:22 claims a fuller meaning, not a prediction. The case was kept because Isaiah 7:14 is a future-tense sign; it should be weighed again with the typological and double-fulfillment readings (for example Blomberg, Trinity Journal 2002, which was not checked here).
 - 9.2: whether the plain reading clearly beats the identification of Galatians 2 with the relief visit of Acts 11:30 (the South Galatian view). If a reviewer judges that reading as well supported, the case should be removed under step (4). Scholarly sources on both sides were not checked in this run.
+- Chapter 10 is now empty: its one section was removed, and the later chapters keep their numbers (11.1 onward) rather than being renumbered across the whole book, which would touch hundreds of citations for no gain in the argument. If continuous numbering is wanted, it can be done in one mechanical pass at the end.
 
 ## Section notes
 
@@ -616,3 +617,9 @@ Sections done: 17 of 500. Cases removed: 9. Cases added: 0. Sources added: 20.
 - Before: answered the "earlier visit" reading (Galatians 2 is the relief visit of Acts 11:30) only by noting that Acts 11 tells of no meeting, which Galatians 2:2 ("privately") can explain.
 - After: new P2.2.1.1 meets that reading's strongest point, Paul's sworn count of his visits (Galatians 1:20, 2:1): Acts 15 brings circumcision to the apostles and elders as an open question, and settles it with no word of an earlier settlement.
 - Kept, but added to the open questions: this case is close. The South Galatian identification of Galatians 2 with Acts 11 is a respectable view with support of its own (the visit count, "remember the poor" beside famine relief, "a revelation" beside Agabus), not only a harmonization.
+
+### 10.1 The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them: section removed
+- Before: two cases under the test of Deuteronomy 18:22. Huldah's word that Josiah would be "gathered to your grave in peace" (2 Kings 22:20) against his death in battle; Jeremiah's word that Zedekiah would "die in peace" (Jeremiah 34:5) against his blinding and imprisonment (Jeremiah 52:11).
+- Removed, Huldah case: the Bible states its own rule that a promised good is withdrawn when the one it was promised to "does evil in my sight, not listening to my voice" (Jeremiah 18:9–10), and states that Josiah went to the battle in which he died without listening to Neco's words "from the mouth of God," mippi Elohim (2 Chronicles 35:22, checked in the Hebrew). The conditional reading rests on these texts, not only on making the two agree.
+- Removed, Zedekiah case: the same oracle foretells his capture and his going to Babylon (Jeremiah 34:3), so "You shall die in peace" cannot mean a free or easy end; read as the parallel line to "You shall not die by the sword," it is met by his dying in prison, which Jeremiah 52:11 states. The section's reply that "in peace" adds to "not by the sword" does not clearly beat that.
+- With no cases left, the section and its heading ("The Bible's test of a prophet") were removed. Nothing cited 10.1.

@@ -2468,30 +2468,6 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other. (P1, P2, P3, P4)
 
-## The Bible's test of a prophet
-
-### 10.1 The Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them
-P1: The Bible states a test of a prophet: "when a prophet speaks in the name of the LORD, if the word does not come to pass or come true, that is a word that the LORD has not spoken." (Deuteronomy 18:22)
-P2: The Bible states at least one prophecy that it says the LORD spoke, and states that it did not come to pass. (any one of P2.1–P2.3, P2.4–P2.6)
-    P2.1: The Bible states that the LORD spoke Huldah's prophecy that Josiah would die in peace: "Thus says the LORD," and "you shall be gathered to your grave in peace." (2 Kings 22:15, 22:20)
-        P2.1.1: "In peace" is the Hebrew beshalom. (2 Kings 22:20)
-    P2.2: The Bible states that the LORD did not speak Huldah's prophecy that Josiah would die in peace. (P2.2.1, P2.2.2, P2.2.3)
-        P2.2.1: The Bible states that Josiah was killed in battle: "Pharaoh Neco killed him at Megiddo," and "the archers shot King Josiah." (2 Kings 23:29; 2 Chronicles 35:23)
-        P2.2.2: To be killed in battle is not to die in peace.
-            P2.2.2.1: That "in peace" means only before the disaster that the same verse speaks of is less likely than the plain reading: the Bible uses beshalom of dying as the opposite of being killed: "do not let his gray head go down to Sheol in peace," said of Joab, who was then put to death. (2 Kings 22:20; 1 Kings 2:6, 2:34; 7.2)
-        P2.2.3: By the test the Bible states, a word that does not come to pass is a word that the LORD has not spoken. (P1)
-    P2.3: The second requires the negation of the first.
-    P2.4: The Bible states that the LORD spoke Jeremiah's prophecy that Zedekiah would die in peace and be mourned as a king: "Thus says the LORD concerning you: 'You shall not die by the sword. You shall die in peace. And as spices were burned for your fathers, the former kings ... so people shall burn spices for you.'" (Jeremiah 34:4–5)
-        P2.4.1: "In peace" is the Hebrew beshalom. (Jeremiah 34:5)
-    P2.5: The Bible states that the LORD did not speak Jeremiah's prophecy that Zedekiah would die in peace and be mourned as a king. (P2.5.1, P2.5.2, P2.5.3)
-        P2.5.1: The Bible states that Zedekiah was blinded and kept in prison until he died: the king of Babylon "put out the eyes of Zedekiah, and bound him in chains ... and put him in prison till the day of his death." (Jeremiah 52:11)
-        P2.5.2: To be blinded and kept in prison until one dies is not to die in peace.
-            P2.5.2.1: That "in peace" means only "not by the sword" is less likely than the plain reading: the prophecy states "You shall not die by the sword" and then "You shall die in peace," so that "in peace" adds to "not by the sword." (Jeremiah 34:4–5; 7.2)
-            P2.5.2.2: That the prophecy was conditional on Zedekiah's surrender is less likely than the plain reading: the prophecy, as the Bible states it, states no condition, "Thus says the LORD concerning you," and the condition in Jeremiah 38 is spoken at another time, of another matter, the burning of the city. (Jeremiah 34:4, 38:17–18; 7.2)
-        P2.5.3: By the test the Bible states, a word that does not come to pass is a word that the LORD has not spoken. (P1)
-    P2.6: The second requires the negation of the first.
-P3: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, the Bible states prophecies that it says the LORD spoke, and states, by its own test, that the LORD did not speak them. (P1, P2, P3)
 ## The Bible and the evidence
 
 ### 11.1 We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence
