@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 72 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
+Sections done: 72 of 500. Cases removed: 21. Cases added: 0. Sources added: 57.
 
 ## Open questions
 
@@ -875,8 +875,8 @@ Sections done: 72 of 500. Cases removed: 21. Cases added: 0. Sources added: 58.
 ### 45.3 The sound hadith state at least one proposition about the world that is unlikely
 - Reviewed; no change. Four cases (the sun prostrating beneath the Throne at sunset, Bukhari 3199; the seasons from the Fire's two breaths, given as the reason to delay the noon prayer; resemblance by order of discharge, Bukhari 3329; black cumin healing all but death, Bukhari 5687–5688). Each is given as an answer to a question or the reason for a practice, marks of plain statement under 2.36, and each answers the likeness reading.
 
-### 45.3 The sound hadith state at least one proposition about the world that is unlikely
-- Reviewed; no change. Four cases (the sun prostrating beneath the Throne at sunset, Bukhari 3199; the seasons from the Fire's two breaths, given as the reason to delay the noon prayer; resemblance by order of discharge, Bukhari 3329; black cumin healing all but death, Bukhari 5687–5688). Each is given as an answer to a question or the reason for a practice, marks of plain statement under 2.36, and each answers the likeness reading.
+### 50.1 The Book of Mormon states at least one proposition about the animals and plants of the Americas that is unlikely
+- Reviewed; no change. (This note replaces one written by mistake: the commit for 50.1 repeated the 45.3 note and counted a source that was not added. P2.5 already cited Graham et al. 2016, now confirmed: the last mammoths, on St. Paul Island, Alaska, died out about 5,600 ± 100 years ago, PNAS 113.) The five cases (horses, elephants, Old World livestock, wheat, silk) each answer the loan-shift reading from the book's own untranslated names (cureloms, cumoms, neas, sheum, ziff), and the horse case cites a Latter-day Saint apologetics source conceding the scholarly view.
 
 ### 51.1 The Book of Mormon states at least one proposition about metals, wheels, and writing in the Americas that is unlikely
 - Reviewed; no change. Three cases (smelted steel; chariots; "reformed Egyptian"), each answering the loan-shift or "all lost" reading. Sources as cited (Ekholm 1946 on the wheeled figurines, and the metallurgy of the Americas) were not each re-confirmed by search in this run.
