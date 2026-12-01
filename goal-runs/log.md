@@ -44,7 +44,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 34. 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
 - [x] 35. 72.2-removed The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
 - [x] 36. 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
-- [ ] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
+- [x] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
 - [ ] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
 - [ ] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
 - [ ] 40. 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 36 of 500. Cases removed: 17. Cases added: 0. Sources added: 37.
+Sections done: 37 of 500. Cases removed: 17. Cases added: 0. Sources added: 38.
 
 ## Open questions
 
@@ -529,6 +529,7 @@ Sections done: 36 of 500. Cases removed: 17. Cases added: 0. Sources added: 37.
 - Chapter 10 is now empty: its one section was removed, and the later chapters keep their numbers (11.1 onward) rather than being renumbered across the whole book, which would touch hundreds of citations for no gain in the argument. If continuous numbering is wanted, it can be done in one mechanical pass at the end.
 - 49.5: the Latter-day Saint reading of "the Father" in Mosiah 15 as a title of Christ (the First Presidency's exposition of 1916, and 3 Nephi 19, where Jesus prays to the Father) needs weighing against the plain reading; neither the 1916 text nor 3 Nephi 19 was checked in this run.
 - 64.2: confirm that Chandogya 3.19.1 and 6.2.1 use the same Sanskrit (asad evedam agra asit); if they do, add it to the section as a mark of plain statement.
+- 80.4 (Jain scriptures state at least one false proposition): it rests only on 80.3, whose two accounts belong to different branches. When 80.4 is reached, consider saying "the scriptures of the two branches of Jainism" so that a Svetambara or Digambara reader is not told that his own canon contradicts itself. The same holds for 72.3 (Buddhist), which rests only on the Lotus Sutra against the Pali discourses, held together only by Mahayana Buddhists.
 
 ## Section notes
 
@@ -721,3 +722,9 @@ Sections done: 36 of 500. Cases removed: 17. Cases added: 0. Sources added: 37.
 
 ### 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
 - Reviewed; no change. The Lotus Sutra passage (Kern 1884, chapter 15, "Duration of the Life of the Tathāgata") confirmed in substance: the world thinks he became all-wise at Gaya, but he has been so for countless ages. The skillful-means reply is answered as it stands: on it, what the Buddha said of himself in Majjhima Nikaya 26 was not so, which is the contradiction granted. Kern notes a variant count of the ages (Burnouf's "eighty-four thousand"), which does not touch the case.
+
+### 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
+- Before: set the Svetambara and Digambara accounts side by side without saying that no one branch holds both.
+- After: new P2.1.1 says so: each branch holds its own scriptures. The case stands as stated, a contradiction between the scriptures of Jainism's two branches about the same man; the Svetambara account (Yaśodā of the Kaundinya gotra) and the Digambara denial are confirmed (Jainpedia; Mahavira, standard reference works).
+- Sources added: Jainpedia, "Yaśodā" (1).
+- Added to the open questions: since no one Jain holds both accounts, the aggregate section built on this one (now 80.4, "The Jain scriptures state at least one false proposition") should be read as about the tradition as a whole, not about either branch's canon; its wording may need to say so when it is reached.

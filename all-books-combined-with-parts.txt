@@ -6117,6 +6117,7 @@ C: Therefore, the Jain scriptures we have cannot tell us which of their teaching
 P1: The Svetambara scriptures state that Mahavira married: "His wife Yasodâ belonged to the Kaundinya gotra." (Acaranga Sutra 2.15; Kalpa Sutra 109)
 P2: The Digambara scriptures state that Mahavira did not marry. (P2.1)
     P2.1: The Digambara scriptures state that Mahavira refused to marry, and never married. (Gunabhadra, Uttarapurana; Dundas 2002)
+        P2.1.1: Svetambara and Digambara Jains each hold their own scriptures and not the other's, so the two accounts are the traditions of the two branches of Jainism about the same man. (Jainpedia, "Yaśodā")
     P2.2: That each is true in some respect, as the Jain teaching of many-sidedness holds, is less likely than the plain reading: that a man married and that he never married are not true in different respects of the same man. (7.2)
 P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
