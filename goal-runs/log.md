@@ -429,7 +429,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 413. 78.1 That Buddhism, as the early discourses teach it, is true is unlikely
 - [x] 414. 78.2 A Buddhism without rebirth does not hold what the early discourses require
 - [x] 415. 78.3 We should not believe that Buddhism, as the early discourses teach it, is true
-- [ ] 416. 78.4 Not believing that Buddhism, as the early discourses teach it, is true is neither believing nor knowing that it is false
+- [x] 416. 78.4 Not believing that Buddhism, as the early discourses teach it, is true is neither believing nor knowing that it is false
 - [ ] 417. 78.5 What we should believe about Buddhism, as the early discourses teach it, would change if the evidence changed
 - [ ] 418. 79.1 That the Buddha taught not to go by scripture does not make the propositions of the discourses likely
 - [ ] 419. 79.2 That what is reborn is not a self does not answer the evidence against rebirth
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 415 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 416 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -1936,4 +1936,7 @@ Sections done: 415 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 78.3 We should not believe that Buddhism, as the early discourses teach it, is true
+- Reviewed; no change.
+
+### 78.4 Not believing that Buddhism, as the early discourses teach it, is true is neither believing nor knowing that it is false
 - Reviewed; no change.
