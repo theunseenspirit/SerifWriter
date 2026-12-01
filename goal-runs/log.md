@@ -263,7 +263,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 247. 6.7 That many people testify that they do not believe in God does not show that no God exists
 - [x] 248. 6.8 That most religions of the past came to be held false does not show that the religions of today are false
 - [x] 249. 7.1 That Christianity is true requires that the resurrection happened
-- [ ] 250. 7.2 A harmonization supported only by its making a text agree is less likely than the text's plain reading
+- [x] 250. 7.2 A harmonization supported only by its making a text agree is less likely than the text's plain reading
 - [ ] 251. 7.3 The doctrine of inerrancy cannot tell us which parts of the Bible we have are true
 - [ ] 252. 7.4 The Bible we have cannot tell us which of its differing readings are original
 - [ ] 253. 7.5 The Bible cannot tell us which books belong in it
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 249 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 250 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1438,3 +1438,6 @@ Sections done: 249 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 7.1 That Christianity is true requires that the resurrection happened
 - Reviewed; no change.
+
+### 7.2 A harmonization supported only by its making a text agree is less likely than the text's plain reading
+- Reviewed; no change. 7.2 states the principle the book's replies to harmonizations rest on; its own wording, 'less likely than the text's plain reading,' is the comparison the 'unlikely' lines draw on, and is kept.
