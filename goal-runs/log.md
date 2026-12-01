@@ -124,7 +124,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 108. 1.5 We should determine what is true by something other than believing
 - [x] 109. 1.6 We should determine what is true about the world by evidence
 - [x] 110. 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
-- [ ] 111. 1.8 Certainty is not evidence
+- [x] 111. 1.8 Certainty is not evidence
 - [ ] 112. 1.9 Faith is not evidence
 - [ ] 113. 1.10 The comfort of believing is not evidence
 - [ ] 114. 1.11 Not knowing what explains an event is not evidence
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 110 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 111 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1016,3 +1016,6 @@ Sections done: 110 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ### 1.7 Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false
 - Reviewed; no change.
+
+### 1.8 Certainty is not evidence
+- P1.2's own figures (Fischhoff, Slovic, and Lichtenstein 1977: answers given as certain wrong 15 to 30 percent of the time, and at odds of 10,000 to 1 or more, 10 to 15 percent; confirmed from accounts of the study) show certainty right more often than chance, which a reader could turn against P1. New P1.5 meets it: what goes with being right is the knowledge the certainty rests on, since the same certainty comes, with nothing behind it, from repetition (P1.3).
