@@ -830,6 +830,7 @@ P3: That the universe has a cause is not that God exists.
     P3.1: That the cause is one, has a mind, is timeless, or is a god is not among the argument's premises.
     P3.2: That we know of no cause of a universe other than a mind is not knowing what explains it.
     P3.3: Not knowing what explains an event is not evidence. (1.11)
+    P3.4: The further argument offered, that the cause must be a person, since only a free choice could give a beginning to an effect from a timeless cause, needs that the cause is timeless, which the argument's premises do not give, and that nothing but a choice could start change from a changeless state, which has not been shown. (Craig 1979)
 C1: So the cosmological argument does not conclude that God exists. (P2, P3)
 P4: That whatever begins to exist has a cause has not been shown for the universe.
     P4.1: Every beginning we have observed is something coming to be from what already existed.
