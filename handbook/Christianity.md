@@ -5,7 +5,7 @@
 The subject of this book is whether Christianity is true.
 Part I covers how we know what is true, the common arguments for any religion, and why people believe.
 Part II covers the arguments for God, the arguments against God, and the arguments against God that do not succeed.
-Part III covers Christianity: the Bible on its own terms, where it states propositions that cannot all be true; the Bible against the evidence, from creation to prophecy; the resurrection; the arguments Christians give for their faith; and the conservative and liberal readings of the Bible.
+Part III covers Christianity: the Bible on its own terms, where it states propositions that cannot all be true; the Bible against the evidence, from creation to prophecy; the resurrection; the arguments Christians give for their faith; the arguments against Christianity that do not succeed; and the conservative and liberal readings of the Bible.
 An argument shows that its conclusion is true only if it is valid and its premises are true.
 Each argument for Christianity here is invalid or rests on a premise that has not been shown to be true.
 The conclusion is that we should not believe that Christianity is true, and that this would change if the evidence changed.
@@ -4200,7 +4200,7 @@ P2: The Bible states at least one proposition about the flood for which the evid
         P2.13.4: That God kept the ark sound is unlikely. (P2.13.4.1; 7.2)\
             P2.13.4.1: The Bible tells how the ark was made to keep out the water, "cover it inside and out with pitch," which a hull kept sound by a wonder would not need, and tells of no wonder that kept it. (Genesis 6:14; P2.13.3)\
     P2.14: Evidence independent of the Bible supports its negation: wooden hulls much shorter than that flexed and leaked at sea. (P2.14.1, P2.14.2, P2.14.3, P2.14.4; 1.27)\
-        P2.14.1: The largest wooden ship known, the schooner Wyoming, had a register length of 329.5 feet, about 100 meters. (Guinness World Records; Maine Maritime Museum)\
+        P2.14.1: The largest wooden ship known, the schooner Wyoming, had a register length of 330.5 feet, about 100 meters. (Guinness World Records; Maine Maritime Museum)\
         P2.14.2: Its long hull flexed and twisted in rough seas, buckling its planking and causing leaks. (Guinness World Records)\
         P2.14.3: It sank in a storm in 1924 with all hands. (Guinness World Records)\
         P2.14.4: If it were true, a wooden hull more than a third longer than the longest known would hold together for a year at sea.\
@@ -5214,20 +5214,153 @@ P7: "Whatever passes along the paths of the seas" is said of the creatures of th
     P7.1: Sailors knew the great currents before any reading of the verse: Benjamin Franklin and Timothy Folger charted the Gulf Stream about 1770. (Franklin 1786)\
 C: Therefore, claims that the Bible foretold modern science are not evidence that it is from God. (C2, P4, P5, P6, P7)
 
-### 30.20 The common arguments for Christianity do not show that it is true, even together
-P1: The common arguments for Christianity are the common arguments for a religion, the philosophical arguments for God, the minimal facts argument, the creed in 1 Corinthians 15, the trilemma, fulfilled prophecy, the argument from the women at the tomb, undesigned coincidences, the argument from the apostles' deaths, the Shroud of Turin, the founding of Israel in 1948, the argument that the Gospels are eyewitness testimony, Daniel's seventy weeks, the servant of Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, and claims that the Bible foretold modern science.\
+### 30.20 Finds of archaeology that confirm people named in the Bible do not show that its miracles happened
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument from archaeology is that finds confirm people and places named in the Bible, and so that the Bible can be trusted in what it reports. (Strobel 1998)\
+P3: Finds confirm people named in the Bible. (P3.1, P3.2, P3.3)\
+    P3.1: A stele found at Tel Dan in 1993, from the 9th century BC, names the "House of David." (Biran and Naveh 1993)\
+    P3.2: A stone found at Caesarea in 1961 names Pontius Pilate as prefect of Judea. (Pilate Stone)\
+    P3.3: An ossuary found in Jerusalem in 1990 is inscribed "Joseph son of Caiaphas." (Greenhut 1992)\
+P4: That a text names real people and places is no more likely if its miracles happened than if they did not. (P4.1)\
+    P4.1: A text can name real places and state what did not happen in them, as novels do. (2.19, P1.4)\
+P5: Finds also stand against what the Bible states about the past, as at Jericho, Ai, Arad, and Gibeon. (20.1, P2.5, P2.8, P2.11, P2.14)\
+P6: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
+C: Therefore, finds of archaeology that confirm people named in the Bible do not show that its miracles happened. (P1, P2, P3, P4, P5, P6)
+
+### 30.21 The accuracy of Acts in details does not show that its miracles happened
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument from the accuracy of Acts is that its writer gets many details of places, titles, and times right, and so that he can be trusted in the miracles he reports. (Hemer 1989)\
+P3: Acts gets details right. (P3.1, P3.2)\
+    P3.1: Acts calls the rulers of Thessalonica politarchs, and inscriptions from Thessalonica use the same title. (Acts 17:6; Horsley 1994)\
+    P3.2: Acts places Paul in Corinth when Gallio was proconsul of Achaia, and an inscription at Delphi dates Gallio's office to about AD 51 to 52. (Acts 18:12; Delphi Inscription)\
+P4: Acts also gets details wrong. (P4.1, P4.2, P4.3)\
+    P4.1: Acts states that Theudas rose before Judas the Galilean, and Theudas rose about forty years after him. (25.1, P2.10, P2.11)\
+    P4.2: Acts states, in Stephen's speech, that Jacob was laid in a tomb at Shechem that Abraham bought, and Genesis states otherwise. (7.7.102, 7.7.103)\
+    P4.3: Acts states that the men with Saul heard the voice, and in another place that they did not. (7.7.105)\
+P5: That a writer gets ordinary details right is no more likely if the miracles he reports happened than if they did not. (P5.1)\
+    P5.1: A text can name real places and state what did not happen in them, as novels do. (2.19, P1.4)\
+P6: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
+C: Therefore, the accuracy of Acts in details does not show that its miracles happened. (P1, P2, P3, P4, P5, P6)
+
+### 30.22 Reports of miracles since the Bible do not show that Christianity is true
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument from modern miracles is that miracles reported in our own time, many with medical records, show that miracles like those of the Bible happen, and that God acts through Christianity. (Keener 2011)\
+P3: Testimony that a miracle happened is not evidence that a religion is true. (2.9)\
+P4: A reported healing is not evidence that a religion is true. (2.24)\
+P5: Where reports of miracles since the Bible have been checked, the checks have gone against them, or have found a cure that physicians could not explain, and no more. (P5.1, P5.2, P5.3)\
+    P5.1: Reports of the miracle of the sun state that on 13 October 1917, before a crowd at Fatima, the sun spun, changed color, and came toward the earth. (Almeida 1917)\
+    P5.2: The bishop who declared the apparitions at Fatima worthy of belief wrote that "no astronomical observatory has recorded" it, though the sun shone that day on the whole half of the earth that faced it. (Bishop of Leiria 1930)\
+    P5.3: Of more than 7,000 cures reported at Lourdes, the Church has recognized about 70 as miracles, as cures that physicians could not explain. (Lourdes Medical Bureau)\
+P6: Not knowing what explains an event is not evidence. (1.11)\
+C: Therefore, reports of miracles since the Bible do not show that Christianity is true. (P1, P2, P3, P4, P5, P6)
+
+### 30.23 That modern science arose in Christian Europe is not evidence that Christianity is true
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument from science is that Christian belief in a rational God who made a lawful world was essential to the rise of modern science, and so that Christianity is to be trusted. (Stark 2003)\
+P3: That a belief has good or bad consequences is not evidence that it is true. (34.11)\
+P4: Science also advanced among those who did not hold Christianity: in Cairo, between 1011 and 1021, the Muslim Ibn al-Haytham tested by experiment how light travels, in his Book of Optics. (Al-Khalili 2015)\
+P5: That admired scientists believed a religion is not evidence that it is true. (2.12)\
+C: Therefore, that modern science arose in Christian Europe is not evidence that Christianity is true. (P1, P2, P3, P4, P5)
+
+### 30.24 The common arguments for Christianity do not show that it is true, even together
+P1: The common arguments for Christianity are the common arguments for a religion, the philosophical arguments for God, the minimal facts argument, the creed in 1 Corinthians 15, the trilemma, fulfilled prophecy, the argument from the women at the tomb, undesigned coincidences, the argument from the apostles' deaths, the Shroud of Turin, the founding of Israel in 1948, the argument that the Gospels are eyewitness testimony, Daniel's seventy weeks, the servant of Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, claims that the Bible foretold modern science, finds of archaeology that confirm people named in the Bible, the accuracy of Acts in details, reports of miracles since the Bible, and the rise of modern science in Christian Europe.\
 P2: The common arguments for a religion are not evidence that it is true, even together. (2.30)\
 P3: The common philosophical arguments for God do not show that God exists, even together. (4.55)\
 P4: That a creator exists would not be evidence for one religion that claims a creator over another. (4.26)\
-P5: The minimal facts argument, the creed, the trilemma, fulfilled prophecy, the argument from the women, undesigned coincidences, the argument from the apostles' deaths, the Shroud, 1948, the argument from eyewitnesses, the seventy weeks, Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, and claims of foretold science each do not show what they conclude. (30.1, 30.2, 30.3, 30.4, 30.5, 30.6, 30.7, 30.8, 30.9, 30.10, 30.11, 30.12, 30.13, 30.14, 30.15, 30.16, 30.17, 30.18, 30.19)\
+P5: The minimal facts argument, the creed, the trilemma, fulfilled prophecy, the argument from the women, undesigned coincidences, the argument from the apostles' deaths, the Shroud, 1948, the argument from eyewitnesses, the seventy weeks, Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, claims of foretold science, finds of archaeology, the accuracy of Acts, reports of miracles since the Bible, and the rise of science each do not show what they conclude. (30.1, 30.2, 30.3, 30.4, 30.5, 30.6, 30.7, 30.8, 30.9, 30.10, 30.11, 30.12, 30.13, 30.14, 30.15, 30.16, 30.17, 30.18, 30.19, 30.20, 30.21, 30.22, 30.23)\
 P6: Joining arguments together does not show a premise that none of them shows. (4.55, P3)\
 P7: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
 P8: All the evidence that these arguments offer that the resurrection happened is, taken together, testimony in the Bible, and is weaker than the evidence for its negation. (29.2, P8, C4)\
 C: Therefore, the common arguments for Christianity do not show that it is true, even together. (P1, P2, P3, P4, P5, P6, P7, P8)
 
+## Arguments against Christianity that do not succeed
+
+### 31.1 The argument that Jesus did not exist does not show that Christianity is false
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that Jesus did not exist, but is a figure of myth made into a man of history by later writers, and so that Christianity is false. (Carrier 2014)\
+P3: That Jesus did not exist is unlikely. (P3.1, P3.2, P3.3, P3.4, P3.5; 1.16, P1)\
+    P3.1: Paul, writing within about twenty-five years of Jesus's death, states that he met James, "the Lord's brother." (Galatians 1:19)\
+    P3.2: Josephus calls James "the brother of Jesus who was called Christ." (Josephus, Antiquities 20.200)\
+    P3.3: Tacitus reports that Christus was put to death under Pontius Pilate. (Tacitus, Annals 15.44)\
+    P3.4: Nearly all historians of the period, believers or not, hold that Jesus existed. (Ehrman 2012)\
+    P3.5: The evidence offered for it is that the early sources say little of his life, and that is alike whether he lived or not, since few people of his time left any trace.\
+C: Therefore, the argument that Jesus did not exist does not show that Christianity is false. (P1, P2, P3)
+
+### 31.2 The argument that Christianity copied gods who died and rose does not show that it is false
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that Christianity took its story of Jesus from older gods who died and rose, such as Osiris, Tammuz, and Adonis, and so that it is false. (Frazer 1890)\
+P3: That the story of Jesus was taken from such gods has not been shown. (P3.1, P3.2)\
+    P3.1: Historians of religion have judged "dying and rising gods" to be a category made by modern comparison, not found in the ancient sources. (Smith 1987)\
+    P3.2: The scholar who argues most fully that some ancient gods died and rose finds no evidence that the death and resurrection of Jesus was made from their myths. (Mettinger 2001)\
+P4: Where a belief came from does not change whether it is true, as who makes an argument does not change whether its premises are true. (34.7, P4)\
+C: Therefore, the argument that Christianity copied gods who died and rose does not show that it is false. (P1, P2, P3, P4)
+
+### 31.3 The argument that the Council of Nicaea chose the books of the Bible does not show that the Bible cannot be trusted
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the emperor Constantine and the Council of Nicaea, in 325, chose which books went into the Bible to suit their own ends, and so that the Bible cannot be trusted. (Brown 2003)\
+P3: That the Council of Nicaea chose the books of the Bible is unlikely. (P3.1, P3.2, P3.3, P3.4, P3.5; 1.16, P1)\
+    P3.1: The council's creed and canons give no list of books. (Tanner 1990)\
+    P3.2: Which books belonged was not yet settled at the time of the council. (Metzger 1987)\
+    P3.3: The first list of exactly the twenty-seven books of the New Testament is in a letter of Athanasius, in 367. (Athanasius, Festal Letter 39; Metzger 1987)\
+    P3.4: Christians hold different books to be the Bible: Protestant Bibles have 66 books, Catholic Bibles 73, and the Ethiopian Orthodox Bible 81. (7.5, P1)\
+    P3.5: The claim is made in a novel, and no ancient source states it. (Brown 2003)\
+C: Therefore, the argument that the Council of Nicaea chose the books of the Bible does not show that the Bible cannot be trusted. (P1, P2, P3)
+
+### 31.4 The argument that miracles cannot happen does not show that the resurrection did not happen
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that miracles cannot happen, since nothing happens against the order of nature, and so that the resurrection did not happen. (Spinoza 1670)\
+P3: That miracles cannot happen is a proposition about the world, since it could be true and could be false. (P3.1)\
+    P3.1: A proposition about the world is a proposition that could be true and could be false. (1.6, P3)\
+P4: That miracles cannot happen has not been shown. (P4.1)\
+    P4.1: The evidence against a miracle claim is evidence of how events usually go, which makes a miracle unlikely, not impossible. (2.6)\
+C: Therefore, the argument that miracles cannot happen does not show that the resurrection did not happen. (P1, P2, P3, P4)
+
+### 31.5 That Christians have done great wrongs is not evidence that Christianity is false
+P1: Some who believed that Christianity is true did great wrongs: in 1204 the knights of the Fourth Crusade sacked Constantinople, a Christian city. (Phillips 2004)\
+P2: Some who did not believe that God exists did great wrongs: about 18 million people passed through the labor camps of Stalin's Soviet Union from 1929 to 1953. (Applebaum 2003)\
+C1: So great wrongs are done alike by some who believe that Christianity is true and by some who do not. (P1, P2)\
+P3: The consequences of believing a proposition follow from the believing. (34.11, P1)\
+P4: Believing a proposition does not depend on whether it is true. (1.4)\
+C2: So that those who hold Christianity have done great wrongs is no more likely if it is false than if it is true. (C1, P3, P4)\
+P5: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
+C: Therefore, that Christians have done great wrongs is not evidence that Christianity is false. (C2, P5)
+
+### 31.6 That believing Christianity is comforting is not evidence that it is false
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that religious beliefs are illusions, born of the wish for a protecting father, and so that they are false. (Freud 1927)\
+P3: That a belief fulfills a wish does not show that it is false, as Freud himself held that an illusion need not be false. (Freud 1927)\
+P4: Believing a proposition does not depend on whether it is true. (1.4)\
+P5: The comfort of believing is not evidence. (1.10)\
+C: Therefore, that believing Christianity is comforting is not evidence that it is false. (P1, P2, P3, P4, P5)
+
+### 31.7 That the Gospels contradict one another in details does not show that the resurrection did not happen
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the Gospels contradict one another about the resurrection, and so that it did not happen.\
+P3: Accounts of an event that did happen can contradict one another in details. (P3.1)\
+    P3.1: Survivors of the Titanic gave the inquiries of 1912 conflicting accounts of whether the ship broke in two, and the wreck, found in 1985, lies in two pieces. (United States Senate 1912; Ballard 1987)\
+C1: So that accounts contradict one another in details does not show that the event they report did not happen. (P3)\
+C: Therefore, that the Gospels contradict one another in details does not show that the resurrection did not happen. (P1, P2, C1)
+
+### 31.8 That most leading scientists do not believe in God is not evidence that Christianity is false
+P1: Leading scientists disbelieve religions that contradict each other alike: of members of the National Academy of Sciences surveyed in 1998, about 7% believed in a personal God. (Larson and Witham 1998)\
+P2: A proposition and its negation cannot both be true. (1.0, A2)\
+C1: So leading scientists' disbelief is alike whether a religion is true or false. (P1, P2)\
+P3: If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false. (1.4, P4)\
+C2: So their disbelief in Christianity is no more likely if it is false than if it is true. (C1, P3)\
+P4: That a religion is true is a proposition about the world. (2.1)\
+P5: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
+C: Therefore, that most leading scientists do not believe in God is not evidence that Christianity is false. (C2, P4, P5)
+
+### 31.9 That these arguments against Christianity do not succeed does not show that it is true
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: An argument can fail for a true conclusion as for a false one.\
+C1: So that an argument fails does not show whether its conclusion is true or false. (P1, P2)\
+P3: The arguments against Christianity in this chapter do not succeed. (31.1, 31.2, 31.3, 31.4, 31.5, 31.6, 31.7, 31.8)\
+C: Therefore, that these arguments against Christianity do not succeed does not show that it is true. (C1, P3)
+
 ## Conservative and liberal Christianity
 
-### 31.1 On both conservative and liberal readings of the Bible, that Christianity is true is unlikely
+### 32.1 On both conservative and liberal readings of the Bible, that Christianity is true is unlikely
 P1: That Christianity is true is unlikely. (29.3)\
 P2: How the Bible is read does not change the evidence for or against the resurrection.\
     P2.1: The evidence that the resurrection happened is testimony in the Bible. (29.2, P8)\
@@ -5235,7 +5368,7 @@ P2: How the Bible is read does not change the evidence for or against the resurr
     P2.3: How a text is read does not change what happened.\
 C: Therefore, on both conservative and liberal readings of the Bible, that Christianity is true is unlikely. (P1, P2)
 
-### 31.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
+### 32.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
 P1: A conservative reading holds that the Bible we have is inerrant, except where it differs from the original texts. (Chicago Statement on Biblical Inerrancy, Article X)\
 P2: A conservative reading holds that the passages cited in 13.1 to 28.1 do not differ from the original texts.\
 P3: The appeal to the original texts gives no evidence that these passages differ from them.\
@@ -5247,7 +5380,7 @@ P5: A conservative reading holds that a bodily resurrection happened.\
 P6: That the resurrection happened is unlikely. (29.2)\
 C: Therefore, a conservative reading of the Bible holds unlikely propositions, including one that Christianity requires. (C1, P5, P6)
 
-### 31.3 A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires
+### 32.3 A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires
 P1: A liberal reading does not hold what the Bible states about the world where the evidence for it is weaker than the evidence for its negation.\
     P1.1: A liberal reading does not hold, for example, that the earth is less than a week older than man. (13.1, P2.4–P2.6)\
     P1.2: We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence. (11.1)\
@@ -5263,7 +5396,7 @@ C: Therefore, a liberal reading of the Bible either holds an unlikely propositio
 
 ## Is Christianity true?
 
-### 32.1 We should not believe that Christianity is true
+### 33.1 We should not believe that Christianity is true
 P1: Christianity is a religion.\
 P2: That a religion is true is a proposition about the world. (2.1)\
 C1: So that Christianity is true is a proposition about the world. (P1, P2)\
@@ -5271,21 +5404,21 @@ P3: That Christianity is true is unlikely. (29.3)\
 P4: We should not believe an unlikely proposition about the world. (1.16)\
 C: Therefore, we should not believe that Christianity is true. (C1, P3, P4)
 
-### 32.2 Not believing that Christianity is true is neither believing nor knowing that it is false
+### 33.2 Not believing that Christianity is true is neither believing nor knowing that it is false
 P1: Not believing a proposition is not the same as believing it is false. (1.20)\
 P2: Not believing a proposition is not the same as knowing it is false. (1.21)\
 C: Therefore, not believing that Christianity is true is neither believing nor knowing that it is false. (P1, P2)
 
-### 32.3 What we should believe about Christianity would change if the evidence changed
+### 33.3 What we should believe about Christianity would change if the evidence changed
 P1: Our confidence in a proposition about the world should match the strength of the evidence for it. (1.13)\
 P2: We should question our beliefs about the world. (1.26)\
-P3: That Christianity is true is a proposition about the world. (32.1, C1)\
+P3: That Christianity is true is a proposition about the world. (33.1, C1)\
 P4: If the strength of the evidence for a proposition changes, the confidence that matches it changes.\
 C: Therefore, what we should believe about Christianity would change if the evidence changed. (P1, P2, P3, P4)
 
 ## Objections about Christianity
 
-### 33.1 Not believing that God exists does not require faith
+### 34.1 Not believing that God exists does not require faith
 P1: Faith that a proposition is true requires believing it.\
     P1.1: Faith, as the Bible states it, is "the conviction of things not seen." (1.9, P1.1)\
 P2: Not believing that God exists is not the same as believing that God does not exist. (P2.2)\
@@ -5295,7 +5428,7 @@ P2: Not believing that God exists is not the same as believing that God does not
 C1: So not believing that God exists does not require believing that God does not exist. (P2)\
 C: Therefore, not believing that God exists does not require faith. (P1, C1)
 
-### 33.2 The method of these books does not assume that miracles cannot happen
+### 34.2 The method of these books does not assume that miracles cannot happen
 P1: The method of these books holds that something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (P1.1)\
     P1.1: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
 P2: The method holds that the more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it. (P2.1)\
@@ -5306,18 +5439,18 @@ P4: No premise of these books states that a miracle cannot happen.\
         P4.1.1: That a proposition about the world is possible is not evidence that it is true. (1.17)\
 C: Therefore, the method of these books does not assume that miracles cannot happen. (P1, P2, P3, P4)
 
-### 33.3 The arguments of these books do not require that Jesus did not exist
+### 34.3 The arguments of these books do not require that Jesus did not exist
 P1: Either Jesus existed or he did not. (P1.1)\
     P1.1: Either a proposition or its negation is true. (1.0, A3)\
 P2: If Jesus did not exist, the resurrection did not happen, and so Christianity is not true, since it requires that the resurrection happened. (P2.1)\
     P2.1: That Christianity is true requires that the resurrection happened. (7.1)\
 P3: If Jesus existed, that Christianity is true is still unlikely, since the argument that the resurrection is unlikely rests on how events usually go, not on whether Jesus existed. (29.2, 29.3)\
-P4: We should not believe that Christianity is true. (32.1)\
+P4: We should not believe that Christianity is true. (33.1)\
 C1: So, whether or not Jesus existed, we should not believe that Christianity is true. (P1, P2, P3, P4)\
 P5: No premise of these books states that Jesus did not exist.\
 C: Therefore, the arguments of these books do not require that Jesus did not exist. (C1, P5)
 
-### 33.4 That the Bible is not a science book does not change whether what it states about the world is true
+### 34.4 That the Bible is not a science book does not change whether what it states about the world is true
 P1: Whether a proposition is true does not depend on why it was stated.\
 P2: The Bible states propositions about the world. (P2.1)\
     P2.1: The Bible states that God made the earth before the sun: "the earth" in "the beginning," and "the two great lights" on "the fourth day." (13.1, P2.1)\
@@ -5326,7 +5459,7 @@ P3: The Bible gives what God did in six days as the reason for the law of the se
         P3.1.1: The same verse uses "six days" for the days of the people's labor and for the days of God's making, and gives the second as the reason for the first. (Exodus 20:9–11; 2.36)\
 C: Therefore, that the Bible is not a science book does not change whether what it states about the world is true. (P1, P2, P3)
 
-### 33.5 That science has been wrong before does not make the Bible stating a claim stronger evidence than checked evidence
+### 34.5 That science has been wrong before does not make the Bible stating a claim stronger evidence than checked evidence
 P1: The mistakes of science that have been found were found by more evidence that was checked, not by a text stating a claim.\
     P1.1: The belief that the continents do not move was given up when the sea floor was measured. (P1.1.1)\
         P1.1.1: The reply that this rule would keep us from believing new discoveries is met by how they came to be believed: the drift of the continents, first rejected, was believed once the evidence for it, as the magnetic stripes of the sea floor, grew stronger than the evidence against it. (1.15, P2.2)\
@@ -5336,7 +5469,7 @@ P2: That checked evidence can be mistaken does not change how strong the Bible s
 P3: Checked evidence is stronger than the Bible stating a claim about the world. (11.2)\
 C: Therefore, that science has been wrong before does not make the Bible stating a claim stronger evidence than checked evidence. (P1, P2, P3)
 
-### 33.6 Who makes an argument does not change whether it is valid or whether its premises are true
+### 34.6 Who makes an argument does not change whether it is valid or whether its premises are true
 P1: An argument is valid when there is no way for its conclusion to be false if its premises are true. (1.25, P1)\
 P2: Whether there is such a way depends on the premises and the conclusion, not on who states them.\
 P3: Whether a premise is true does not depend on who states it.\
@@ -5344,16 +5477,16 @@ P3: Whether a premise is true does not depend on who states it.\
         P3.1.1: Evidence independent of the Bible supports its negation: the sun formed before the earth. (13.1, P2.2)\
 C: Therefore, who makes an argument does not change whether it is valid or whether its premises are true. (P1, P2, P3)
 
-### 33.7 The arguments of these books do not require that Christianity copied other religions
+### 34.7 The arguments of these books do not require that Christianity copied other religions
 P1: No premise of these books states that Christianity copied its beliefs from other religions.\
 P2: The argument that the resurrection is unlikely rests on how events usually go, not on where the belief in it came from. (P2.1)\
     P2.1: That the resurrection happened is unlikely. (29.2)\
-P3: The arguments that the Bible states unlikely and contradictory propositions rest on what it states and on evidence independent of it, not on where its stories came from. (7.6, 31.2)\
+P3: The arguments that the Bible states unlikely and contradictory propositions rest on what it states and on evidence independent of it, not on where its stories came from. (7.6, 32.2)\
 P4: Where a belief came from does not change whether it is true, as who makes an argument does not change whether its premises are true. (P4.1)\
-    P4.1: Who makes an argument does not change whether it is valid or whether its premises are true. (33.6)\
+    P4.1: Who makes an argument does not change whether it is valid or whether its premises are true. (34.6)\
 C: Therefore, the arguments of these books do not require that Christianity copied other religions. (P1, P2, P3, P4)
 
-### 33.8 That we may not question God does not answer the moral arguments of these books
+### 34.8 That we may not question God does not answer the moral arguments of these books
 P1: The moral arguments of these books judge what the Bible states God did and commanded by standards that the Bible states. (7.10, P2.1.3, P2.2.3, P2.3.3, P2.4.3, P2.5.2, P2.6.4)\
 P2: An argument that judges a text by the text's own standards does not rest on the standards of the one who argues.\
 P3: The Bible answers the question "Why does he still find fault? For who can resist his will?" with "who are you, O man, to answer back to God?" (Romans 9:19–20)\
@@ -5361,7 +5494,7 @@ P3: The Bible answers the question "Why does he still find fault? For who can re
     P3.2: That a judge may not be questioned is not evidence that the judge is just.\
 C: Therefore, that we may not question God does not answer the moral arguments of these books. (P1, P2, P3)
 
-### 33.9 The argument from suffering does not require that the one who makes it hold that morality is objective
+### 34.9 The argument from suffering does not require that the one who makes it hold that morality is objective
 P1: The argument from suffering asks whether a God that the believer holds to be all-good would prevent suffering that serves no purpose. (P1.1)\
     P1.1: A God who is all-good would prevent any suffering that serves no purpose, if he could. (5.1, P1)\
 P2: An argument that reasons from what the other side holds needs only that the other side hold it.\
@@ -5369,7 +5502,7 @@ P2: An argument that reasons from what the other side holds needs only that the 
 P3: That God is all-good is held by the believer.\
 C: Therefore, the argument from suffering does not require that the one who makes it hold that morality is objective. (P1, P2, P3)
 
-### 33.10 That unbelievers know God and hold back the truth has not been shown
+### 34.10 That unbelievers know God and hold back the truth has not been shown
 P1: The Bible states that God's power and nature "have been clearly perceived" by all, "so they are without excuse," and that unbelievers "by their unrighteousness suppress the truth." (Romans 1:18–20)\
 P2: That all people know that God exists is a proposition about the world.\
 P3: Some who believed in God, and wanted to go on believing, stopped believing after seeking evidence for him. (5.2, P2.1)\
@@ -5377,7 +5510,7 @@ P4: That those who say they do not believe are holding back what they know fits 
 P5: We should not believe an unfalsifiable proposition. (1.22)\
 C: Therefore, that unbelievers know God and hold back the truth has not been shown. (P1, P2, P3, P4, P5)
 
-### 33.11 That a belief has good or bad consequences is not evidence that it is true
+### 34.11 That a belief has good or bad consequences is not evidence that it is true
 P1: The consequences of believing a proposition follow from the believing.\
     P1.1: A false belief can have good effects: a man who wrongly believes his lottery ticket won is happy until the numbers are checked.\
     P1.2: The reply that a belief is true if it works is met alike by beliefs that work for people of religions that contradict each other, and these cannot all be true. (James 1907)\
@@ -5388,12 +5521,12 @@ C2: So the consequences of believing a proposition are no more likely if it is t
 P4: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
 C: Therefore, that a belief has good or bad consequences is not evidence that it is true. (C2, P4)
 
-### 33.12 That some who did not believe in God did great wrongs is not evidence that God exists
+### 34.12 That some who did not believe in God did great wrongs is not evidence that God exists
 P1: Some who did not believe that God exists did great wrongs: about 18 million people passed through the labor camps of Stalin's Soviet Union from 1929 to 1953. (Applebaum 2003)\
 P2: Some who believed that God exists did great wrongs: the vice-president of the Confederacy defended slavery as "in conformity with the ordinance of the Creator." (P2.1)\
     P2.1: Some held slavery to be right as a moral truth: the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator." (4.42, P3.2)\
 C1: So great wrongs are done alike by some who believe that God exists and by some who do not. (P1, P2)\
-P3: That a belief has good or bad consequences is not evidence that it is true. (33.11)\
+P3: That a belief has good or bad consequences is not evidence that it is true. (34.11)\
 P4: Whether God exists does not depend on what those who deny it do.\
     P4.1: That some atheists did wrong is a fact about atheists, and whether God exists is a fact about God.\
 C: Therefore, that some who did not believe in God did great wrongs is not evidence that God exists. (C1, P3, P4)
