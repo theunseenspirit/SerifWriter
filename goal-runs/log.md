@@ -169,7 +169,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 153. 2.20 A religious text surviving in many early manuscripts is not evidence that what it states is true
 - [x] 154. 2.21 A religion's rapid spread is not evidence that it is true
 - [x] 155. 2.22 A religious text's claimed fulfilled prophecies are not evidence that it is true
-- [ ] 156. 2.23 A religious text's claimed scientific foreknowledge is not evidence that it is true
+- [x] 156. 2.23 A religious text's claimed scientific foreknowledge is not evidence that it is true
 - [ ] 157. 2.24 A reported healing is not evidence that a religion is true
 - [ ] 158. 2.25 A religion's moral teaching is not evidence that it is true
 - [ ] 159. 2.26 A religion's good works in history are not evidence that it is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 155 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 156 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1154,4 +1154,7 @@ Sections done: 155 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. The section draws its examples from several religions alike, and each step follows from what it cites.
 
 ### 2.22 A religious text's claimed fulfilled prophecies are not evidence that it is true
+- Reviewed; no change. The section draws its examples from several religions alike, and each step follows from what it cites.
+
+### 2.23 A religious text's claimed scientific foreknowledge is not evidence that it is true
 - Reviewed; no change. The section draws its examples from several religions alike, and each step follows from what it cites.
