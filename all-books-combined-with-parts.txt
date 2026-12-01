@@ -2920,7 +2920,8 @@ P2: The Bible states at least one proposition about the patriarchs for which the
     P2.5: Evidence independent of the Bible supports its negation: tame camels came to the southern Levant about 930 BC.
         P2.5.1: In the southern Levant, bones of tame camels are found only in layers from the last third of the 10th century BC or later. (Sapir-Hen and Ben-Yosef 2013)
         P2.5.2: Bones of other tame animals are found in the earlier layers. (Sapir-Hen and Ben-Yosef 2013)
-        P2.5.3: If it were true, bones of tame camels would be found in Canaan in layers from before 1776 BC. (1.27)
+        P2.5.3: Ancient DNA traces the domestic dromedary to wild camels of southeast Arabia, where the archaeology puts its domestication about the end of the second millennium BC. (Almathen et al. 2016)
+        P2.5.4: If it were true, bones of tame camels would be found in Canaan in layers from before 1776 BC. (1.27)
     P2.6: The evidence for it is weaker than the evidence for its negation. (11.2; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Bible stating it.
             P2.6.1.1: That a few tame camels passed through Canaan without leaving bones is less likely than its negation: Genesis gives Abraham camels among his flocks and herds, as kept animals, and the bones of his other kept animals are found in the layers of that time. (Genesis 12:16; P2.5.2; 7.2)

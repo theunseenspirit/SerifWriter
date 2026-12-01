@@ -60,7 +60,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 47. 16.1 The Bible states at least one proposition about heredity and illness that is unlikely
 - [x] 48. 17.1 The Bible states at least one proposition about the flood that is unlikely
 - [x] 49. 18.1 The Bible states at least one proposition about Babel that is unlikely
-- [ ] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
+- [x] 50. 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
 - [ ] 51. 20.1 The Bible states at least one proposition about the Exodus and the conquest that is unlikely
 - [ ] 52. 21.1 The Bible states at least one proposition about the kings of Israel and Judah that is unlikely
 - [ ] 53. 22.1 The Bible states at least one proposition about the armies of Israel and Judah that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 49 of 500. Cases removed: 20. Cases added: 0. Sources added: 48.
+Sections done: 50 of 500. Cases removed: 20. Cases added: 0. Sources added: 49.
 
 ## Open questions
 
@@ -791,3 +791,8 @@ Sections done: 49 of 500. Cases removed: 20. Cases added: 0. Sources added: 48.
 - Before: 2 cases (one language until Babel, against Egyptian and Sumerian; all peoples from Babel, against Australia). The reply that "all the earth" can mean the nearby lands (as in Genesis 41:57) was not answered.
 - After: new P2.4.5 answers it: the people dispersed from Babel are the descendants of the eight who left the ark, "from these the people of the whole earth were dispersed" (Genesis 9:19, 10:32). Sources as cited (Allen 2013; Michalowski 2004; Bowler 2003; Tobler 2017; Malaspinas 2016; Fu 2014) were not each re-confirmed by search in this run.
 - Sources added: Genesis 41:57, 9:19 at P2.4.5 (1).
+
+### 19.1 The Bible states at least one proposition about the patriarchs that is unlikely
+- Before: the camel case rested on one study (Sapir-Hen and Ben-Yosef 2013, on the Aravah).
+- After: new P2.5.3 adds an independent second line of evidence by another method: ancient and modern DNA trace the domestic dromedary to southeast Arabia (Almathen et al., PNAS 113, 2016), where domestication is placed about the end of the second millennium BC (confirmed in the paper and reports of it; the timing is still debated, Curci, Carletti and Tosi 2014). The Philistine case kept as it was (Medinet Habu; Killebrew 2005; Feldman et al. 2019).
+- Sources added: Almathen et al. 2016 (1).
