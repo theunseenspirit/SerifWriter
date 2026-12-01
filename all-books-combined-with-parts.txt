@@ -5580,11 +5580,11 @@ C: Therefore, the argument from phobias does not show that beings are reborn. (P
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
 P2: The argument from xenoglossy is that some people, in trance or as children, speak a language they never learned, and so that they learned it in a past life. (Stevenson 1974)
 P3: That anyone has spoken a language they never learned has not been shown.
-    P3.1: A linguist who studied the best cases found that the speakers used few words of the language, and could not speak it fluently. (Thomason 1995)
+    P3.1: A linguist who studied the best cases found that the speakers used few words of the language, and could not speak it fluently. (Thomason 1984; Thomason 1987)
 C: Therefore, the argument from xenoglossy does not show that beings are reborn. (P1, P2, P3)
 
 ### 63.10 That beings are reborn is unlikely
-P1: Rebirth requires that a being's memories, character, or the fruits of its deeds go on after its brain has died, to a new body. (P1.2)
+P1: Rebirth requires that a being's memories, character, or the fruits of its deeds go on after its brain has died, to a new body. (P1.1, P1.2)
     P1.1: The Buddha is said to have remembered his past lives: "There, I was named this, my clan was that." (Majjhima Nikaya 4)
     P1.2: That beings are reborn is a proposition about the world. (63.1)
 P2: That the mind depends on the brain is evidence that the mind does not survive death. (5.5)
@@ -5618,7 +5618,7 @@ C: Therefore, we should not believe that every suffering is the fruit of the suf
 ### 63.13 That deeds bear fruit in later lives is unlikely
 P1: That deeds bear fruit in later lives requires that beings are reborn.
     P1.1: A deed done in one life can bear fruit in a later life only if there is a later life of the one who did it.
-    P1.2: The reply that deeds bear fruit in this life, as kindness wins friends, is about this life, does not need rebirth, and is not the doctrine of 64.11.
+    P1.2: The reply that deeds bear fruit in this life, as kindness wins friends, is about this life, does not need rebirth, and is not the doctrine of 63.11.
 P2: That beings are reborn is unlikely. (63.10)
 P3: If a proposition requires another that is unlikely, it is unlikely too. (1.19)
 C: Therefore, that deeds bear fruit in later lives is unlikely. (P1, P2, P3)
@@ -5641,7 +5641,7 @@ P1: Hinduism, as its orthodox schools hold it, requires that the Veda and the sa
     P1.1: Manu states that one who treats the Veda and the sacred law with contempt "must be cast out by the virtuous, as an atheist and a scorner of the Veda." (Manu 2.11)
     P1.2: The orthodox schools of Hindu thought are those that hold the Veda to be an authority on what is true. (Dasgupta 1922)
     P1.3: Many who are called Hindus hold no doctrine about the Veda; this section is about the Hinduism of the schools that hold it.
-P2: Hinduism, as its orthodox schools hold it is a religion.
+P2: Hinduism, as its orthodox schools hold it, is a religion.
 P3: If a religion is true, then what it requires is true.
 C: Therefore, that Hinduism, as its orthodox schools hold it, is true requires that beings are reborn by their deeds, and that what the Vedas state is true. (P1, P2, P3)
 
