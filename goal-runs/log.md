@@ -43,7 +43,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 33. 64.3-removed The Laws of Manu state two propositions about the meat of sacrifice, one requiring the negation of the other
 - [x] 34. 64.3 The Mahabharata states two propositions about the size of the armies at Kurukshetra, one requiring the negation of the other
 - [x] 35. 72.2-removed The Buddhist scriptures state two propositions about whether illness is the fruit of past deeds, one requiring the negation of the other
-- [ ] 36. 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
+- [x] 36. 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
 - [ ] 37. 80.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
 - [ ] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
 - [ ] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 35 of 500. Cases removed: 17. Cases added: 0. Sources added: 37.
+Sections done: 36 of 500. Cases removed: 17. Cases added: 0. Sources added: 37.
 
 ## Open questions
 
@@ -718,3 +718,6 @@ Sections done: 35 of 500. Cases removed: 17. Cases added: 0. Sources added: 37.
 - Before: "some feelings stem from bile disorders," and not all from past deeds (Samyutta Nikaya 36.21), against "sickly" as the fruit of harming creatures (Majjhima Nikaya 135).
 - Removed, with the reason: the second text says that harming makes one sickly, not that every feeling from bile comes from past deeds; the first denies only that "everything" is from past deeds. The tradition reads them together so: the Milindapañha quotes the same list of causes and concludes that "it is not all pain that is the result of Karma" (Rhys Davids 1890), which leaves room for past deeds as one cause of a sickly body. The bridge in the old P2.2 was the book's inference, and the reading on which the two do not meet is better supported.
 - Renumbered: 72.3–72.5 are now 72.2–72.4. The new 72.3 had "any one of 72.2, 72.3", which left one item; its P1 now matches 72.2's conclusion word for word, with a new P1.1 (1.0, A2) to carry it to "cannot both be true." Every citation of 72.5 in chapters 73–76 updated.
+
+### 72.2 The Buddhist scriptures state two propositions about when the Buddha awakened, one requiring the negation of the other
+- Reviewed; no change. The Lotus Sutra passage (Kern 1884, chapter 15, "Duration of the Life of the Tathāgata") confirmed in substance: the world thinks he became all-wise at Gaya, but he has been so for countless ages. The skillful-means reply is answered as it stands: on it, what the Buddha said of himself in Majjhima Nikaya 26 was not so, which is the contradiction granted. Kern notes a variant count of the ages (Burnouf's "eighty-four thousand"), which does not touch the case.
