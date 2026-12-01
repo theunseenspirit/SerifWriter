@@ -48,7 +48,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 38. 87.3 The Guru Granth Sahib states two propositions about eating meat, one requiring the negation of the other
 - [x] 39. 93.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
 - [x] 40. 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
-- [ ] 41. 97.3 The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other
+- [x] 41. 97.3-removed The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other
 - [ ] 42. 103.2 The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other
 
 ### Phase B: cases where outside evidence counts against what a text states
@@ -477,10 +477,10 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [ ] 461. 96.1 That the Dao cannot be put into words does not exempt what the Daodejing states about it from evidence
 - [ ] 462. 96.2 A reading of immortality as a figure for a calm mind does not hold what Daoism, as its religious schools hold it, requires
 - [ ] 463. 97.1 That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule
-- [ ] 464. 97.4 The Confucian texts state at least one false proposition
-- [ ] 465. 97.5 Checked evidence is stronger than the Confucian texts stating a claim about the world
-- [ ] 466. 97.6 That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable
-- [ ] 467. 97.7 We should not believe that Heaven gives and takes away the right to rule
+- [ ] 464. 97.3 The Confucian texts state at least one false proposition
+- [ ] 465. 97.4 Checked evidence is stronger than the Confucian texts stating a claim about the world
+- [ ] 466. 97.5 That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable
+- [ ] 467. 97.6 We should not believe that Heaven gives and takes away the right to rule
 - [ ] 468. 100.1 The order that Confucian teaching brought to societies does not show that Heaven gives the right to rule
 - [ ] 469. 100.2 The comfort of the rites for the ancestors does not show that the dead receive them
 - [ ] 470. 100.3 The common arguments for Confucianism do not show that it is true, even together
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 40 of 500. Cases removed: 17. Cases added: 0. Sources added: 39.
+Sections done: 41 of 500. Cases removed: 18. Cases added: 0. Sources added: 39.
 
 ## Open questions
 
@@ -740,3 +740,9 @@ Sections done: 40 of 500. Cases removed: 17. Cases added: 0. Sources added: 39.
 
 ### 97.2 The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other
 - Reviewed; no change. Legge's wording of the Analects line is confirmed. The defender's best ground, that the Analects itself records brief words of Confucius on spirits (so "did not talk" means "did not teach on them"), is met by the Doctrine of the Mean, where he teaches on their powers at length. Note: the book cites the Analects by the common modern numbering (7.21, 11.12); Legge's own chapters are 7.20 and 11.11. Added to the open questions.
+
+### 97.3 (old numbering) The Confucian texts state two propositions about whether Heaven acts by the conduct of kings: section removed
+- Before: the Book of Documents (Heaven acts against the king of Xia for his offense) against Xunzi 17 (Heaven's course does not change for a Yao or a Jie).
+- Removed, with the reason: Xunzi is a Confucian philosopher, but his book is not among the classics, and 97.1 defines the religion as "Confucianism, as the classics teach it." A well-read defender of that Confucianism answers that Xunzi's naturalistic Heaven is one thinker's dissent from the classics, not the classics contradicting themselves; the same standard is applied to the other religions, whose contradictions are drawn from texts the religion holds as scripture.
+- Fixed while renumbering: the aggregate section (now 97.3) cited "(any one of 96.2, 97.3)", and 96.2 is a Daoism section, not a contradiction in the Confucian texts. Its P1 now states 97.2's conclusion word for word, with P1.1 (1.0, A2). 102.1, P1 cited the removed section for Xunzi's view and now cites Xunzi 17 directly, with his words.
+- Renumbered: 97.4–97.7 are now 97.3–97.6, with every citation updated.

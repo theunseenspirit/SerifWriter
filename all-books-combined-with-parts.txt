@@ -6629,33 +6629,22 @@ P3: The second requires the negation of the first.
 P4: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other. (P1, P2, P3, P4)
 
-### 97.3 The Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other
-P1: The Book of Documents states that Heaven acted against the king of Xia because he "was an offender," and that Heaven "gifted (our) king with valour and prudence." (Book of Documents, Announcement of Zhong-hui)
-P2: Xunzi states that Heaven did not act against the king of Xia because he was an offender. (P2.1, P2.2)
-    P2.1: Xunzi states that the course of Heaven is constant: "it does not survive because of the actions of a Yao; it does not perish because of the actions of a Jie," and rain after a prayer for rain is no different from rain when no one prays. (Xunzi 17, Knoblock 1994)
-        P2.1.1: Xunzi is one of the three great teachers of early Confucianism, with Confucius and Mencius. (Hutton 2014)
-    P2.2: A course that does not change by the conduct of kings did not act against the king of Xia because of his conduct.
-        P2.2.1: The first states that Heaven acts for and against kings by their conduct; the second, that its course does not change by the conduct of kings.
-        P2.2.2: That Heaven gives and takes the throne through the order that good rulers make and bad rulers lose is less likely than the plain reading: the Book of Documents tells Heaven as one who acts on a king for his offense and gifts another with valour, and a course that does not change by the conduct of kings neither acts on a king nor gives gifts. (Book of Documents, Announcement of Zhong-hui; Xunzi 17; 7.2)
-P3: The second requires the negation of the first.
-P4: A proposition and its negation cannot both be true. (1.0, A2)
-C: Therefore, the Confucian texts state two propositions about whether Heaven acts by the conduct of kings, one requiring the negation of the other. (P1, P2, P3, P4)
-
-### 97.4 The Confucian texts state at least one false proposition
-P1: The Confucian texts state two propositions that cannot both be true. (any one of 96.2, 97.3)
+### 97.3 The Confucian texts state at least one false proposition
+P1: The Four Books state two propositions about whether Confucius spoke of spirits, one requiring the negation of the other. (97.2)
+    P1.1: A proposition and its negation cannot both be true. (1.0, A2)
 P2: If two propositions cannot both be true, at least one of them is not true. (34.5, P4)
 P3: A proposition is false when it is not true. (1.0, D2)
 C: Therefore, the Confucian texts state at least one false proposition. (P1, P2, P3)
 
-### 97.5 Checked evidence is stronger than the Confucian texts stating a claim about the world
-P1: The Confucian texts state at least one false proposition. (97.4)
+### 97.4 Checked evidence is stronger than the Confucian texts stating a claim about the world
+P1: The Confucian texts state at least one false proposition. (97.3)
 P2: The Confucian texts do not state, of any proposition they state, that it is false.
 P3: If a religious text states at least one false proposition, and does not state of any that it is false, its stating a claim about the world cannot tell us whether the claim is false. (2.31)
 C1: So the Confucian texts stating a claim about the world cannot tell us whether the claim is false. (P1, P2, P3)
 P4: If a religious text stating a claim about the world cannot tell us whether the claim is false, checked evidence is stronger than the text stating it. (2.32)
 C: Therefore, checked evidence is stronger than the Confucian texts stating a claim about the world. (C1, P4)
 
-### 97.6 That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable
+### 97.5 That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable
 P1: Mencius teaches that Heaven does not speak, and that its will is known only from a ruler's conduct and affairs, and from whether the people accept him. (Mencius 5A5)
 P2: Whoever comes to rule and is accepted is taken to have Heaven's will, and whoever loses the throne is taken to have lost it, after the event.
     P2.1: When the Zhou overthrew the Shang, they declared that Heaven had taken its mandate from the Shang for its wickedness and given it to them. (Book of Documents, Shao Gao)
@@ -6664,8 +6653,8 @@ C1: So nothing that could happen would be different if Heaven gave no right to r
 P3: An unfalsifiable proposition is a proposition about the world where nothing would be different if it were false. (1.22, P1)
 C: Therefore, that Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable. (C1, P3)
 
-### 97.7 We should not believe that Heaven gives and takes away the right to rule
-P1: That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable. (97.6)
+### 97.6 We should not believe that Heaven gives and takes away the right to rule
+P1: That Heaven gives and takes away the right to rule, as Mencius teaches it, is unfalsifiable. (97.5)
 P2: We should not believe an unfalsifiable proposition. (1.22)
     P2.1: The reply that the teaching makes rulers rule well is about what believing it does, not about whether Heaven gives the right to rule. (33.11)
 C: Therefore, we should not believe that Heaven gives and takes away the right to rule. (P1, P2)
@@ -6680,7 +6669,7 @@ P2: The Confucian texts state at least one proposition about what things are mad
         P2.1.2: That the five are phases of change, and not kinds of stuff, is less likely than the plain reading: the Great Plan names them as the things themselves, water, fire, wood, metal, and earth, and gives each its nature, as that metal yields and changes, and the reading of them as phases was made centuries later. (P2.1.1; Needham 1956; 7.2)
     P2.2: Evidence independent of the Confucian texts supports its negation: matter is made of about ninety chemical elements found in nature, and water, wood, and earth are compounds or mixtures of them, while fire is a chemical reaction.
         P2.2.1: If it were true, water, wood, and earth could not be split into other substances. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (97.5; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (97.4; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Confucian texts stating it.
         P2.3.2: The evidence for its negation is checked evidence: water is split into hydrogen and oxygen in laboratories every day.
 C: Therefore, the Confucian texts state a proposition about what things are made of that is unlikely. (P1, P2)
@@ -6695,7 +6684,7 @@ P2: The Confucian texts state at least one proposition about kings and the weath
         P2.1.2: That the five hundred years are a round number does not make the two agree: a round five hundred does not stretch to more than seven hundred, as Mencius himself said: "Judging numerically, the date is past." (P2.1.1; 7.2)
     P2.2: Evidence independent of the Confucian texts supports its negation: the founders of China's dynasties did not arise at spans of five hundred years, as Mencius himself said that more than seven hundred years had passed since the rise of Zhou. (Mencius 2B13)
         P2.2.1: If it were true, the founders of dynasties would arise about every five hundred years. (1.27)
-    P2.3: The evidence for it is weaker than the evidence for its negation. (97.5; P2.3.1, P2.3.2)
+    P2.3: The evidence for it is weaker than the evidence for its negation. (97.4; P2.3.1, P2.3.2)
         P2.3.1: The evidence for it is the Confucian texts stating it.
         P2.3.2: The evidence for its negation is checked evidence: the dates of China's dynasties are known from records kept by many hands.
     P2.4: The Confucian texts state that if a ruler carried out the ordinances of summer in the first month of spring, "the rain would fall unseasonably," and plants would decay. (Book of Rites, Yue Ling, Legge 1885)
@@ -6703,7 +6692,7 @@ P2: The Confucian texts state at least one proposition about kings and the weath
         P2.4.2: That the words teach rulers to keep the seasons does not make the two agree: a teaching to keep the seasons that gives as its reason the harm that would follow states that the harm would follow. (P2.4.1; 7.2)
     P2.5: Evidence independent of the Confucian texts supports its negation: rain and the seasons follow the motions of the earth and the air, and do not change with the orders of rulers.
         P2.5.1: If it were true, the records of the weather would follow the edicts of the court. (1.27)
-    P2.6: The evidence for it is weaker than the evidence for its negation. (97.5; P2.6.1, P2.6.2)
+    P2.6: The evidence for it is weaker than the evidence for its negation. (97.4; P2.6.1, P2.6.2)
         P2.6.1: The evidence for it is the Confucian texts stating it.
         P2.6.2: The evidence for its negation is checked evidence: the weather has been recorded for centuries, in China and elsewhere.
 C: Therefore, the Confucian texts state at least one proposition about kings and the weather that is unlikely. (P1, P2)
@@ -6731,19 +6720,19 @@ P2: The common arguments for a religion are not evidence that it is true, even t
 P3: The arguments from order and from the rites each do not show what they conclude. (100.1, 100.2)
 P4: Joining arguments together does not show a premise that none of them shows. (4.55, P3)
 P5: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
-P6: That Heaven gives and takes away the right to rule, which Confucianism as the classics teach it requires, should not be believed. (97.7; 97.1)
+P6: That Heaven gives and takes away the right to rule, which Confucianism as the classics teach it requires, should not be believed. (97.6; 97.1)
 C: Therefore, the common arguments for Confucianism do not show that it is true, even together. (P1, P2, P3, P4, P5, P6)
 
 ## Is Confucianism true?
 
 ### 101.1 We should not believe that Confucianism, as the classics teach it, is true
 P1: That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule. (97.1)
-P2: We should not believe that Heaven gives and takes away the right to rule. (97.7)
+P2: We should not believe that Heaven gives and takes away the right to rule. (97.6)
 P3: If we should not believe a proposition, we should not believe another that requires it, since the evidence for the second can be no stronger than the evidence for the first.
 C: Therefore, we should not believe that Confucianism, as the classics teach it, is true. (P1, P2, P3)
 
 ### 101.2 The teaching of Confucius about how to live is not judged by these arguments
-P1: The arguments about Confucianism judge its propositions about the world: about Heaven and about spirits. (97.6, 100.2)
+P1: The arguments about Confucianism judge its propositions about the world: about Heaven and about spirits. (97.5, 100.2)
 P2: A teaching of how to live, such as "What you do not want done to yourself, do not do to others," is not a proposition about the world. (Analects 15.24)
 C: Therefore, the teaching of Confucius about how to live is not judged by these arguments. (P1, P2)
 
@@ -6762,7 +6751,7 @@ C: Therefore, what we should believe about Confucianism, as the classics teach i
 ## Objections about Confucianism
 
 ### 102.1 A reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires
-P1: A reading of Heaven as nature, as Xunzi gives it, holds that Heaven does not give or take away the throne by the conduct of kings. (97.3, P2)
+P1: A reading of Heaven as nature, as Xunzi gives it, holds that Heaven does not give or take away the throne by the conduct of kings: its course "does not survive because of the actions of a Yao; it does not perish because of the actions of a Jie." (Xunzi 17, Knoblock 1994)
 P2: That Confucianism, as the classics teach it, is true requires that Heaven gives and takes away the right to rule. (97.1)
 C: Therefore, a reading of Heaven as nature does not hold what Confucianism, as the classics teach it, requires. (P1, P2)
 
