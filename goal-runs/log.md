@@ -453,7 +453,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 437. 90.1 The prophecy of the coming of Babar does not show that the Guru Granth Sahib came from knowledge of the future
 - [x] 438. 90.2 The count of 8.4 million species in the Guru Granth Sahib does not show knowledge beyond its time
 - [x] 439. 90.3 The stories of Guru Nanak's wonders do not show that Sikhism is true
-- [ ] 440. 90.4 The common arguments for Sikhism do not show that it is true, even together
+- [x] 440. 90.4 The common arguments for Sikhism do not show that it is true, even together
 - [ ] 441. 91.1 That Sikhism is true is unlikely
 - [ ] 442. 91.2 A reading of the Guru Granth Sahib without rebirth does not hold what Sikhism, as the Guru Granth Sahib states it, requires
 - [ ] 443. 91.3 We should not believe that Sikhism is true
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 441 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
+Sections done: 442 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 
 ## Open questions
 
@@ -2014,4 +2014,7 @@ Sections done: 441 of 500. Cases removed: 23. Cases added: 0. Sources added: 69.
 - Reviewed; no change.
 
 ### 90.3 The stories of Guru Nanak's wonders do not show that Sikhism is true
+- Reviewed; no change.
+
+### 90.4 The common arguments for Sikhism do not show that it is true, even together
 - Reviewed; no change.
