@@ -19,7 +19,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 9. 7.14 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
 - [x] 10. 7.16-removed The Bible states two propositions about whether God can do otherwise than he has declared, one requiring the negation of the other
 - [x] 11. 7.15 The Bible states propositions about God's will to save that cannot all be true
-- [ ] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
+- [x] 12. 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
 - [ ] 13. 7.17 The Bible states prophecies, and states that what they foretold did not happen
 - [ ] 14. 8.1 The Bible states two propositions about the food laws, one requiring the negation of the other
 - [ ] 15. 8.2 The Bible states two propositions about the yearly atonement, one requiring the negation of the other
@@ -517,13 +517,14 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 11 of 500. Cases removed: 7. Cases added: 0. Sources added: 18.
+Sections done: 12 of 500. Cases removed: 8. Cases added: 0. Sources added: 18.
 
 ## Open questions
 
 - The rule "a line that cites a single label matches that label's wording word for word" is applied to lines that restate an earlier result. Lines that cite a section only as the warrant for a step (as "(1.27)" after "If it were true, ...", or "(7.2)" after a reply to a harmonization) are given their local or textual citations as well, so that they no longer cite a single label. The checker's wording count (a diagnostic, not one of the three required counts) flags lines whose whole citation is one earlier label and whose wording differs from it.
 
 - 7.12, P4.1 dates the relation "the same God without being the same person" to twentieth-century philosophers. Brower and Rea (Faith and Philosophy 2005) claim a precedent in Aristotle's "accidental sameness" and in medieval writers; if that holds, P4.1 should say only that the creed and the Bible do not name the relation. Not yet checked.
+- 7.16, Isaiah 7:14 case (now P1.4–P1.6): Matthew uses "fulfill" for the Law, which foretells nothing (Matthew 5:17), so a defender can say Matthew 1:22 claims a fuller meaning, not a prediction. The case was kept because Isaiah 7:14 is a future-tense sign; it should be weighed again with the typological and double-fulfillment readings (for example Blomberg, Trinity Journal 2002, which was not checked here).
 
 ## Section notes
 
@@ -586,3 +587,9 @@ Sections done: 11 of 500. Cases removed: 7. Cases added: 0. Sources added: 18.
 - Before: the section answered the free-will reply (God wants something else more) but not the Calvinist reply that "all people" in 1 Timothy 2:4 means people of all kinds.
 - After: P1.2 adds Ezekiel 18:23, where the wish that the wicked "turn from his way and live" is stated of each wicked man, and P1.3 uses it against the "all kinds" reading. P2.1 shows that "he does all that he pleases" (Psalm 115:3, 135:6) and "Have I any pleasure in the death of the wicked" (Ezekiel 18:23) use the same Hebrew verb, chaphets (checked in the Westminster Leningrad Codex), which closes the gap between what God wants and what he does.
 - Sources added: Ezekiel 18:23 (1).
+
+### 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
+- Before: 4 cases (Hosea 11:1, the Nazarene, Isaiah 7:14, Micah 5).
+- After: 3 cases. Greek of Matthew 2:15, 2:23, 5:17 checked in SBLGNT.
+- Removed: the Hosea 11:1 case. It rested on "to fulfill" meaning "to foretell", but Matthew uses the same verb, plēroō, of the Law, which foretells nothing: "I have not come to abolish them but to fulfill them" (Matthew 5:17). Read with Matthew's own usage, "This was to fulfill what the Lord had spoken" does not state that Hosea spoke of Jesus, and Hosea's past tense makes that the better reading. P1.4–P1.12 renumbered to P1.1–P1.9; no other section cited them.
+- Kept, and added to the open questions: the Isaiah 7:14 case, whose first proposition also reads "to fulfill" as "foretold". It is kept because Isaiah 7:14 is itself a future-tense sign and Matthew gives the virgin conception as what it spoke of, but Matthew 5:17 weakens it.

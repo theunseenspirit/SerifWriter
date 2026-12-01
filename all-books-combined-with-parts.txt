@@ -2330,42 +2330,33 @@ P5: A proposition and its negation cannot both be true. (1.0, A2)
 C: Therefore, the Bible states propositions about God's will to save that cannot all be true. (C1, P4, P5)
 
 ### 7.16 The Bible states two propositions about what its prophets foretold, one requiring the negation of the other
-P1: The Bible states two propositions about what its prophets foretold, one requiring the negation of the other. (any one of P1.1–P1.3, P1.4–P1.6, P1.7–P1.9, P1.10–P1.12)
-    P1.1: The Bible states that the words were spoken of Jesus: "This was to fulfill what the Lord had spoken by the prophet, 'Out of Egypt I called my son.'" (Matthew 2:15)
-        P1.1.1: "To fulfill what the Lord had spoken by the prophet" is to the words foretelling what happened to Jesus.
-    P1.2: The Bible states that the words were not spoken of Jesus. (P1.2.1, P1.2.2)
-        P1.2.1: The Bible states that the words were spoken of Israel, in the past: "When Israel was a child, I loved him, and out of Egypt I called my son." (Hosea 11:1)
-            P1.2.1.1: "Called" is to the past.
-            P1.2.1.2: The same son "kept sacrificing to the Baals." (Hosea 11:2)
-        P1.2.2: "My son," who "kept sacrificing to the Baals," is not Jesus.
-            P1.2.2.1: That "fulfill" means a likeness, not a foretelling, is less likely than the plain reading: Matthew uses the same words, "to fulfill what the Lord had spoken by the prophet," of the virgin who "shall conceive," a saying he gives as foretelling what happened. (Matthew 1:22–23, 2:15; 7.2)
+P1: The Bible states two propositions about what its prophets foretold, one requiring the negation of the other. (any one of P1.1–P1.3, P1.4–P1.6, P1.7–P1.9)
+    P1.1: The Bible states that the prophets said it: "that what was spoken by the prophets might be fulfilled, that he would be called a Nazarene." (Matthew 2:23)
+    P1.2: The Bible states that the prophets did not say it. (P1.2.1, P1.2.2)
+        P1.2.1: The Bible states the books of the prophets, and none of them says it.
+            P1.2.1.1: Nazareth is not named anywhere in the Old Testament.
+        P1.2.2: "The prophets" are the prophets of the Bible, since Matthew's other fulfillments quote them. (Matthew 1:22–23, 2:15, 2:17–18)
+            P1.2.2.1: That Matthew means a play on the Hebrew netser, "branch," is less likely than the plain reading: Matthew gives the words as a saying about a name, "he would be called a Nazarene," and Isaiah's "a branch from his roots" calls no one by any name. (Matthew 2:23; Isaiah 11:1; 7.2)
     P1.3: The second requires the negation of the first.
-    P1.4: The Bible states that the prophets said it: "that what was spoken by the prophets might be fulfilled, that he would be called a Nazarene." (Matthew 2:23)
-    P1.5: The Bible states that the prophets did not say it. (P1.5.1, P1.5.2)
-        P1.5.1: The Bible states the books of the prophets, and none of them says it.
-            P1.5.1.1: Nazareth is not named anywhere in the Old Testament.
-        P1.5.2: "The prophets" are the prophets of the Bible, since Matthew's other fulfillments quote them. (Matthew 1:22–23, 2:15, 2:17–18)
-            P1.5.2.1: That Matthew means a play on the Hebrew netser, "branch," is less likely than the plain reading: Matthew gives the words as a saying about a name, "he would be called a Nazarene," and Isaiah's "a branch from his roots" calls no one by any name. (Matthew 2:23; Isaiah 11:1; 7.2)
+    P1.4: The Bible states that the sign foretold the birth of Jesus: "All this took place to fulfill what the Lord had spoken by the prophet: 'Behold, the virgin shall conceive and bear a son.'" (Matthew 1:22–23)
+    P1.5: The Bible states that the sign did not foretell the birth of Jesus. (P1.5.1, P1.5.2)
+        P1.5.1: The Bible states that the sign was for King Ahaz, to come true while the boy was young: "before the boy knows how to refuse the evil and choose the good, the land whose two kings you dread will be deserted." (Isaiah 7:14–16)
+            P1.5.1.1: "The two kings" are Rezin of Syria and Pekah of Israel, who came against Ahaz. (Isaiah 7:1)
+            P1.5.1.2: The Bible states that Rezin and Pekah were killed in Ahaz's day. (2 Kings 15:30, 16:9)
+            P1.5.1.3: "The virgin" is in Hebrew ha'almah, "the young woman."
+        P1.5.2: A boy born centuries after Rezin and Pekah died cannot be the sign that their land would be deserted before he was grown.
+            P1.5.2.1: That the sign came true twice is less likely than the plain reading: Isaiah gives it to Ahaz as a sign of what would happen "before the boy knows how to refuse the evil and choose the good," a boy born centuries later is no sign of that, and neither text states a second fulfilling. (Isaiah 7:14–16; 7.2)
     P1.6: The second requires the negation of the first.
-    P1.7: The Bible states that the sign foretold the birth of Jesus: "All this took place to fulfill what the Lord had spoken by the prophet: 'Behold, the virgin shall conceive and bear a son.'" (Matthew 1:22–23)
-    P1.8: The Bible states that the sign did not foretell the birth of Jesus. (P1.8.1, P1.8.2)
-        P1.8.1: The Bible states that the sign was for King Ahaz, to come true while the boy was young: "before the boy knows how to refuse the evil and choose the good, the land whose two kings you dread will be deserted." (Isaiah 7:14–16)
-            P1.8.1.1: "The two kings" are Rezin of Syria and Pekah of Israel, who came against Ahaz. (Isaiah 7:1)
-            P1.8.1.2: The Bible states that Rezin and Pekah were killed in Ahaz's day. (2 Kings 15:30, 16:9)
-            P1.8.1.3: "The virgin" is in Hebrew ha'almah, "the young woman."
-        P1.8.2: A boy born centuries after Rezin and Pekah died cannot be the sign that their land would be deserted before he was grown.
-            P1.8.2.1: That the sign came true twice is less likely than the plain reading: Isaiah gives it to Ahaz as a sign of what would happen "before the boy knows how to refuse the evil and choose the good," a boy born centuries later is no sign of that, and neither text states a second fulfilling. (Isaiah 7:14–16; 7.2)
+    P1.7: The Bible states that the ruler from Bethlehem whom Micah foretold is Jesus: "from you shall come a ruler who will shepherd my people Israel." (Matthew 2:6; Micah 5:2)
+        P1.7.1: The chief priests and scribes give the words as the answer to where "the Christ was to be born," and Jesus is born there. (Matthew 2:1, 2:4–6)
+    P1.8: The Bible states that the ruler from Bethlehem whom Micah foretold is not Jesus. (P1.8.1, P1.8.2)
+        P1.8.1: The Bible states that the same ruler will deliver Israel from Assyria: "he shall deliver us from the Assyrian when he comes into our land and treads within our border." (Micah 5:6)
+            P1.8.1.1: "He" is the ruler of Micah 5:2, who "shall stand and shepherd his flock" and "shall be their peace." (Micah 5:4–5)
+            P1.8.1.2: "He shall deliver" is the Hebrew vehitsil, "he shall rescue," from the Assyrian who "comes into our land." (Micah 5:6)
+        P1.8.2: The Bible states no rescue of Israel from the Assyrian by Jesus.
+            P1.8.2.1: The Bible states that in Jesus's time the land was ruled by Rome, not invaded by Assyria: "a decree went out from Caesar Augustus." (Luke 2:1)
+            P1.8.2.2: That "the Assyrian" stands for every enemy of God's people is less likely than the plain reading: Micah names the land with it, "they shall shepherd the land of Assyria with the sword, and the land of Nimrod at its entrances," and wrote in the days of Hezekiah, when Assyria was taking Samaria. (Micah 1:1, 1:6, 5:6; 7.2)
     P1.9: The second requires the negation of the first.
-    P1.10: The Bible states that the ruler from Bethlehem whom Micah foretold is Jesus: "from you shall come a ruler who will shepherd my people Israel." (Matthew 2:6; Micah 5:2)
-        P1.10.1: The chief priests and scribes give the words as the answer to where "the Christ was to be born," and Jesus is born there. (Matthew 2:1, 2:4–6)
-    P1.11: The Bible states that the ruler from Bethlehem whom Micah foretold is not Jesus. (P1.11.1, P1.11.2)
-        P1.11.1: The Bible states that the same ruler will deliver Israel from Assyria: "he shall deliver us from the Assyrian when he comes into our land and treads within our border." (Micah 5:6)
-            P1.11.1.1: "He" is the ruler of Micah 5:2, who "shall stand and shepherd his flock" and "shall be their peace." (Micah 5:4–5)
-            P1.11.1.2: "He shall deliver" is the Hebrew vehitsil, "he shall rescue," from the Assyrian who "comes into our land." (Micah 5:6)
-        P1.11.2: The Bible states no rescue of Israel from the Assyrian by Jesus.
-            P1.11.2.1: The Bible states that in Jesus's time the land was ruled by Rome, not invaded by Assyria: "a decree went out from Caesar Augustus." (Luke 2:1)
-            P1.11.2.2: That "the Assyrian" stands for every enemy of God's people is less likely than the plain reading: Micah names the land with it, "they shall shepherd the land of Assyria with the sword, and the land of Nimrod at its entrances," and wrote in the days of Hezekiah, when Assyria was taking Samaria. (Micah 1:1, 1:6, 5:6; 7.2)
-    P1.12: The second requires the negation of the first.
 C: Therefore, the Bible states two propositions about what its prophets foretold, one requiring the negation of the other. (P1)
 
 ### 7.17 The Bible states prophecies, and states that what they foretold did not happen
