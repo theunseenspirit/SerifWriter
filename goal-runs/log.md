@@ -90,7 +90,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 77. 56.1 The scriptures of the Latter-day Saints state at least one proposition about the past that is unlikely
 - [x] 78. 57.1 The Book of Mormon states at least one proposition about wonders and the past that is unlikely
 - [x] 79. 58.1 The scriptures of the Latter-day Saints state at least one proposition about the earth, names, and the city of Enoch that is unlikely
-- [ ] 80. 59.1 That Joseph Smith translated part of the Kinderhook plates is evidence that he did not translate by the power of God
+- [x] 80. 59.1 That Joseph Smith translated part of the Kinderhook plates is evidence that he did not translate by the power of God
 - [ ] 81. 65.1 The Hindu scriptures state at least one proposition about the earth, the sun, and the moon that is unlikely
 - [ ] 82. 65.2 The Hindu scriptures state at least one proposition about the past that is unlikely
 - [ ] 83. 66.1 The Hindu scriptures state at least one proposition about wonders and who wrote them that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 79 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
+Sections done: 80 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -533,6 +533,7 @@ Sections done: 79 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 - Analects citations use the common modern chapter numbers (7.21, 11.12) while quoting Legge, whose own chapter numbers differ by one in places (7.20, 11.11). Decide on one scheme and say so in the note on translations before Part XII.
 - 103.2: confirm the Nihongi's age of 127 for Jimmu in Aston's translation (Book III), which could not be reached here; reference works give 127.
 - 39.1, the Mary case (now P2.4–P2.6): weigh it against the reading of the Quran's charges as deliberate polemical exaggeration (as some scholars of the Quran and the Bible argue), on which 5:116 would not report what Christians held; not checked in this run.
+- 59.1, P3: whether "one who translates by the power of God would not give a modern hoax as the history of an ancient man, by whatever means he read it" holds against the Latter-day Saint teaching that a prophet speaks as a prophet only at some times; if not, the section should say what weight the evidence has on that teaching.
 
 ## Section notes
 
@@ -907,3 +908,6 @@ Sections done: 79 of 500. Cases removed: 21. Cases added: 0. Sources added: 59.
 
 ### 58.1 The scriptures of the Latter-day Saints state at least one proposition about the earth, names, and the city of Enoch that is unlikely
 - Reviewed; no change. Three cases (the earth's seven thousand years of temporal existence; Egypt named from Egyptus, said to be a Chaldean word; the city of Enoch taken up). The first answers the "from the fall" reading by the same scriptures' teaching that there was no death before the fall (57.1, P2.7); the third rests on 2.6, as other wonder cases do.
+
+### 59.1 That Joseph Smith translated part of the Kinderhook plates is evidence that he did not translate by the power of God
+- Reviewed; no change. The strongest reply, that Smith only compared a character with his Egyptian grammar, by ordinary means and not by revelation, is already set out (P1.2), and P3 holds the conclusion to what follows: the section claims only that the episode is evidence, under 1.27, not that it settles the question. Added to the open questions whether P3 ("by whatever means he read it") is a premise a Latter-day Saint reader would grant, since the church holds that prophets act as prophets only at some times.
