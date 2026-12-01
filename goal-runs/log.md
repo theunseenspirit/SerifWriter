@@ -53,7 +53,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ### Phase B: cases where outside evidence counts against what a text states
 
-- [ ] 43. 7.22 The Bible states a false proposition about when the end would come
+- [x] 43. 7.22 The Bible states a false proposition about when the end would come
 - [ ] 44. 13.1 The Bible states at least one proposition about creation that is unlikely
 - [ ] 45. 14.1 The Bible states a proposition about the sky that is unlikely
 - [ ] 46. 15.1 The Bible states at least one proposition about animals and plants that is unlikely
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 42 of 500. Cases removed: 18. Cases added: 0. Sources added: 39.
+Sections done: 43 of 500. Cases removed: 18. Cases added: 0. Sources added: 41.
 
 ## Open questions
 
@@ -750,3 +750,8 @@ Sections done: 42 of 500. Cases removed: 18. Cases added: 0. Sources added: 39.
 
 ### 103.2 The Kojiki and the Nihongi state two propositions about the age of the first emperor, one requiring the negation of the other
 - Reviewed; no change. The Kojiki's 137 years is confirmed in Chamberlain's translation. The Nihongi's 127 is the figure reference works give for it; Aston's wording could not be reached here, so it is added to the open questions. The reply that the two count years differently is answered as it stands.
+
+### 7.22 The Bible states a false proposition about when the end would come
+- Before: answered the "race" and AD 70 readings, but not the reading that "all these things" (Mark 13:30) are only the signs before the coming.
+- After: new P2.6 answers it from Mark 13:24 ("in those days, after that tribulation," checked in SBLGNT) and Mark 14:62, said to the high priest ("you will see," ESV wording confirmed). New P2.7 adds a scholar of a different leaning from the book's: Dale Allison, a Christian, in Jesus of Nazareth: Millenarian Prophet (Fortress 1998), holds that Jesus expected the end soon and was wrong (quotation confirmed in reviews).
+- Sources added: Mark 13:24, 14:62; Allison 1998 (2).
