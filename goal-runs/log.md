@@ -260,7 +260,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 244. 6.4 The argument that talk of God is meaningless does not show that "God exists" is neither true nor false
 - [x] 245. 6.5 The argument that human life is absurd does not show that no God exists
 - [x] 246. 6.6 The argument that a God who needs nothing would have no reason to act does not show that no God exists
-- [ ] 247. 6.7 That many people testify that they do not believe in God does not show that no God exists
+- [x] 247. 6.7 That many people testify that they do not believe in God does not show that no God exists
 - [ ] 248. 6.8 That most religions of the past came to be held false does not show that the religions of today are false
 - [ ] 249. 7.1 That Christianity is true requires that the resurrection happened
 - [ ] 250. 7.2 A harmonization supported only by its making a text agree is less likely than the text's plain reading
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 246 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 247 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1428,4 +1428,7 @@ Sections done: 246 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change. The book holds the arguments against God to the same test as those for God: each is found not to show its conclusion where its premises have not been shown.
 
 ### 6.6 The argument that a God who needs nothing would have no reason to act does not show that no God exists
+- Reviewed; no change. The book holds the arguments against God to the same test as those for God: each is found not to show its conclusion where its premises have not been shown.
+
+### 6.7 That many people testify that they do not believe in God does not show that no God exists
 - Reviewed; no change. The book holds the arguments against God to the same test as those for God: each is found not to show its conclusion where its premises have not been shown.
