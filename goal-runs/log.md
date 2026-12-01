@@ -207,12 +207,12 @@ Each finished section is ticked in the plan with its commit; the before/after no
 - [x] 191. 4.18 The argument from degrees of goodness does not show that God exists
 - [x] 192. 4.19 The argument from the information in DNA does not show that God exists
 - [x] 193. 4.20 The argument from the origin of life does not show that God exists
-- [ ] 194. 4.21 The argument from the fit of mathematics to the world does not show that God exists
+- [x] 194. 4.21 The argument from the fit of mathematics to the world does not show that God exists
 - [ ] 195. 4.22 The argument from meaning does not show that God exists
 - [ ] 196. 4.23 The claim that belief in God is properly basic does not show that God exists
 - [ ] 197. 4.24 The will to believe does not show that God exists
 - [ ] 198. 4.25 Pascal's wager is not evidence that God exists
-- [ ] 199. 4.26 That a creator exists would not be evidence that a religion is true
+- [ ] 199. 4.26 That a creator exists would not be evidence for one religion that claims a creator over another
 - [ ] 200. 4.27 The argument from cosmic coincidences does not show that God exists
 - [ ] 201. 4.28 The argument from personal coincidences does not show that God exists
 - [ ] 202. 4.29 The argument from the improbable self does not show that God exists
@@ -517,7 +517,7 @@ Each finished section is ticked in the plan with its commit; the before/after no
 
 ## Totals
 
-Sections done: 193 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
+Sections done: 194 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 
 ## Open questions
 
@@ -1269,4 +1269,7 @@ Sections done: 193 of 500. Cases removed: 23. Cases added: 0. Sources added: 59.
 - Reviewed; no change.
 
 ### 4.20 The argument from the origin of life does not show that God exists
+- Reviewed; no change.
+
+### 4.21 The argument from the fit of mathematics to the world does not show that God exists
 - Reviewed; no change.

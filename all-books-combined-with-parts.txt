@@ -1147,15 +1147,16 @@ P6: Religions that contradict each other warn alike against not believing them. 
 C3: So the wager can be made alike for gods that contradict each other, and cannot tell us which to believe. (P6)
 C: Therefore, Pascal's wager is not evidence that God exists. (P2, C1, C2, C3)
 
-### 4.26 That a creator exists would not be evidence that a religion is true
+### 4.26 That a creator exists would not be evidence for one religion that claims a creator over another
 P1: Religions that contradict each other claim a creator as their god alike.
+    P1.1: That a creator exists would count against religions that hold there is none, as Jainism does, but it is claimed alike by Christianity, Islam, the religion of the Latter-day Saints, Sikhism, and many schools of Hinduism.
 P2: A proposition and its negation cannot both be true. (1.0, A2)
-C1: So that a creator exists is alike whether a religion is true or false. (P1, P2)
+C1: So that a creator exists is alike whichever of the religions that claim a creator is true. (P1, P2)
 P3: If something is alike whether a proposition is true or false, then it is no more likely if the proposition is true than if it is false. (1.4, P4)
-C2: So that a creator exists is no more likely if a religion is true than if it is false. (C1, P3)
+C2: So that a creator exists is no more likely if one religion that claims a creator is true than if another is. (C1, P3)
 P4: That a religion is true is a proposition about the world. (2.1)
 P5: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)
-C: Therefore, that a creator exists would not be evidence that a religion is true. (C2, P4, P5)
+C: Therefore, that a creator exists would not be evidence for one religion that claims a creator over another. (C2, P4, P5)
 
 ### 4.27 The argument from cosmic coincidences does not show that God exists
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
@@ -3922,7 +3923,7 @@ C: Therefore, claims that the Bible foretold modern science are not evidence tha
 P1: The common arguments for Christianity are the common arguments for a religion, the philosophical arguments for God, the minimal facts argument, the creed in 1 Corinthians 15, the trilemma, fulfilled prophecy, the argument from the women at the tomb, undesigned coincidences, the argument from the apostles' deaths, the Shroud of Turin, the founding of Israel in 1948, the argument that the Gospels are eyewitness testimony, Daniel's seventy weeks, the servant of Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, and claims that the Bible foretold modern science.
 P2: The common arguments for a religion are not evidence that it is true, even together. (2.30)
 P3: The common philosophical arguments for God do not show that God exists, even together. (4.55)
-P4: That a creator exists would not be evidence that a religion is true. (4.26)
+P4: That a creator exists would not be evidence for one religion that claims a creator over another. (4.26)
 P5: The minimal facts argument, the creed, the trilemma, fulfilled prophecy, the argument from the women, undesigned coincidences, the argument from the apostles' deaths, the Shroud, 1948, the argument from eyewitnesses, the seventy weeks, Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, and claims of foretold science each do not show what they conclude. (30.1, 30.2, 30.3, 30.4, 30.5, 30.6, 30.7, 30.8, 30.9, 30.10, 30.11, 30.12, 30.13, 30.14, 30.15, 30.16, 30.17, 30.18, 30.19)
 P6: Joining arguments together does not show a premise that none of them shows. (4.55, P3)
 P7: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
@@ -4863,7 +4864,7 @@ C: Therefore, the stages of the embryo in the Quran do not show that it came fro
 P1: The common arguments for Islam are the common arguments for a religion, the philosophical arguments for God, the challenge to produce a sura like the Quran, its claimed science, the prophecy of the Romans, its keeping, the unlettered prophet, Muhammad's character, the spread of Islam, the Bible's foretelling Muhammad, the number nineteen, the sayings of the hadith said to have come true, and its claimed foretelling of the Big Bang, the expanding universe, the barrier between the seas, the moon's light, fingerprints, pain in the skin, and the stages of the embryo.
 P2: The common arguments for a religion are not evidence that it is true, even together. (2.30)
 P3: The common philosophical arguments for God do not show that God exists, even together. (4.55)
-P4: That a creator exists would not be evidence that a religion is true. (4.26)
+P4: That a creator exists would not be evidence for one religion that claims a creator over another. (4.26)
 P5: The challenge, the claimed science, the Romans, the keeping, the unlettered prophet, Muhammad's character, the spread, the Bible's foretelling, the number nineteen, the sayings of the hadith, and the seven claims of science each do not show what they conclude. (46.1, 46.2, 46.3, 46.4, 46.5, 46.6, 46.7, 46.8, 46.9, 46.10, 46.11, 46.12, 46.13, 46.14, 46.15, 46.16, 46.17)
 P6: Joining arguments together does not show a premise that none of them shows. (4.55, P3)
 P7: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)
