@@ -682,7 +682,7 @@ Premise 5. Something is evidence for a proposition about the world when, and onl
 Conclusion. A religion's teaching that salvation is by grace is not evidence that it is true.
 
 Section 2.30. The common arguments for a religion are not evidence that it is true, even together.
-Premise 1. The common arguments for a religion appeal to its text saying that it is true, religious experiences, changed lives, testimony that miracles happened, dying for it, its popularity, the admired scientists who believed it, its age, its text being unlike other books, its warning against not believing it, holding its beliefs as needing no argument, near-death experiences, its text naming real places, its text surviving in many early manuscripts, its rapid spread, its text's claimed fulfilled prophecies, its text's claimed scientific foreknowledge, reported healings, its moral teaching, its good works in history, an inner witness of the Spirit, its account of human wrongdoing, and its teaching that salvation is by grace.
+Premise 1. The common arguments for a religion appeal to its text, to experience and changed lives, to miracles, prophecy, and healing, to its age, spread, and survival, to its moral teaching and good works, and to an inner witness of the Spirit.
 Premise 2. Each of these is no more likely if the religion is true than if it is false.
 Premise 3. Religions that contradict each other have all of these together alike.
 Premise 4. A proposition and its negation cannot both be true.
@@ -1471,7 +1471,7 @@ Support. The Mimamsa school of Hindu thought holds that acts bring about their o
 Conclusion. The argument from karma does not show that God exists.
 
 Section 4.55. The common philosophical arguments for God do not show that God exists, even together.
-Premise 1. The common philosophical arguments for God are the cosmological argument, the contingency argument, the fine-tuning argument, the design argument from living things, the argument from the laws of nature, the ontological argument, Gödel's ontological argument, the moral argument, the argument from consciousness, the argument from logic, the argument from reason, the argument from desire, the argument from beauty, the argument from the idea of God, the argument from immaterialism, the argument from change, the argument from composition, the argument from essence and existence, the argument from degrees of goodness, the argument from the information in DNA, the argument from the origin of life, the argument from the fit of mathematics to the world, the argument from meaning, the claim that belief in God is properly basic, the will to believe, Pascal's wager, the arguments from cosmic coincidences, personal coincidences, the improbable self, altruism, free will, perfect justice, the survival of the Jewish people, the upward curve of history, and genius, the argument from the unreasonableness of reason, and the arguments from abstract objects, proper function, simplicity, induction, reference and meaning, intuition, love, play and enjoyment, and the incompleteness of nature, and the arguments from efficient causes, time and contingency, final causes, the world as an interacting whole, truth, conscience, and karma.
+Premise 1. The common philosophical arguments for God are those taken up in this chapter, from the cosmological argument to the argument from karma.
 Premise 2. Each either rests on a premise that has not been shown to be true, or does not conclude that God exists.
 Premise 3. Joining arguments together does not show a premise that none of them shows.
 Support. The reply that arguments each too weak to prove can together make God probable, as a cumulative case, holds only of arguments each of which is some evidence; an argument that rests on a premise not shown, or that offers what is alike whether or not God exists, adds nothing to the sum.
@@ -3832,7 +3832,10 @@ Chapter: Creation.
 Section 13.1. The Bible states at least one proposition about creation that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about creation for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that God made the earth before the sun: "the earth" in "the beginning," and "the two great lights" on "the fourth day."
+Conclusion. The Bible states at least one proposition about creation that is unlikely.
+
+Section 13.1.1. The Bible states that God made the earth before the sun, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that God made the earth before the sun: "the earth" in "the beginning," and "the two great lights" on "the fourth day."
 Support. "God made the two great lights" is to God making the sun on the fourth day, not to the sun appearing then.
 Support. "Made" in Genesis 1:16 is the Hebrew 'asah, the same verb as in "God made the beasts of the earth" on the sixth day.
 Support. The account gives the making of the lights a day of its own, closed as every day's work is: "And there was evening and there was morning, the fourth day."
@@ -3841,14 +3844,17 @@ Support. That the sun was made earlier and only appeared on the fourth day is un
 Support. The account has a word for appearing, which it uses of the dry land, "let the dry land appear," and for the lights it uses instead "let there be" and "made."
 Support. That the days are a literary frame, ordered by topic and not by time, is unlikely.
 Support. The account numbers the days and closes each with evening and morning, and the law makes them the pattern of the days of a week, "in six days the LORD made heaven and earth, ... and rested on the seventh day."
-Support. Evidence independent of the Bible supports its negation: the sun formed before the earth.
+Premise 2. Evidence independent of the Bible supports its negation: the sun formed before the earth.
 Support. The oldest solids in meteorites, which formed in the disk around the young sun, are about 4.567 billion years old.
 Support. The earth formed from that disk about 4.54 billion years ago.
 Support. If it were true, the earth would not be younger than solids that formed around the sun.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the meteorites and the oldest rocks have been dated again by other laboratories, by more than one method.
-Support. The Bible states that the earth is less than a week older than man: "in six days the LORD made heaven and earth," and man on "the sixth day."
+Conclusion. The Bible states that God made the earth before the sun, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.2. The Bible states that the earth is less than a week older than man, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the earth is less than a week older than man: "in six days the LORD made heaven and earth," and man on "the sixth day."
 Support. "In six days" is to six days like those of a week, since it is the reason to labor "six days" and rest on "the seventh day."
 Support. "In six days the LORD made heaven and earth" puts the making of the earth inside the six days, not before them.
 Support. The Bible states it again in the same terms, as the sign of the Sabbath: "in six days the LORD made heaven and earth, and on the seventh day he rested and was refreshed."
@@ -3856,115 +3862,139 @@ Support. That the days were long ages is unlikely.
 Support. Each day has an evening and a morning and a number, and the days are made the pattern of the days of the week.
 Support. That the earth was made long before the first day is unlikely.
 Support. The Bible puts the making of "heaven and earth, the sea, and all that is in them" within the six days, and closes the first day, after "In the beginning," with "there was evening and there was morning, the first day."
-Support. Evidence independent of the Bible supports its negation: the earth is billions of years older than man.
+Premise 2. Evidence independent of the Bible supports its negation: the earth is billions of years older than man.
 Support. The earth is about 4.54 billion years old.
 Support. The first measurement of it from the lead of meteorites gave 4.55 billion years, within experimental error of the present figure.
 Support. The oldest known remains of our species are about 300,000 years old.
 Support. If it were true, the earth would not be billions of years older than the oldest remains of man.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That the earth was made looking billions of years old is unlikely.
 Support. It would have been made with shells drilled by predators that never hunted, and with droppings of animals that never ate, holding the bones of animals that never lived.
 Support. Carbon-14 found in diamonds, offered as evidence of a young earth, is found at the level the instruments themselves produce.
 Support. The evidence for its negation is checked evidence: several independent methods of dating agree, and each has been repeated by other laboratories.
-Support. The Bible states that God made fruit trees before sea creatures: "fruit trees bearing fruit" on "the third day," and "every living creature that moves, with which the waters swarm" on "the fifth day."
+Conclusion. The Bible states that the earth is less than a week older than man, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.3. The Bible states that God made fruit trees before sea creatures, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that God made fruit trees before sea creatures: "fruit trees bearing fruit" on "the third day," and "every living creature that moves, with which the waters swarm" on "the fifth day."
 Support. "Fruit trees bearing fruit in which is their seed" is to fruit-bearing plants.
 Support. The account closes the third day's work, "there was evening and there was morning, the third day," before the work of the fourth and fifth days begins.
 Support. That the days overlapped is unlikely.
 Support. The account closes each day's work with "there was evening and there was morning" before the next begins, and counts the days first, second, and third, as things that follow in order are counted.
-Support. Evidence independent of the Bible supports its negation: animals lived in the sea for hundreds of millions of years before the first fruit-bearing plants.
+Premise 2. Evidence independent of the Bible supports its negation: animals lived in the sea for hundreds of millions of years before the first fruit-bearing plants.
 Support. Fossils of sea animals are found in rocks more than 500 million years old.
 Support. The oldest fossils of fruit-bearing plants are about 130 million years old.
 Support. If it were true, fossils of fruit-bearing plants would not first appear hundreds of millions of years after fossils of sea animals.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the fossils and the ages of the rocks have been examined again by others.
-Support. The Bible states that God made birds before land animals: "every winged bird" on "the fifth day," and "creeping things and beasts of the earth" on "the sixth day."
+Conclusion. The Bible states that God made fruit trees before sea creatures, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.4. The Bible states that God made birds before land animals, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that God made birds before land animals: "every winged bird" on "the fifth day," and "creeping things and beasts of the earth" on "the sixth day."
 Support. "Creeping things and beasts of the earth" is to land animals, since "the earth" brings them forth.
 Support. The account closes the fifth day's work, "there was evening and there was morning, the fifth day," before the earth brings forth the land animals.
 Support. That the days overlapped is unlikely.
 Support. The account closes the fifth day's work before the earth brings forth the land animals, and numbers the days in order.
-Support. Evidence independent of the Bible supports its negation: land animals lived for more than 200 million years before the first birds.
+Premise 2. Evidence independent of the Bible supports its negation: land animals lived for more than 200 million years before the first birds.
 Support. Fossils of land animals are found in rocks about 425 million years old.
 Support. Fossils of four-legged animals are found in rocks about 365 million years old.
 Support. The oldest fossils of birds, such as Archaeopteryx, are about 150 million years old.
 Support. If it were true, fossils of birds would not first appear more than 200 million years after fossils of land animals.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the fossils and the ages of the rocks have been examined again by others.
-Support. The Bible states that God made every sea creature before land animals: "the great sea creatures and every living creature that moves, with which the waters swarm" on "the fifth day," and land animals on "the sixth day."
+Conclusion. The Bible states that God made birds before land animals, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.5. The Bible states that God made every sea creature before land animals, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that God made every sea creature before land animals: "the great sea creatures and every living creature that moves, with which the waters swarm" on "the fifth day," and land animals on "the sixth day."
 Support. "The great sea creatures and every living creature that moves, with which the waters swarm" includes whales and seals.
 Support. It is told as the making of every kind of them: God created them "according to their kinds."
 Support. That "every" means only the sea creatures alive then is unlikely.
 Support. The account has God create them "according to their kinds" and bless them to "fill the waters in the seas," and states that on the sixth day he finished his work and then rested from all of it.
-Support. Evidence independent of the Bible supports its negation: whales and seals descend from land mammals.
+Premise 2. Evidence independent of the Bible supports its negation: whales and seals descend from land mammals.
 Support. Fossils of early whales have legs and the ankle bones of land mammals.
 Support. Fossils of an early relative of seals have legs and feet for walking on land.
 Support. If it were true, whales and seals would not descend from land mammals.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the fossils have been examined again by others.
-Support. The Bible states that the first man was formed from the ground: "formed the man of dust from the ground," "the first man Adam."
+Conclusion. The Bible states that God made every sea creature before land animals, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.6. The Bible states that the first man was formed from the ground, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the first man was formed from the ground: "formed the man of dust from the ground," "the first man Adam."
 Support. "Out of it you were taken" is to the man being taken out of the ground, not born.
 Support. "The first man" is to a man before whom there was no man.
 Support. The Bible tells Adam as it tells events, with a count of years and a line of descent: "When Adam had lived 130 years, he fathered a son," and the line of Jesus runs back to "Adam, the son of God."
 Support. The Bible gives the order of his forming as the reason for a rule: "I do not permit a woman to teach or to exercise authority over a man ... For Adam was formed first, then Eve."
 Support. That "dust" stands for descent from earlier animals is unlikely.
 Support. The Bible has the man return to the dust he was taken from, "to dust you shall return," which is said of the ground, and forms the woman from the man's rib, and not from earlier animals.
-Support. Evidence independent of the Bible supports its negation, since it supports that humans descend from earlier primates.
+Premise 2. Evidence independent of the Bible supports its negation, since it supports that humans descend from earlier primates.
 Support. Human chromosome 2 is two chromosomes, still separate in chimpanzees, fused end to end.
 Support. Humans and chimpanzees carry the same retrovirus insertions at the same places in their genomes.
 Support. That humans descend from earlier primates cannot be true unless the first man was not formed from the ground.
 Support. If a proposition cannot be true unless another is true, then whatever supports it also supports the other.
 Support. If it were true, the human genome would not show a fusion of two chromosomes that remain separate in chimpanzees, or retrovirus insertions at the same places as theirs.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That God formed the first man with these marks of descent is unlikely.
 Support. They are the marks of events, a fusion of chromosomes whose capping ends still lie end to end at the join, and infections of ancestors by viruses, which on this reading never took place.
 Support. The evidence for its negation is checked evidence: the genomes of humans and chimpanzees have been sequenced and compared again by other laboratories.
-Support. The Bible states that all people descend from one man and one woman: "he made from one man every nation of mankind," and Eve "was the mother of all living."
+Conclusion. The Bible states that the first man was formed from the ground, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.7. The Bible states that all people descend from one man and one woman, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that all people descend from one man and one woman: "he made from one man every nation of mankind," and Eve "was the mother of all living."
 Support. "From one man every nation" is to every nation descending from one man.
 Support. "There was no man to work the ground" is to no people before Adam.
 Support. "It is not good that the man should be alone" is to no other people beside Adam.
 Support. The Bible gives it as the reason that death came to all: "sin came into the world through one man, and death through sin, and so death spread to all men."
 Support. That Adam and Eve lived among many other people, and became ancestors of all by descent, is unlikely.
 Support. The Bible states that there was no man to work the ground before Adam, that he was alone, and that Eve was made because "for Adam there was not found a helper fit for him."
-Support. Evidence independent of the Bible supports its negation: the ancestors of living humans were never only two.
+Premise 2. Evidence independent of the Bible supports its negation: the ancestors of living humans were never only two.
 Support. Two people carry at most four copies of each gene.
 Support. Some forms of the human immune gene HLA-DRB1 are more like forms of it in chimpanzees than like each other.
 Support. So those forms were already separate before the human and chimpanzee lines split, more than 6 million years ago.
 Support. These forms show that the ancestors of living humans never numbered fewer than several thousand.
 Support. The smallest number of human ancestors yet proposed from genomes is about 1,280 breeding individuals, about 900,000 years ago.
 Support. If it were true, the genes of living humans would show their ancestors numbering two at one time.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the immune genes have been sequenced again by others, and other genome studies, by other methods, find no time when the ancestors numbered fewer than about a thousand.
-Support. The Bible states that the first animals were given plants for their food: "to every beast of the earth and to every bird of the heavens and to everything that creeps on the earth, everything that has the breath of life, I have given every green plant for food."
+Conclusion. The Bible states that all people descend from one man and one woman, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.8. The Bible states that the first animals were given plants for their food, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the first animals were given plants for their food: "to every beast of the earth and to every bird of the heavens and to everything that creeps on the earth, everything that has the breath of life, I have given every green plant for food."
 Support. "For food" is the Hebrew le'okhlah, said of what is given to them.
 Support. The food given to man is named in the verse before, and the food given to the animals is named apart from it, as theirs.
 Support. The Bible tells a later change in what was given for food, as an event after the flood: "Every moving thing that lives shall be food for you. And as I gave you the green plants, I give you everything."
 Support. That plants were given to them without meat being kept from them is unlikely.
 Support. The same giving to man is marked as keeping meat from him, since meat is given to him after the flood as new, and the food of the animals is given in the same words.
-Support. Evidence independent of the Bible supports its negation: animals have eaten other animals since among the earliest animals with shells.
+Premise 2. Evidence independent of the Bible supports its negation: animals have eaten other animals since among the earliest animals with shells.
 Support. Shells drilled by predators are found in rocks about 550 million years old, among the earliest shelled animals.
 Support. A fossil dropping of a meat-eating dinosaur holds pieces of the bones of the animal it ate.
 Support. If it were true, the remains of the earliest animals would not show them eating other animals.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: drilled shells of that age have been found at more than one site.
-Support. The Bible states that God made plants before the sun: "plants yielding seed, and fruit trees" on "the third day," and "the greater light to rule the day" on "the fourth day."
+Conclusion. The Bible states that the first animals were given plants for their food, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.9. The Bible states that God made plants before the sun, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that God made plants before the sun: "plants yielding seed, and fruit trees" on "the third day," and "the greater light to rule the day" on "the fourth day."
 Support. "The greater light to rule the day" is the sun.
 Support. The account closes the third day's work, "there was evening and there was morning, the third day," before the work of the fourth day begins.
 Support. That the sun was made earlier and only appeared on the fourth day is unlikely.
 Support. That the days overlapped is unlikely.
-Support. Evidence independent of the Bible supports its negation: plants appeared billions of years after the sun.
+Premise 2. Evidence independent of the Bible supports its negation: plants appeared billions of years after the sun.
 Support. The oldest solids in meteorites, which formed in the disk around the young sun, are about 4.567 billion years old.
 Support. The oldest fossils of land plants, spores and fragments of the plants that made them, are about 475 million years old.
 Support. If it were true, the oldest plants would be older than the oldest solids that formed around the sun.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the meteorites and the fossils have been dated again by others.
-Support. The Bible states that the first man was made 1,656 years before the flood: "When Adam had lived 130 years, he fathered a son in his own likeness," and "Noah was six hundred years old when the flood of waters came upon the earth."
+Conclusion. The Bible states that God made plants before the sun, and the evidence for its negation is stronger than the evidence for it.
+
+Section 13.1.10. The Bible states that the first man was made 1,656 years before the flood, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the first man was made 1,656 years before the flood: "When Adam had lived 130 years, he fathered a son in his own likeness," and "Noah was six hundred years old when the flood of waters came upon the earth."
 Support. The first man is Adam: "the first man Adam."
 Support. The Bible gives each father's age at the birth of the next: Seth "105 years," Enosh "90 years," Kenan "70 years," Mahalalel "65 years," Jared "162 years," Enoch "65 years," Methuselah "187 years," and Lamech "182 years," when he fathered Noah.
 Support. So the first man was made 1,656 years before the flood: 130 + 105 + 90 + 70 + 65 + 162 + 65 + 187 + 182 + 600 = 1,656.
@@ -3972,22 +4002,25 @@ Support. That "fathered" means "became the ancestor of," leaving years out, is u
 Support. Each father's age is given at the birth, "When Seth had lived 105 years, he fathered Enosh," and a man of 105 is not the ancestor of one born generations after him.
 Support. By the dates of the Bible, the flood came between about 2593 and 2243 BC.
 Support. So the first man was made between about 4249 and 3899 BC: 2593 + 1,656 = 4249, and 2243 + 1,656 = 3899.
-Support. Evidence independent of the Bible supports its negation: people lived hundreds of thousands of years before 4249 BC.
+Premise 2. Evidence independent of the Bible supports its negation: people lived hundreds of thousands of years before 4249 BC.
 Support. The oldest known remains of our species are about 300,000 years old.
 Support. People lived in northern Australia by about 65,000 years ago.
 Support. Human remains at Lake Mungo are about 40,000 years old.
 Support. If it were true, no remains of people would be older than about 4249 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the remains have been dated by more than one method, and by other laboratories.
-Conclusion. The Bible states at least one proposition about creation that is unlikely.
+Conclusion. The Bible states that the first man was made 1,656 years before the flood, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The sky.
 
 Section 14.1. The Bible states a proposition about the sky that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about the sky for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it: "separated the waters that were under the expanse from the waters that were above the expanse," and "God set them in the expanse of the heavens."
+Conclusion. The Bible states a proposition about the sky that is unlikely.
+
+Section 14.1.1. The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it: "separated the waters that were under the expanse from the waters that were above the expanse," and "God set them in the expanse of the heavens."
 Support. "Expanse" is the Hebrew raqia, from raqa, the verb for hammering out metal: "they hammered out gold leaf."
 Support. The same verb is used of the skies: "spread out the skies, hard as a cast metal mirror."
 Support. "The waters that were above the expanse" are above the sun, moon, and stars, since these are set "in the expanse."
@@ -3997,142 +4030,169 @@ Support. A solid sky with waters above it was commonly held in the ancient Near 
 Support. A Mesopotamian text describes the heavens as three levels, each made of a different stone.
 Support. That "the waters above" are clouds is unlikely.
 Support. The waters are above the expanse in which the sun, moon, and stars are set, and clouds are below them, and Genesis has its own word for a cloud, as in "I have set my bow in the cloud."
-Support. Evidence independent of the Bible supports its negation: no solid layer holds back water above the sun, moon, and stars.
+Premise 2. Evidence independent of the Bible supports its negation: no solid layer holds back water above the sun, moon, and stars.
 Support. Spacecraft have flown past the planets and out beyond the sun's wind without meeting a solid layer.
 Support. Light reaches us from galaxies billions of light-years beyond the sun, moon, and stars.
 Support. If it were true, there would be a solid layer, with water above it, beyond the sun, moon, and stars.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the spacecraft's measurements and the telescopes' observations have been made again by others.
-Conclusion. The Bible states a proposition about the sky that is unlikely.
+Conclusion. The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: Animals and plants.
 
 Section 15.1. The Bible states at least one proposition about animals and plants that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about animals and plants for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that the hare chews the cud: "the hare, because it chews the cud."
+Conclusion. The Bible states at least one proposition about animals and plants that is unlikely.
+
+Section 15.1.1. The Bible states that the hare chews the cud, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the hare chews the cud: "the hare, because it chews the cud."
 Support. "Chews the cud" is in Hebrew "brings up the cud," ma'alat gerah.
 Support. It is given as the reason for a law: the hare "is unclean to you" because it chews the cud and does not part the hoof, and the law is stated again in Deuteronomy.
 Support. That "the hare" names some other animal is unlikely.
 Support. The Hebrew 'arnebet is the name of the hare in the tongues near Hebrew, as Arabic 'arnab, and the Greek translation of the Law gives it as dasypous, the hare.
 Support. That "brings up the cud" means only a chewing motion is unlikely.
 Support. The law sets the animals that bring up the cud against the pig, which "does not chew the cud," though a pig chews its food.
-Support. Evidence independent of the Bible supports its negation: hares do not bring up food to chew again.
+Premise 2. Evidence independent of the Bible supports its negation: hares do not bring up food to chew again.
 Support. Hares have a single stomach, not the chambered stomach of animals that bring up the cud.
 Support. Hares eat soft droppings, which leave the body and are taken in again by the mouth.
 Support. Eating droppings is not bringing up the cud.
 Support. If it were true, hares would bring food up from the stomach to the mouth.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the stomach and feeding of hares have been observed again by others.
-Support. The Bible states that serpents eat dust: "dust you shall eat all the days of your life," and "dust shall be the serpent's food."
+Conclusion. The Bible states that the hare chews the cud, and the evidence for its negation is stronger than the evidence for it.
+
+Section 15.1.2. The Bible states that serpents eat dust, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that serpents eat dust: "dust you shall eat all the days of your life," and "dust shall be the serpent's food."
 Support. "Dust shall be the serpent's food" is in Hebrew 'afar lachmo, "dust is its bread."
 Support. "The serpent's food" in Isaiah 65:25 is to serpents in general, beside the wolf, the lamb, and the lion.
 Support. It is told as part of an event, the curse that gives the serpent its way of going: "on your belly you shall go, and dust you shall eat all the days of your life."
 Support. The Bible draws a likeness from it, as from what serpents do: "they shall lick the dust like a serpent, like the crawling things of the earth."
 Support. That "eat dust" is a picture of being brought low is unlikely.
 Support. Micah draws his picture from the serpent, "like a serpent," as from what serpents do, and Isaiah gives dust as the serpent's food in a list of what animals will eat, beside "the lion shall eat straw like the ox."
-Support. Evidence independent of the Bible supports its negation: snakes eat animals, not dust.
+Premise 2. Evidence independent of the Bible supports its negation: snakes eat animals, not dust.
 Support. Every kind of snake eats animals.
 Support. No snake lives on dust.
 Support. If it were true, serpents would eat dust as food.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the diets of snakes have been watched, and their stomachs examined, by many others.
-Support. The Bible states, in Jesus's words, that the mustard seed is the smallest of all the seeds on earth: "a grain of mustard seed, which, when sown on the ground, is the smallest of all the seeds on earth."
+Conclusion. The Bible states that serpents eat dust, and the evidence for its negation is stronger than the evidence for it.
+
+Section 15.1.3. The Bible states, in Jesus's words, that the mustard seed is the smallest of all the seeds on earth, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states, in Jesus's words, that the mustard seed is the smallest of all the seeds on earth: "a grain of mustard seed, which, when sown on the ground, is the smallest of all the seeds on earth."
 Support. Matthew gives it in the same terms: "It is the smallest of all seeds."
 Support. It is given as a premise of the parable, which compares the kingdom of God to a seed that is the smallest and becomes "larger than all the garden plants."
 Support. That Jesus meant the smallest seed his hearers sowed is unlikely.
 Support. Mark compares the grown plant only with "all the garden plants," but the seed with "all the seeds on earth," and so gives the narrower measure to the plant and the wider to the seed.
-Support. Evidence independent of the Bible supports its negation: orchid seeds are smaller than mustard seeds.
+Premise 2. Evidence independent of the Bible supports its negation: orchid seeds are smaller than mustard seeds.
 Support. A seed of black mustard is about 1 to 2 millimeters across and weighs about 1 to 2 milligrams. (USDA GRIN)
 Support. Orchid seeds are as short as about 0.05 millimeters and as light as about 0.3 millionths of a gram.
 Support. If it were true, no seed on earth would be smaller than a mustard seed.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the seeds have been measured and weighed by many others.
-Support. The Bible states, in the LORD's words, that the ostrich leaves her eggs on the ground for a foot to crush: "she leaves her eggs to the earth and lets them be warmed on the ground, forgetting that a foot may crush them."
+Conclusion. The Bible states, in Jesus's words, that the mustard seed is the smallest of all the seeds on earth, and the evidence for its negation is stronger than the evidence for it.
+
+Section 15.1.4. The Bible states, in the LORD's words, that the ostrich leaves her eggs on the ground for a foot to crush, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states, in the LORD's words, that the ostrich leaves her eggs on the ground for a foot to crush: "she leaves her eggs to the earth and lets them be warmed on the ground, forgetting that a foot may crush them."
 Support. It is spoken by the LORD: "Then the LORD answered Job out of the whirlwind and said."
 Support. It is given with a reason: "because God has made her forget wisdom and given her no share in understanding."
 Support. "The ostrich" is the bird that outruns horses: "When she rouses herself to flee, she laughs at the horse and his rider."
 Support. That the verses tell of eggs pushed out of the nest is unlikely.
 Support. The verses speak of "her eggs," and the hen that sits on the nest keeps her own eggs and pushes out those of other hens.
-Support. Evidence independent of the Bible supports its negation: the ostrich guards and sits on her eggs.
+Premise 2. Evidence independent of the Bible supports its negation: the ostrich guards and sits on her eggs.
 Support. Wild ostriches lay in a shared nest, and one hen guards it and then sits on it, helped by the male.
 Support. The hen that sits on the nest knows her own eggs and keeps them.
 Support. If it were true, ostriches would leave their eggs on the ground unguarded.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the nesting of wild ostriches has been watched over many seasons, and tested again by others.
-Conclusion. The Bible states at least one proposition about animals and plants that is unlikely.
+Conclusion. The Bible states, in the LORD's words, that the ostrich leaves her eggs on the ground for a foot to crush, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: Heredity and illness.
 
 Section 16.1. The Bible states at least one proposition about heredity and illness that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about heredity and illness for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that a demon caused a boy's seizures: "he has seizures," and "Jesus rebuked the demon, and it came out of him, and the boy was healed instantly."
+Conclusion. The Bible states at least one proposition about heredity and illness that is unlikely.
+
+Section 16.1.1. The Bible states that a demon caused a boy's seizures, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that a demon caused a boy's seizures: "he has seizures," and "Jesus rebuked the demon, and it came out of him, and the boy was healed instantly."
 Support. "It came out of him, and the boy was healed" is to the demon being the cause, since the healing follows its leaving.
 Support. The Bible describes the seizures: "it throws him down, and he foams and grinds his teeth and becomes rigid."
 Support. It is told as an event in which the spirit is spoken to and obeys: "You mute and deaf spirit, I command you, come out of him and never enter him again," and "after crying out and convulsing him terribly, it came out."
 Support. That the demon caused the seizures through the brain does not make the two agree: seizures that come from a change in a single gene, and stop with a drug that acts on nerve cells, follow the gene and the drug, and the Bible states that they came and went with the demon.
 Support. That the Bible counts only some seizures as the work of demons, listing "those having seizures" apart from "those oppressed by demons," does not change the case: Matthew uses the same word, selēniazetai, "he has seizures," of this boy, and states that his seizures ended when the demon came out.
-Support. Evidence independent of the Bible supports its negation: seizures like these come from bursts of electrical activity in the brain.
+Premise 2. Evidence independent of the Bible supports its negation: seizures like these come from bursts of electrical activity in the brain.
 Support. Recordings of the brain show bursts of electrical activity during seizures.
 Support. Some epilepsies are caused by changes in single genes.
 Support. Drugs that act on nerve cells stop seizures in about two-thirds of patients.
 Support. If it were true, seizures would come and go with a demon, not with the brain's electrical activity, genes, and drugs.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the brain recordings, gene studies, and drug trials have been repeated by others.
-Support. The Bible states that a demon caused a man's blindness and muteness: "a demon-oppressed man who was blind and mute," healed "so that the man spoke and saw."
+Conclusion. The Bible states that a demon caused a boy's seizures, and the evidence for its negation is stronger than the evidence for it.
+
+Section 16.1.2. The Bible states that a demon caused a man's blindness and muteness, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that a demon caused a man's blindness and muteness: "a demon-oppressed man who was blind and mute," healed "so that the man spoke and saw."
 Support. The Bible also states that a spirit caused deafness and muteness: "You mute and deaf spirit."
 Support. Jesus gives the casting out as the ground of a conclusion: "if it is by the Spirit of God that I cast out demons, then the kingdom of God has come upon you."
 Support. That the demon caused them through the body does not make the two agree: blindness from a clouded lens ends when the lens is replaced, and deafness ends with an implant, whether or not anything is cast out, and the Bible states that the man spoke and saw when the demon was cast out.
-Support. Evidence independent of the Bible supports its negation: blindness and muteness have causes in the eye, the ear, and the brain.
+Premise 2. Evidence independent of the Bible supports its negation: blindness and muteness have causes in the eye, the ear, and the brain.
 Support. The commonest cause of blindness in the world is cataract, a clouding of the lens, which surgery cures.
 Support. Children born deaf learn to speak after implants restore their hearing.
 Support. If it were true, blindness and muteness would come and go with a demon, not with the eye, the ear, and the brain.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the surgery and the implants have been tested in many trials, by many others.
-Support. The Bible states that praying in faith heals the sick: "the prayer of faith will save the one who is sick, and the Lord will raise him up," and "whatever you ask in prayer, you will receive, if you have faith."
+Conclusion. The Bible states that a demon caused a man's blindness and muteness, and the evidence for its negation is stronger than the evidence for it.
+
+Section 16.1.3. The Bible states that praying in faith heals the sick, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that praying in faith heals the sick: "the prayer of faith will save the one who is sick, and the Lord will raise him up," and "whatever you ask in prayer, you will receive, if you have faith."
 Support. "Will save the one who is sick" is to the sick getting well, since "the Lord will raise him up."
 Support. "Whatever you ask" is to anything asked, a recovery included.
 Support. It is given as the reason for a practice: "Is anyone among you sick? Let him call for the elders of the church, and let them pray over him, anointing him with oil in the name of the Lord."
 Support. That God does not answer prayers offered in a test is unlikely.
 Support. The promise states no such exception, the groups in the trial prayed for the sick, as the promise directs, and the Bible tells of tests that God answered, as when Gideon asked for the fleece to be wet and then dry.
 Support. That only the prayer of the sick one's own elders heals does not make the two agree: the promise "whatever you ask in prayer, you will receive, if you have faith" is to anyone who asks in faith, and the review of trials found no clear effect of prayer by any group.
-Support. Evidence independent of the Bible supports its negation: patients prayed for did not recover more often than patients not prayed for.
+Premise 2. Evidence independent of the Bible supports its negation: patients prayed for did not recover more often than patients not prayed for.
 Support. In a trial of 1,802 heart-surgery patients, three Christian groups prayed for "successful surgery with a quick, healthy recovery and no complications."
 Support. Complications came in 52% of the patients prayed for and 51% of those not prayed for.
 Support. Complications came in 59% of the patients who were told they were being prayed for.
 Support. A review of the trials of praying for the sick found no clear effect.
 Support. If it were true, sick people prayed for in faith would recover more often than sick people not prayed for.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the trial assigned patients at random, in six hospitals, and the other trials in the review were run by others.
-Support. The Bible states that men lived more than 900 years: "all the days that Adam lived were 930 years," and "all the days of Methuselah were 969 years."
+Conclusion. The Bible states that praying in faith heals the sick, and the evidence for its negation is stronger than the evidence for it.
+
+Section 16.1.4. The Bible states that men lived more than 900 years, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that men lived more than 900 years: "all the days that Adam lived were 930 years," and "all the days of Methuselah were 969 years."
 Support. The ages are given as counts, the years before a son's birth and the years after summing to the whole: Adam fathered Seth at 130 and lived 930 years.
 Support. Each is closed as a life is closed: "and he died."
 Support. That bodies could live longer before the flood is unlikely.
 Support. Nothing but the ages themselves supports it, and the Bible gives ages of hundreds of years after the flood too, as Arpachshad's, born "two years after the flood," who lived 35 years before he fathered Shelah and "403 years" after.
-Support. Evidence independent of the Bible supports its negation: the longest human life whose length has been verified is 122 years.
+Premise 2. Evidence independent of the Bible supports its negation: the longest human life whose length has been verified is 122 years.
 Support. The longest human life whose length has been verified from records is Jeanne Calment's, who died in 1997 at 122.
 Support. In adults, the yearly risk of dying doubles about every eight years of age.
 Support. If it were true, the human body could live more than seven times as long as the longest life whose length has been verified.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: Calment's age was checked against census and civil records, and checked again by others after it was challenged.
-Conclusion. The Bible states at least one proposition about heredity and illness that is unlikely.
+Conclusion. The Bible states that men lived more than 900 years, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The flood.
 
 Section 17.1. The Bible states at least one proposition about the flood that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about the flood for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that a flood covered the whole earth: "all the high mountains under the whole heaven were covered."
+Conclusion. The Bible states at least one proposition about the flood that is unlikely.
+
+Section 17.1.1. The Bible states that a flood covered the whole earth, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that a flood covered the whole earth: "all the high mountains under the whole heaven were covered."
 Support. "Under the whole heaven" is to the whole earth, not one region.
 Support. It is told as an event, with a date and a measure: "in the second month, on the seventeenth day of the month," and "the waters prevailed above the mountains, covering them fifteen cubits deep."
 Support. It is given as the reason for a promise about the whole earth: "never again shall there be a flood to destroy the earth."
@@ -4141,95 +4201,113 @@ Support. That the flood was local is unlikely.
 Support. Water that stands fifteen cubits above the mountains spreads over all lower land, and the ark was built to keep alive birds and beasts that a local flood would not reach, "to keep their offspring alive on the face of all the earth."
 Support. That "under the whole heaven" is a figure for a wide region, as in "the peoples who are under the whole heaven," is unlikely.
 Support. The flood account gives the depth of the water above "all the high mountains," and keeps it so for months, which a figure for a region does not do.
-Support. Evidence independent of the Bible supports its negation: the rocks show no deposit of a single flood over the whole earth.
+Premise 2. Evidence independent of the Bible supports its negation: the rocks show no deposit of a single flood over the whole earth.
 Support. The rock record shows no layer laid down by one flood over the whole earth.
 Support. Two Christian geologists, writing for Christian readers, set out the geological evidence against a recent flood over the whole earth.
 Support. If it were true, there would be a deposit of one flood over the whole earth.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the rock record has been examined across the earth by many geologists.
-Support. The Bible states that every land animal after the flood came from the ark, which rested on "the mountains of Ararat": "Only Noah was left, and those who were with him in the ark," and they "went out by families from the ark."
+Conclusion. The Bible states that a flood covered the whole earth, and the evidence for its negation is stronger than the evidence for it.
+
+Section 17.1.2. The Bible states that every land animal after the flood came from the ark, which rested on "the mountains of Ararat", and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that every land animal after the flood came from the ark, which rested on "the mountains of Ararat": "Only Noah was left, and those who were with him in the ark," and they "went out by families from the ark."
 Support. "He blotted out every living thing that was on the face of the ground" is to every land animal outside the ark.
 Support. It is given as the reason the animals were brought into the ark: "to keep their offspring alive on the face of all the earth."
-Support. Evidence independent of the Bible supports its negation: land animals live where fossils show their kinds lived long before, with no trail from Ararat.
+Premise 2. Evidence independent of the Bible supports its negation: land animals live where fossils show their kinds lived long before, with no trail from Ararat.
 Support. The marsupials of Australia have fossils there about 55 million years old.
 Support. No fossils of marsupials mark a path from Ararat to Australia.
 Support. If it were true, animals spreading from Ararat would leave a trail from Ararat.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That the animals crossed oceans or were carried is unlikely.
 Support. Crossings or carriage by chance would not take every kind of kangaroo, koala, and wombat to Australia and leave none of them on the way, nor bring them where fossils of marsupials lie about 55 million years old.
 Support. The evidence for its negation is checked evidence: the fossils have been examined again by others.
-Support. The Bible states that every person outside the ark died in the flood: "all mankind," and "Only Noah was left, and those who were with him in the ark."
+Conclusion. The Bible states that every land animal after the flood came from the ark, which rested on "the mountains of Ararat", and the evidence for its negation is stronger than the evidence for it.
+
+Section 17.1.3. The Bible states that every person outside the ark died in the flood, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that every person outside the ark died in the flood: "all mankind," and "Only Noah was left, and those who were with him in the ark."
 Support. "All mankind" is to every person, since "Only Noah was left."
 Support. The Bible states it again with a count: "a few, that is, eight persons, were brought safely through water."
 Support. By the dates of the Bible, the flood came between about 2593 and 2243 BC.
 Support. By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 + 427 = 2593, and 1951 + 292 = 2243.
-Support. Evidence independent of the Bible supports its negation: the people of Egypt lived on without a break through those years.
+Premise 2. Evidence independent of the Bible supports its negation: the people of Egypt lived on without a break through those years.
 Support. Egypt's kings ruled, built, and wrote in an unbroken line from before 2650 BC to after 2200 BC.
 Support. Radiocarbon dates of plant remains from these reigns agree with the order and length of the reigns.
 Support. If it were true, Egypt's line of kings, building, and writing would break between 2593 and 2243 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That the reigns of Egypt overlapped, so that they all came after the flood, is unlikely.
 Support. Radiocarbon dates of plant remains from the reigns agree with their order and length, and do not put them after the flood.
 Support. The evidence for its negation is checked evidence: the monuments, the texts, and the radiocarbon samples have been examined again by others, and agree with each other.
-Support. The Bible states that every man after the flood descends from Noah, father to son: the men in the ark were "Noah and his sons," and "from these the people of the whole earth were dispersed."
+Conclusion. The Bible states that every person outside the ark died in the flood, and the evidence for its negation is stronger than the evidence for it.
+
+Section 17.1.4. The Bible states that every man after the flood descends from Noah, father to son, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that every man after the flood descends from Noah, father to son: the men in the ark were "Noah and his sons," and "from these the people of the whole earth were dispersed."
 Support. "Noah and his sons, Shem and Ham and Japheth" are the only men in the ark, since the others are "Noah's wife and the three wives of his sons."
 Support. It is given as the start of the table of nations, which ends: "from these the nations spread abroad on the earth after the flood."
 Support. The Bible states that Noah "was six hundred years old" at the flood.
 Support. By the dates of the Bible, the flood came between about 2593 and 2243 BC.
 Support. By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 + 427 = 2593, and 1951 + 292 = 2243.
 Support. So Noah was born about 3193 BC or later: 2593 + 600 = 3193.
-Support. Evidence independent of the Bible supports its negation: the Y chromosomes of living men trace to one man who lived more than 120,000 years ago.
+Premise 2. Evidence independent of the Bible supports its negation: the Y chromosomes of living men trace to one man who lived more than 120,000 years ago.
 Support. A son's Y chromosome is copied from his father's.
 Support. The Y chromosomes of men from around the world trace to one man who lived 120,000 to 156,000 years ago.
 Support. Another study, calibrated with ancient DNA, places him about 190,000 to 310,000 years ago.
 Support. The rate at which Y chromosomes change has been measured against the Y chromosome of a man radiocarbon dated to about 45,000 years ago.
 Support. If it were true, the Y chromosomes of living men would trace to Noah, born about 3193 BC or later.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Y chromosomes changed faster in the past is unlikely.
 Support. The rate was measured against a man who lived about 45,000 years ago, and to trace to Noah the changes of more than 120,000 years would have to come in about 5,200, at more than twenty times the measured rate.
 Support. The evidence for its negation is checked evidence: the sequences are public and have been analyzed again by other laboratories.
-Support. The Bible states that a wooden ark 300 cubits long held together through a year on the flood: "Make yourself an ark of gopher wood," and "the length of the ark 300 cubits."
+Conclusion. The Bible states that every man after the flood descends from Noah, father to son, and the evidence for its negation is stronger than the evidence for it.
+
+Section 17.1.5. The Bible states that a wooden ark 300 cubits long held together through a year on the flood, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that a wooden ark 300 cubits long held together through a year on the flood: "Make yourself an ark of gopher wood," and "the length of the ark 300 cubits."
 Support. The Bible states that the ark was afloat from the second month of one year to the second month of the next.
 Support. At the common cubit of about 45 centimeters, 300 cubits is about 137 meters.
 Support. It is told with measures, as a builder is told: "the length of the ark 300 cubits, its breadth 50 cubits, and its height 30 cubits."
 Support. That God kept the ark sound is unlikely.
 Support. The Bible tells how the ark was made to keep out the water, "cover it inside and out with pitch," which a hull kept sound by a wonder would not need, and tells of no wonder that kept it.
-Support. Evidence independent of the Bible supports its negation: wooden hulls much shorter than that flexed and leaked at sea.
+Premise 2. Evidence independent of the Bible supports its negation: wooden hulls much shorter than that flexed and leaked at sea.
 Support. The largest wooden ship known, the schooner Wyoming, had a register length of 330.5 feet, about 100 meters. (Guinness World Records; Maine Maritime Museum)
 Support. Its long hull flexed and twisted in rough seas, buckling its planking and causing leaks. (Guinness World Records)
 Support. It sank in a storm in 1924 with all hands. (Guinness World Records)
 Support. If it were true, a wooden hull more than a third longer than the longest known would hold together for a year at sea.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the ship's plans, records, and wreck have been examined by others, and the strength of wooden hulls has been measured by shipbuilders.
-Conclusion. The Bible states at least one proposition about the flood that is unlikely.
+Conclusion. The Bible states that a wooden ark 300 cubits long held together through a year on the flood, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: Babel.
 
 Section 18.1. The Bible states at least one proposition about Babel that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about Babel for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that, after the flood, the whole earth had one language until Babel: "Now the whole earth had one language and the same words."
+Conclusion. The Bible states at least one proposition about Babel that is unlikely.
+
+Section 18.1.1. The Bible states that, after the flood, the whole earth had one language until Babel, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that, after the flood, the whole earth had one language until Babel: "Now the whole earth had one language and the same words."
 Support. "The whole earth" is to all people then living, since "from there the LORD dispersed them over the face of all the earth."
 Support. It is given as the reason for a name: "Therefore its name was called Babel, because there the LORD confused the language of all the earth."
 Support. Babel came after the flood, since its people are of the nations that "spread abroad on the earth after the flood."
 Support. By the dates of the Bible, the flood came between about 2593 and 2243 BC.
 Support. By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 + 427 = 2593, and 1951 + 292 = 2243.
-Support. Evidence independent of the Bible supports its negation: Egyptian and Sumerian were each spoken and written without a break through those years.
+Premise 2. Evidence independent of the Bible supports its negation: Egyptian and Sumerian were each spoken and written without a break through those years.
 Support. Egyptian was written in Egypt in an unbroken tradition from before 2700 BC to after 2000 BC.
 Support. Sumerian was written in Mesopotamia in an unbroken tradition from before 2700 BC to after 2000 BC.
 Support. Egyptian and Sumerian are different languages.
 Support. If it were true, the speaking and writing of at least one of Egyptian and Sumerian would break between 2593 and 2243 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That "one language" means one common trade language is unlikely.
 Support. The account has the LORD confuse their language "so that they may not understand one another's speech," which those who kept their own tongues beside a trade language would still have understood.
 Support. The evidence for its negation is checked evidence: the texts have been read and dated again by others.
-Support. The Bible states that the people of all the earth came from Babel after the flood: "from there the LORD dispersed them over the face of all the earth."
+Conclusion. The Bible states that, after the flood, the whole earth had one language until Babel, and the evidence for its negation is stronger than the evidence for it.
+
+Section 18.1.2. The Bible states that the people of all the earth came from Babel after the flood, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the people of all the earth came from Babel after the flood: "from there the LORD dispersed them over the face of all the earth."
 Support. "All the earth" includes Australia.
 Support. It is told as an event at a named place, with what the builders used: "they found a plain in the land of Shinar," and "they had brick for stone, and bitumen for mortar."
 Support. By the dates of the Bible, the flood came between about 2593 and 2243 BC.
@@ -4237,81 +4315,93 @@ Support. By the dates of the Bible, the flood came between about 2593 and 2243 B
 Support. So the people of Australia came there after about 2593 BC, less than 4,700 years ago.
 Support. That "all the earth" means only the lands near Shinar, as "all the earth came to Egypt to Joseph to buy grain" means the lands near Egypt, is unlikely.
 Support. Those dispersed from Babel are the descendants of the eight who left the ark, of whom the Bible states, "from these the people of the whole earth were dispersed."
-Support. Evidence independent of the Bible supports its negation: people have lived in Australia without a break for tens of thousands of years.
+Premise 2. Evidence independent of the Bible supports its negation: people have lived in Australia without a break for tens of thousands of years.
 Support. Human remains at Lake Mungo are about 40,000 years old.
 Support. The mitochondrial DNA of Aboriginal Australians shows that Australia was settled by about 49,000 to 45,000 years ago.
 Support. The same DNA shows that its regional lineages have stayed in place since then.
 Support. The genomes of Aboriginal Australians show them separate from other peoples for more than 50,000 years.
 Support. If it were true, people would have lived in Australia for less than 4,700 years.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That DNA changed faster in the past is unlikely.
 Support. The remains at Lake Mungo, about 40,000 years old, are dated by methods other than DNA, and the rate of change has been measured against ancient remains of known age.
 Support. The evidence for its negation is checked evidence: the remains have been dated by more than one method, and the DNA has been analyzed by more than one team.
-Conclusion. The Bible states at least one proposition about Babel that is unlikely.
+Conclusion. The Bible states that the people of all the earth came from Babel after the flood, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The patriarchs.
 
 Section 19.1. The Bible states at least one proposition about the patriarchs that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about the patriarchs for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that the Philistines lived in Gerar in Isaac's lifetime: Isaac went "to Gerar to Abimelech king of the Philistines," and "the Philistines envied him."
+Conclusion. The Bible states at least one proposition about the patriarchs that is unlikely.
+
+Section 19.1.1. The Bible states that the Philistines lived in Gerar in Isaac's lifetime, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the Philistines lived in Gerar in Isaac's lifetime: Isaac went "to Gerar to Abimelech king of the Philistines," and "the Philistines envied him."
 Support. "The Philistines envied him" is to a people living there, since a land does not envy.
 Support. "The Philistines" in Genesis 26 is the same people as "the Philistines" elsewhere in the Bible, since it names only one people by that name.
 Support. That "the Philistines" in Genesis names an earlier people is unlikely.
 Support. Genesis traces the Philistines to one ancestor, "Casluhim (from whom the Philistines came)," and gives the Philistines of Gerar "the land of the Philistines," the name the Bible gives the land of the later Philistines.
 Support. By the dates of the Bible, Isaac died about 1671 BC or earlier.
 Support. By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier.
-Support. Evidence independent of the Bible supports its negation: the Philistines first settled in Canaan in the 12th century BC.
+Premise 2. Evidence independent of the Bible supports its negation: the Philistines first settled in Canaan in the 12th century BC.
 Support. Inscriptions of Ramesses III name the Peleset, the Philistines, among the Sea Peoples who attacked Egypt in his eighth year, about 1177 BC. (Medinet Habu)
 Support. Philistine pottery, made in an Aegean style, first appears in Canaan in the 12th century BC.
 Support. Skeletons at Ashkelon from the early Iron Age carry more European ancestry than the Bronze Age skeletons there.
 Support. If it were true, Philistine pottery, and the rise in European ancestry, would appear in Canaan before 1671 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the inscriptions, the pottery, and the skeletons are three independent kinds of evidence, and they agree.
-Support. The Bible states that Abraham's household in Canaan had tame camels: "the servant took ten of his master's camels."
+Conclusion. The Bible states that the Philistines lived in Gerar in Isaac's lifetime, and the evidence for its negation is stronger than the evidence for it.
+
+Section 19.1.2. The Bible states that Abraham's household in Canaan had tame camels, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Abraham's household in Canaan had tame camels: "the servant took ten of his master's camels."
 Support. "Ten of his master's camels" is to tame camels carrying goods, since the servant went "taking all sorts of choice gifts."
 Support. Abraham's household was in Canaan: "the Canaanites, among whom I dwell."
 Support. By the dates of the Bible, Abraham died about 1776 BC or earlier.
 Support. By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier.
-Support. Evidence independent of the Bible supports its negation: tame camels came to the southern Levant about 930 BC.
+Premise 2. Evidence independent of the Bible supports its negation: tame camels came to the southern Levant about 930 BC.
 Support. In the southern Levant, bones of tame camels are found only in layers from the last third of the 10th century BC or later.
 Support. Bones of other tame animals are found in the earlier layers.
 Support. Ancient DNA traces the domestic dromedary to wild camels of southeast Arabia, where the archaeology puts its domestication about the end of the second millennium BC.
 Support. If it were true, bones of tame camels would be found in Canaan in layers from before 1776 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That a few tame camels passed through Canaan without leaving bones is unlikely.
 Support. Genesis gives Abraham camels among his flocks and herds, as kept animals, and the bones of his other kept animals are found in the layers of that time.
 Support. The evidence for its negation is checked evidence: the layers have been dated by radiocarbon and the bones examined again by others.
-Support. The Bible states that Arameans lived in Isaac's lifetime: Isaac "was forty years old when he took Rebekah, the daughter of Bethuel the Aramean of Paddan-aram, the sister of Laban the Aramean."
+Conclusion. The Bible states that Abraham's household in Canaan had tame camels, and the evidence for its negation is stronger than the evidence for it.
+
+Section 19.1.3. The Bible states that Arameans lived in Isaac's lifetime, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Arameans lived in Isaac's lifetime: Isaac "was forty years old when he took Rebekah, the daughter of Bethuel the Aramean of Paddan-aram, the sister of Laban the Aramean."
 Support. The Bible names Laban so again: "Jacob tricked Laban the Aramean," and "God came to Laban the Aramean in a dream by night."
 Support. The Bible gives Laban the Aramaic tongue: "Laban called it Jegar-sahadutha, but Jacob called it Galeed," and the ESV notes that the name is Aramaic for "the heap of witness."
 Support. That "Aramean" is a later name, put in by a copyist for the people of that land, does not make the two agree: the Bible we have states it, and gives Laban an Aramaic name for the heap.
 Support. By the dates of the Bible, Isaac died about 1671 BC or earlier.
 Support. By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier.
-Support. Evidence independent of the Bible supports its negation: Arameans first appear about 1100 BC.
+Premise 2. Evidence independent of the Bible supports its negation: Arameans first appear about 1100 BC.
 Support. The earliest certain mention of Arameans is in the inscriptions of the Assyrian king Tiglath-pileser I, about 1100 BC.
 Support. The oldest writing in Aramaic is from about the 10th to the 9th century BC.
 Support. If it were true, Arameans would be named in records from before 1671 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the Assyrian inscriptions and the Aramaic inscriptions have been read and dated again by others.
-Conclusion. The Bible states at least one proposition about the patriarchs that is unlikely.
+Conclusion. The Bible states that Arameans lived in Isaac's lifetime, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The Exodus and the conquest.
 
 Section 20.1. The Bible states at least one proposition about the Exodus and the conquest that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about the Exodus and the conquest for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that more than 600,000 men of Israel, besides women and children, lived in the wilderness for forty years: "603,550 men," "besides women and children," and "the people of Israel walked forty years in the wilderness."
+Conclusion. The Bible states at least one proposition about the Exodus and the conquest that is unlikely.
+
+Section 20.1.1. The Bible states that more than 600,000 men of Israel, besides women and children, lived in the wilderness for forty years, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that more than 600,000 men of Israel, besides women and children, lived in the wilderness for forty years: "603,550 men," "besides women and children," and "the people of Israel walked forty years in the wilderness."
 Support. "A beka a head ... for 603,550 men" is to 603,550 heads, one beka from each man.
 Support. The silver comes to the sum the count requires: "a hundred talents and 1,775 shekels," which at 3,000 shekels to the talent is 301,775 shekels, half a shekel for each of 603,550 men.
 Support. That the Hebrew word for "thousand" here means "clan" is unlikely.
 Support. The silver comes to half a shekel for each of 603,550 men, which is the sum only if the count is of men, by thousands, hundreds, and tens.
 Support. By the dates of the Bible, the Exodus was about 1446 BC.
-Support. Evidence independent of the Bible supports its negation: no remains of such a people are found in the wilderness from that time.
+Premise 2. Evidence independent of the Bible supports its negation: no remains of such a people are found in the wilderness from that time.
 Support. Repeated surveys of every region of the Sinai found no camp, house, or sherd from that time.
 Support. The same surveys found remains of much smaller groups of herders from earlier and later times.
 Support. An archaeologist who opposes those he calls minimalists finds the same lack of corroborating archaeological evidence for the Exodus and the wilderness years.
@@ -4319,359 +4409,431 @@ Support. The Bible states that Israel "remained at Kadesh many days."
 Support. Kadesh-barnea is taken by most archaeologists to be Tell el-Qudeirat.
 Support. Tell el-Qudeirat shows no remains earlier than the Iron Age.
 Support. If it were true, more than 600,000 men and their families would leave more remains than the smaller groups that did.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That so many people left no remains is unlikely.
 Support. The same surveys found remains of far smaller groups of herders from earlier and later times, and the Bible places Israel at Kadesh "many days," where the site shows no remains earlier than the Iron Age.
 Support. The evidence for its negation is checked evidence: the surveys were repeated, and the finds at Tell el-Qudeirat have been reexamined by others.
-Support. The Bible states that the wall of Jericho fell about forty years after the Exodus: "the wall fell down flat," and "they burned the city with fire."
+Conclusion. The Bible states that more than 600,000 men of Israel, besides women and children, lived in the wilderness for forty years, and the evidence for its negation is stronger than the evidence for it.
+
+Section 20.1.2. The Bible states that the wall of Jericho fell about forty years after the Exodus, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the wall of Jericho fell about forty years after the Exodus: "the wall fell down flat," and "they burned the city with fire."
 Support. "The wall fell down flat" is to a city wall standing until then.
 Support. The Bible states that Israel entered Canaan after "forty years in the wilderness."
 Support. By the dates of the Bible, the Exodus was about 1446 BC.
 Support. So Jericho fell about 1406 BC: 1446 − 40 = 1406.
-Support. Evidence independent of the Bible supports its negation: Jericho's walled city was destroyed more than a century earlier, and Jericho had no city wall about 1406 BC.
+Premise 2. Evidence independent of the Bible supports its negation: Jericho's walled city was destroyed more than a century earlier, and Jericho had no city wall about 1406 BC.
 Support. Radiocarbon dates of burned grain from the destruction of Jericho's last Bronze Age walled city place it in the late 17th or the 16th century BC.
 Support. Excavation found no city wall at Jericho from about 1406 BC.
 Support. If it were true, a city wall would have stood at Jericho about 1406 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That a wall of about 1406 BC eroded away is unlikely.
 Support. Walls leave their stone footings in the ground, as the older walls of Jericho left theirs, and none are found from about 1406 BC.
 Support. That the pottery dates the destruction to about 1400 BC has been argued.
 Support. The radiocarbon dates, made after that argument, do not agree with it.
 Support. The evidence for its negation is checked evidence: the radiocarbon dates come from several samples and agree with Kenyon's dating of the pottery.
-Support. The Bible states that Joshua burned the city of Ai, with its king and its people, about forty years after the Exodus: "Joshua burned Ai," "the king of Ai," and "12,000, all the people of Ai."
+Conclusion. The Bible states that the wall of Jericho fell about forty years after the Exodus, and the evidence for its negation is stronger than the evidence for it.
+
+Section 20.1.3. The Bible states that Joshua burned the city of Ai, with its king and its people, about forty years after the Exodus, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Joshua burned the city of Ai, with its king and its people, about forty years after the Exodus: "Joshua burned Ai," "the king of Ai," and "12,000, all the people of Ai."
 Support. The Bible places Ai "near Beth-aven, east of Bethel."
 Support. By the dates of the Bible, the Exodus was about 1446 BC.
 Support. So Ai fell about 1406 BC: 1446 − 40 = 1406.
-Support. Evidence independent of the Bible supports its negation: the site of Ai had no city from about 2400 BC to about 1200 BC.
+Premise 2. Evidence independent of the Bible supports its negation: the site of Ai had no city from about 2400 BC to about 1200 BC.
 Support. Et-Tell lies east of Bethel and is the site most archaeologists take for Ai.
 Support. Two excavations of et-Tell, decades apart, found its Early Bronze city destroyed about 2400 BC.
 Support. They found the next settlement, a small unwalled village of about 1200 BC, built directly on that city's ruins.
 Support. If it were true, there would be a city at et-Tell about 1406 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Ai lay at another site is unlikely.
 Support. Bethel and Beth-aven fix the place east of Bethel, et-Tell is the large ancient site there, and the name Ai, "the ruin," fits a site that had been a ruin for a thousand years.
 Support. The evidence for its negation is checked evidence: the second excavation was made to check the first, and agreed with it.
-Support. The Bible states that, about forty years after the Exodus, the king of Arad fought Israel and Israel destroyed his cities: "When the Canaanite, the king of Arad, who lived in the Negeb, heard that Israel was coming by the way of Atharim, he fought against Israel," and "they devoted them and their cities to destruction."
+Conclusion. The Bible states that Joshua burned the city of Ai, with its king and its people, about forty years after the Exodus, and the evidence for its negation is stronger than the evidence for it.
+
+Section 20.1.4. The Bible states that, about forty years after the Exodus, the king of Arad fought Israel and Israel destroyed his cities, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that, about forty years after the Exodus, the king of Arad fought Israel and Israel destroyed his cities: "When the Canaanite, the king of Arad, who lived in the Negeb, heard that Israel was coming by the way of Atharim, he fought against Israel," and "they devoted them and their cities to destruction."
 Support. The Bible places it after Aaron died "in the fortieth year": "And the Canaanite, the king of Arad, who lived in the Negeb in the land of Canaan, heard of the coming of the people of Israel."
 Support. The Bible lists him among the kings Israel defeated: "the king of Hormah, one; the king of Arad, one."
 Support. By the dates of the Bible, the Exodus was about 1446 BC.
 Support. So the king of Arad fought Israel about 1406 BC: 1446 − 40 = 1406.
-Support. Evidence independent of the Bible supports its negation: there was no city at Arad about 1406 BC.
+Premise 2. Evidence independent of the Bible supports its negation: there was no city at Arad about 1406 BC.
 Support. The name Arad is written at Tel Arad, on Hebrew ostraca of the Iron Age found there.
 Support. Excavation found Tel Arad's Early Bronze city abandoned about 2650 BC, and the site empty until the Iron Age.
 Support. If it were true, there would be a city at Arad about 1406 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Canaanite Arad lay at Tel Malhata does not make the two agree: Tel Malhata has no remains between the 16th and the 10th centuries BC.
 Support. The evidence for its negation is checked evidence: Tel Arad was dug for many seasons by two expeditions, and its layers have been examined again since.
-Support. The Bible states that Gibeon was a great city about forty years after the Exodus: "Gibeon was a great city, like one of the royal cities, and because it was greater than Ai."
+Conclusion. The Bible states that, about forty years after the Exodus, the king of Arad fought Israel and Israel destroyed his cities, and the evidence for its negation is stronger than the evidence for it.
+
+Section 20.1.5. The Bible states that Gibeon was a great city about forty years after the Exodus, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Gibeon was a great city about forty years after the Exodus: "Gibeon was a great city, like one of the royal cities, and because it was greater than Ai."
 Support. It is given as the reason for a king's fear: "he feared greatly, because Gibeon was a great city."
 Support. The Bible states that Israel entered Canaan after "forty years in the wilderness."
 Support. By the dates of the Bible, the Exodus was about 1446 BC.
 Support. So Gibeon was a great city about 1406 BC: 1446 − 40 = 1406.
-Support. Evidence independent of the Bible supports its negation: there was no city at Gibeon about 1406 BC.
+Premise 2. Evidence independent of the Bible supports its negation: there was no city at Gibeon about 1406 BC.
 Support. El-Jib is Gibeon: jar handles found there are inscribed with the name Gibeon.
 Support. Excavation at el-Jib found the great pool and the remains of the Iron Age city.
 Support. It found no building, wall, or floor of the Late Bronze Age, and from that age only pottery in a few tombs.
 Support. If it were true, a great city of about 1406 BC would have left buildings at el-Jib, as the Iron Age city did.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That the city of about 1406 BC lies in a part of the mound not yet dug is unlikely.
 Support. Nothing but the Bible stating it supports it, and the excavator, who looked for Joshua's city, found remains of its age only in tombs.
 Support. The evidence for its negation is checked evidence: the excavation ran for five seasons, and its finds have been published and examined by others.
-Conclusion. The Bible states at least one proposition about the Exodus and the conquest that is unlikely.
+Conclusion. The Bible states that Gibeon was a great city about forty years after the Exodus, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The kings of Israel and Judah.
 
 Section 21.1. The Bible states at least one proposition about the kings of Israel and Judah that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about the kings of Israel and Judah for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that Samaria fell in Hezekiah's sixth year, and that Sennacherib took the fortified cities of Judah in Hezekiah's fourteenth year: "In the sixth year of Hezekiah ... Samaria was taken," and "In the fourteenth year of King Hezekiah, Sennacherib king of Assyria came up against all the fortified cities of Judah and took them."
+Conclusion. The Bible states at least one proposition about the kings of Israel and Judah that is unlikely.
+
+Section 21.1.1. The Bible states that Samaria fell in Hezekiah's sixth year, and that Sennacherib took the fortified cities of Judah in Hezekiah's fourteenth year, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Samaria fell in Hezekiah's sixth year, and that Sennacherib took the fortified cities of Judah in Hezekiah's fourteenth year: "In the sixth year of Hezekiah ... Samaria was taken," and "In the fourteenth year of King Hezekiah, Sennacherib king of Assyria came up against all the fortified cities of Judah and took them."
 Support. So the two were eight years apart: 14 − 6 = 8.
 Support. That Hezekiah's years were counted from different starts in the two verses is unlikely.
 Support. Both verses count by the years of Hezekiah, in the same chapter, three verses apart, and give no sign of two counts.
-Support. Evidence independent of the Bible supports its negation: the two were about 19 to 21 years apart.
+Premise 2. Evidence independent of the Bible supports its negation: the two were about 19 to 21 years apart.
 Support. The Babylonian Chronicle places the capture of Samaria in the reign of Shalmaneser V, which ended in 722 BC, and Sargon II claims it in 720 BC.
 Support. Sennacherib's annals place his campaign against Judah in his third campaign, in 701 BC.
 Support. The Assyrian years are fixed by the list of year-officials, which records an eclipse of the sun that astronomy dates to 15 June 763 BC.
 Support. So the two were about 19 to 21 years apart: 720 − 701 = 19, and 722 − 701 = 21.
 Support. If it were true, the Assyrian records would place the two about eight years apart.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the annals, the chronicle, and the list of year-officials agree with each other, and the eclipse fixes the list.
-Support. The Bible states that, after Menahem paid tribute to the king of Assyria, Pekahiah reigned two years, and Pekah then reigned twenty: "Menahem gave Pul a thousand talents of silver," Pekahiah "reigned two years," and Pekah "reigned twenty years."
+Conclusion. The Bible states that Samaria fell in Hezekiah's sixth year, and that Sennacherib took the fortified cities of Judah in Hezekiah's fourteenth year, and the evidence for its negation is stronger than the evidence for it.
+
+Section 21.1.2. The Bible states that, after Menahem paid tribute to the king of Assyria, Pekahiah reigned two years, and Pekah then reigned twenty, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that, after Menahem paid tribute to the king of Assyria, Pekahiah reigned two years, and Pekah then reigned twenty: "Menahem gave Pul a thousand talents of silver," Pekahiah "reigned two years," and Pekah "reigned twenty years."
 Support. The Bible states that Pekah began to reign when he killed Pekahiah, and ended when Hoshea killed him: he "struck him down ... and reigned in his place," and Hoshea "struck him down ... and reigned in his place."
 Support. So Pekahiah and Pekah reigned twenty-two years after Menahem's tribute: 2 + 20 = 22.
 Support. That Pekah's twenty years are counted from a rival rule in Gilead while Menahem and Pekahiah reigned is unlikely.
 Support. The Bible dates the start of the twenty years by the year in which Pekah began to reign in Samaria: "In the fifty-second year of Azariah king of Judah, Pekah the son of Remaliah began to reign over Israel in Samaria, and he reigned twenty years."
-Support. Evidence independent of the Bible supports its negation: Tiglath-pileser III's inscriptions record Menahem's tribute about 738 BC, and state that he set Hoshea over Israel in place of Pekah about 732 BC.
+Premise 2. Evidence independent of the Bible supports its negation: Tiglath-pileser III's inscriptions record Menahem's tribute about 738 BC, and state that he set Hoshea over Israel in place of Pekah about 732 BC.
 Support. So Pekahiah and Pekah reigned at most about six years after Menahem's tribute: 738 − 732 = 6.
 Support. If it were true, at least twenty-two years would have passed between Menahem's tribute and Hoshea's rule.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: both events are recorded in Tiglath-pileser's own inscriptions, and the years are fixed by the list of year-officials.
-Conclusion. The Bible states at least one proposition about the kings of Israel and Judah that is unlikely.
+Conclusion. The Bible states that, after Menahem paid tribute to the king of Assyria, Pekahiah reigned two years, and Pekah then reigned twenty, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The armies of Israel and Judah.
 
 Section 22.1. The Bible states at least one proposition about the armies of Israel and Judah that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about the armies of Israel and Judah for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that 1,200,000 chosen men fought in one battle in the 10th century BC, and that 500,000 of Israel fell: "an army of valiant men of war, 400,000 chosen men," against "800,000 chosen mighty warriors," and "there fell slain of Israel 500,000 chosen men."
+Conclusion. The Bible states at least one proposition about the armies of Israel and Judah that is unlikely.
+
+Section 22.1.1. The Bible states that 1,200,000 chosen men fought in one battle in the 10th century BC, and that 500,000 of Israel fell, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that 1,200,000 chosen men fought in one battle in the 10th century BC, and that 500,000 of Israel fell: "an army of valiant men of war, 400,000 chosen men," against "800,000 chosen mighty warriors," and "there fell slain of Israel 500,000 chosen men."
 Support. So the two armies were 1,200,000 men: 400,000 + 800,000 = 1,200,000.
 Support. "500,000" is the Hebrew chamesh me'ot eleph, "five hundred thousand."
 Support. That the word for "thousand," eleph, means here a unit of far fewer men is unlikely.
 Support. The same book uses eleph for a thousand in counts that add hundreds to it and sum them, as in the 153,600 aliens Solomon counted, "70,000" and "80,000" and "3,600."
-Support. Evidence independent of the Bible supports its negation: all the people of the land west of the Jordan, men, women, and children, were about 400,000 at their most, in the 8th century BC.
+Premise 2. Evidence independent of the Bible supports its negation: all the people of the land west of the Jordan, men, women, and children, were about 400,000 at their most, in the 8th century BC.
 Support. Another estimate puts the people of the land in the Iron Age at no more than one million.
 Support. If it were true, the land would have held at least 1,200,000 fighting men in the 10th century BC, three times all its people at their most.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the estimates are made from the area of the settlements found by survey and excavation, by different scholars, and none comes near the number.
-Support. The Bible states that David's census counted 1,300,000 men who drew the sword: "in Israel there were 800,000 valiant men who drew the sword, and the men of Judah were 500,000."
+Conclusion. The Bible states that 1,200,000 chosen men fought in one battle in the 10th century BC, and that 500,000 of Israel fell, and the evidence for its negation is stronger than the evidence for it.
+
+Section 22.1.2. The Bible states that David's census counted 1,300,000 men who drew the sword, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that David's census counted 1,300,000 men who drew the sword: "in Israel there were 800,000 valiant men who drew the sword, and the men of Judah were 500,000."
 Support. So the census counted 1,300,000 men: 800,000 + 500,000 = 1,300,000.
 Support. That eleph means here a unit of far fewer men is unlikely.
 Support. The same book uses eleph for a thousand where hundreds are added to it, as in "1,700 horsemen."
-Support. Evidence independent of the Bible supports its negation: all the people of the land were about 400,000 at their most, two centuries after David.
+Premise 2. Evidence independent of the Bible supports its negation: all the people of the land were about 400,000 at their most, two centuries after David.
 Support. If it were true, the land would have held 1,300,000 men who drew the sword in the 10th century BC, more than three times all its people at their most.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence.
-Support. The Bible states that Asa had an army of 580,000 men from Judah and Benjamin: "Asa had an army of 300,000 from Judah, armed with large shields and spears, and 280,000 men from Benjamin that carried shields and drew bows."
+Conclusion. The Bible states that David's census counted 1,300,000 men who drew the sword, and the evidence for its negation is stronger than the evidence for it.
+
+Section 22.1.3. The Bible states that Asa had an army of 580,000 men from Judah and Benjamin, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Asa had an army of 580,000 men from Judah and Benjamin: "Asa had an army of 300,000 from Judah, armed with large shields and spears, and 280,000 men from Benjamin that carried shields and drew bows."
 Support. So his army was 580,000 men: 300,000 + 280,000 = 580,000.
 Support. That eleph means here a unit of far fewer men is unlikely.
 Support. The same book uses eleph for a thousand in counts that add hundreds to it and sum them.
 Support. Asa reigned from about 911 to 870 BC.
-Support. Evidence independent of the Bible supports its negation: all the people of the land were about 400,000 at their most, a century after Asa.
+Premise 2. Evidence independent of the Bible supports its negation: all the people of the land were about 400,000 at their most, a century after Asa.
 Support. If it were true, Judah and Benjamin alone would have held 580,000 fighting men in Asa's reign, more than all the people of the land at their most.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence.
-Support. The Bible states that Jehoshaphat had 1,160,000 mighty men of valor, besides those in the fortified cities: "Adnah the commander, with 300,000 mighty men of valor," and "These were in the service of the king, besides those whom the king had placed in the fortified cities throughout all Judah."
+Conclusion. The Bible states that Asa had an army of 580,000 men from Judah and Benjamin, and the evidence for its negation is stronger than the evidence for it.
+
+Section 22.1.4. The Bible states that Jehoshaphat had 1,160,000 mighty men of valor, besides those in the fortified cities, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Jehoshaphat had 1,160,000 mighty men of valor, besides those in the fortified cities: "Adnah the commander, with 300,000 mighty men of valor," and "These were in the service of the king, besides those whom the king had placed in the fortified cities throughout all Judah."
 Support. The Bible gives the commanders and their men: Adnah 300,000, Jehohanan 280,000, and Amasiah 200,000, of Judah, and Eliada 200,000 and Jehozabad 180,000, of Benjamin.
 Support. So they were 1,160,000 men: 300,000 + 280,000 + 200,000 + 200,000 + 180,000 = 1,160,000.
 Support. That eleph means here a unit of far fewer men is unlikely.
 Support. The same book uses eleph for a thousand in counts that add hundreds to it and sum them.
 Support. Jehoshaphat reigned from about 870 to 848 BC.
-Support. Evidence independent of the Bible supports its negation: all the people of the land were about 400,000 at their most, a century after Jehoshaphat.
+Premise 2. Evidence independent of the Bible supports its negation: all the people of the land were about 400,000 at their most, a century after Jehoshaphat.
 Support. If it were true, Judah and Benjamin alone would have held more than 1,160,000 fighting men in Jehoshaphat's reign, nearly three times all the people of the land at their most.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence.
-Conclusion. The Bible states at least one proposition about the armies of Israel and Judah that is unlikely.
+Conclusion. The Bible states that Jehoshaphat had 1,160,000 mighty men of valor, besides those in the fortified cities, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The Philistines at the Exodus.
 
 Section 23.1. The Bible states a proposition about the Philistines at the Exodus that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states a proposition about the Philistines at the Exodus for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that Philistines lived on the coast of Canaan at the Exodus: "God did not lead them by way of the land of the Philistines, although that was near," and "pangs have seized the inhabitants of Philistia."
+Conclusion. The Bible states a proposition about the Philistines at the Exodus that is unlikely.
+
+Section 23.1.1. The Bible states that Philistines lived on the coast of Canaan at the Exodus, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Philistines lived on the coast of Canaan at the Exodus: "God did not lead them by way of the land of the Philistines, although that was near," and "pangs have seized the inhabitants of Philistia."
 Support. By the dates of the Bible, the Exodus was about 1446 BC.
 Support. The Bible gives the people there as the reason the road was not taken: "Lest the people change their minds when they see war and return to Egypt."
 Support. That the writer called the land by a name it had in his own day does not make the text agree with the evidence: the reason given for keeping off the road is the war the people would see there, and the song of the crossing speaks of "the inhabitants of Philistia," as of people living there then.
-Support. Evidence independent of the Bible supports its negation: the Philistines settled on the coast of Canaan in the 12th century BC, after the wars of the Sea Peoples recorded by Ramesses III.
+Premise 2. Evidence independent of the Bible supports its negation: the Philistines settled on the coast of Canaan in the 12th century BC, after the wars of the Sea Peoples recorded by Ramesses III.
 Support. If it were true, Philistines would have lived on the coast of Canaan about 1446 BC, more than 250 years before they came.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the Philistine pottery and burials begin in the 12th century BC, and ancient DNA from Ashkelon shows newcomers arriving then.
-Conclusion. The Bible states a proposition about the Philistines at the Exodus that is unlikely.
+Conclusion. The Bible states that Philistines lived on the coast of Canaan at the Exodus, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The ancient Near East.
 
 Section 24.1. The Bible states at least one proposition about the ancient Near East that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about the ancient Near East for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that Belshazzar was the son of Nebuchadnezzar: "Nebuchadnezzar his father," "you his son, Belshazzar."
+Conclusion. The Bible states at least one proposition about the ancient Near East that is unlikely.
+
+Section 24.1.1. The Bible states that Belshazzar was the son of Nebuchadnezzar, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Belshazzar was the son of Nebuchadnezzar: "Nebuchadnezzar his father," "you his son, Belshazzar."
 Support. "His father" and "his son" are said of Nebuchadnezzar and Belshazzar.
 Support. "Your father" is said of Nebuchadnezzar to Belshazzar three times in one verse.
 Support. That "father" means grandfather or predecessor is unlikely.
 Support. The Bible has a word for a grandson, and uses it of Nebuchadnezzar's line, "him and his son and his grandson," and no record makes Belshazzar a grandson of Nebuchadnezzar.
-Support. Evidence independent of the Bible supports its negation: Belshazzar was the son of Nabonidus.
+Premise 2. Evidence independent of the Bible supports its negation: Belshazzar was the son of Nabonidus.
 Support. Inscriptions from Belshazzar's own time name him the "firstborn son" of Nabonidus.
 Support. Nabonidus was not of Nebuchadnezzar's family.
 Support. If it were true, Belshazzar's father would be Nebuchadnezzar, not Nabonidus.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the cylinders have been read again by others, and contracts of the time call Belshazzar "son of the king" while Nabonidus reigned.
-Support. The Bible states that when Belshazzar was killed, a Mede named Darius received the kingdom of Babylon: "Darius the Mede received the kingdom."
+Conclusion. The Bible states that Belshazzar was the son of Nebuchadnezzar, and the evidence for its negation is stronger than the evidence for it.
+
+Section 24.1.2. The Bible states that when Belshazzar was killed, a Mede named Darius received the kingdom of Babylon, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that when Belshazzar was killed, a Mede named Darius received the kingdom of Babylon: "Darius the Mede received the kingdom."
 Support. "The reign of Darius and the reign of Cyrus the Persian" is to two reigns, since "the reign of" is said twice.
 Support. That Darius was another name for Cyrus, or for his general Gubaru, is unlikely.
 Support. Daniel names Darius's father, "Ahasuerus, by descent a Mede," and Cyrus names his own father, Cambyses, a Persian.
 Support. The records of the time name Gubaru a governor under Cyrus, not a king, and never Darius.
 Support. That Darius is Cyaxares II, son of Astyages, is unlikely.
 Support. Cyaxares II is named only by Xenophon's Cyropaedia, while Herodotus and Ctesias give Astyages no son, and no Babylonian record names him.
-Support. Evidence independent of the Bible supports its negation: Cyrus the Persian took Babylon in 539 BC and ruled it.
+Premise 2. Evidence independent of the Bible supports its negation: Cyrus the Persian took Babylon in 539 BC and ruled it.
 Support. The Babylonian chronicle records that Cyrus's army took Babylon in 539 BC and that Cyrus entered it.
 Support. Cyrus's own inscription states that he ruled Babylon.
 Support. No record from the time names a Darius the Mede.
 Support. If it were true, the records of the time would have Darius the Mede, not Cyrus, receive the kingdom.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the chronicle and the cylinder are independent of each other, and agree.
-Support. The Bible states that Xerxes made Esther his queen in his seventh year: "in the seventh year of his reign," he "set the royal crown on her head and made her queen instead of Vashti."
+Conclusion. The Bible states that when Belshazzar was killed, a Mede named Darius received the kingdom of Babylon, and the evidence for its negation is stronger than the evidence for it.
+
+Section 24.1.3. The Bible states that Xerxes made Esther his queen in his seventh year, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Xerxes made Esther his queen in his seventh year: "in the seventh year of his reign," he "set the royal crown on her head and made her queen instead of Vashti."
 Support. "Ahasuerus" is the Hebrew form of the Persian name of Xerxes, Xshayarsha.
 Support. That Esther was a lesser wife, not the queen, is unlikely.
 Support. She was made queen "instead of Vashti," who is called "Queen Vashti" and was put away so that "her royal position" went to another, and the book calls her "Queen Esther."
-Support. Evidence independent of the Bible supports its negation: Xerxes's queen through those years was Amestris, daughter of a Persian noble.
+Premise 2. Evidence independent of the Bible supports its negation: Xerxes's queen through those years was Amestris, daughter of a Persian noble.
 Support. Herodotus names Amestris, daughter of the Persian noble Otanes, as the wife of Xerxes.
 Support. Herodotus tells of Amestris as the wife of Xerxes after the battle of Mycale, in 479 BC, the seventh year of Xerxes.
 Support. Ctesias also names Amestris as the wife of Xerxes and the mother of the next king, Artaxerxes I.
 Support. If it were true, the queen of Xerxes in his seventh year would be Esther, not Amestris.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Esther is Amestris, or that Vashti is, is unlikely.
 Support. Amestris was the daughter of Otanes, a Persian noble, and Xerxes's wife after his seventh year, while Esther was the daughter of a Jew, Abihail, and Vashti was put away in his third year.
 Support. The evidence for its negation is checked evidence: Herodotus and Ctesias wrote independently of each other, and agree.
-Support. The Bible states that Mordecai was carried into exile with Jeconiah and was later second to Xerxes: "who had been carried away from Jerusalem among the captives carried away with Jeconiah," and "second in rank to King Ahasuerus."
+Conclusion. The Bible states that Xerxes made Esther his queen in his seventh year, and the evidence for its negation is stronger than the evidence for it.
+
+Section 24.1.4. The Bible states that Mordecai was carried into exile with Jeconiah and was later second to Xerxes, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Mordecai was carried into exile with Jeconiah and was later second to Xerxes: "who had been carried away from Jerusalem among the captives carried away with Jeconiah," and "second in rank to King Ahasuerus."
 Support. "Who had been carried away" is said of Mordecai, the man the sentence is about.
 Support. That it is said of his great-grandfather Kish is unlikely.
 Support. The sentence is about Mordecai, its words after the line of his fathers describe him, as "a Jew" does, and the next verse goes on with him: "He was bringing up Hadassah."
 Support. The Bible states that Mordecai was active "in the twelfth year of King Ahasuerus."
-Support. Evidence independent of the Bible supports its negation: a man exiled with Jeconiah would be more than 122 years old in the twelfth year of Xerxes.
+Premise 2. Evidence independent of the Bible supports its negation: a man exiled with Jeconiah would be more than 122 years old in the twelfth year of Xerxes.
 Support. The Babylonian Chronicle dates the capture of Jerusalem and the exile of its king to 597 BC.
 Support. The twelfth year of Xerxes was 474 BC.
 Support. 597 − 474 = 123.
 Support. No one has been documented to live past 122 years.
 Support. If it were true, Mordecai would have lived longer than anyone whose age has been documented.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the chronicle has been read again by others, and the longest lives have been checked against birth records.
-Support. The Bible states that Nineveh was three days' walk across: "Nineveh was an exceedingly great city, three days' journey in breadth."
+Conclusion. The Bible states that Mordecai was carried into exile with Jeconiah and was later second to Xerxes, and the evidence for its negation is stronger than the evidence for it.
+
+Section 24.1.5. The Bible states that Nineveh was three days' walk across, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Nineveh was three days' walk across: "Nineveh was an exceedingly great city, three days' journey in breadth."
 Support. "Three days' journey" is in Hebrew mahalakh sheloshet yamim, "a walk of three days."
 Support. "Jonah began to go into the city, going a day's journey" is to a walk inside the city itself.
 Support. The Bible names Jonah, son of Amittai, as a prophet in the reign of Jeroboam II, and Jesus speaks of the men of Nineveh who "repented at the preaching of Jonah" as men who will rise at the judgment.
 Support. That "three days" is the time to preach in all its streets, or to cross the land around it, is unlikely.
 Support. The verse gives the three days as the measure of "an exceedingly great city," names the city and not the land around it, and has Jonah walk a day's journey into the city before he cries out.
-Support. Evidence independent of the Bible supports its negation: Nineveh was a few kilometers across.
+Premise 2. Evidence independent of the Bible supports its negation: Nineveh was a few kilometers across.
 Support. The ruins of Nineveh's wall run about 12 kilometers around. (Encyclopaedia Britannica, Nineveh)
 Support. Sennacherib, who built the wall, gave its length as 21,815 cubits.
 Support. A wall 12 kilometers around holds nothing more than 6 kilometers across.
 Support. A day's walk was about 150 stades, about 28 kilometers.
 Support. If it were true, Nineveh would be about three times 28 kilometers across, not 6 or less.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the line of the wall has been traced by many excavators, and Sennacherib's inscriptions have been read again by others.
-Conclusion. The Bible states at least one proposition about the ancient Near East that is unlikely.
+Conclusion. The Bible states that Nineveh was three days' walk across, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The time of Jesus.
 
 Section 25.1. The Bible states at least one proposition about the time of Jesus that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about the time of Jesus for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that Jesus was born during a census taken while Quirinius governed Syria, and in the days of Herod: "when Quirinius was governor of Syria," "in the days of Herod the king."
+Conclusion. The Bible states at least one proposition about the time of Jesus that is unlikely.
+
+Section 25.1.1. The Bible states that Jesus was born during a census taken while Quirinius governed Syria, and in the days of Herod, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Jesus was born during a census taken while Quirinius governed Syria, and in the days of Herod: "when Quirinius was governor of Syria," "in the days of Herod the king."
 Support. "In the days of Herod the king" is to Jesus being born before Herod died, since "when Herod died" comes later.
 Support. That "first" in "the first registration" means "before" is unlikely.
 Support. "when Quirinius was governor" is a Greek phrase of the kind that gives the time of an event, and the author of Luke calls the census of Quirinius's time, at Judas's revolt, "the census."
-Support. Evidence independent of the Bible supports its negation: Quirinius's census of Judea was in AD 6, years after Herod died.
+Premise 2. Evidence independent of the Bible supports its negation: Quirinius's census of Judea was in AD 6, years after Herod died.
 Support. Josephus dates Quirinius's census of Judea to the year Herod's son Archelaus was removed, AD 6.
 Support. Herod died before Archelaus began to rule.
 Support. If it were true, Quirinius's census would come before Herod died.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Quirinius had an earlier term as governor of Syria is unlikely.
 Support. The governors of Syria in Herod's last years are known, Saturninus from about 9 to 6 BC and Varus from about 6 to 4 BC, and Quirinius is not among them.
 Support. The Tivoli inscription, offered for an earlier term, does not name the man it honors.
 Support. Acts, by the author of Luke, calls the census at Judas the Galilean's revolt, which Josephus dates to AD 6, "the census."
 Support. The evidence for its negation is checked evidence: Josephus's date for the removal of Archelaus agrees with Cassius Dio.
-Support. The Bible states that Augustus ordered a census of all the world: "a decree went out from Caesar Augustus that all the world should be registered."
+Conclusion. The Bible states that Jesus was born during a census taken while Quirinius governed Syria, and in the days of Herod, and the evidence for its negation is stronger than the evidence for it.
+
+Section 25.1.2. The Bible states that Augustus ordered a census of all the world, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Augustus ordered a census of all the world: "a decree went out from Caesar Augustus that all the world should be registered."
 Support. "All the world" is to the whole empire, since the decree is Caesar's.
 Support. That "all the world" means a series of separate provincial censuses is unlikely.
 Support. Luke states a single decree, "in those days," as the cause of Joseph's journey, and no record names a decree of Augustus for censuses of the provinces.
-Support. Evidence independent of the Bible supports its negation: no census of all the world was taken under Augustus.
+Premise 2. Evidence independent of the Bible supports its negation: no census of all the world was taken under Augustus.
 Support. Augustus's own record of his censuses lists three, each of Roman citizens.
 Support. No other ancient record mentions a census of all the empire under Augustus.
 Support. If it were true, Augustus's own record of his censuses would not leave out the largest.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: Augustus's record survives in more than one inscribed copy, and the copies agree.
-Support. The Bible states that the census required Joseph to register in Bethlehem because David was his ancestor: Joseph went "to the city of David, which is called Bethlehem, because he was of the house and lineage of David."
+Conclusion. The Bible states that Augustus ordered a census of all the world, and the evidence for its negation is stronger than the evidence for it.
+
+Section 25.1.3. The Bible states that the census required Joseph to register in Bethlehem because David was his ancestor, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the census required Joseph to register in Bethlehem because David was his ancestor: Joseph went "to the city of David, which is called Bethlehem, because he was of the house and lineage of David."
 Support. "Because he was of the house and lineage of David" is to the reason Joseph went to Bethlehem.
 Support. Bethlehem was not Joseph's home, since Nazareth is called "their own town."
 Support. David lived about a thousand years before Joseph.
-Support. Evidence independent of the Bible supports its negation: Roman censuses registered people where they lived, not by the towns of distant ancestors.
+Premise 2. Evidence independent of the Bible supports its negation: Roman censuses registered people where they lived, not by the towns of distant ancestors.
 Support. Census returns from Roman Egypt register each household in its own home district.
 Support. No Roman census is known to have registered people by descent from an ancestor of a thousand years before.
 Support. If it were true, a Roman census would register people by the towns of their distant ancestors.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Joseph held property in Bethlehem, or that the Romans followed a local custom here, is unlikely.
 Support. Luke gives descent from David, not property, as the reason Joseph went, gives the rule as one for all, "all went to be registered, each to his own town," and has him find no place in Bethlehem but a manger, as one with no house there would.
 Support. The evidence for its negation is checked evidence: the census returns have been read again by others, and agree with each other.
-Support. The Bible states that Theudas rose before Judas the Galilean: "Theudas rose up, claiming to be somebody," and "After him Judas the Galilean rose up in the days of the census."
+Conclusion. The Bible states that the census required Joseph to register in Bethlehem because David was his ancestor, and the evidence for its negation is stronger than the evidence for it.
+
+Section 25.1.4. The Bible states that Theudas rose before Judas the Galilean, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Theudas rose before Judas the Galilean: "Theudas rose up, claiming to be somebody," and "After him Judas the Galilean rose up in the days of the census."
 Support. "After him" is to Judas coming after Theudas.
 Support. Gamaliel says it while the apostles preach in Jerusalem, in the first years after Jesus's death.
 Support. That another Theudas, known from nowhere else, rose before AD 6 is unlikely.
 Support. Josephus names the leaders of the risings at Herod's death, in the years before AD 6, and no Theudas is among them, while the Theudas he tells of, under Fadus, drew followers and was killed, as Gamaliel's did.
-Support. Evidence independent of the Bible supports its negation: Theudas rose about forty years after Judas the Galilean, and after Gamaliel spoke.
+Premise 2. Evidence independent of the Bible supports its negation: Theudas rose about forty years after Judas the Galilean, and after Gamaliel spoke.
 Support. Josephus places Theudas's rising when Fadus governed Judea, about AD 44 to 46.
 Support. Josephus places Judas the Galilean's rising at the census of Quirinius, in AD 6.
 Support. If it were true, Theudas's rising would come before AD 6, not after AD 44.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: Josephus's order of the governors of Judea has been checked against other ancient writers and coins by many scholars.
-Support. The Bible states that the herd ran from the country of the Gerasenes into the sea: "the country of the Gerasenes," and "the herd ... rushed down the steep bank into the sea and drowned in the sea."
+Conclusion. The Bible states that Theudas rose before Judas the Galilean, and the evidence for its negation is stronger than the evidence for it.
+
+Section 25.1.5. The Bible states that the herd ran from the country of the Gerasenes into the sea, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the herd ran from the country of the Gerasenes into the sea: "the country of the Gerasenes," and "the herd ... rushed down the steep bank into the sea and drowned in the sea."
 Support. "The country of the Gerasenes" is to the land of the city of Gerasa.
 Support. Later manuscripts change "Gerasenes" to "Gadarenes" or "Gergesenes."
 Support. That a village on the shore had a like name is unlikely.
 Support. "Gerasenes" names the people of Gerasa, and Origen, who sought a place by the sea, gave up "Gerasenes" because Gerasa was far from the sea.
-Support. Evidence independent of the Bible supports its negation: Gerasa is far from the Sea of Galilee.
+Premise 2. Evidence independent of the Bible supports its negation: Gerasa is far from the Sea of Galilee.
 Support. Gerasa is Jerash, in Jordan, where its ruins stand.
 Support. Jerash is more than 50 kilometers from the Sea of Galilee.
 Support. If it were true, the country of the Gerasenes would reach a steep bank of the Sea of Galilee.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the site of Gerasa has been dug and mapped by many archaeologists.
-Conclusion. The Bible states at least one proposition about the time of Jesus that is unlikely.
+Conclusion. The Bible states that the herd ran from the country of the Gerasenes into the sea, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: Authorship.
 
 Section 26.1. The Bible states at least one proposition about who wrote it that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about who wrote it for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that Daniel, in Babylon in the 6th century BC, wrote down the book's visions: "In the first year of Belshazzar king of Babylon, Daniel saw a dream," and "Then he wrote down the dream."
+Conclusion. The Bible states at least one proposition about who wrote it that is unlikely.
+
+Section 26.1.1. The Bible states that Daniel, in Babylon in the 6th century BC, wrote down the book's visions, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Daniel, in Babylon in the 6th century BC, wrote down the book's visions: "In the first year of Belshazzar king of Babylon, Daniel saw a dream," and "Then he wrote down the dream."
 Support. "As for me, Daniel" is to Daniel himself telling the visions.
 Support. The Bible states that Jesus called him "the prophet Daniel."
 Support. Belshazzar ruled in Babylon in the 6th century BC.
-Support. Evidence independent of the Bible supports its negation: the book was written in the 2nd century BC.
+Premise 2. Evidence independent of the Bible supports its negation: the book was written in the 2nd century BC.
 Support. The book is wrong about Babylon in Daniel's own time.
 Support. The book's account of the kings after Alexander is detailed and correct up to the reign of Antiochus IV, about 167 BC.
 Support. Ben Sira, writing about 180 BC, praises Israel's prophets and does not name Daniel.
 Support. The book names three of its musical instruments with Greek words.
 Support. In the 3rd century AD the philosopher Porphyry already argued that the book was written by a Judean under Antiochus IV, true in its history up to him and false in what it foretold after.
 Support. If it were true, the book would not be wrong about its own time while exact about the 2nd century BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That God showed Daniel the 2nd century in detail is unlikely.
 Support. The book stays exact only until about 167 BC, and then foretells that Antiochus IV would conquer Egypt and die "between the sea and the glorious holy mountain," while he died in Persia in 164 BC, as a writer of about 165 BC would be exact and then wrong.
 Support. The evidence for its negation is checked evidence: the records of 6th-century Babylon and the Greek histories of the 2nd century are independent of each other and of Daniel, and agree with each other.
-Support. The Bible states that Simon Peter, who saw Jesus transfigured, wrote 2 Peter: "Simeon Peter, a servant and apostle of Jesus Christ," and "we were with him on the holy mountain."
-Support. Evidence independent of the Bible supports its negation: 2 Peter was written after Peter died.
+Conclusion. The Bible states that Daniel, in Babylon in the 6th century BC, wrote down the book's visions, and the evidence for its negation is stronger than the evidence for it.
+
+Section 26.1.2. The Bible states that Simon Peter, who saw Jesus transfigured, wrote 2 Peter, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Simon Peter, who saw Jesus transfigured, wrote 2 Peter: "Simeon Peter, a servant and apostle of Jesus Christ," and "we were with him on the holy mountain."
+Premise 2. Evidence independent of the Bible supports its negation: 2 Peter was written after Peter died.
 Support. Peter died in the reign of Nero, by about AD 68.
 Support. Eusebius did not count 2 Peter among the books the churches accepted.
 Support. Jerome reports that many rejected it because its style differs from 1 Peter.
 Support. The wording of 2 Peter 2 follows the letter of Jude closely.
 Support. Bauckham, an evangelical scholar, concludes that 2 Peter is a testament written in Peter's name, probably between AD 80 and 90.
 Support. If it were true, the early churches would not have doubted it, and it would not borrow its wording from another letter.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Peter used a secretary is unlikely.
 Support. A secretary does not explain why the letter takes its wording from Jude, or why the churches doubted it, and the letter speaks of Paul's letters as gathered and counted with "the other Scriptures."
 Support. The evidence for its negation is checked evidence: Eusebius and Jerome wrote independently of each other, and agree.
-Support. The Bible states that Paul wrote 1 and 2 Timothy and Titus: "Paul, an apostle of Christ Jesus," and "Paul, a servant of God and an apostle of Jesus Christ."
-Support. Evidence independent of the Bible supports its negation: these letters were written by someone after Paul.
+Conclusion. The Bible states that Simon Peter, who saw Jesus transfigured, wrote 2 Peter, and the evidence for its negation is stronger than the evidence for it.
+
+Section 26.1.3. The Bible states that Paul wrote 1 and 2 Timothy and Titus, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Paul wrote 1 and 2 Timothy and Titus: "Paul, an apostle of Christ Jesus," and "Paul, a servant of God and an apostle of Jesus Christ."
+Premise 2. Evidence independent of the Bible supports its negation: these letters were written by someone after Paul.
 Support. About a third of the words of these letters are not found in Paul's other letters.
 Support. Marcion's collection of Paul's letters, about AD 140, did not include them.
 Support. They set out rules for overseers, elders, and deacons that Paul's other letters do not have.
 Support. If it were true, their words and their church offices would match Paul's other letters.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Paul used a secretary, or wrote differently late in life, is unlikely.
 Support. Romans was written by a secretary, "I Tertius, who wrote this letter," and is in Paul's own style, and neither a secretary nor age explains why Marcion's collection left these letters out.
 Support. The evidence for its negation is checked evidence: the word counts have been made again by others.
-Conclusion. The Bible states at least one proposition about who wrote it that is unlikely.
+Conclusion. The Bible states that Paul wrote 1 and 2 Timothy and Titus, and the evidence for its negation is stronger than the evidence for it.
 
 Section 26.2. The writers of Matthew and Luke copied from Mark.
 Premise 1. If two texts agree word for word at length, and in the same order, one writer copied from the other, or both copied from a third text.
@@ -4699,74 +4861,89 @@ Chapter: Unrecorded wonders.
 Section 27.1. The Bible states at least one proposition about wonders that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about wonders for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that the sun stopped for about a whole day: "The sun stopped in the midst of heaven and did not hurry to set for about a whole day."
+Conclusion. The Bible states at least one proposition about wonders that is unlikely.
+
+Section 27.1.1. The Bible states that the sun stopped for about a whole day, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that the sun stopped for about a whole day: "The sun stopped in the midst of heaven and did not hurry to set for about a whole day."
 Support. "There has been no day like it before or since" is to a day unlike any other, not a local sight.
 Support. By the dates of the Bible, the Exodus was about 1446 BC.
 Support. So the day was about 1406 BC: 1446 − 40 = 1406.
 Support. Early readers whose words survive read it as a day made long: Sirach asks, "was not one day as long as two?" and Josephus writes that "the day was lengthened."
 Support. That it was a local sight, such as a long twilight, is unlikely.
 Support. The Bible measures the sun's stopping as "about a whole day," and states that "the moon stopped" as well, both at Joshua's word, which is not said of a twilight.
-Support. Evidence independent of the Bible supports its negation: no people that kept records then recorded a day on which the sun did not set.
+Premise 2. Evidence independent of the Bible supports its negation: no people that kept records then recorded a day on which the sun did not set.
 Support. Egypt kept dated records of its kings' reigns in that century.
 Support. No record of that time, from Egypt or anywhere else, notes a day without sunset.
 Support. If it were true, some people who kept records then would record a day on which the sun did not set.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the records of Egypt and Mesopotamia from that century have been read by many scholars.
-Support. The Bible states that darkness covered the land for three hours while Jesus was crucified, as the sun failed: "darkness over the whole land until the ninth hour, while the sun's light failed."
+Conclusion. The Bible states that the sun stopped for about a whole day, and the evidence for its negation is stronger than the evidence for it.
+
+Section 27.1.2. The Bible states that darkness covered the land for three hours while Jesus was crucified, as the sun failed, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that darkness covered the land for three hours while Jesus was crucified, as the sun failed: "darkness over the whole land until the ninth hour, while the sun's light failed."
 Support. "The sun's light failed" is in Greek tou hēliou eklipontos, from ekleipō, "to fail," the verb Greek writers used of an eclipse, and some later manuscripts change it to "the sun was darkened."
 Support. "Over the whole land" is the Greek eph' holēn tēn gēn, which can be read "over the whole earth."
 Support. The Bible states that Jesus was crucified at Passover.
 Support. Passover is on "the fourteenth day of the first month," and the months began at the new moon, so Passover falls at full moon.
 Support. It is told with its hours, among the events of the day: "It was now about the sixth hour, and there was darkness over the whole land until the ninth hour."
 Support. Origen reads it as a darkness that happened, and seeks it in a record outside the Gospels, Phlegon's report of an eclipse under Tiberius.
-Support. Evidence independent of the Bible supports its negation: an eclipse cannot darken the sun at Passover, and no writer of the time records the darkness.
+Premise 2. Evidence independent of the Bible supports its negation: an eclipse cannot darken the sun at Passover, and no writer of the time records the darkness.
 Support. An eclipse of the sun happens only at new moon.
 Support. An eclipse of the sun lasts at most about seven and a half minutes, not three hours.
 Support. Josephus, who wrote of Judea under Pilate, records no such darkness.
 Support. Philo, who wrote of Pilate, records no such darkness.
 Support. Pliny the Elder and Seneca, who collected wonders in the sky, record no such darkness.
 Support. If it were true, some writer of the time who described Judea under Pilate, or wonders in the sky, would record a darkness of three hours.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. That Thallus called the darkness an eclipse is reported only by Julius Africanus, about AD 220, and Thallus's own words are lost.
 Support. That the eclipse Phlegon records was this darkness is unlikely.
 Support. An eclipse of the sun cannot fall at Passover, at full moon, or last three hours.
 Support. The evidence for its negation is checked evidence: the dates of eclipses are calculated and agree with ancient records, and the writings of Josephus, Philo, Pliny, and Seneca survive in many copies.
-Support. The Bible states that many dead saints rose and appeared to many in Jerusalem: "many bodies of the saints who had fallen asleep were raised, and coming out of the tombs after his resurrection they went into the holy city and appeared to many."
+Conclusion. The Bible states that darkness covered the land for three hours while Jesus was crucified, as the sun failed, and the evidence for its negation is stronger than the evidence for it.
+
+Section 27.1.3. The Bible states that many dead saints rose and appeared to many in Jerusalem, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that many dead saints rose and appeared to many in Jerusalem: "many bodies of the saints who had fallen asleep were raised, and coming out of the tombs after his resurrection they went into the holy city and appeared to many."
 Support. "Appeared to many" is to many people in Jerusalem seeing them.
 Support. It is told in a list of events, with the earthquake, the split rocks, and the opened tombs, and with a time and a place: "after his resurrection they went into the holy city."
 Support. That it is a picture, not a report, is unlikely.
 Support. It is told with the earthquake and the torn curtain, as events, and as part of what the centurion saw, who "saw the earthquake and what took place" and said, "Truly this was the Son of God!"
-Support. Evidence independent of the Bible supports its negation: no writer of the time records it, not even the other Gospels.
+Premise 2. Evidence independent of the Bible supports its negation: no writer of the time records it, not even the other Gospels.
 Support. Josephus, who wrote of Jerusalem under Pilate, records no such thing.
 Support. Philo, who wrote of Pilate, records no such thing.
 Support. Mark, Luke, and John, which tell of the same death and resurrection, record no such thing.
 Support. If it were true, some writer of the time would record the dead walking into Jerusalem and appearing to many.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the writings of Josephus and Philo survive in many copies and have been read by many scholars.
-Support. The Bible states that a star went before the wise men and stopped over the house: "the star that they had seen when it rose went before them until it came to rest over the place where the child was."
+Conclusion. The Bible states that many dead saints rose and appeared to many in Jerusalem, and the evidence for its negation is stronger than the evidence for it.
+
+Section 27.1.4. The Bible states that a star went before the wise men and stopped over the house, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that a star went before the wise men and stopped over the house: "the star that they had seen when it rose went before them until it came to rest over the place where the child was."
 Support. "Star" is the Greek aster, the word for the stars that "will fall from heaven."
 Support. "Came to rest over the place where the child was" is to the star standing over one house in Bethlehem.
 Support. It is given as the reason for another event: Herod "ascertained from them what time the star had appeared," and killed the boys of Bethlehem "two years old or under, according to the time that he had ascertained from the wise men."
 Support. That it was a light God made, not a star, is unlikely.
 Support. The wise men are magi, who read the stars, and call it "his star" that they saw "when it rose," as a star in the sky that marks a birth.
-Support. Evidence independent of the Bible supports its negation: no star or planet can go before travelers and stop over one house.
+Premise 2. Evidence independent of the Bible supports its negation: no star or planet can go before travelers and stop over one house.
 Support. The earth turns once a day, so every star and planet moves across the sky and sets.
 Support. A star or planet is seen at nearly the same place in the sky from places many kilometers apart, so it cannot stand over one house and not the next.
 Support. If it were true, a star would stay over one house while the earth turned.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the motions of the stars and planets have been measured and foretold by astronomers for centuries.
-Conclusion. The Bible states at least one proposition about wonders that is unlikely.
+Conclusion. The Bible states that a star went before the wise men and stopped over the house, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: Prophecy.
 
 Section 28.1. The Bible states at least one proposition about what would happen that is unlikely.
 Premise 1. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
 Premise 2. The Bible states at least one proposition about what would happen for which the evidence for its negation is stronger than the evidence for it.
-Support. The Bible states that Tyre would never be built again: "you shall never be rebuilt," and "you will never be found again."
+Conclusion. The Bible states at least one proposition about what would happen that is unlikely.
+
+Section 28.1.1. The Bible states that Tyre would never be built again, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Tyre would never be built again: "you shall never be rebuilt," and "you will never be found again."
 Support. "You shall never be rebuilt" is in Hebrew lo tibbaneh 'od, "you shall not be built again."
 Support. "You" is the city: "Behold, I am against you, O Tyre."
 Support. The Bible states that Paul later landed at Tyre and stayed seven days with the disciples there.
@@ -4774,29 +4951,35 @@ Support. "She shall be in the midst of the sea a place for the spreading of nets
 Support. The Bible tells, in a later oracle, that Nebuchadnezzar's army laboured against Tyre, "yet neither he nor his army got anything from Tyre to pay for the labor," and gives him Egypt instead.
 Support. That "you" means only the old city on the mainland, or Tyre as a great power, is unlikely.
 Support. "rebuilt" is said of a city, the oracle names the island city, "in the midst of the sea," among what would be laid waste, and a later oracle grants that Nebuchadnezzar got nothing from Tyre.
-Support. Evidence independent of the Bible supports its negation: Tyre was built again and is a city today.
+Premise 2. Evidence independent of the Bible supports its negation: Tyre was built again and is a city today.
 Support. Tyre has Roman and later ruins, of a city built after Nebuchadnezzar's time.
 Support. Tyre is a city in Lebanon today.
 Support. If it were true, Tyre would not have been a city again after the time of the prophecy.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the ruins have been dug and dated by many archaeologists, and the city can be visited.
-Support. The Bible states that Egypt would have no people for forty years: "No foot of man shall pass through it, and no foot of beast shall pass through it; it shall be uninhabited forty years."
+Conclusion. The Bible states that Tyre would never be built again, and the evidence for its negation is stronger than the evidence for it.
+
+Section 28.1.2. The Bible states that Egypt would have no people for forty years, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Egypt would have no people for forty years: "No foot of man shall pass through it, and no foot of beast shall pass through it; it shall be uninhabited forty years."
 Support. "It shall be uninhabited forty years" is in Hebrew lo teshev arba'im shanah.
 Support. "From Migdol to Syene, as far as the border of Cush" is to the whole land of Egypt.
 Support. The Bible states that the land would be given to Nebuchadnezzar, so the forty years are in or after his reign.
 Support. It gives a date and an end to the forty years: it is dated "In the tenth year, in the tenth month, on the twelfth day of the month," and "At the end of forty years I will gather the Egyptians from the peoples among whom they were scattered."
 Support. That it will yet happen is unlikely.
 Support. The oracle makes Nebuchadnezzar the one who lays Egypt waste, as his pay for Tyre, and so sets the forty years at his conquest, more than 2,500 years ago.
-Support. Evidence independent of the Bible supports its negation: Egypt had people, and its own kings, in and after Nebuchadnezzar's reign.
+Premise 2. Evidence independent of the Bible supports its negation: Egypt had people, and its own kings, in and after Nebuchadnezzar's reign.
 Support. Nebuchadnezzar reigned from 605 to 562 BC.
 Support. Egypt's own kings reigned without a break from 664 to 525 BC, among them Apries and Amasis.
 Support. Herodotus wrote that Egypt was at its most prosperous under Amasis, who reigned from 570 to 526 BC.
 Support. If it were true, there would be forty years, in or after Nebuchadnezzar's reign, with no people in Egypt.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the reigns of Egypt's kings are dated by their monuments and papyri, and by Babylonian and Greek records, which agree.
-Support. The Bible states that Damascus would stop being a city: "Behold, Damascus will cease to be a city and will become a heap of ruins."
+Conclusion. The Bible states that Egypt would have no people for forty years, and the evidence for its negation is stronger than the evidence for it.
+
+Section 28.1.3. The Bible states that Damascus would stop being a city, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Damascus would stop being a city: "Behold, Damascus will cease to be a city and will become a heap of ruins."
 Support. "Will cease to be a city" is in Hebrew musar me'ir, "removed from being a city."
 Support. The oracle is about Isaiah's own time, since with it "the fortress will disappear from Ephraim," the kingdom of Israel, which ended in Isaiah's day.
 Support. The Bible tells the event the oracle looks to: "The king of Assyria marched up against Damascus and took it."
@@ -4804,28 +4987,31 @@ Support. That it will yet happen is unlikely.
 Support. The oracle sets it beside the end of the fortress of Ephraim, which came in Isaiah's day, and the Bible tells the taking of Damascus by Assyria as the event it looks to.
 Support. That a prophecy will yet come true fits any time at which it has not, so nothing would be different if it were false.
 Support. We should not believe an unfalsifiable proposition.
-Support. Evidence independent of the Bible supports its negation: Damascus has been a city from before Isaiah's time to now.
+Premise 2. Evidence independent of the Bible supports its negation: Damascus has been a city from before Isaiah's time to now.
 Support. Damascus was a city before Isaiah's time.
 Support. When Tiglath-pileser III took Damascus in 732 BC, he made it the seat of a new Assyrian province, under a governor. (Encyclopaedia Britannica, "The Neo-Assyrian Empire")
 Support. Damascus is the capital of Syria today.
 Support. If it were true, Damascus would have ceased to be a city when Assyria took it, or after.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the city's layers have been dug by archaeologists, and the city can be visited.
-Support. The Bible states that Babylon, once the Medes were stirred up against it, would never be inhabited: "Behold, I am stirring up the Medes against them," and Babylon "will be like Sodom and Gomorrah when God overthrew them. It will never be inhabited or lived in for all generations."
+Conclusion. The Bible states that Damascus would stop being a city, and the evidence for its negation is stronger than the evidence for it.
+
+Section 28.1.4. The Bible states that Babylon, once the Medes were stirred up against it, would never be inhabited, and the evidence for its negation is stronger than the evidence for it.
+Premise 1. The Bible states that Babylon, once the Medes were stirred up against it, would never be inhabited: "Behold, I am stirring up the Medes against them," and Babylon "will be like Sodom and Gomorrah when God overthrew them. It will never be inhabited or lived in for all generations."
 Support. "Babylon" is the city of the Chaldeans: "Babylon, the glory of kingdoms, the splendor and pomp of the Chaldeans."
 Support. "Never ... for all generations" rules out any time when it is lived in after it is overthrown.
 Support. That the prophecy is of a Babylon still to come is unlikely.
 Support. It names the Medes as the ones stirred up against the city of the Chaldeans, and the Bible states that when Belshazzar was killed, "Darius the Mede received the kingdom."
 Support. That it was fulfilled slowly, as Babylon fell into ruin over centuries, does not make the two agree: the Bible states that it would be overthrown "like Sodom and Gomorrah when God overthrew them," and never lived in after.
-Support. Evidence independent of the Bible supports its negation: Babylon was lived in for centuries after it was taken in 539 BC.
+Premise 2. Evidence independent of the Bible supports its negation: Babylon was lived in for centuries after it was taken in 539 BC.
 Support. Astronomers at Babylon kept diaries of the sky and of the city's events from 652 BC to 61 BC.
 Support. One of these diaries records the death of Alexander the Great, who died at Babylon in 323 BC.
 Support. If it were true, no one would have lived in Babylon after 539 BC.
-Support. The evidence for it is weaker than the evidence for its negation.
+Premise 3. The evidence for it is weaker than the evidence for its negation.
 Support. The evidence for it is the Bible stating it.
 Support. The evidence for its negation is checked evidence: the diaries are tablets that others have read again, and they agree with the Greek histories of the same events, as of Alexander's death at Babylon.
-Conclusion. The Bible states at least one proposition about what would happen that is unlikely.
+Conclusion. The Bible states that Babylon, once the Medes were stirred up against it, would never be inhabited, and the evidence for its negation is stronger than the evidence for it.
 
 Chapter: The resurrection.
 
@@ -5262,11 +5448,11 @@ Premise 5. That admired scientists believed a religion is not evidence that it i
 Conclusion. That modern science arose in Christian Europe is not evidence that Christianity is true.
 
 Section 30.24. The common arguments for Christianity do not show that it is true, even together.
-Premise 1. The common arguments for Christianity are the common arguments for a religion, the philosophical arguments for God, the minimal facts argument, the creed in 1 Corinthians 15, the trilemma, fulfilled prophecy, the argument from the women at the tomb, undesigned coincidences, the argument from the apostles' deaths, the Shroud of Turin, the founding of Israel in 1948, the argument that the Gospels are eyewitness testimony, Daniel's seventy weeks, the servant of Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, claims that the Bible foretold modern science, finds of archaeology that confirm people named in the Bible, the accuracy of Acts in details, reports of miracles since the Bible, and the rise of modern science in Christian Europe.
+Premise 1. The common arguments for Christianity are the common arguments for a religion, the philosophical arguments for God, and the arguments taken up in this chapter.
 Premise 2. The common arguments for a religion are not evidence that it is true, even together.
 Premise 3. The common philosophical arguments for God do not show that God exists, even together.
 Premise 4. That a creator exists would not be evidence for one religion that claims a creator over another.
-Premise 5. The minimal facts argument, the creed, the trilemma, fulfilled prophecy, the argument from the women, undesigned coincidences, the argument from the apostles' deaths, the Shroud, 1948, the argument from eyewitnesses, the seventy weeks, Isaiah 53, the Bayesian case, mentions of Jesus outside the Bible, embarrassing details, what Jesus taught about the Bible, the argument from a revelation to a whole nation, the argument from the unity of the Bible, claims of foretold science, finds of archaeology, the accuracy of Acts, reports of miracles since the Bible, and the rise of science each do not show what they conclude.
+Premise 5. The arguments taken up in this chapter each do not show what they conclude.
 Premise 6. Joining arguments together does not show a premise that none of them shows.
 Premise 7. An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason.
 Premise 8. All the evidence that these arguments offer that the resurrection happened is, taken together, testimony in the Bible, and is weaker than the evidence for its negation.
@@ -5373,7 +5559,7 @@ Premise 2. A conservative reading holds that the passages cited in 13.1 to 28.1 
 Premise 3. The appeal to the original texts gives no evidence that these passages differ from them.
 Support. What the original texts stated is shown only by the copies.
 Support. To test what a text states is to test the text as we have it.
-Premise 4. The Bible states unlikely propositions about creation, the sky, animals and plants, heredity and illness, the flood, Babel, the patriarchs, the Exodus and the conquest, the kings and armies of Israel and Judah, the Philistines at the Exodus, the ancient Near East, the time of Jesus, who wrote it, wonders, and what would happen.
+Premise 4. The Bible states unlikely propositions about the world, from creation to what would happen.
 So a conservative reading holds unlikely propositions about the world.
 Premise 5. A conservative reading holds that a bodily resurrection happened.
 Premise 6. That the resurrection happened is unlikely.

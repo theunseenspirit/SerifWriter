@@ -187,22 +187,22 @@ P2: The Quran states at least one proposition about creation for which the evide
         P2.1.2: The hadith Sunni Islam holds sound tell of Adam as one man, with his height: "Allah created Adam, making him 60 cubits tall." (Bukhari 3326; 2.36)\
         P2.1.3: That "a single soul" is a kind, and not one man, is unlikely. (P2.1.3.1; 7.2)\
             P2.1.3.1: The verse says that from it was created "its mate," and from "them twain" men and women spread, which is said of two, and the Quran names the first man and his wife: "O Adam! Dwell thou and thy wife in the Garden." (Quran 2:35; P2.1.1)\
-    P2.2: Evidence independent of the Quran supports its negation: the people of the earth descend from a population that was never as small as two. (13.1, P2.20; P2.2.1; 1.27)\
+    P2.2: Evidence independent of the Quran supports its negation: the people of the earth descend from a population that was never as small as two. (13.1.7, P2; P2.2.1; 1.27)\
         P2.2.1: If it were true, the genomes of living people would show descent from a single couple.\
     P2.3: The evidence for it is weaker than the evidence for its negation. (35.12; P2.3.1, P2.3.2)\
         P2.3.1: The evidence for it is the Quran stating it.\
         P2.3.2: The evidence for its negation is checked evidence: the same evidence is checked in 13.1. (P2.3.2.1)\
-            P2.3.2.1: The evidence for its negation is checked evidence: the immune genes have been sequenced again by others, and other genome studies, by other methods, find no time when the ancestors numbered fewer than about a thousand. (13.1, P2.21.2)\
+            P2.3.2.1: The evidence for its negation is checked evidence: the immune genes have been sequenced again by others, and other genome studies, by other methods, find no time when the ancestors numbered fewer than about a thousand. (13.1.7, P3.2)\
     P2.4: The Quran states that the first man was made directly from clay: "He created him of dust, then He said unto him: Be! and he is," and "We created man of potter's clay of black mud altered." (Quran 3:59; 15:26)\
         P2.4.1: The Quran draws a likeness from it, as from a fact: "Lo! the likeness of Jesus with Allah is as the likeness of Adam. He created him of dust." (Quran 3:59; 2.36)\
         P2.4.2: That this is said of the matter of which man is made, through other kinds, is unlikely. (P2.4.2.1; 7.2)\
             P2.4.2.1: The Quran likens it to the making of Jesus with no father, by a word, "Be! and he is," and tells of Iblis refusing to bow to the mortal made "out of potter's clay," as to one man made then. (Quran 15:28–33; P2.4.1)\
-    P2.5: Evidence independent of the Quran supports its negation: humans descend, with other apes, from earlier animals. (13.1, P2.17; P2.5.1; 1.27)\
+    P2.5: Evidence independent of the Quran supports its negation: humans descend, with other apes, from earlier animals. (13.1.6, P2; P2.5.1; 1.27)\
         P2.5.1: If it were true, humans would share no ancestry with other animals.\
     P2.6: The evidence for it is weaker than the evidence for its negation. (35.12; P2.6.1, P2.6.2)\
         P2.6.1: The evidence for it is the Quran stating it.\
         P2.6.2: The evidence for its negation is checked evidence: the same evidence is checked in 13.1. (P2.6.2.1)\
-            P2.6.2.1: The evidence for its negation is checked evidence: the genomes of humans and chimpanzees have been sequenced and compared again by other laboratories. (13.1, P2.18.2)\
+            P2.6.2.1: The evidence for its negation is checked evidence: the genomes of humans and chimpanzees have been sequenced and compared again by other laboratories. (13.1.6, P3.2)\
     P2.7: The Quran states that the earth was made before the heaven was fashioned and decked with lamps: the earth "in two Days," and "Then turned He to the heaven when it was smoke ... and We decked the nether heaven with lamps." (Quran 41:9–12)\
         P2.7.1: "Lamps" are the stars, which the Quran also calls "the planets," al-kawakib. (Quran 67:5; 37:6)\
         P2.7.2: It is told in order, with a count of days for each work: the earth "in two Days," its sustenance "in four Days," and the seven heavens "in two Days." (Quran 41:9–12; 2.36)\
@@ -302,12 +302,12 @@ P2: The Quran states at least one proposition about Noah and the flood for which
         P2.4.1: It is told as a command and its doing, in two places, in the same terms. (Quran 11:40; 23:27; 2.36)\
         P2.4.2: That "every kind" is every kind of the animals Noah kept is unlikely. (P2.4.2.1; 7.2)\
             P2.4.2.1: The Quran states that Noah's seed alone survived, "And made his seed the survivors," and so that the flood reached all the people of the earth and the animals among them. (Quran 37:77; P2.4.1)\
-    P2.5: Evidence independent of the Quran supports its negation: the animals of the earth did not come from pairs saved on one boat. (17.1, P2.5; P2.5.1; 1.27)\
+    P2.5: Evidence independent of the Quran supports its negation: the animals of the earth did not come from pairs saved on one boat. (17.1.2, P2; P2.5.1; 1.27)\
         P2.5.1: If it were true, the animals of each land would descend from pairs that came from the place where the ark landed.\
     P2.6: The evidence for it is weaker than the evidence for its negation. (35.12; P2.6.1, P2.6.2)\
         P2.6.1: The evidence for it is the Quran stating it.\
         P2.6.2: The evidence for its negation is checked evidence: the same evidence is checked in 17.1. (P2.6.2.1)\
-            P2.6.2.1: The evidence for its negation is checked evidence: the fossils have been examined again by others. (17.1, P2.6.2)\
+            P2.6.2.1: The evidence for its negation is checked evidence: the fossils have been examined again by others. (17.1.2, P3.2)\
 C: Therefore, the Quran states at least one proposition about Noah and the flood that is unlikely. (P1, P2)
 
 ## Names before their time in the Quran
@@ -1169,7 +1169,7 @@ P2: The Book of Mormon states at least one proposition about wonders and the pas
         P2.13.1: It is told as an event, with Jared asking his brother to cry to the Lord "that he will not confound us that we may not understand our words." (Ether 1:34; 2.36)\
         P2.13.2: That the tower stands for a time of many languages is unlikely. (P2.13.2.1; 7.2)\
             P2.13.2.1: The book has Jared and his brother leave "from the great tower," and cry to the Lord that he not confound their own language, which is said of one place and one time. (Ether 1:33–35; P2.13.1)\
-    P2.14: Evidence independent of the scriptures of the Latter-day Saints supports its negation: Egyptian and Sumerian, two different languages, were each written without a break from before 2700 BC to after 2000 BC, through the years the Bible gives for the tower. (18.1, P2.2.1, P2.2.2, P2.2.3; 12.3; P2.14.1; 1.27)\
+    P2.14: Evidence independent of the scriptures of the Latter-day Saints supports its negation: Egyptian and Sumerian, two different languages, were each written without a break from before 2700 BC to after 2000 BC, through the years the Bible gives for the tower. (18.1.1, P2.1, P2.2, P2.3; 12.3; P2.14.1; 1.27)\
         P2.14.1: If it were true, the writing of Egyptian or of Sumerian would break at the time of the tower, when the Lord confounded the language of the people.\
     P2.15: The evidence for it is weaker than the evidence for its negation. (50.8; P2.15.1, P2.15.2)\
         P2.15.1: The evidence for it is the scriptures of the Latter-day Saints stating it.\
@@ -1744,7 +1744,7 @@ P2: The Hindu scriptures state at least one proposition about the earth, the riv
         P2.7.1: It is given as the start of the people after it: "Through her he generated this race, which is this race of Manu." (Satapatha Brahmana 1.8.1.10; 2.36)\
         P2.7.2: That the flood was in one region is unlikely. (P2.7.2.1; 7.2)\
             P2.7.2.1: The fish says the flood "will carry away all these creatures," and the account gives Manu, the one survivor, as the father of "this race of Manu," which no flood of one region would make him. (P2.7, P2.7.1)\
-    P2.8: Evidence independent of the Hindu scriptures supports its negation: no layer of a flood that covered the earth is found, and the peoples of the earth go back unbroken through any time it could be set. (17.1, P2.2.1, P2.8.1, P2.11.2; P2.8.1; 1.27)\
+    P2.8: Evidence independent of the Hindu scriptures supports its negation: no layer of a flood that covered the earth is found, and the peoples of the earth go back unbroken through any time it could be set. (17.1.1, P2.1; 17.1.3, P2.1; 17.1.4, P2.2; P2.8.1; 1.27)\
         P2.8.1: If it were true, every people would descend from Manu, and one flood layer would cover the earth.\
     P2.9: The evidence for it is weaker than the evidence for its negation. (65.5; P2.9.1, P2.9.2)\
         P2.9.1: The evidence for it is the Hindu scriptures stating it.\
