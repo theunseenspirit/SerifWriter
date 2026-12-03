@@ -65,13 +65,13 @@ Section numbers are those of the revised volume.
 50. 30.25: every natural explanation fails.
 51. 30.26: the preaching in Jerusalem needed an empty tomb.
 52. 30.27: Paul's conversion (Galatians 1:15–16; Barker 1992).
-53. 30.28: the odds of one man fulfilling eight prophecies (Stoner 1969).
+53. 30.28: the odds of one man fulfilling eight prophecies (Stoner and Newman 1976).
 54. 30.29: the Dead Sea Scrolls (1 Samuel 17:4; 4QSama; 4QJerb; Tov 2012).
 55. 30.30: Isaiah's naming of Cyrus.
 56. 30.31: Psalm 22.
 57. 30.32: Jesus's foretelling of the temple's fall (Josephus, Jewish War 6.300–309).
 58. 30.33: the early worship of Jesus (Hurtado 2003).
-59. 30.34: Acts ends before Paul's death (Luke 21:20; Mark 13:14).
+59. 30.34: Acts ends before Paul's death (Robinson 1976; Luke 21:20; Mark 13:14).
 60. 30.35: the number of the New Testament's manuscripts.
 61. 30.20 answers "no archaeological discovery has ever controverted a Biblical reference" (Glueck 1959).
 62. 30.14 adds Pliny (Letters 10.96).
@@ -143,3 +143,12 @@ Section numbers are those of the revised volume.
 | Issues found by the new validate_all.py, later volumes | 8 | 0 |
 
 Of the nine sections that do not lead to this volume's final conclusions, six (2.4, 2.15, 2.33, 2.35, 5.5, 5.12) are cited by the later volumes, and three (1.24, 2.34, 5.6) are general principles cited nowhere yet.
+
+## Verification
+
+`tools/verify_improvements.py` checks each of the hundred items against the files: what each item must leave in the manuscript, the later volumes, or the tools, and, for items that add something, that it was not in the manuscript before. All 100 pass, and `validate_all.py` finds no issues in either file.
+
+Sources for the new material, checked online:
+
+- Checked as cited: Kaneda and Haub 2022 (about 117 billion born); McDowell 2015 and 2017 (ratings of the apostles' martyrdoms); Habermas 2005 (about 75% favor the empty tomb, about 25% oppose); Sherwin-White 1963; Glueck 1959, p. 31; Davis 1991 (Bartley); Lewis 1940; Josephus, Jewish War 6.300–309; 1 Samuel 17:4 in 4QSama and the Septuagint (Ulrich 2010); 4QJerb (Tov 2012); the Dead Sea Scrolls and Esther; the Chicago Statement, Article XII; the ESV Preface; Barker 1992; Wykstra 1984; Tanner 1990; the Senate's report of 1912 on the Titanic; Scholem 1973; Hurtado 2003; Friedman 1987; Lüdemann 1995; Craig 2008 (the empty tomb and the preaching in Jerusalem).
+- Corrected on checking: Stoner's figure of one in 10^17, his eight prophecies, and the students' estimates are now cited to the edition checked (Stoner and Newman 1976), and 30.28 adds that one of the eight is Psalm 22:16; the argument that Acts was written before 62 is cited to Robinson 1976; 30.33 credits Hurtado with the history of early worship, not with the apologetic inference drawn from it.

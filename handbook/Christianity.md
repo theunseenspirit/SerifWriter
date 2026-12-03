@@ -5680,15 +5680,16 @@ P5: The Bible calls Paul's sight of the risen Jesus "the heavenly vision." (Acts
 C: Therefore, Paul's conversion does not show that the resurrection happened. (P1, P2, P3, P4, P5)
 
 ### 30.28 The odds that one man would fulfill eight prophecies do not show that the Bible's prophecies came from knowledge of the future
-P1: The argument from the odds is that the chance that any man would fulfill eight prophecies of the Messiah, such as birth in Bethlehem, the entry on a donkey, and the thirty pieces of silver, is one in 10^17, and so that Jesus's fulfilling them shows that they came from God. (Stoner 1969)\
+P1: The argument from the odds is that the chance that any man would fulfill eight prophecies of the Messiah, such as birth in Bethlehem, the entry on a donkey, and the thirty pieces of silver, is one in 10^17, and so that Jesus's fulfilling them shows that they came from God. (Stoner and Newman 1976)\
 P2: A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7)\
 P3: The odds are of a man fulfilling the prophecies by chance, and the fulfillments were reported by writers who knew the prophecies, and some brought about by people who knew them. (P3.1, P3.2)\
     P3.1: Each prophecy the Gospels report fulfilled is shown to match only by those who report it fulfilled. (30.4, P4)\
     P3.2: The Bible states that Jesus had a donkey brought for his entry into Jerusalem, and that "this took place to fulfill what was spoken by the prophet." (2.7, P5.1)\
 P4: Where Mark has Judas promised "money," Matthew has "thirty pieces of silver," the sum in Zechariah, and states that it fulfilled what was spoken by the prophet. (30.4, P4.3.2)\
 P5: The Bible states that the ruler from Bethlehem whom Micah foretold is not Jesus. (7.18, P1.8)\
-P6: The odds given for each prophecy are estimates, not counts of events. (Stoner 1969)\
-C: Therefore, the odds that one man would fulfill eight prophecies do not show that the Bible's prophecies came from knowledge of the future. (P1, P2, P3, P4, P5, P6)
+P6: The odds given for each prophecy are estimates made by classes of college students, not counts of events. (Stoner and Newman 1976)\
+P7: One of the eight is "they have pierced my hands and feet," and "They have pierced" is not the reading of the Masoretic Hebrew. (Psalm 22:16; 30.31, P3)\
+C: Therefore, the odds that one man would fulfill eight prophecies do not show that the Bible's prophecies came from knowledge of the future. (P1, P2, P3, P4, P5, P6, P7)
 
 ### 30.29 The Dead Sea Scrolls do not show that what the Bible states is true
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
@@ -5730,7 +5731,7 @@ C: Therefore, Jesus's foretelling of the temple's fall does not show that the Bi
 
 ### 30.33 The early worship of Jesus does not show that Jesus is God
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
-P2: The argument is that Jesus was worshiped as divine within a few years of his death, by Jews who worshiped one God, who would not have done so unless he rose and was God. (Hurtado 2003)\
+P2: The argument is that Jesus was worshiped as divine within a few years of his death, by Jews who worshiped one God, as a historian of early Christian worship has shown, and that they would not have done so unless he rose and was God. (Hurtado 2003)\
 P3: That a belief was stated soon after an event is evidence of when the belief arose, not of whether it is true. (30.2, P3)\
 P4: Jews who held to one God have come to hold beliefs about a Messiah that their tradition did not lead them to expect: many followers of Sabbatai Zevi went on believing in him after he became a Muslim in 1666. (Scholem 1973)\
 P5: Believing a proposition does not depend on whether it is true. (1.4)\
@@ -5738,7 +5739,7 @@ C: Therefore, the early worship of Jesus does not show that Jesus is God. (P1, P
 
 ### 30.34 The argument that Acts ends before Paul's death does not show that the resurrection happened
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
-P2: The argument is that Acts ends with Paul alive in Rome, about AD 62, and says nothing of his death or of the fall of Jerusalem, so that Acts, and Luke before it, and Mark before Luke, were written before AD 62, too soon for legend, and so that what they report happened. (Acts 28:30–31; Geisler and Turek 2004)\
+P2: The argument is that Acts ends with Paul alive in Rome, about AD 62, and says nothing of his death or of the fall of Jerusalem, so that Acts, and Luke before it, and Mark before Luke, were written before AD 62, too soon for legend, and so that what they report happened. (Acts 28:30–31; Robinson 1976)\
 P3: That Acts was written before AD 62 has not been shown. (P3.1, P3.2, P3.3)\
     P3.1: A book can end where its story ends: Acts sets out the witness going from Jerusalem "to the end of the earth," and ends with Paul at Rome "proclaiming the kingdom of God." (Acts 1:8, 28:31)\
     P3.2: Where Mark, which the writer of Luke copied, has "when you see the abomination of desolation," Luke has "when you see Jerusalem surrounded by armies." (Mark 13:14; Luke 21:20; 26.2)\

@@ -21,6 +21,8 @@ Run both from the `handbook` folder:
   whether any section rests on itself through a chain of citations, which
   premises only restate their one supporting line, and which lines restate a
   cited conclusion in other words.
+- `verify_improvements.py` checks each of the hundred items of `IMPROVEMENTS.md`
+  against the files; see its first lines for how to run it.
 - `to_audiobook.py` turns the manuscript into plain text for reading aloud:
   `python3 tools/to_audiobook.py Christianity.md audiobook.txt`.
 
