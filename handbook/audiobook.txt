@@ -686,7 +686,7 @@ Premise 5. Something is evidence for a proposition about the world when, and onl
 Conclusion. A religion's teaching that salvation is by grace is not evidence that it is true.
 
 Section 2.30. The common arguments for a religion are not evidence that it is true, even together.
-Premise 1. The common arguments for a religion appeal to its text, to experience and changed lives, to miracles, prophecy, and healing, to its age, spread, and survival, to its moral teaching and good works, and to an inner witness of the Spirit.
+Premise 1. The common arguments for a religion appeal to its text, to its own standards, to experience and changed lives, to miracles, prophecy, healing, and prayers coming true, to its age, spread, and survival, to its moral teaching and good works, and to an inner witness of the Spirit.
 Premise 2. Each of these is no more likely if the religion is true than if it is false.
 Premise 3. Religions that contradict each other have all of these together alike.
 Premise 4. A proposition and its negation cannot both be true.
@@ -3838,6 +3838,11 @@ Premise 1. We should determine whether what the Bible states is true by evidence
 Premise 2. We should determine what is true about the world by evidence.
 Premise 3. Our confidence in a proposition about the world should match the strength of the evidence for it.
 Premise 4. We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation.
+So, by the Bible's own errors, we should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence.
+Premise 5. The Bible is a religious text.
+Premise 6. We should believe what a religious text states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence.
+So, as with any religious text, we should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence.
+Premise 7. A conclusion that follows from each of two arguments by itself stands if either argument does.
 Conclusion. We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence.
 
 Section 11.2. Checked evidence is stronger than the Bible stating a claim about the world.
@@ -5241,6 +5246,32 @@ Premise 2. If propositions about a being cannot all be true, nothing exists of w
 Support. A proposition and its negation cannot both be true.
 Conclusion. No God of whom all that the Bible states is true exists.
 
+Section 29.9. That the mind survives the death of the brain is unlikely.
+Premise 1. That the mind depends on the brain is evidence that the mind does not survive death.
+Premise 2. The evidence offered that the mind survives the death of the brain is the Bible stating it, near-death experiences, and arguments, and none of these is stronger than the evidence for its negation.
+Support. Checked evidence is stronger than the Bible stating a claim about the world.
+Support. Those who report near-death experiences did not die, so what they report is what a living brain produced, and what is met in a near-death experience follows the religion of the one who has it.
+Support. The argument from the inconceivability of one's own annihilation does not show that the mind survives death.
+Premise 3. The evidence that the mind depends on the brain is checked evidence.
+Support. Damage to the brain changes character and takes away memory, and drugs acting on the brain stop consciousness, as physicians have found in many patients.
+So the evidence that the mind survives the death of the brain is weaker than the evidence for its negation.
+Premise 4. A proposition is unlikely when the evidence for its negation is stronger than the evidence for it.
+Conclusion. That the mind survives the death of the brain is unlikely.
+
+Section 29.10. That Christianity as most churches hold it is true requires that the mind survives the death of the brain.
+Premise 1. The Bible states that those who die in Christ are with him before the resurrection of the body: "My desire is to depart and be with Christ," and "today you will be with me in paradise."
+Premise 2. The Catholic Church teaches that the soul "does not perish when it separates from the body at death."
+Premise 3. The Westminster Confession states that after death the bodies of men "return to dust," and that "their souls, which neither die nor sleep, having an immortal subsistence, immediately return to God who gave them."
+Premise 4. A soul that is with God while its body is in the grave is a mind that survives the death of the brain.
+Premise 5. If a religion is true, then what it requires is true.
+Conclusion. That Christianity as most churches hold it is true requires that the mind survives the death of the brain.
+
+Section 29.11. That Christianity as most churches hold it is true is unlikely.
+Premise 1. That Christianity as most churches hold it is true requires that the mind survives the death of the brain.
+Premise 2. That the mind survives the death of the brain is unlikely.
+Premise 3. If a proposition requires another that is unlikely, it is unlikely too.
+Conclusion. That Christianity as most churches hold it is true is unlikely.
+
 Chapter: Arguments for Christianity.
 
 Section 30.1. The minimal facts argument does not show that the resurrection happened.
@@ -5651,6 +5682,7 @@ Premise 3. An argument that rules out the explanations it names shows its conclu
 Premise 4. Explanations it does not name remain.
 Support. That the accounts grew in the retelling, as the reports of Sabbatai Zevi's miracles did, is not among those ruled out.
 Support. That what happened is not known is not among those ruled out, and not knowing what explains an event is not evidence.
+Support. That events once explained by gods have been explained by natural causes, and none the other way, is evidence that the events of the world have natural causes.
 Premise 5. The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it.
 Conclusion. The argument that every natural explanation fails does not show that the resurrection happened.
 
@@ -5898,6 +5930,10 @@ Support. Much evidence supports that dead bodies stay dead.
 Support. How a text is read does not change what happened.
 Premise 3. A conservative reading of the Bible holds false and unlikely propositions, including one that Christianity requires.
 Premise 4. A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires.
+Premise 5. If a religion requires that every proposition a text states is true, and the text states an unlikely proposition, then that the religion is true is unlikely.
+Premise 6. A conservative reading of Christianity requires that every proposition the Bible states is true.
+Premise 7. The Bible states unlikely propositions about the world, from creation to what would happen.
+So, on a conservative reading, that Christianity is true is unlikely by the Bible's own unlikely propositions as well.
 Conclusion. On both conservative and liberal readings of the Bible, that Christianity is true is unlikely.
 
 Section 32.2. A conservative reading of the Bible holds false and unlikely propositions, including one that Christianity requires.
@@ -5941,10 +5977,11 @@ Premise 2. That a religion is true is a proposition about the world.
 So that Christianity is true is a proposition about the world.
 Premise 3. That Christianity is true is unlikely.
 Premise 4. That Christianity as the creeds state it is true is unlikely.
-Premise 5. On both conservative and liberal readings of the Bible, that Christianity is true is unlikely.
-Premise 6. The common arguments for Christianity do not show that it is true, even together.
-Premise 7. That the arguments against Christianity in chapter 31 do not succeed does not show that it is true.
-Premise 8. We should not believe an unlikely proposition about the world.
+Premise 5. That Christianity as most churches hold it is true is unlikely.
+Premise 6. On both conservative and liberal readings of the Bible, that Christianity is true is unlikely.
+Premise 7. The common arguments for Christianity do not show that it is true, even together.
+Premise 8. That the arguments against Christianity in chapter 31 do not succeed does not show that it is true.
+Premise 9. We should not believe an unlikely proposition about the world.
 Conclusion. We should not believe that Christianity is true.
 
 Section 33.2. Not believing that Christianity is true is neither believing nor knowing that it is false.

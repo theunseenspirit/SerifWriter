@@ -170,7 +170,7 @@ def main(argv):
                 kids = [k for k in lab if k.startswith(l + '.') and k.count('.') == l.count('.') + 1]
                 if len(kids) == 1 and not any(k.startswith(kids[0] + '.') for k in lab):
                     a, b = body(text), body(lab[kids[0]][2])
-                    if a and (a == b or b.startswith(a + ':') or b.startswith(a + ',  ') or a.endswith(': ' + b)):
+                    if a and (a == b or b.startswith(a + ':') or a.endswith(': ' + b)):
                         restated.append((p, n, s, l))
                 m = re.search(r'\(([^()]*)\)\s*\\?$', text)
                 if not m:

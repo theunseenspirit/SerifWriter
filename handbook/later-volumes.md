@@ -3335,7 +3335,9 @@ C2: So we do not know that a god exists. (P3, P4, P5, P6, P7)\
 C3: So we do not know whether a god exists. (C1, C2)\
 P8: We should believe what is true. (1.3)\
 P9: To believe we know whether a proposition is true, when we do not, is to believe what is false.\
-C: Therefore, we should not believe we know whether a god exists. (C3, P8, P9)
+P10: If we cannot know whether a proposition is true, we should not believe we know whether it is true. (1.24)\
+C4: So, in particular, we should not believe we know whether a god whose existence makes no difference in the world exists. (P1, P10)\
+C: Therefore, we should not believe we know whether a god exists. (C3, P8, P9, C4)
 
 ### 114.3 We should be agnostic atheists
 P1: An atheist is one who does not believe that a god exists.\

@@ -4,7 +4,7 @@ Section numbers are those of the revised volume.
 
 ## A. Making the book one argument
 
-1. 33.1 rests on the whole case (29.3, 29.7, 32.1, 30.36, 31.13), not on 29.3 alone. Before this, 275 of 437 sections led to nothing the final conclusion used.
+1. 33.1 rests on the whole case (29.3, 29.7, 29.11, 32.1, 30.36, 31.13), not on 29.3 alone. Before this, 275 of 437 sections led to nothing the final conclusions used; now every section but one does, and that one (1.24) is used by the closing part of the later volumes.
 2. 29.3 gives two independent grounds, the resurrection and the God Christianity requires, and states that its conclusion stands on either alone.
 3. New 29.4: Christianity requires a God who is all-good, all-powerful, and wants all people to believe in him (1 John 1:5; Apostles' Creed; Luke 1:37; 1 Timothy 2:4; John 17:3).
 4. New 29.5: Christianity as the creeds state it requires the doctrine of the Trinity (Athanasian Creed; Nicene Creed).
@@ -131,24 +131,32 @@ Section numbers are those of the revised volume.
 - 6.9 and 31.13 have headings that name their chapters, so that 5.4 and 33.1 can cite them word for word.
 - In the later volumes: 39.1 cited one range twice and left out a third item; 64.10 now uses its first premise; 35.8 no longer restates a line; seven premises now cite all their supporting lines.
 
+## Also added to close the last gaps
+
+- 29.9–29.11: that the mind survives the death of the brain is unlikely (5.5, 5.6, 2.18, 11.2), that Christianity as most churches hold it requires it (Philippians 1:23; Luke 23:43; Catechism of the Catholic Church 366; Westminster Confession 32.1), and so that Christianity as most churches hold it is unlikely; 33.1 cites 29.11 as a further ground.
+- 2.30 counts 2.4 (a religion judged only by its own standards) and 2.15 (prayers coming true) among the common arguments.
+- 11.1 rests on two grounds, the Bible's own errors and the rule for any religious text (2.33, 2.34), either enough.
+- 32.1 adds the rule of 2.35: a religion that requires every proposition of a text to be true is unlikely if the text states an unlikely proposition.
+- 30.25 cites 5.12, that events once explained by gods have been explained by natural causes, and none the other way.
+- In the later volumes, 114.2 uses 1.24.
+
 ## Result
 
 | Check | Before | After |
 |---|---|---|
-| Sections in this volume | 437 | 469 |
-| Sections that lead to nothing the final conclusions use | 275 | 9 |
+| Sections in this volume | 437 | 472 |
+| Sections that lead to nothing the final conclusions use | 275 | 1 (1.24, used by the later volumes) |
 | Sections that rest on themselves | 0 | 0 |
 | Premises that only restate their one supporting line, both files | 8 | 0 |
 | Issues found by the new validate_all.py, this volume | 4 | 0 |
 | Issues found by the new validate_all.py, later volumes | 8 | 0 |
 
-Of the nine sections that do not lead to this volume's final conclusions, six (2.4, 2.15, 2.33, 2.35, 5.5, 5.12) are cited by the later volumes, and three (1.24, 2.34, 5.6) are general principles cited nowhere yet.
 
 ## Verification
 
-`tools/verify_improvements.py` checks each of the hundred items against the files: what each item must leave in the manuscript, the later volumes, or the tools, and, for items that add something, that it was not in the manuscript before. All 100 pass, and `validate_all.py` finds no issues in either file.
+`VERIFICATION.md`, made by `tools/verify_improvements.py`, gives the evidence for each item: the lines it put in the manuscript, and for a revision or removal the line it replaced, which is gone. Each new section is confirmed absent from the manuscript as it was before. The checks of items 24–31 are tested by planting a fault of each kind in a copy of the manuscript, and each is reported. Items 1 and 2 are tested as logic: the count of sections that lead to the final conclusions, before and after, and that neither ground of 29.3 cites the other. Result: 100 of 100 pass, and `validate_all.py` finds no issues in either file.
 
 Sources for the new material, checked online:
 
-- Checked as cited: Kaneda and Haub 2022 (about 117 billion born); McDowell 2015 and 2017 (ratings of the apostles' martyrdoms); Habermas 2005 (about 75% favor the empty tomb, about 25% oppose); Sherwin-White 1963; Glueck 1959, p. 31; Davis 1991 (Bartley); Lewis 1940; Josephus, Jewish War 6.300–309; 1 Samuel 17:4 in 4QSama and the Septuagint (Ulrich 2010); 4QJerb (Tov 2012); the Dead Sea Scrolls and Esther; the Chicago Statement, Article XII; the ESV Preface; Barker 1992; Wykstra 1984; Tanner 1990; the Senate's report of 1912 on the Titanic; Scholem 1973; Hurtado 2003; Friedman 1987; Lüdemann 1995; Craig 2008 (the empty tomb and the preaching in Jerusalem).
+- Checked as cited: Kaneda and Haub 2022 (about 117 billion born); McDowell 2015 and 2017 (ratings of the apostles' martyrdoms); Habermas 2005 (about 75% favor the empty tomb, about 25% oppose); Sherwin-White 1963; Glueck 1959, p. 31; Davis 1991 (Bartley); Lewis 1940; Josephus, Jewish War 6.300–309; 1 Samuel 17:4 in 4QSama and the Septuagint (Ulrich 2010); 4QJerb (Tov 2012); the Dead Sea Scrolls and Esther; the Chicago Statement, Article XII; the ESV Preface; Barker 1992; Wykstra 1984; Tanner 1990; the Senate's report of 1912 on the Titanic; Scholem 1973; Hurtado 2003; Friedman 1987; Lüdemann 1995; Craig 2008 (the empty tomb and the preaching in Jerusalem); Catechism of the Catholic Church 366; Westminster Confession 32.1.
 - Corrected on checking: Stoner's figure of one in 10^17, his eight prophecies, and the students' estimates are now cited to the edition checked (Stoner and Newman 1976), and 30.28 adds that one of the eight is Psalm 22:16; the argument that Acts was written before 62 is cited to Robinson 1976; 30.33 credits Hurtado with the history of early worship, not with the apologetic inference drawn from it.
