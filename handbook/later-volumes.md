@@ -116,8 +116,7 @@ C: Therefore, the Quran states two propositions about Allah's knowledge, one req
 ### 35.8 The Quran states propositions about Allah's decree and people's choices that cannot all be true
 P1: The Quran states that Allah's word has gone forth that some will not believe: "Lo! those for whom the word of thy Lord (concerning sinners) hath effect will not believe, though every token come unto them." (Quran 10:96–97)\
     P1.1: "Will not believe" is to their not believing, not to their perhaps not believing.\
-    P1.2: Islam requires that what Allah states is true. (P1.2.1)\
-        P1.2.1: Islam requires that what Allah states is true: "Who is more true in statement than Allah?" (35.2, P2)\
+    P1.2: Islam requires that what Allah states is true: "Who is more true in statement than Allah?" (35.2, P2)\
 P2: Allah's word that they will not believe is in the past, since it "hath effect" before they die disbelieving.\
 P3: What is in the past is fixed: no one can now make it not have happened. (7.16, P3)\
     P3.1: That they had the power to act so that Allah's word would never have taken effect does not make the propositions agree: that is a power over what Allah has already said, and the Quran states that no one has it: "There is naught that can change His words." (Quran 6:115, 10:64; 7.2)\
@@ -187,22 +186,22 @@ P2: The Quran states at least one proposition about creation for which the evide
         P2.1.2: The hadith Sunni Islam holds sound tell of Adam as one man, with his height: "Allah created Adam, making him 60 cubits tall." (Bukhari 3326; 2.36)\
         P2.1.3: That "a single soul" is a kind, and not one man, is unlikely. (P2.1.3.1; 7.2)\
             P2.1.3.1: The verse says that from it was created "its mate," and from "them twain" men and women spread, which is said of two, and the Quran names the first man and his wife: "O Adam! Dwell thou and thy wife in the Garden." (Quran 2:35; P2.1.1)\
-    P2.2: Evidence independent of the Quran supports its negation: the people of the earth descend from a population that was never as small as two. (13.1.7, P2; P2.2.1; 1.27)\
+    P2.2: Evidence independent of the Quran supports its negation: the people of the earth descend from a population that was never as small as two. (13.1.9, P2; P2.2.1; 1.27)\
         P2.2.1: If it were true, the genomes of living people would show descent from a single couple.\
     P2.3: The evidence for it is weaker than the evidence for its negation. (35.12; P2.3.1, P2.3.2)\
         P2.3.1: The evidence for it is the Quran stating it.\
         P2.3.2: The evidence for its negation is checked evidence: the same evidence is checked in 13.1. (P2.3.2.1)\
-            P2.3.2.1: The evidence for its negation is checked evidence: the immune genes have been sequenced again by others, and other genome studies, by other methods, find no time when the ancestors numbered fewer than about a thousand. (13.1.7, P3.2)\
+            P2.3.2.1: The evidence for its negation is checked evidence: the immune genes have been sequenced again by others, and other genome studies, by other methods, find no time when the ancestors numbered fewer than about a thousand. (13.1.9, P3.2)\
     P2.4: The Quran states that the first man was made directly from clay: "He created him of dust, then He said unto him: Be! and he is," and "We created man of potter's clay of black mud altered." (Quran 3:59; 15:26)\
         P2.4.1: The Quran draws a likeness from it, as from a fact: "Lo! the likeness of Jesus with Allah is as the likeness of Adam. He created him of dust." (Quran 3:59; 2.36)\
         P2.4.2: That this is said of the matter of which man is made, through other kinds, is unlikely. (P2.4.2.1; 7.2)\
             P2.4.2.1: The Quran likens it to the making of Jesus with no father, by a word, "Be! and he is," and tells of Iblis refusing to bow to the mortal made "out of potter's clay," as to one man made then. (Quran 15:28–33; P2.4.1)\
-    P2.5: Evidence independent of the Quran supports its negation: humans descend, with other apes, from earlier animals. (13.1.6, P2; P2.5.1; 1.27)\
+    P2.5: Evidence independent of the Quran supports its negation: humans descend, with other apes, from earlier animals. (13.1.8, P2; P2.5.1; 1.27)\
         P2.5.1: If it were true, humans would share no ancestry with other animals.\
     P2.6: The evidence for it is weaker than the evidence for its negation. (35.12; P2.6.1, P2.6.2)\
         P2.6.1: The evidence for it is the Quran stating it.\
         P2.6.2: The evidence for its negation is checked evidence: the same evidence is checked in 13.1. (P2.6.2.1)\
-            P2.6.2.1: The evidence for its negation is checked evidence: the genomes of humans and chimpanzees have been sequenced and compared again by other laboratories. (13.1.6, P3.2)\
+            P2.6.2.1: The evidence for its negation is checked evidence: the genomes of humans and chimpanzees have been sequenced and compared again by other laboratories. (13.1.8, P3.2)\
     P2.7: The Quran states that the earth was made before the heaven was fashioned and decked with lamps: the earth "in two Days," and "Then turned He to the heaven when it was smoke ... and We decked the nether heaven with lamps." (Quran 41:9–12)\
         P2.7.1: "Lamps" are the stars, which the Quran also calls "the planets," al-kawakib. (Quran 67:5; 37:6)\
         P2.7.2: It is told in order, with a count of days for each work: the earth "in two Days," its sustenance "in four Days," and the seven heavens "in two Days." (Quran 41:9–12; 2.36)\
@@ -314,7 +313,7 @@ C: Therefore, the Quran states at least one proposition about Noah and the flood
 
 ### 39.1 The Quran states at least one proposition about people and places of the past that is unlikely
 P1: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)\
-P2: The Quran states at least one proposition about people and places of the past for which the evidence for its negation is stronger than the evidence for it. (any one of P2.1–P2.3, P2.1–P2.3, P2.4–P2.6)\
+P2: The Quran states at least one proposition about people and places of the past for which the evidence for its negation is stronger than the evidence for it. (any one of P2.1–P2.3, P2.4–P2.6, P2.7–P2.9)\
     P2.1: The Quran states that a Samaritan led the Israelites to make the golden calf while Moses was away: "As-Samiri hath misled them." (Quran 20:85–88)\
         P2.1.1: "As-Samiri" is the Arabic al-samiri, "the Samaritan." (Quran 20:85)\
         P2.1.2: That "al-Samiri" names a man or a tribe, and not someone from Samaria, is unlikely. (P2.1.2.1; 7.2)\
@@ -899,7 +898,7 @@ C: Therefore, the scriptures of the Latter-day Saints state two propositions abo
 ### 50.4 The scriptures of the Latter-day Saints state two propositions about how many Gods there are, one requiring the negation of the other
 P1: The Book of Mormon states that there is not more than one God: "Is there more than one God? And he answered, No." (Alma 11:28–29)\
     P1.1: The one who answers, Amulek, says he will "say nothing which is contrary to the Spirit of the Lord." (Alma 11:22)\
-P2: The Pearl of Great Price states that there is more than one God. (P2.1)\
+P2: The Pearl of Great Price states that there is more than one God. (P2.1, P2.2, P2.3)\
     P2.1: The Pearl of Great Price states that more than one God made the heavens and the earth: "they, that is the Gods, organized and formed the heavens and the earth." (Abraham 4:1)\
         P2.1.1: The Doctrine and Covenants states of those who are exalted: "Then shall they be gods." (Doctrine and Covenants 132:20)\
     P2.2: That the Gods of Abraham 4:1 are one God in purpose is unlikely. (P2.2.1; 7.2)\
@@ -1312,7 +1311,7 @@ C: Therefore, Hebraisms do not show that the Book of Mormon was translated from 
 P1: The common arguments for the religion of the Latter-day Saints are the common arguments for a religion, the philosophical arguments for God, the arguments for Christianity, the feeling that the Book of Mormon is true, the witnesses, chiasmus, Nahom, the speed of the dictation, the prophecy of the Civil War, Bountiful, wordprints, and Hebraisms.\
 P2: The common arguments for a religion are not evidence that it is true, even together. (2.30)\
 P3: The common philosophical arguments for God do not show that God exists, even together. (4.55)\
-P4: The common arguments for Christianity do not show that it is true, even together. (30.24)\
+P4: The common arguments for Christianity do not show that it is true, even together. (30.36)\
 P5: The feeling, the witnesses, chiasmus, Nahom, the dictation, the prophecy, Bountiful, wordprints, and Hebraisms each do not show what they conclude. (61.1, 61.2, 61.3, 61.4, 61.5, 61.6, 61.7, 61.8, 61.9)\
 P6: Joining arguments together does not show a premise that none of them shows. (4.55, P3)\
 P7: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
@@ -1496,7 +1495,7 @@ P4: The evidence that beings are reborn is scriptures stating it, reports of mem
 P5: The evidence that the mind depends on the brain is checked evidence.\
     P5.1: It has been found again by many laboratories, from injuries, diseases, drugs, and images of the working brain.\
 P6: If the evidence for a proposition's negation is checked evidence, and what is offered for the proposition is not evidence or does not show it, the evidence for the proposition is weaker than the evidence for its negation.\
-C2: So the evidence that beings are reborn is weaker than the evidence for its negation. (C1, P4, P5, P6)\
+C2: So the evidence that beings are reborn is weaker than the evidence for its negation. (P1, C1, P4, P5, P6)\
 P7: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)\
 C: Therefore, that beings are reborn is unlikely. (C2, P7)
 
@@ -1547,7 +1546,7 @@ C: Therefore, that Hinduism, as its orthodox schools hold it, is true requires t
 ### 65.2 The Upanishads state two propositions about what was in the beginning, one requiring the negation of the other
 P1: The Taittiriya Upanishad states that in the beginning there was what is not, and that what is was born from it: "In the beginning this was non-existent (not yet defined by form and name). From it was born what exists." (Taittiriya Upanishad 2.7)\
     P1.1: The Chandogya Upanishad states the same in another place: "In the beginning this was non-existent. It became existent." (Chandogya Upanishad 3.19.1)\
-P2: The Chandogya Upanishad states that what is was not born from what is not. (P2.1)\
+P2: The Chandogya Upanishad states that what is was not born from what is not. (P2.1, P2.2)\
     P2.1: The Chandogya Upanishad states that in the beginning there was only what is, and that what is could not be born of what is not: "How could that which is, be born of that which is not? No, my dear, only that which is, was in the beginning." (Chandogya Upanishad 6.2.2)\
         P2.1.1: It names the other view as what "Others say": "in the beginning there was that only which is not." (Chandogya Upanishad 6.2.1)\
     P2.2: That "non-existent" means "not yet defined by form and name," as the translator's gloss has it, is unlikely. (P2.2.1; 7.2)\
@@ -2269,7 +2268,7 @@ C: Therefore, that Buddhism, as the early discourses teach it, is true is unlike
 
 ### 79.2 A Buddhism without rebirth does not hold what the early discourses require
 P1: A Buddhism without rebirth holds that beings are not reborn, or holds nothing about it. (Batchelor 1997)\
-P2: That Buddhism, as the early discourses teach it, is true requires that beings are reborn. (P2.4)\
+P2: That Buddhism, as the early discourses teach it, is true requires that beings are reborn. (P2.1, P2.2, P2.3, P2.4)\
     P2.1: The discourses count among right view that "there is this world and the other world," and that there are beings reborn. (Majjhima Nikaya 117)\
     P2.2: The discourses state that on the night of his awakening the Buddha recalled many of his own past lives. (Majjhima Nikaya 36)\
     P2.3: The reply that rebirth was a belief of the Buddha's time, and not his teaching, meets the discourses' own count of it as right view. (P2.1)\
@@ -2308,7 +2307,7 @@ C: Therefore, that the Buddha taught not to go by scripture does not make the pr
 ### 80.2 That what is reborn is not a self does not answer the evidence against rebirth
 P1: What is reborn, as the discourses teach it, carries memories and the fruits of deeds from one life to the next. (Majjhima Nikaya 4)\
     P1.1: Nagasena told King Milinda that the one reborn is neither the same as the one who died nor another, as a flame lit from a flame. (Milindapanha 2.2.1; Rhys Davids 1890)\
-P2: Whether it is called a self or a stream of causes, it must go on after the brain has died. (P2.2)\
+P2: Whether it is called a self or a stream of causes, it must go on after the brain has died. (P2.1, P2.2)\
     P2.1: A flame lit from a flame needs the first to touch the new wick, and no contact has been found by which anything goes from a dying brain to a new body.\
     P2.2: Rebirth requires that a being's memories, character, or the fruits of its deeds go on after its brain has died, to a new body. (64.10, P1)\
 P3: That the mind depends on the brain is evidence that the mind does not survive death. (5.5)\
@@ -2347,7 +2346,7 @@ C: Therefore, the Jain scriptures we have cannot tell us which of their teaching
 
 ### 81.3 The Jain scriptures state two propositions about whether Mahavira married, one requiring the negation of the other
 P1: The Svetambara scriptures state that Mahavira married: "His wife Yasodâ belonged to the Kaundinya gotra." (Acaranga Sutra 2.15; Kalpa Sutra 109)\
-P2: The Digambara scriptures state that Mahavira did not marry. (P2.1)\
+P2: The Digambara scriptures state that Mahavira did not marry. (P2.1, P2.2)\
     P2.1: The Digambara scriptures state that Mahavira refused to marry, and never married. (Gunabhadra, Uttarapurana; Dundas 2002)\
         P2.1.1: Svetambara and Digambara Jains each hold their own scriptures and not the other's, so the two accounts are the traditions of the two branches of Jainism about the same man. (Jainpedia, "Yaśodā")\
     P2.2: That each is true in some respect, as the Jain teaching of many-sidedness holds, is unlikely. (P2.2.1; 7.2)\
@@ -2656,7 +2655,7 @@ C: Therefore, that Sikhism is true is unlikely. (P1, P2, P3)
 
 ### 92.2 A reading of the Guru Granth Sahib without rebirth does not hold what Sikhism, as the Guru Granth Sahib states it, requires
 P1: A reading of the Guru Granth Sahib without rebirth holds that beings are not reborn, and that its words about past births are figures for this life.\
-P2: That Sikhism is true requires that beings are reborn. (P2.2)\
+P2: That Sikhism is true requires that beings are reborn. (P2.1, P2.2)\
     P2.1: The Guru Granth Sahib states it in so many words: "In so many incarnations, you were rocks and mountains." (Guru Granth Sahib, Ang 176)\
     P2.2: That Sikhism is true requires that beings are reborn, and that what the Guru Granth Sahib states is true. (88.1)\
 C: Therefore, a reading of the Guru Granth Sahib without rebirth does not hold what Sikhism, as the Guru Granth Sahib states it, requires. (P1, P2)
@@ -2709,7 +2708,7 @@ C: Therefore, that Daoism, as its religious schools hold it, is true requires th
 
 ### 94.2 The Daodejing states two propositions about speaking of the Dao, one requiring the negation of the other
 P1: The Daodejing states that one who speaks about the Dao does not know it: "He who knows (the Tao) does not (care to) speak (about it); he who is (ever ready to) speak about it does not know it." (Daodejing 56, Legge 1891)\
-P2: The Daodejing states that someone who speaks about the Dao knows it. (P2.1)\
+P2: The Daodejing states that someone who speaks about the Dao knows it. (P2.1, P2.2, P2.3, P2.4)\
     P2.1: The Daodejing states that its author speaks about the Dao from knowing it: "There is an originating and all-comprehending (principle) in my words," and "It is because they do not know these, that men do not know me." (Daodejing 70, Legge 1891)\
         P2.1.1: It speaks of the Dao at length, as "There was something undefined and complete, coming into existence before Heaven and Earth." (Daodejing 25)\
         P2.1.2: The Shiji states that Laozi wrote more than 5,000 words on the meaning of the Dao and its virtue. (Shiji 63)\
@@ -3222,7 +3221,7 @@ P2: Several are argued for from prophecy, and a prophecy matching an event is ev
 P3: Several are argued for from the careful keeping of its text, and a text's surviving is not evidence that what it states is true. (2.20; 47.4; 70.4)\
 P4: Several are argued for from science it is said to have known before its time, and such claims are not evidence that a religion is true. (2.23; 47.2; 70.1; 70.8; 85.1; 95.2)\
 P5: Several are argued for from miracles or powers reported by its followers, and such testimony is not evidence that a religion is true. (2.9; 70.7; 111.1)\
-P6: The common arguments for each do not show that it is true, even together. (30.24; 47.18; 61.10; 70.13; 78.5; 85.3; 91.4; 95.3; 101.3; 108.3)\
+P6: The common arguments for each do not show that it is true, even together. (30.36; 47.18; 61.10; 70.13; 78.5; 85.3; 91.4; 95.3; 101.3; 108.3)\
 C: Therefore, the arguments for the religions examined are of the same kinds, and fail for the same reasons. (P1, P2, P3, P4, P5, P6)
 
 ### 111.4 We should not believe that any religion examined is true

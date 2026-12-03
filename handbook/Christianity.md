@@ -5,13 +5,16 @@
 The subject of this book is whether Christianity is true.
 Part I covers how we know what is true, the common arguments for any religion, and why people believe.
 Part II covers the arguments for God, the arguments against God, and the arguments against God that do not succeed.
-Part III covers Christianity: the Bible on its own terms, where it states propositions that cannot all be true; the Bible against the evidence, from creation to prophecy; the resurrection; the arguments Christians give for their faith; the arguments against Christianity that do not succeed; and the conservative and liberal readings of the Bible.
+Part III covers Christianity: the Bible on its own terms, where it states propositions that cannot all be true; the Bible against the evidence, from creation to prophecy; what Christianity requires, from the resurrection to the Trinity; the arguments Christians give for their faith; the arguments against Christianity that do not succeed; and the conservative and liberal readings of the Bible.
 An argument shows that its conclusion is true only if it is valid and its premises are true.
 Each argument for Christianity here is invalid or rests on a premise that has not been shown to be true.
 The conclusion is that we should not believe that Christianity is true, and that this would change if the evidence changed.
+The conclusion rests on more than one ground, and each is enough by itself.
 The last chapter is on objections to the method.
 The book is one argument: each section draws one conclusion from premises that are self-evident, supported by evidence, or shown in another section.
 In each section, P1, P2, and so on are premises, the lines beneath a premise support it, C is the conclusion, and the parentheses give what each line rests on.
+Where the parentheses say "any one of," each of the sections or lines named is enough by itself.
+A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16)
 
 # Part I: Foundations
 
@@ -360,6 +363,7 @@ P1: A miracle is an event that goes against how events usually go.\
 P2: A miracle claim is a proposition about the world that a miracle happened.\
 P3: The more evidence supports how events usually go, the more evidence supports the negation of a miracle claim.\
     P3.1: That the dead stay dead has held in every death that has been recorded and checked.\
+        P3.1.1: About 117 billion people are estimated to have been born, of whom about 8 billion were alive in 2022. (Kaneda and Haub 2022)\
     P3.2: The reply that God can do what he wills, so that a miracle is not unlikely if God exists, needs that God exists and that he willed this event, which is what the miracle claim was offered to show.\
 P4: A proposition is more unlikely the more evidence supports its negation. (1.15, P2)\
 P5: The more unlikely a proposition about the world is, the more evidence for it we need before we should believe it. (1.15)\
@@ -908,6 +912,7 @@ P4: Living things show marks of descent.\
     P4.2: Descent from a common ancestor in which the gene broke explains the same breaks in each.\
     P4.3: That a designer put the same broken gene in each is unlikely. (P4.3.1)\
         P4.3.1: Guinea pigs, which also cannot make vitamin C, carry the gene broken by other mutations, so that the breaks are shared where descent is shared and differ where it is not, as descent predicts. (P4.2; Nishikimi, Kawai, and Yagi 1992)\
+    P4.4: That living things are built in ways that descent explains and no engineer would choose is evidence that an all-wise designer did not make each kind as it is. (5.11)\
 P5: That living things had a designer is not that God exists.\
 P6: That a part of a living thing looks like a religion's sign is not evidence of a designer.\
     P6.1: The protein laminin, offered as shaped like a cross, is seen under the electron microscope as a cross-shaped molecule. (Engel et al. 1981)\
@@ -1148,7 +1153,7 @@ P1: Pascal's wager is that believing in God gains infinitely if God exists and l
 P2: The wager does not conclude that God exists.\
 P3: That the wager can be made is no more likely if God exists than if God does not.\
 P4: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
-C1: So the wager is not evidence that God exists. (P3, P4)\
+C1: So the wager is not evidence that God exists. (P1, P3, P4)\
 P5: We should not believe a proposition about the world unless the evidence for it is stronger than the evidence for its negation. (1.14)\
 C2: So the wager does not show that we should believe that God exists. (C1, P5)\
 P6: Religions that contradict each other warn alike against not believing them. (2.16, P1)\
@@ -1497,12 +1502,15 @@ P4: No purpose has been found for that suffering.\
     P4.1: That suffering comes from human free choices does not apply to suffering before humans existed.\
     P4.2: That suffering builds character does not apply to animals that suffered and died before humans existed.\
     P4.3: That suffering came from the fall of man does not apply to suffering before man existed.\
+    P4.4: If the Bible is true, the free will defense does not explain why there is evil. (7.12)\
+    P4.5: The contrast theodicy does not explain the suffering in the world. (5.8)\
+    P4.6: The soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die. (5.10)\
 P5: Suffering for which no purpose can be found is less likely if such a God exists than if none does.\
     P5.1: If no such God exists, nothing gives suffering a purpose.\
     P5.2: If such a God exists, every suffering serves a purpose, so we would find none only if every purpose were hidden from us. (C1)\
     P5.3: That every purpose would be hidden from us is not certain if such a God exists: those who believe in him offer purposes for suffering that can be found, in free choice, in growth, and in the fall. (P4.1, P4.2, P4.3)\
     P5.4: Evidence that fits a proposition only if a further proposition is true is no more likely, if the proposition is true, than the further proposition is. (1.29)\
-    P5.5: That God's purposes are hidden from us would fit any suffering whatever, so nothing would be different if it were false.\
+    P5.5: That God's purposes are hidden from us, so that we should not expect to see them, would fit any suffering whatever, so nothing would be different if it were false. (Wykstra 1984)\
     P5.6: We should not believe an unfalsifiable proposition. (1.22)\
 P6: Something is evidence for a proposition's negation when it is less likely if the proposition is true than if it is false. (1.27, P3)\
 C: Therefore, suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists. (C1, P3, P4, P5, P6)
@@ -1511,6 +1519,7 @@ C: Therefore, suffering for which no purpose can be found is evidence that no Go
 P1: A God who wants all people to believe in him, and is all-powerful, could give evidence of himself as strong as checked evidence.\
 P2: Some who seek God and are open to believing do not believe. (Schellenberg 1993)\
     P2.1: Some who believed in God, and wanted to go on believing, stopped believing after seeking evidence for him.\
+        P2.1.1: A preacher of nineteen years tells of five years of reading before he stopped believing. (Barker 1992)\
 P3: That some who seek God and are open to believing do not believe is less likely if such a God exists than if none does.\
     P3.1: If such a God exists, he wants them to believe, and could give them evidence. (P1)\
     P3.2: If no such God exists, there is no evidence of him to find.\
@@ -1542,15 +1551,17 @@ C: Therefore, holding the religion of the place where one was raised is not evid
 P1: The common arguments for a religion are not evidence that it is true, even together. (2.30)\
 P2: The common philosophical arguments for God do not show that God exists, even together. (4.55)\
 P3: The evidence offered that God exists is given in these arguments.\
+    P3.1: That the arguments against God in chapter 6 do not succeed does not show that God exists. (6.9)\
 C1: So no evidence has been shown that such a God exists. (P1, P2, P3)\
 P4: Suffering for which no purpose can be found is evidence that no God who is all-good and all-powerful exists. (5.1)\
 P5: That some who seek God and are open to believing do not believe is evidence that no God who wants all people to believe in him exists. (5.2)\
 P6: That people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists. (P6.1)\
     P6.1: Holding the religion of the place where one was raised is not evidence that it is true, and that people mostly hold the religion of the place where they were raised is evidence that no God who wants all people to believe in him exists. (5.3)\
 P7: Evidence that no God who is all-good and all-powerful exists is evidence that no God who is all-good, all-powerful, and more exists.\
-C2: So the evidence for the negation of that such a God exists is stronger than the evidence shown for it. (C1, P4, P5, P6, P7)\
-P8: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)\
-C: Therefore, that a God who is all-good, all-powerful, and wants all people to believe in him exists is unlikely. (C2, P8)
+P8: The arguments for a good God show an evil God as well, and the reasons against an evil God weigh alike against a good God. (5.9)\
+C2: So the evidence for the negation of that such a God exists is stronger than the evidence shown for it. (C1, P4, P5, P6, P7, P8)\
+P9: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)\
+C: Therefore, that a God who is all-good, all-powerful, and wants all people to believe in him exists is unlikely. (C2, P9)
 
 ### 5.5 That the mind depends on the brain is evidence that the mind does not survive death
 P1: The mind depends on the brain in all we have observed.\
@@ -1614,8 +1625,8 @@ P5: No human existed to see the suffering of animals before humans existed, so n
 P6: The Westminster Confession states that infants who die can be saved: "Elect infants, dying in infancy, are regenerated and saved by Christ." (Westminster Confession 10.3)\
     P6.1: An infant who dies in infancy has not grown into goodness by its own struggle.\
     P6.2: So, if what the Confession states is true, goodness fit for heaven does not need growth by struggle. (P6, P6.1)\
-C1: So the soul-making theodicy does not explain the suffering of animals before humans existed. (P1, P2.1, P3, P5)\
-C2: So it has not been shown that the soul-making theodicy explains the suffering of infants who die. (P1, P2.3, P3, P4, P6)\
+C1: So the soul-making theodicy does not explain the suffering of animals before humans existed. (P1, P2, P3, P5)\
+C2: So it has not been shown that the soul-making theodicy explains the suffering of infants who die. (P1, P2, P3, P4, P6)\
 C: Therefore, the soul-making theodicy does not explain the suffering of animals before humans existed, and has not been shown to explain the suffering of infants who die. (C1, C2)
 
 ### 5.11 That living things are built in ways that descent explains and no engineer would choose is evidence that an all-wise designer did not make each kind as it is
@@ -1623,8 +1634,7 @@ P1: Living things have parts laid out in ways that no engineer making each kind 
     P1.1: In mammals, the nerve to the voice box runs down from the brain into the chest, loops around the great vessels by the heart, and runs back up the neck, so that in the largest giraffes its path approaches 5 meters, though the voice box is near the brain. (Wedel 2012)\
     P1.2: The same path is shared by all living four-limbed animals. (Wedel 2012)\
     P1.3: In the eyes of animals with backbones, the nerve fibers run in front of the light-sensing cells and leave through a hole in the retina, which makes a blind spot; in the eyes of octopuses and squid, which evolved apart, the fibers run behind, and there is no blind spot. (Lamb, Collin, and Pugh 2007)\
-    P1.4: Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C. (P1.4.1)\
-        P1.4.1: Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C, in the same place, with shared disabling mutations. (4.5, P4.1)\
+    P1.4: Humans, chimpanzees, orangutans, and macaques carry the same broken gene for making vitamin C, in the same place, with shared disabling mutations. (4.5, P4.1)\
 P2: These are more likely if living things came by descent with change than if an all-wise designer made each kind as it is.\
     P2.1: Descent from a common ancestor in which the nerve already passed behind these vessels explains the same path in each, lengthened as necks grew longer.\
     P2.2: That an all-wise designer had reasons for them that we do not know is unlikely. (P2.2.1)\
@@ -1671,9 +1681,9 @@ P1: An argument shows us that its conclusion is true only if it is valid and its
 P2: The argument is that if everything needs a maker, then God needs one too, so that God cannot be the first cause, and so that no God made the world. (Hawking and Mlodinow 2010)\
 P3: That everything needs a maker has not been shown.\
     P3.1: That everything that exists has an explanation has not been shown. (4.3, P3)\
-P4: The cosmological argument's premise is that whatever begins to exist has a cause, which applies to God only if God began to exist, and that God, if God exists, began to exist has not been shown. (P4.2)\
-    P4.1: The question does show that, if every existing thing needed a maker, God would need one alike.\
-    P4.2: The cosmological argument is that whatever begins to exist has a cause, that the universe began to exist, and so that the universe has a cause. (4.2, P2)\
+    P3.2: The question shows only that, if every existing thing needed a maker, God would need one alike.\
+P4: The cosmological argument's premise is that whatever begins to exist has a cause, which applies to God only if God began to exist, and that God, if God exists, began to exist has not been shown. (P4.1)\
+    P4.1: The cosmological argument is that whatever begins to exist has a cause, that the universe began to exist, and so that the universe has a cause. (4.2, P2)\
 C: Therefore, asking what made God does not show that no God exists. (P1, P2, P3, P4)
 
 ### 6.3 The transcendental argument for the nonexistence of God does not show that no God exists
@@ -1732,10 +1742,17 @@ P3: That a religion came to be held untrue is evidence that it is untrue has not
 P4: What weighs against a religion of today is the evidence against what it states, not that other religions came to be held untrue. (1.6; 2.1)\
 C: Therefore, that most religions of the past came to be held false does not show that the religions of today are false. (P1, P2, P3, P4)
 
+### 6.9 That the arguments against God in chapter 6 do not succeed does not show that God exists
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: An argument can fail for a true conclusion as for a false one.\
+C1: So that an argument fails does not show whether its conclusion is true or false. (P1, P2)\
+P3: The arguments against God in this chapter do not succeed. (6.1–6.8)\
+C: Therefore, that the arguments against God in chapter 6 do not succeed does not show that God exists. (C1, P3)
+
 # Part III: Christianity
 
 ## Christianity
-Quotations of the Bible are from the English Standard Version, with the Hebrew or Greek where the wording matters. "The Bible" is the Bible as we have it, in its manuscripts and the editions printed from them. (1.28)
+Quotations of the Bible are from the English Standard Version, with the Hebrew or Greek where the wording matters. "The Bible" is the Bible as we have it, in its manuscripts and the editions printed from them. (1.28) Words given as Jesus's are the words the Bible gives him.
 
 ### 7.1 That Christianity is true requires that the resurrection happened
 P1: Christianity requires that the resurrection happened. (1 Corinthians 15:14–17)\
@@ -1801,12 +1818,12 @@ P3: A text can tell us which books belong in it only by listing them.\
 C: Therefore, the Bible cannot tell us which books belong in it. (P1, P2, P3)
 
 ### 7.6 The Bible is not inerrant
-P1: A text is inerrant when it states no false proposition. (7.3, P1)\
+P1: A text is inerrant when it states no false proposition. (7.3, P1; 1.0, D1)\
 P2: The Bible states at least one false proposition. (7.7)\
 C: Therefore, the Bible is not inerrant. (P1, P2)
 
 ### 7.7 The Bible states at least one false proposition
-P1: The Bible states two propositions, one requiring the negation of the other. (any one of 7.7.1–7.7.114)\
+P1: The Bible states two propositions, one requiring the negation of the other. (any one of 7.7.1–7.7.115, 7.18, 7.19, 8.1, 8.2, 9.1, 9.2, 10.1, 10.2)\
 P2: A proposition and its negation cannot both be true. (1.0, A2)\
 C1: So the Bible states two propositions that cannot both be true. (P1, P2)\
 P3: If two propositions cannot both be true, at least one of them is not true.\
@@ -3190,20 +3207,34 @@ P2: The Bible states that Scripture does not say, "He yearns jealously over the 
 P3: The second requires the negation of the first.\
 C: Therefore, the Bible states two propositions about the words "He yearns jealously over the spirit that he has made to dwell in us," one requiring the negation of the other. (P1, P2, P3)
 
+#### 7.7.115 The Bible states two propositions about when God made the beasts of the field, one requiring the negation of the other
+P1: The Bible states that God made the wild beasts before he made man: God "made the beasts of the earth according to their kinds," and then said, "Let us make man." (Genesis 1:25–26)\
+    P1.1: Both are on "the sixth day," the beasts first. (Genesis 1:24–31)\
+P2: The Bible states that God did not make the wild beasts before he made man. (P2.1, P2.2)\
+    P2.1: The Bible states that God formed every beast of the field after he formed man: God "formed the man," and then, after "I will make him a helper," formed "every beast of the field and every bird of the heavens and brought them to the man." (Genesis 2:7, 2:18–19)\
+        P2.1.1: The beasts are formed in the same act as the birds, done to find the man a helper. (7.7.1, P2.1.1–P2.1.3)\
+    P2.2: To form a beast is to make it, and a beast is made once.\
+        P2.2.1: "Every beast of the field" is the wild beasts, as in "the beasts of the field, the birds of the heavens, and the creeping things of the ground," and Genesis 1 makes the wild beasts, "the beasts of the earth," before man. (Hosea 2:18; Genesis 1:25)\
+        P2.2.2: That "the beasts of the field" are only those of the garden is unlikely. (P2.2.2.1; 7.2)\
+            P2.2.2.1: The man names "every beast of the field," and the serpent is "more crafty than any other beast of the field that the LORD God had made," with no limit to the garden. (Genesis 2:20, 3:1)\
+P3: The second requires the negation of the first.\
+C: Therefore, the Bible states two propositions about when God made the beasts of the field, one requiring the negation of the other. (P1, P2, P3)
+
 ### 7.8 The Bible is not infallible
-P1: A text is infallible when it states no false proposition about faith or practice.\
+P1: A text is infallible when it states no false proposition about faith or practice. (1.0, D1)\
 P2: The Bible states at least one false proposition about faith or practice. (7.9)\
 C: Therefore, the Bible is not infallible. (P1, P2)
 
 ### 7.9 The Bible states at least one false proposition about faith or practice
-P1: The Bible states two propositions about what God does, one requiring the negation of the other. (any one of 7.9.1–7.9.11)\
-P2: A proposition and its negation cannot both be true. (1.0, A2)\
-C1: So the Bible states two propositions about what God does that cannot both be true. (P1, P2)\
-P3: If two propositions cannot both be true, at least one of them is not true.\
-P4: A proposition is false when it is not true. (1.0, D2)\
-C2: So the Bible states at least one false proposition about what God does. (C1, P3, P4)\
-P5: A proposition about what God does is a proposition about faith or practice.\
-C: Therefore, the Bible states at least one false proposition about faith or practice. (C2, P5)
+P1: The Bible states two propositions about what God does, one requiring the negation of the other. (any one of 7.9.1–7.9.11, 10.2)\
+P2: The Bible states two propositions about the law or about forgiveness, one requiring the negation of the other. (any one of 8.1, 8.2, 10.1)\
+P3: Propositions about what God does, about the law, and about forgiveness are propositions about faith or practice.\
+C1: So the Bible states two propositions about faith or practice, one requiring the negation of the other. (P3; any one of P1, P2)\
+P4: A proposition and its negation cannot both be true. (1.0, A2)\
+C2: So the Bible states two propositions about faith or practice that cannot both be true. (C1, P4)\
+P5: If two propositions cannot both be true, at least one of them is not true.\
+P6: A proposition is false when it is not true. (1.0, D2)\
+C: Therefore, the Bible states at least one false proposition about faith or practice. (C2, P5, P6)
 
 #### 7.9.1 The Bible states two propositions about what God does, on whether he regrets, one requiring the negation of the other
 P1: The Bible states that God never regrets. (P1.1, P1.2, P1.3)\
@@ -3355,7 +3386,7 @@ C: Therefore, the Bible states two propositions about what God does, on whether 
 
 ### 7.10 The Bible states two propositions about God's ways, one requiring the negation of the other
 P1: The Bible states that God's ways are just: "all his ways are justice." (Deuteronomy 32:4)\
-P2: The Bible states at least one command, law, or act of God that is unjust by its own standard. (any one of P2.1, P2.2, P2.3, P2.4, P2.5, P2.6)\
+P2: The Bible states at least one command, law, or act of God that is unjust by its own standard. (any one of P2.1, P2.2, P2.3, P2.4, P2.5, P2.6, P2.7, P2.8)\
     P2.1: The Bible states that God commanded the killing of children for what others had done. (P2.1.1, P2.1.2, P2.1.3)\
         P2.1.1: The Bible states that God commanded Saul to kill "child and infant" of Amalek. (1 Samuel 15:3)\
         P2.1.2: The Bible states that the reason was "what Amalek did to Israel in opposing them on the way when they came up out of Egypt." (1 Samuel 15:2)\
@@ -3372,7 +3403,7 @@ P2: The Bible states at least one command, law, or act of God that is unjust by 
             P2.2.3.2: To be held as property forever, when the native may not be, is not to be treated as the native.\
             P2.2.3.3: "The slave is his money" is to the slave being property. (Exodus 21:21)\
             P2.2.3.4: That this slavery was mild does not make the two agree: a sojourner held as property forever is not treated as the native, however mildly he is held, and the law lets a master go unavenged who beats his slave, "if the slave survives a day or two." (Exodus 21:20–21; 7.2)\
-    P2.3: The Bible states that God punishes without end what it states should be punished in proportion. (P2.3.1, P2.3.2, P2.3.3)\
+    P2.3: The Bible states that God punishes without end what it states should be punished in proportion. (P2.3.1, P2.3.2, P2.3.3, P2.3.4)\
         P2.3.1: The Bible states that the condemned "will go away into eternal punishment," and that "the smoke of their torment goes up forever and ever." (Matthew 25:46; Revelation 14:11)\
             P2.3.1.1: "Forever and ever" is to without end.\
         P2.3.2: The Bible states that each is repaid "for what he has done in the body." (2 Corinthians 5:10)\
@@ -3384,6 +3415,7 @@ P2: The Bible states at least one command, law, or act of God that is unjust by 
                 P2.3.3.3.1: The Bible sets what is deserved by what was done and known, not by whom it was done against: the one who "did not know, and did what deserved a beating, will receive a light beating." (Luke 12:47–48)\
             P2.3.3.4: That "eternal punishment" means being destroyed, not tormented without end, is unlikely. (P2.3.3.4.1; 7.2)\
                 P2.3.3.4.1: The Bible states of the condemned that "the smoke of their torment goes up forever and ever, and they have no rest, day or night," and only one who is not destroyed has no rest. (Revelation 14:11)\
+        P2.3.4: That the condemned keep themselves there, so that "the doors of hell are locked on the inside," does not make the two agree: the Bible states that they are sent and thrown there, "Depart from me, you cursed, into the eternal fire," and "he was thrown into the lake of fire." (Lewis 1940; Matthew 25:41; Revelation 20:15; 7.2)\
     P2.4: The Bible states that God justifies the wicked. (P2.4.1, P2.4.2, P2.4.3)\
         P2.4.1: The Bible states that God justifies the ungodly: "him who justifies the ungodly." (Romans 4:5)\
             P2.4.1.1: "The ungodly" are the wicked.\
@@ -3407,6 +3439,19 @@ P2: The Bible states at least one command, law, or act of God that is unjust by 
             P2.6.3.1: The captive in the dungeon did not refuse to let Israel go.\
         P2.6.4: The Bible states that putting children to death for what others did is unjust, and states it of God's own judgment: "nor shall children be put to death because of their fathers," and "The son shall not suffer for the iniquity of the father." (Deuteronomy 24:16; Ezekiel 18:20)\
             P2.6.4.1: That Pharaoh first hardened his own heart does not make the two agree: the firstborn of the captive did not harden Pharaoh's heart, whoever hardened it. (Exodus 8:15, 12:29; 7.2)\
+    P2.7: The Bible states that God put seventy thousand people to death for a census that he moved David to take. (P2.7.1, P2.7.2, P2.7.3)\
+        P2.7.1: The Bible states that God moved David to take it: "the anger of the LORD was kindled against Israel, and he incited David against them, saying, 'Go, number Israel and Judah.'" (2 Samuel 24:1)\
+        P2.7.2: The Bible states that God then put seventy thousand to death for it: "So the LORD sent a pestilence on Israel," and "there died of the people from Dan to Beersheba 70,000 men." (2 Samuel 24:15)\
+            P2.7.2.1: The Bible states that David asked what they had done: "I have sinned, and I have done wickedly. But these sheep, what have they done?" (2 Samuel 24:17)\
+        P2.7.3: The Bible states that putting people to death for what others did is unjust: "Each one shall be put to death for his own sin." (Deuteronomy 24:16)\
+            P2.7.3.1: That the people died for sins of their own, for which God's anger was kindled, does not make the two agree: the Bible gives the census as the sin, "I have sinned greatly in what I have done," and leaves David's question unanswered. (2 Samuel 24:10, 24:17; 7.2)\
+    P2.8: The Bible states that, at a curse in the name of the LORD, forty-two small boys were torn by bears for jeering. (P2.8.1, P2.8.2)\
+        P2.8.1: The Bible states: "some small boys came out of the city and jeered at him, saying, 'Go up, you baldhead!'" and "he cursed them in the name of the LORD. And two she-bears came out of the woods and tore forty-two of the boys." (2 Kings 2:23–24)\
+            P2.8.1.1: A curse in the name of the LORD that is carried out is carried out by the LORD.\
+            P2.8.1.2: That the "small boys" were young men is unlikely. (P2.8.1.2.1; 7.2)\
+                P2.8.1.2.1: The Hebrew is ne'arim qetannim, "small boys," the words used of Hadad, who fled to Egypt "still a little child." (2 Kings 2:23; 1 Kings 11:17)\
+        P2.8.2: The Bible states that just punishment is "in proportion to his offense." (Deuteronomy 25:2)\
+            P2.8.2.1: Being torn by bears is not in proportion to jeering.\
 C1: So the Bible states that God commanded or did what it states is unjust. (P2)\
 C: Therefore, the Bible states two propositions about God's ways, one requiring the negation of the other. (P1, C1)
 
@@ -3531,8 +3576,7 @@ C: Therefore, the claim that God has middle knowledge does not show that God's f
 ### 7.16 The Bible states propositions about God's foreknowledge and people's choices that cannot all be true
 P1: The Bible states that Jesus said beforehand that Peter would deny him: "this very night, before the rooster crows, you will deny me three times." (Matthew 26:34)\
     P1.1: "You will deny me" is to Peter denying him, not to Peter perhaps denying him.\
-    P1.2: The Bible states that Jesus is God. (P1.2.1)\
-        P1.2.1: The Bible states that Jesus is God: "the Word was God," "the Word became flesh," and "My Lord and my God!" (7.11, P1)\
+    P1.2: The Bible states that Jesus is God: "the Word was God," "the Word became flesh," and "My Lord and my God!" (7.11, P1)\
     P1.3: The Bible states that God's words do not fail: "God is not man, that he should lie." (Numbers 23:19)\
 P2: Jesus's saying it is in the past, since it was said before the rooster crowed.\
     P2.1: That God knows from outside time does not put Jesus's saying it outside time.\
@@ -3568,8 +3612,9 @@ P3: The Bible states that not all people are saved: "the gate is wide and the wa
     P3.1: "Destruction" is to those not saved, who "go away into eternal punishment." (Matthew 25:46)\
 C1: So the Bible states that God does all he wants, that he wants all to be saved, and that not all are saved. (P1, P2, P3)\
 P4: If God does all he wants, and wants all to be saved, all are saved.\
-    P4.1: That God wants all to be saved, but wants something else more, such as free choice, is unlikely. (P4.1.1; 7.2)\
+    P4.1: That God wants all to be saved, but wants something else more, such as free choice, is unlikely. (P4.1.1, P4.1.2; 7.2)\
         P4.1.1: The Bible states that God's saving does not wait on human choice: "it depends not on human will or exertion, but on God, who has mercy." (Romans 9:16)\
+        P4.1.2: The Bible states that God chooses whom to harden: "So then he has mercy on whomever he wills, and he hardens whomever he wills." (Romans 9:18)\
 P5: A proposition and its negation cannot both be true. (1.0, A2)\
 C: Therefore, the Bible states propositions about God's will to save that cannot all be true. (C1, P4, P5)
 
@@ -3656,6 +3701,8 @@ P2: The Bible states that this would happen before that generation passed: "this
     P2.1: "This generation" is to the people then living, since Mark uses it of Jesus's hearers: "Why does this generation seek a sign?" (Mark 8:12)\
     P2.2: The Bible states that some of his hearers would see it: "some standing here who will not taste death until they see the kingdom of God after it has come with power." (Mark 9:1)\
     P2.3: The Bible states that Paul expected to be alive for it: "we who are alive, who are left." (1 Thessalonians 4:17)\
+    P2.8: The Bible states the same nearness in other words of Jesus: "you will not have gone through all the towns of Israel before the Son of Man comes." (Matthew 10:23)\
+    P2.9: The Bible states the same nearness in the letters: "the appointed time has grown very short," "the coming of the Lord is at hand," "the Judge is standing at the door," and "The end of all things is at hand." (1 Corinthians 7:29; James 5:8–9; 1 Peter 4:7)\
     P2.4: That "generation" here means "race" is unlikely. (P2.4.1; 7.2)\
         P2.4.1: Mark uses genea of the people then living, "O faithless generation, how long am I to be with you?", and in the same discourse Jesus tells those before him, "when you see these things taking place, you know that he is near." (Mark 9:19, 13:29)\
     P2.5: That the coming was the fall of Jerusalem in AD 70 is unlikely. (P2.5.1; 7.2)\
@@ -3669,6 +3716,15 @@ P4: The Son of Man has not come in clouds and gathered his elect from the four w
     P4.2: Christians who hold the Bible inerrant confess that he "will come again," and so hold that he has not yet come. (Nicene Creed)\
 P5: We should determine whether what the Bible states is true by evidence or reason. (7.23)\
 C: Therefore, the Bible states a false proposition about when the end would come. (P1, P2, P3, P4, P5)
+
+### 7.25 By the Bible's own test of a prophet, the words it gives Jesus about when the end would come are words that the LORD has not spoken
+P1: The Bible states a test of a prophet: "when a prophet speaks in the name of the LORD, if the word does not come to pass or come true, that is a word that the LORD has not spoken." (Deuteronomy 18:22)\
+P2: The Bible gives Jesus words about when the end would come, spoken as from God: "this generation will not pass away until all these things take place." (Mark 13:30)\
+    P2.1: The Bible states that Jesus spoke as the Father gave him to speak: "the Father who sent me has himself given me a commandment—what to say and what to speak." (John 12:49)\
+    P2.2: Jesus sets these words above heaven and earth: "Heaven and earth will pass away, but my words will not pass away." (Mark 13:31)\
+P3: The words did not come to pass. (P3.1)\
+    P3.1: The Bible states a false proposition about when the end would come. (7.24)\
+C: Therefore, by the Bible's own test of a prophet, the words it gives Jesus about when the end would come are words that the LORD has not spoken. (P1, P2, P3)
 
 ## Jesus and the Law
 
@@ -3744,6 +3800,37 @@ P2: The Bible states, in Paul's words, that at his meeting with the leaders at J
 P3: The second requires the negation of the first.\
 P4: A proposition and its negation cannot both be true. (1.0, A2)\
 C: Therefore, the Bible states two propositions about what the leaders at Jerusalem laid on the Gentiles, one requiring the negation of the other. (P1, P2, P3, P4)
+
+## Sin and forgiveness
+
+### 10.1 The Bible states two propositions about whether sins are forgiven without the shedding of blood, one requiring the negation of the other
+P1: The Bible states that sins are not forgiven without the shedding of blood: "without the shedding of blood there is no forgiveness of sins." (Hebrews 9:22)\
+    P1.1: That "almost" limits it is unlikely. (P1.1.1; 7.2)\
+        P1.1.1: "Almost" is said of what is purified, in the clause before, and the clause on forgiveness has no "almost": "under the law almost everything is purified with blood, and without the shedding of blood there is no forgiveness of sins." (Hebrews 9:22)\
+P2: The Bible states that sins are forgiven without the shedding of blood. (P2.1, P2.2, P2.3, P2.4)\
+    P2.1: The Bible states that one who could not afford two birds brought "a tenth of an ephah of fine flour for a sin offering," and that "he shall be forgiven." (Leviticus 5:11–13)\
+        P2.1.1: Flour sheds no blood.\
+    P2.2: The Bible states that David's sin was put away with no offering: "The LORD also has put away your sin; you shall not die." (2 Samuel 12:13)\
+    P2.3: The Bible states that Isaiah's sin was atoned for by a coal touched to his lips: "your guilt is taken away, and your sin atoned for." (Isaiah 6:7)\
+    P2.4: That these were forgiven by the blood of Christ to come does not make the two agree: Hebrews states it of the law's own offerings, "under the law," and Leviticus gives the flour itself as the sin offering by which "he shall be forgiven." (Hebrews 9:22; Leviticus 5:11–13; 7.2)\
+P3: The second requires the negation of the first.\
+C: Therefore, the Bible states two propositions about whether sins are forgiven without the shedding of blood, one requiring the negation of the other. (P1, P2, P3)
+
+### 10.2 The Bible states two propositions about what God does, on whether he punishes the righteous for the sins of the wicked, one requiring the negation of the other
+P1: The Bible states that God never punishes the righteous for the sins of the wicked. (P1.1, P1.2, P1.3, P1.4)\
+    P1.1: When a text states something of God as what God is, or because of what God is, it states it as true of God at all times. (7.9.1, P1.1)\
+    P1.2: The Bible states that God does not put the righteous to death with the wicked, because he is "the Judge of all the earth": "Far be it from you to do such a thing, to put the righteous to death with the wicked, so that the righteous fare as the wicked!" and "Shall not the Judge of all the earth do what is just?" (Genesis 18:25)\
+        P1.2.1: God grants it: "For the sake of ten I will not destroy it." (Genesis 18:32)\
+    P1.3: "The Judge of all the earth" is about what God is.\
+    P1.4: The Bible states God's own rule of judgment: "The righteousness of the righteous shall be upon himself, and the wickedness of the wicked shall be upon himself." (Ezekiel 18:20)\
+P2: The Bible states that God punished the righteous for the sins of the wicked. (P2.1, P2.2, P2.3, P2.4)\
+    P2.1: The Bible states that God laid the sins of others on one who did not sin: "the LORD has laid on him the iniquity of us all," and "For our sake he made him to be sin who knew no sin." (Isaiah 53:6; 2 Corinthians 5:21)\
+    P2.2: The Bible states that he suffered for it as the righteous for the wicked: "Christ also suffered once for sins, the righteous for the unrighteous," and "He himself bore our sins in his body on the tree." (1 Peter 3:18, 2:24)\
+    P2.3: The Bible states that it was God's doing: "it was the will of the LORD to crush him." (Isaiah 53:10)\
+    P2.4: That he went willingly does not make the two agree: Ezekiel's rule is whose wickedness is upon whom, "the wickedness of the wicked shall be upon himself," not whether the righteous one consents. (John 10:18; Ezekiel 18:20; 7.2)\
+P3: The second requires the negation of the first.\
+P4: Both are propositions about what God does.\
+C: Therefore, the Bible states two propositions about what God does, on whether he punishes the righteous for the sins of the wicked, one requiring the negation of the other. (P1, P2, P3, P4)
 
 ## The Bible and the evidence
 
@@ -3826,7 +3913,8 @@ P18: The Bible states: "When Terah had lived 70 years, he fathered Abram, Nahor,
 P19: The Bible states: "The days of Terah were 205 years." (Genesis 11:32)\
 P20: A man fathers his sons before he dies.\
 C3: So the flood came at least 292 and at most 427 years before Abram was born: 2 + 35 + 30 + 34 + 30 + 32 + 30 + 29 = 222, 222 + 70 = 292, and 222 + 205 = 427. (P9, P10, P11, P12, P13, P14, P15, P16, P17, P18, P19, P20)\
-C: Therefore, by the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 + 427 = 2593, and 1951 + 292 = 2243. (C1, C2, C3)
+P21: 2166 + 427 = 2593, and 1951 + 292 = 2243.\
+C: Therefore, by the dates of the Bible, the flood came between about 2593 and 2243 BC. (C1, C2, C3, P21)
 
 ## Creation
 
@@ -3854,7 +3942,68 @@ P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.
     P3.2: The evidence for its negation is checked evidence: the meteorites and the oldest rocks have been dated again by other laboratories, by more than one method.\
 C: Therefore, the Bible states that God made the earth before the sun, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
 
-#### 13.1.2 The Bible states that the earth is less than a week older than man, and the evidence for its negation is stronger than the evidence for it
+#### 13.1.2 The Bible states that God made plants before the sun, and the evidence for its negation is stronger than the evidence for it
+P1: The Bible states that God made plants before the sun: "plants yielding seed, and fruit trees" on "the third day," and "the greater light to rule the day" on "the fourth day." (Genesis 1:11–19)\
+    P1.1: "The greater light to rule the day" is the sun. (Genesis 1:16)\
+    P1.2: The account closes the third day's work, "there was evening and there was morning, the third day," before the work of the fourth day begins. (Genesis 1:13; 2.36)\
+    P1.3: That the sun was made earlier and only appeared on the fourth day is unlikely. (13.1.1, P1.5)\
+    P1.4: That the days overlapped is unlikely. (13.1.3, P1.3)\
+P2: Evidence independent of the Bible supports its negation: plants appeared billions of years after the sun. (P2.1, P2.2, P2.3; 1.27)\
+    P2.1: The oldest solids in meteorites, which formed in the disk around the young sun, are about 4.567 billion years old. (Connelly et al. 2012)\
+    P2.2: The oldest fossils of land plants, spores and fragments of the plants that made them, are about 475 million years old. (Wellman, Osterloff, and Mohiuddin 2003)\
+    P2.3: If it were true, the oldest plants would be older than the oldest solids that formed around the sun.\
+P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
+    P3.1: The evidence for it is the Bible stating it.\
+    P3.2: The evidence for its negation is checked evidence: the meteorites and the fossils have been dated again by others.\
+C: Therefore, the Bible states that God made plants before the sun, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
+
+#### 13.1.3 The Bible states that God made fruit trees before sea creatures, and the evidence for its negation is stronger than the evidence for it
+P1: The Bible states that God made fruit trees before sea creatures: "fruit trees bearing fruit" on "the third day," and "every living creature that moves, with which the waters swarm" on "the fifth day." (Genesis 1:11–13, 1:20–23)\
+    P1.1: "Fruit trees bearing fruit in which is their seed" is to fruit-bearing plants. (Genesis 1:11)\
+    P1.2: The account closes the third day's work, "there was evening and there was morning, the third day," before the work of the fourth and fifth days begins. (Genesis 1:13; 2.36)\
+    P1.3: That the days overlapped is unlikely. (P1.3.1; 7.2)\
+        P1.3.1: The account closes each day's work with "there was evening and there was morning" before the next begins, and counts the days first, second, and third, as things that follow in order are counted. (P1.2)\
+P2: Evidence independent of the Bible supports its negation: animals lived in the sea for hundreds of millions of years before the first fruit-bearing plants. (P2.1, P2.2, P2.3; 1.27)\
+    P2.1: Fossils of sea animals are found in rocks more than 500 million years old. (the Burgess Shale, about 508 million years old)\
+    P2.2: The oldest fossils of fruit-bearing plants are about 130 million years old. (Friis et al. 2011)\
+    P2.3: If it were true, fossils of fruit-bearing plants would not first appear hundreds of millions of years after fossils of sea animals.\
+P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
+    P3.1: The evidence for it is the Bible stating it.\
+    P3.2: The evidence for its negation is checked evidence: the fossils and the ages of the rocks have been examined again by others.\
+C: Therefore, the Bible states that God made fruit trees before sea creatures, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
+
+#### 13.1.4 The Bible states that God made every sea creature before land animals, and the evidence for its negation is stronger than the evidence for it
+P1: The Bible states that God made every sea creature before land animals: "the great sea creatures and every living creature that moves, with which the waters swarm" on "the fifth day," and land animals on "the sixth day." (Genesis 1:21–31)\
+    P1.1: "The great sea creatures and every living creature that moves, with which the waters swarm" includes whales and seals.\
+    P1.2: It is told as the making of every kind of them: God created them "according to their kinds." (Genesis 1:21; 2.36)\
+    P1.3: That "every" means only the sea creatures alive then is unlikely. (P1.3.1; 7.2)\
+        P1.3.1: The account has God create them "according to their kinds" and bless them to "fill the waters in the seas," and states that on the sixth day he finished his work and then rested from all of it. (Genesis 1:21–22, 2:1–2; P1.2)\
+P2: Evidence independent of the Bible supports its negation: whales and seals descend from land mammals. (P2.1, P2.2, P2.3; 1.27)\
+    P2.1: Fossils of early whales have legs and the ankle bones of land mammals. (Thewissen et al. 2007; Gingerich et al. 2001)\
+    P2.2: Fossils of an early relative of seals have legs and feet for walking on land. (Rybczynski et al. 2009)\
+    P2.3: If it were true, whales and seals would not descend from land mammals.\
+P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
+    P3.1: The evidence for it is the Bible stating it.\
+    P3.2: The evidence for its negation is checked evidence: the fossils have been examined again by others.\
+C: Therefore, the Bible states that God made every sea creature before land animals, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
+
+#### 13.1.5 The Bible states that God made birds before land animals, and the evidence for its negation is stronger than the evidence for it
+P1: The Bible states that God made birds before land animals: "every winged bird" on "the fifth day," and "creeping things and beasts of the earth" on "the sixth day." (Genesis 1:20–31)\
+    P1.1: "Creeping things and beasts of the earth" is to land animals, since "the earth" brings them forth. (Genesis 1:24)\
+    P1.2: The account closes the fifth day's work, "there was evening and there was morning, the fifth day," before the earth brings forth the land animals. (Genesis 1:23–24; 2.36)\
+    P1.3: That the days overlapped is unlikely. (P1.3.1; 7.2)\
+        P1.3.1: The account closes the fifth day's work before the earth brings forth the land animals, and numbers the days in order. (P1.2)\
+P2: Evidence independent of the Bible supports its negation: land animals lived for more than 200 million years before the first birds. (P2.1, P2.2, P2.3, P2.4; 1.27)\
+    P2.1: Fossils of land animals are found in rocks about 425 million years old. (Brookfield et al. 2020)\
+    P2.2: Fossils of four-legged animals are found in rocks about 365 million years old. (Clack 2012)\
+    P2.3: The oldest fossils of birds, such as Archaeopteryx, are about 150 million years old.\
+    P2.4: If it were true, fossils of birds would not first appear more than 200 million years after fossils of land animals.\
+P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
+    P3.1: The evidence for it is the Bible stating it.\
+    P3.2: The evidence for its negation is checked evidence: the fossils and the ages of the rocks have been examined again by others.\
+C: Therefore, the Bible states that God made birds before land animals, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
+
+#### 13.1.6 The Bible states that the earth is less than a week older than man, and the evidence for its negation is stronger than the evidence for it
 P1: The Bible states that the earth is less than a week older than man: "in six days the LORD made heaven and earth," and man on "the sixth day." (Exodus 20:11; Genesis 1:26–31)\
     P1.1: "In six days" is to six days like those of a week, since it is the reason to labor "six days" and rest on "the seventh day." (Exodus 20:9–11; 2.36)\
     P1.2: "In six days the LORD made heaven and earth" puts the making of the earth inside the six days, not before them. (Exodus 20:11)\
@@ -3876,53 +4025,23 @@ P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.
     P3.2: The evidence for its negation is checked evidence: several independent methods of dating agree, and each has been repeated by other laboratories.\
 C: Therefore, the Bible states that the earth is less than a week older than man, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
 
-#### 13.1.3 The Bible states that God made fruit trees before sea creatures, and the evidence for its negation is stronger than the evidence for it
-P1: The Bible states that God made fruit trees before sea creatures: "fruit trees bearing fruit" on "the third day," and "every living creature that moves, with which the waters swarm" on "the fifth day." (Genesis 1:11–13, 1:20–23)\
-    P1.1: "Fruit trees bearing fruit in which is their seed" is to fruit-bearing plants. (Genesis 1:11)\
-    P1.2: The account closes the third day's work, "there was evening and there was morning, the third day," before the work of the fourth and fifth days begins. (Genesis 1:13; 2.36)\
-    P1.3: That the days overlapped is unlikely. (P1.3.1; 7.2)\
-        P1.3.1: The account closes each day's work with "there was evening and there was morning" before the next begins, and counts the days first, second, and third, as things that follow in order are counted. (P1.2)\
-P2: Evidence independent of the Bible supports its negation: animals lived in the sea for hundreds of millions of years before the first fruit-bearing plants. (P2.1, P2.2, P2.3; 1.27)\
-    P2.1: Fossils of sea animals are found in rocks more than 500 million years old. (the Burgess Shale, about 508 million years old)\
-    P2.2: The oldest fossils of fruit-bearing plants are about 130 million years old. (Friis et al. 2011)\
-    P2.3: If it were true, fossils of fruit-bearing plants would not first appear hundreds of millions of years after fossils of sea animals.\
+#### 13.1.7 The Bible states that the first animals were given plants for their food, and the evidence for its negation is stronger than the evidence for it
+P1: The Bible states that the first animals were given plants for their food: "to every beast of the earth and to every bird of the heavens and to everything that creeps on the earth, everything that has the breath of life, I have given every green plant for food." (Genesis 1:30)\
+    P1.1: "For food" is the Hebrew le'okhlah, said of what is given to them. (Genesis 1:30)\
+    P1.2: The food given to man is named in the verse before, and the food given to the animals is named apart from it, as theirs. (Genesis 1:29–30)\
+    P1.3: The Bible tells a later change in what was given for food, as an event after the flood: "Every moving thing that lives shall be food for you. And as I gave you the green plants, I give you everything." (Genesis 9:3; 2.36)\
+    P1.4: That plants were given to them without meat being kept from them is unlikely. (P1.4.1; 7.2)\
+        P1.4.1: The same giving to man is marked as keeping meat from him, since meat is given to him after the flood as new, and the food of the animals is given in the same words. (P1.2, P1.3)\
+P2: Evidence independent of the Bible supports its negation: animals have eaten other animals since among the earliest animals with shells. (P2.1, P2.2, P2.3; 1.27)\
+    P2.1: Shells drilled by predators are found in rocks about 550 million years old, among the earliest shelled animals. (Bengtson and Yue 1992; Hua et al. 2003)\
+    P2.2: A fossil dropping of a meat-eating dinosaur holds pieces of the bones of the animal it ate. (Chin et al. 1998)\
+    P2.3: If it were true, the remains of the earliest animals would not show them eating other animals.\
 P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
     P3.1: The evidence for it is the Bible stating it.\
-    P3.2: The evidence for its negation is checked evidence: the fossils and the ages of the rocks have been examined again by others.\
-C: Therefore, the Bible states that God made fruit trees before sea creatures, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
+    P3.2: The evidence for its negation is checked evidence: drilled shells of that age have been found at more than one site. (Bengtson and Yue 1992; Hua et al. 2003)\
+C: Therefore, the Bible states that the first animals were given plants for their food, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
 
-#### 13.1.4 The Bible states that God made birds before land animals, and the evidence for its negation is stronger than the evidence for it
-P1: The Bible states that God made birds before land animals: "every winged bird" on "the fifth day," and "creeping things and beasts of the earth" on "the sixth day." (Genesis 1:20–31)\
-    P1.1: "Creeping things and beasts of the earth" is to land animals, since "the earth" brings them forth. (Genesis 1:24)\
-    P1.2: The account closes the fifth day's work, "there was evening and there was morning, the fifth day," before the earth brings forth the land animals. (Genesis 1:23–24; 2.36)\
-    P1.3: That the days overlapped is unlikely. (P1.3.1; 7.2)\
-        P1.3.1: The account closes the fifth day's work before the earth brings forth the land animals, and numbers the days in order. (P1.2)\
-P2: Evidence independent of the Bible supports its negation: land animals lived for more than 200 million years before the first birds. (P2.1, P2.2, P2.3, P2.4; 1.27)\
-    P2.1: Fossils of land animals are found in rocks about 425 million years old. (Brookfield et al. 2020)\
-    P2.2: Fossils of four-legged animals are found in rocks about 365 million years old. (Clack 2012)\
-    P2.3: The oldest fossils of birds, such as Archaeopteryx, are about 150 million years old.\
-    P2.4: If it were true, fossils of birds would not first appear more than 200 million years after fossils of land animals.\
-P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
-    P3.1: The evidence for it is the Bible stating it.\
-    P3.2: The evidence for its negation is checked evidence: the fossils and the ages of the rocks have been examined again by others.\
-C: Therefore, the Bible states that God made birds before land animals, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
-
-#### 13.1.5 The Bible states that God made every sea creature before land animals, and the evidence for its negation is stronger than the evidence for it
-P1: The Bible states that God made every sea creature before land animals: "the great sea creatures and every living creature that moves, with which the waters swarm" on "the fifth day," and land animals on "the sixth day." (Genesis 1:21–31)\
-    P1.1: "The great sea creatures and every living creature that moves, with which the waters swarm" includes whales and seals.\
-    P1.2: It is told as the making of every kind of them: God created them "according to their kinds." (Genesis 1:21; 2.36)\
-    P1.3: That "every" means only the sea creatures alive then is unlikely. (P1.3.1; 7.2)\
-        P1.3.1: The account has God create them "according to their kinds" and bless them to "fill the waters in the seas," and states that on the sixth day he finished his work and then rested from all of it. (Genesis 1:21–22, 2:1–2; P1.2)\
-P2: Evidence independent of the Bible supports its negation: whales and seals descend from land mammals. (P2.1, P2.2, P2.3; 1.27)\
-    P2.1: Fossils of early whales have legs and the ankle bones of land mammals. (Thewissen et al. 2007; Gingerich et al. 2001)\
-    P2.2: Fossils of an early relative of seals have legs and feet for walking on land. (Rybczynski et al. 2009)\
-    P2.3: If it were true, whales and seals would not descend from land mammals.\
-P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
-    P3.1: The evidence for it is the Bible stating it.\
-    P3.2: The evidence for its negation is checked evidence: the fossils have been examined again by others.\
-C: Therefore, the Bible states that God made every sea creature before land animals, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
-
-#### 13.1.6 The Bible states that the first man was formed from the ground, and the evidence for its negation is stronger than the evidence for it
+#### 13.1.8 The Bible states that the first man was formed from the ground, and the evidence for its negation is stronger than the evidence for it
 P1: The Bible states that the first man was formed from the ground: "formed the man of dust from the ground," "the first man Adam." (Genesis 2:7; 1 Corinthians 15:45)\
     P1.1: "Out of it you were taken" is to the man being taken out of the ground, not born. (Genesis 3:19)\
     P1.2: "The first man" is to a man before whom there was no man.\
@@ -3943,7 +4062,7 @@ P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.
     P3.2: The evidence for its negation is checked evidence: the genomes of humans and chimpanzees have been sequenced and compared again by other laboratories.\
 C: Therefore, the Bible states that the first man was formed from the ground, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
 
-#### 13.1.7 The Bible states that all people descend from one man and one woman, and the evidence for its negation is stronger than the evidence for it
+#### 13.1.9 The Bible states that all people descend from one man and one woman, and the evidence for its negation is stronger than the evidence for it
 P1: The Bible states that all people descend from one man and one woman: "he made from one man every nation of mankind," and Eve "was the mother of all living." (Acts 17:26; Genesis 3:20)\
     P1.1: "From one man every nation" is to every nation descending from one man. (Acts 17:26)\
     P1.2: "There was no man to work the ground" is to no people before Adam. (Genesis 2:5)\
@@ -3962,37 +4081,6 @@ P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.
     P3.1: The evidence for it is the Bible stating it.\
     P3.2: The evidence for its negation is checked evidence: the immune genes have been sequenced again by others, and other genome studies, by other methods, find no time when the ancestors numbered fewer than about a thousand. (Li and Durbin 2011)\
 C: Therefore, the Bible states that all people descend from one man and one woman, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
-
-#### 13.1.8 The Bible states that the first animals were given plants for their food, and the evidence for its negation is stronger than the evidence for it
-P1: The Bible states that the first animals were given plants for their food: "to every beast of the earth and to every bird of the heavens and to everything that creeps on the earth, everything that has the breath of life, I have given every green plant for food." (Genesis 1:30)\
-    P1.1: "For food" is the Hebrew le'okhlah, said of what is given to them. (Genesis 1:30)\
-    P1.2: The food given to man is named in the verse before, and the food given to the animals is named apart from it, as theirs. (Genesis 1:29–30)\
-    P1.3: The Bible tells a later change in what was given for food, as an event after the flood: "Every moving thing that lives shall be food for you. And as I gave you the green plants, I give you everything." (Genesis 9:3; 2.36)\
-    P1.4: That plants were given to them without meat being kept from them is unlikely. (P1.4.1; 7.2)\
-        P1.4.1: The same giving to man is marked as keeping meat from him, since meat is given to him after the flood as new, and the food of the animals is given in the same words. (P1.2, P1.3)\
-P2: Evidence independent of the Bible supports its negation: animals have eaten other animals since among the earliest animals with shells. (P2.1, P2.2, P2.3; 1.27)\
-    P2.1: Shells drilled by predators are found in rocks about 550 million years old, among the earliest shelled animals. (Bengtson and Yue 1992; Hua et al. 2003)\
-    P2.2: A fossil dropping of a meat-eating dinosaur holds pieces of the bones of the animal it ate. (Chin et al. 1998)\
-    P2.3: If it were true, the remains of the earliest animals would not show them eating other animals.\
-P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
-    P3.1: The evidence for it is the Bible stating it.\
-    P3.2: The evidence for its negation is checked evidence: drilled shells of that age have been found at more than one site. (Bengtson and Yue 1992; Hua et al. 2003)\
-C: Therefore, the Bible states that the first animals were given plants for their food, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
-
-#### 13.1.9 The Bible states that God made plants before the sun, and the evidence for its negation is stronger than the evidence for it
-P1: The Bible states that God made plants before the sun: "plants yielding seed, and fruit trees" on "the third day," and "the greater light to rule the day" on "the fourth day." (Genesis 1:11–19)\
-    P1.1: "The greater light to rule the day" is the sun. (Genesis 1:16)\
-    P1.2: The account closes the third day's work, "there was evening and there was morning, the third day," before the work of the fourth day begins. (Genesis 1:13; 2.36)\
-    P1.3: That the sun was made earlier and only appeared on the fourth day is unlikely. (13.1.1, P1.5)\
-    P1.4: That the days overlapped is unlikely. (13.1.3, P1.3)\
-P2: Evidence independent of the Bible supports its negation: plants appeared billions of years after the sun. (P2.1, P2.2, P2.3; 1.27)\
-    P2.1: The oldest solids in meteorites, which formed in the disk around the young sun, are about 4.567 billion years old. (Connelly et al. 2012)\
-    P2.2: The oldest fossils of land plants, spores and fragments of the plants that made them, are about 475 million years old. (Wellman, Osterloff, and Mohiuddin 2003)\
-    P2.3: If it were true, the oldest plants would be older than the oldest solids that formed around the sun.\
-P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
-    P3.1: The evidence for it is the Bible stating it.\
-    P3.2: The evidence for its negation is checked evidence: the meteorites and the fossils have been dated again by others.\
-C: Therefore, the Bible states that God made plants before the sun, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
 
 #### 13.1.10 The Bible states that the first man was made 1,656 years before the flood, and the evidence for its negation is stronger than the evidence for it
 P1: The Bible states that the first man was made 1,656 years before the flood: "When Adam had lived 130 years, he fathered a son in his own likeness," and "Noah was six hundred years old when the flood of waters came upon the earth." (Genesis 5:3, 7:6)\
@@ -4159,6 +4247,8 @@ P1: The Bible states that praying in faith heals the sick: "the prayer of faith 
     P1.4: That God does not answer prayers offered in a test is unlikely. (P1.4.1; 7.2)\
         P1.4.1: The promise states no such exception, the groups in the trial prayed for the sick, as the promise directs, and the Bible tells of tests that God answered, as when Gideon asked for the fleece to be wet and then dry. (Judges 6:36–40; Benson et al. 2006)\
     P1.5: That only the prayer of the sick one's own elders heals does not make the two agree: the promise "whatever you ask in prayer, you will receive, if you have faith" is to anyone who asks in faith, and the review of trials found no clear effect of prayer by any group. (P1.2; Roberts et al. 2009; 7.2)\
+    P1.6: The Bible states the promise in Jesus's words, to those who ask in his name: "If you ask me anything in my name, I will do it." (John 14:14)\
+        P1.6.1: That "in my name" limits it to what God already wills does not make the two agree: a promise kept only where what is asked was already willed adds nothing to what would happen unasked. (1 John 5:14; 7.2)\
 P2: Evidence independent of the Bible supports its negation: patients prayed for did not recover more often than patients not prayed for. (P2.1, P2.2, P2.3, P2.4, P2.5; 1.27)\
     P2.1: In a trial of 1,802 heart-surgery patients, three Christian groups prayed for "successful surgery with a quick, healthy recovery and no complications." (Benson et al. 2006)\
     P2.2: Complications came in 52% of the patients prayed for and 51% of those not prayed for. (Benson et al. 2006)\
@@ -4230,8 +4320,7 @@ C: Therefore, the Bible states that every land animal after the flood came from 
 P1: The Bible states that every person outside the ark died in the flood: "all mankind," and "Only Noah was left, and those who were with him in the ark." (Genesis 7:21, 7:23)\
     P1.1: "All mankind" is to every person, since "Only Noah was left."\
     P1.2: The Bible states it again with a count: "a few, that is, eight persons, were brought safely through water." (1 Peter 3:20; 2.36)\
-    P1.3: By the dates of the Bible, the flood came between about 2593 and 2243 BC. (P1.3.1)\
-        P1.3.1: By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 + 427 = 2593, and 1951 + 292 = 2243. (12.3)\
+    P1.3: By the dates of the Bible, the flood came between about 2593 and 2243 BC. (12.3)\
 P2: Evidence independent of the Bible supports its negation: the people of Egypt lived on without a break through those years. (P2.1, P2.2, P2.3; 1.27)\
     P2.1: Egypt's kings ruled, built, and wrote in an unbroken line from before 2650 BC to after 2200 BC. (Shaw 2000)\
     P2.2: Radiocarbon dates of plant remains from these reigns agree with the order and length of the reigns. (Bronk Ramsey et al. 2010)\
@@ -4248,8 +4337,7 @@ P1: The Bible states that every man after the flood descends from Noah, father t
     P1.1: "Noah and his sons, Shem and Ham and Japheth" are the only men in the ark, since the others are "Noah's wife and the three wives of his sons." (Genesis 7:13)\
     P1.2: It is given as the start of the table of nations, which ends: "from these the nations spread abroad on the earth after the flood." (Genesis 10:32; 2.36)\
     P1.3: The Bible states that Noah "was six hundred years old" at the flood. (Genesis 7:6)\
-    P1.4: By the dates of the Bible, the flood came between about 2593 and 2243 BC. (P1.4.1)\
-        P1.4.1: By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 + 427 = 2593, and 1951 + 292 = 2243. (12.3)\
+    P1.4: By the dates of the Bible, the flood came between about 2593 and 2243 BC. (12.3)\
     P1.5: So Noah was born about 3193 BC or later: 2593 + 600 = 3193.\
 P2: Evidence independent of the Bible supports its negation: the Y chromosomes of living men trace to one man who lived more than 120,000 years ago. (P2.1, P2.2, P2.3, P2.4, P2.5; 1.27)\
     P2.1: A son's Y chromosome is copied from his father's.\
@@ -4293,8 +4381,7 @@ P1: The Bible states that, after the flood, the whole earth had one language unt
     P1.1: "The whole earth" is to all people then living, since "from there the LORD dispersed them over the face of all the earth." (Genesis 11:9)\
     P1.2: It is given as the reason for a name: "Therefore its name was called Babel, because there the LORD confused the language of all the earth." (Genesis 11:9; 2.36)\
     P1.3: Babel came after the flood, since its people are of the nations that "spread abroad on the earth after the flood." (Genesis 10:32, 11:1–9)\
-    P1.4: By the dates of the Bible, the flood came between about 2593 and 2243 BC. (P1.4.1)\
-        P1.4.1: By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 + 427 = 2593, and 1951 + 292 = 2243. (12.3)\
+    P1.4: By the dates of the Bible, the flood came between about 2593 and 2243 BC. (12.3)\
 P2: Evidence independent of the Bible supports its negation: Egyptian and Sumerian were each spoken and written without a break through those years. (P2.1, P2.2, P2.3, P2.4; 1.27)\
     P2.1: Egyptian was written in Egypt in an unbroken tradition from before 2700 BC to after 2000 BC. (Allen 2013)\
     P2.2: Sumerian was written in Mesopotamia in an unbroken tradition from before 2700 BC to after 2000 BC. (Michalowski 2004)\
@@ -4311,8 +4398,7 @@ C: Therefore, the Bible states that, after the flood, the whole earth had one la
 P1: The Bible states that the people of all the earth came from Babel after the flood: "from there the LORD dispersed them over the face of all the earth." (Genesis 11:9)\
     P1.1: "All the earth" includes Australia.\
     P1.2: It is told as an event at a named place, with what the builders used: "they found a plain in the land of Shinar," and "they had brick for stone, and bitumen for mortar." (Genesis 11:2–3; 2.36)\
-    P1.3: By the dates of the Bible, the flood came between about 2593 and 2243 BC. (P1.3.1)\
-        P1.3.1: By the dates of the Bible, the flood came between about 2593 and 2243 BC: 2166 + 427 = 2593, and 1951 + 292 = 2243. (12.3)\
+    P1.3: By the dates of the Bible, the flood came between about 2593 and 2243 BC. (12.3)\
     P1.4: So the people of Australia came there after about 2593 BC, less than 4,700 years ago. (P1.1, P1.3)\
     P1.5: That "all the earth" means only the lands near Shinar, as "all the earth came to Egypt to Joseph to buy grain" means the lands near Egypt, is unlikely. (P1.5.1; 7.2)\
         P1.5.1: Those dispersed from Babel are the descendants of the eight who left the ark, of whom the Bible states, "from these the people of the whole earth were dispersed." (Genesis 41:57, 9:19, 10:32)\
@@ -4358,8 +4444,7 @@ C: Therefore, the Bible states that the Philistines lived in Gerar in Isaac's li
 P1: The Bible states that Abraham's household in Canaan had tame camels: "the servant took ten of his master's camels." (Genesis 24:10)\
     P1.1: "Ten of his master's camels" is to tame camels carrying goods, since the servant went "taking all sorts of choice gifts." (Genesis 24:10)\
     P1.2: Abraham's household was in Canaan: "the Canaanites, among whom I dwell." (Genesis 24:3)\
-    P1.3: By the dates of the Bible, Abraham died about 1776 BC or earlier. (P1.3.1)\
-        P1.3.1: By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier. (12.2)\
+    P1.3: By the dates of the Bible, Abraham died about 1776 BC or earlier, and Isaac about 1671 BC or earlier. (12.2)\
 P2: Evidence independent of the Bible supports its negation: tame camels came to the southern Levant about 930 BC. (P2.1, P2.2, P2.3, P2.4; 1.27)\
     P2.1: In the southern Levant, bones of tame camels are found only in layers from the last third of the 10th century BC or later. (Sapir-Hen and Ben-Yosef 2013)\
     P2.2: Bones of other tame animals are found in the earlier layers. (Sapir-Hen and Ben-Yosef 2013)\
@@ -4784,7 +4869,7 @@ C: Therefore, the Bible states that the herd ran from the country of the Gerasen
 
 ### 26.1 The Bible states at least one proposition about who wrote it that is unlikely
 P1: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)\
-P2: The Bible states at least one proposition about who wrote it for which the evidence for its negation is stronger than the evidence for it. (any one of 26.1.1–26.1.3)\
+P2: The Bible states at least one proposition about who wrote it for which the evidence for its negation is stronger than the evidence for it. (any one of 26.1.1–26.1.5)\
 C: Therefore, the Bible states at least one proposition about who wrote it that is unlikely. (P1, P2)
 
 #### 26.1.1 The Bible states that Daniel, in Babylon in the 6th century BC, wrote down the book's visions, and the evidence for its negation is stronger than the evidence for it
@@ -4836,6 +4921,38 @@ P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.
     P3.2: The evidence for its negation is checked evidence: the word counts have been made again by others.\
 C: Therefore, the Bible states that Paul wrote 1 and 2 Timothy and Titus, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
 
+#### 26.1.4 The Bible states, in Jesus's words, that Moses wrote the books of the law, and the evidence for its negation is stronger than the evidence for it
+P1: The Bible states, in Jesus's words, that Moses wrote the books of the law: "If you believed Moses, you would believe me; for he wrote of me," and "have you not read in the book of Moses?" (John 5:46; Mark 12:26)\
+    P1.1: "The book of Moses" is to the books of the law, since Jesus then quotes Exodus: "I am the God of Abraham." (Mark 12:26; Exodus 3:6)\
+    P1.2: The Bible states that "Moses wrote this law and gave it to the priests." (Deuteronomy 31:9)\
+    P1.3: That later hands added only a few lines does not make the two agree: Jesus names "the book of Moses" with no exception, and the sources run through the books, not only through a few lines. (P2.4; 7.2)\
+P2: Evidence independent of the Bible's stating it supports its negation: the books of the law were written after Moses's time. (P2.1, P2.2, P2.3, P2.4, P2.5; 1.27)\
+    P2.1: Genesis lists the kings of Edom "before any king reigned over the Israelites," which looks back on Israel's kings, who came after Moses. (Genesis 36:31; 1 Samuel 10:1)\
+    P2.2: Genesis names the city of Dan, and the Bible states that the city was named Dan after Moses's death: "they named the city Dan," and "the name of the city was formerly Laish." (Genesis 14:14; Judges 18:29)\
+    P2.3: The law tells Moses's death and burial, and that "no one knows the place of his burial to this day." (Deuteronomy 34:5–6)\
+    P2.4: Scholars of the text find in the five books sources of different times, joined long after Moses. (Friedman 1987)\
+    P2.5: If it were true, the books would not look back on Israel's kings, or use a name given after Moses's death.\
+P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
+    P3.1: The evidence for it is the Bible stating it.\
+    P3.2: The evidence for its negation is checked evidence: the dates of Israel's kings and of the naming of Dan can be checked by any reader against the Bible's own account, and the sources of the books have been studied by scholars of every faith.\
+C: Therefore, the Bible states, in Jesus's words, that Moses wrote the books of the law, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
+
+#### 26.1.5 The Bible states that Isaiah, of the days of Hezekiah, spoke the words of Isaiah 40–55, and the evidence for its negation is stronger than the evidence for it
+P1: The Bible states that Isaiah, of the days of Hezekiah, spoke the words of Isaiah 40–55: it gives "Lord, who has believed what he heard from us" as "the word spoken by the prophet Isaiah." (John 12:38; Isaiah 53:1)\
+    P1.1: The Bible states that "Isaiah said these things because he saw his glory," joining the words of Isaiah 53 to the vision "in the year that King Uzziah died." (John 12:38–41; Isaiah 6:1, 6:10)\
+    P1.2: The book names Isaiah as the prophet of the days of "Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah." (Isaiah 1:1)\
+    P1.3: Sennacherib's annals place his campaign against Judah in his third campaign, in 701 BC. (21.1.1, P2.2)\
+P2: Evidence independent of the Bible supports its negation: Isaiah 40–55 was written during the exile, in the 6th century BC. (P2.1, P2.2, P2.3, P2.4, P2.5; 1.27)\
+    P2.1: The chapters name Cyrus, who took Babylon in 539 BC, as already called: "who says of Cyrus, 'He is my shepherd,'" and "to Cyrus, whose right hand I have grasped." (Isaiah 44:28, 45:1; 24.1.2, P2.1)\
+    P2.2: They speak of Jerusalem's cities as ruined and of the people as in Babylon: "I will raise up their ruins," and "Go out from Babylon." (Isaiah 44:26, 48:20)\
+    P2.3: Isaiah is named in chapters 1 to 39, and not in chapters 40 to 55. (Isaiah 1:1, 2:1, 37:21)\
+    P2.4: Scholars of Isaiah date chapters 40 to 55 to the last years of the exile, before 539 BC. (Blenkinsopp 2002)\
+    P2.5: If it were true, words of the 8th century would not speak of Jerusalem's ruins and of the exiles in Babylon as present.\
+P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
+    P3.1: The evidence for it is the Bible stating it.\
+    P3.2: The evidence for its negation is checked evidence: the date of Cyrus is given by the Babylonian chronicle and by his own inscription, independent of the Bible and of each other. (24.1.2, P2.1, P2.2)\
+C: Therefore, the Bible states that Isaiah, of the days of Hezekiah, spoke the words of Isaiah 40–55, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
+
 ### 26.2 The writers of Matthew and Luke copied from Mark
 P1: If two texts agree word for word at length, and in the same order, one writer copied from the other, or both copied from a third text.\
     P1.1: People who tell the same events from memory do not agree word for word at length, and in the same order.\
@@ -4861,7 +4978,7 @@ C: Therefore, the writers of Matthew and Luke copied from Mark. (C1, C2, P5, P6)
 
 ### 27.1 The Bible states at least one proposition about wonders that is unlikely
 P1: A proposition is unlikely when the evidence for its negation is stronger than the evidence for it. (1.16, P1)\
-P2: The Bible states at least one proposition about wonders for which the evidence for its negation is stronger than the evidence for it. (any one of 27.1.1–27.1.4)\
+P2: The Bible states at least one proposition about wonders for which the evidence for its negation is stronger than the evidence for it. (any one of 27.1.1–27.1.5)\
 C: Therefore, the Bible states at least one proposition about wonders that is unlikely. (P1, P2)
 
 #### 27.1.1 The Bible states that the sun stopped for about a whole day, and the evidence for its negation is stronger than the evidence for it
@@ -4935,6 +5052,20 @@ P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.
     P3.1: The evidence for it is the Bible stating it.\
     P3.2: The evidence for its negation is checked evidence: the motions of the stars and planets have been measured and foretold by astronomers for centuries.\
 C: Therefore, the Bible states that a star went before the wise men and stopped over the house, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
+
+#### 27.1.5 The Bible states, in Jesus's words, that Jonah lived three days and three nights in a great fish, and the evidence for its negation is stronger than the evidence for it
+P1: The Bible states, in Jesus's words, that Jonah lived three days and three nights in a great fish: "just as Jonah was three days and three nights in the belly of the great fish, so will the Son of Man be three days and three nights in the heart of the earth." (Matthew 12:40)\
+    P1.1: The Bible states that Jonah prayed "from the belly of the fish," and that the fish "vomited Jonah out upon the dry land." (Jonah 2:1, 2:10)\
+    P1.2: Jesus gives Jonah's three days as the likeness of his own, which he states will come, and a likeness drawn from an event is a mark of plain statement. (2.36; 30.16, P4.2.1)\
+    P1.3: The Bible states that "the men of Nineveh will rise up at the judgment with this generation," as men who heard Jonah. (Matthew 12:41)\
+P2: Evidence independent of the Bible supports its negation: no one has been found to live for days inside a fish or a whale. (P2.1, P2.2, P2.3; 1.27)\
+    P2.1: The story most told of a sailor who lived inside a sperm whale, James Bartley in 1891, was found on checking to have no support: the ship's crew list has no such man, and the captain's wife wrote that "there is not one word of truth in the whale story." (Davis 1991)\
+    P2.2: People cut off from air for more than a few minutes die, in every case recorded and checked.\
+    P2.3: If it were true, a man could live three days and three nights in a fish's belly.\
+P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.1, P3.2)\
+    P3.1: The evidence for it is the Bible stating it.\
+    P3.2: The evidence for its negation is checked evidence: the story of Bartley was checked against the ship's records and the word of those aboard, and the need of air is found in every case recorded.\
+C: Therefore, the Bible states, in Jesus's words, that Jonah lived three days and three nights in a great fish, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
 
 ## Prophecy
 
@@ -5014,12 +5145,13 @@ P3: The evidence for it is weaker than the evidence for its negation. (11.2; P3.
     P3.2: The evidence for its negation is checked evidence: the diaries are tablets that others have read again, and they agree with the Greek histories of the same events, as of Alexander's death at Babylon.\
 C: Therefore, the Bible states that Babylon, once the Medes were stirred up against it, would never be inhabited, and the evidence for its negation is stronger than the evidence for it. (P1, P2, P3)
 
-## The resurrection
+## What Christianity requires
 
 ### 29.1 The resurrection that Christianity requires is a bodily resurrection
 P1: That Christianity is true requires that the resurrection happened. (7.1)\
-P2: The resurrection that Christianity requires is the resurrection the Bible states. (P2.1)\
-    P2.1: Christianity requires that the resurrection happened. (7.1, P1)\
+P2: The resurrection that Christianity requires is the resurrection the Bible states. (P2.1, P2.2)\
+    P2.1: The Nicene Creed states the resurrection as the Bible states it: "On the third day he rose again in accordance with the Scriptures." (Nicene Creed 381; 1 Corinthians 15:4)\
+    P2.2: The Bible states that the resurrection it tells is the one on which the faith rests: "if Christ has not been raised, your faith is futile." (1 Corinthians 15:17)\
 P3: The Bible states that the one who was buried was raised: "that he was buried, that he was raised." (1 Corinthians 15:4)\
     P3.1: "He was buried" and "he was raised" are said of the same "he."\
 P4: The Bible states that what is raised is a body: "It is sown a natural body; it is raised a spiritual body." (1 Corinthians 15:44)\
@@ -5041,6 +5173,7 @@ P5: A miracle claim is a proposition about the world that a miracle happened. (2
 C2: So that the resurrection happened is a miracle claim. (C1, P5)\
 P6: Much evidence supports that dead bodies stay dead.\
     P6.1: The bodies of the dead that have been examined have stayed dead.\
+    P6.2: About 117 billion people are estimated to have been born, of whom about 8 billion were alive in 2022. (Kaneda and Haub 2022)\
 P7: The more evidence supports how events usually go, the more evidence supports the negation of a miracle claim. (2.6, P3)\
 C3: So much evidence supports the negation of that the resurrection happened. (P3, C2, P6, P7)\
 P8: The evidence that the resurrection happened is testimony in the Bible.\
@@ -5049,7 +5182,7 @@ P8: The evidence that the resurrection happened is testimony in the Bible.\
     P8.3: That the first Christians believed that the resurrection happened does not depend on whether it happened. (P8.3.1)\
         P8.3.1: Believing a proposition does not depend on whether it is true. (1.4)\
     P8.4: That some died for Christianity is no more likely if it is true than if it is false. (P8.4.1)\
-        P8.4.1: So dying for a religion is no more likely if it is true than if it is false. (2.10, C2)\
+        P8.4.1: Dying for a religion is no more likely if it is true than if it is false. (2.10, C2)\
     P8.5: If the resurrection had not happened, Christianity would be false. (P8.5.1)\
         P8.5.1: That Christianity is true requires that the resurrection happened. (7.1)\
     P8.6: That the Bible names real people and places, such as Pilate, is no more likely if the resurrection happened than if it did not. (Matthew 27:2; Pilate Stone)\
@@ -5064,7 +5197,50 @@ C: Therefore, that the resurrection happened is unlikely. (C4, P11)
 P1: That Christianity is true requires that the resurrection happened. (7.1)\
 P2: That the resurrection happened is unlikely. (29.2)\
 P3: If a proposition requires another that is unlikely, it is unlikely too. (1.19)\
-C: Therefore, that Christianity is true is unlikely. (P1, P2, P3)
+C1: So, by the resurrection alone, that Christianity is true is unlikely. (P1, P2, P3)\
+P4: That Christianity is true requires that a God who is all-good, all-powerful, and wants all people to believe in him exists. (29.4)\
+P5: That a God who is all-good, all-powerful, and wants all people to believe in him exists is unlikely. (5.4)\
+C2: So, by the God it requires alone, that Christianity is true is unlikely. (P3, P4, P5)\
+P6: A conclusion that follows from each of two arguments by itself stands if either argument does.\
+C: Therefore, that Christianity is true is unlikely. (P6; any one of C1, C2)
+
+### 29.4 That Christianity is true requires that a God who is all-good, all-powerful, and wants all people to believe in him exists
+P1: Christianity requires that God is all-good: "God is light, and in him is no darkness at all." (1 John 1:5)\
+    P1.1: "No darkness at all" is to no evil in him, as "darkness" in the next verse is to sin: "If we say we have fellowship with him while we walk in darkness, we lie." (1 John 1:6)\
+P2: Christianity requires that God is all-powerful: the creed confesses "God the Father almighty," and the Bible states that "nothing will be impossible with God." (Apostles' Creed; Luke 1:37)\
+P3: Christianity requires that God wants all people to believe in him: "who desires all people to be saved and to come to the knowledge of the truth." (1 Timothy 2:4)\
+    P3.1: "The knowledge of the truth" is to believing in him, since "this is eternal life, that they know you, the only true God, and Jesus Christ whom you have sent." (John 17:3)\
+    P3.2: "All people" is to every person, since Christ "gave himself as a ransom for all." (7.17, P1.1)\
+P4: If a religion is true, then what it requires is true. (7.1, P3)\
+C: Therefore, that Christianity is true requires that a God who is all-good, all-powerful, and wants all people to believe in him exists. (P1, P2, P3, P4)
+
+### 29.5 That Christianity as the creeds state it is true requires that the doctrine of the Trinity is true
+P1: The Athanasian Creed states that the doctrine of the Trinity must be held: "Whosoever will be saved, before all things it is necessary that he hold the Catholic Faith," and "the Catholic Faith is this: That we worship one God in Trinity, and Trinity in Unity." (Athanasian Creed)\
+P2: The Nicene Creed, held by Catholic, Orthodox, and most Protestant churches, states one God, states that the Son is "true God from true God," and states of the Holy Spirit: "With the Father and the Son he is worshiped and glorified." (Nicene Creed 381; 7.1, P1.2)\
+P3: If a religion is true, then what it requires is true. (7.1, P3)\
+C: Therefore, that Christianity as the creeds state it is true requires that the doctrine of the Trinity is true. (P1, P2, P3)
+
+### 29.6 That the doctrine of the Trinity is true is unlikely
+P1: That the doctrine of the Trinity is true requires that "is" in "the Father is God" means neither "is the same as" nor "is a," and so means a third relation, being the same God without being the same person. (P1.1, P1.2, P1.3, P1.4)\
+    P1.1: If "is" means "is the same as," the doctrine states both that the Father is the Son and that he is not. (7.14, C1)\
+    P1.2: If "is" means "is a," the doctrine states both that there are three Gods and that there are not. (7.14, C2)\
+    P1.3: A proposition and its negation cannot both be true. (1.0, A2)\
+    P1.4: "Is" in "the Father is God" means either "is the same as" or "is a," unless it means such a third relation. (7.14, P4, P4.1)\
+P2: That "is" here means a third relation, being the same God without being the same person, is unlikely. (7.14, P4.1)\
+P3: If a proposition requires another that is unlikely, it is unlikely too. (1.19)\
+C: Therefore, that the doctrine of the Trinity is true is unlikely. (P1, P2, P3)
+
+### 29.7 That Christianity as the creeds state it is true is unlikely
+P1: That Christianity as the creeds state it is true requires that the doctrine of the Trinity is true. (29.5)\
+P2: That the doctrine of the Trinity is true is unlikely. (29.6)\
+P3: If a proposition requires another that is unlikely, it is unlikely too. (1.19)\
+C: Therefore, that Christianity as the creeds state it is true is unlikely. (P1, P2, P3)
+
+### 29.8 No God of whom all that the Bible states is true exists
+P1: The Bible states propositions about God that cannot all be true. (any one of 7.9.1–7.9.11, 7.10, 7.11, 7.13, 7.16, 7.17, 10.2)\
+P2: If propositions about a being cannot all be true, nothing exists of which they are all true. (P2.1)\
+    P2.1: A proposition and its negation cannot both be true. (1.0, A2)\
+C: Therefore, no God of whom all that the Bible states is true exists. (P1, P2)
 
 ## Arguments for Christianity
 
@@ -5086,7 +5262,8 @@ P4: That the disciples, Paul, and James believed Jesus appeared to them, and tha
     P4.1: The evidence that the tomb was empty, and that people saw Jesus after he died, is also testimony in the Bible. (29.2, P8.1)\
 P5: The evidence that the resurrection happened is weaker than the evidence for its negation. (29.2, C4)\
 C1: So the premise that the resurrection explains these facts best has not been shown to be true. (P3, P4, P5)\
-C: Therefore, the minimal facts argument does not show that the resurrection happened. (P1, P2, C1)
+P6: That the tomb was empty is not among the facts that nearly all scholars grant: in the survey of one of the argument's authors, about a quarter of the scholars writing on it judge that the arguments oppose it. (Habermas 2005)\
+C: Therefore, the minimal facts argument does not show that the resurrection happened. (P1, P2, C1, P6)
 
 ### 30.2 The creed in 1 Corinthians 15 does not show that the resurrection happened
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
@@ -5108,8 +5285,11 @@ C: Therefore, the creed in 1 Corinthians 15 does not show that the resurrection 
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
 P2: The trilemma is that Jesus claimed to be God, that he was therefore a liar, a lunatic, or Lord, that he was neither a liar nor a lunatic, and so that he is Lord. (Lewis 1952)\
 P3: That Jesus was a liar, a lunatic, or Lord has not been shown.\
-    P3.1: That others added the claims to the story after him is not ruled out by the argument.\
-    P3.2: That he was sincerely mistaken, without being a lunatic, is not ruled out by the argument.\
+    P3.1: That others added the claims to the story after him is not ruled out by the argument. (P3.1.1)\
+        P3.1.1: That legend takes more than two generations to grow has not been shown. (30.24, P3)\
+    P3.2: That he was sincerely mistaken, without being a lunatic, is not ruled out by the argument. (P3.2.1, P3.2.2)\
+        P3.2.1: The Bible states a false proposition about when the end would come. (7.24)\
+        P3.2.2: By the Bible's own test of a prophet, the words it gives Jesus about when the end would come are words that the LORD has not spoken. (7.25)\
     P3.3: A choice among three is shown only if every fourth possibility is ruled out.\
 P4: That Jesus claimed to be God has not been shown.\
     P4.1: In Mark, the earliest Gospel, Jesus says, "Why do you call me good? No one is good except God alone." (Mark 10:18; Brown 1997)\
@@ -5117,7 +5297,8 @@ P4: That Jesus claimed to be God has not been shown.\
     P4.3: The plainest claims, such as "before Abraham was, I am," are in John, the last Gospel written, and not in Mark. (John 8:58; Brown 1997)\
     P4.4: That the claims in John are Jesus's own words is unlikely. (P4.4.1)\
         P4.4.1: The earlier Gospels, which tell of the same ministry, do not have them, and in John, Jesus speaks in the same style as the writer and as John the Baptist, so that where his words end and the writer's begin cannot be told. (John 3:10–21, 3:27–36; Brown 1997)\
-C: Therefore, the trilemma does not show that Jesus is God. (P1, P2, P3, P4)
+P5: That he was not a lunatic has not been shown by the argument: the Bible states that his own family said, "He is out of his mind." (Mark 3:21)\
+C: Therefore, the trilemma does not show that Jesus is God. (P1, P2, P3, P4, P5)
 
 ### 30.4 Fulfilled prophecy does not show that Christianity is true
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
@@ -5134,8 +5315,10 @@ P4: Each prophecy the Gospels report fulfilled is shown to match only by those w
         P4.3.2: Where Mark has Judas promised "money," Matthew has "thirty pieces of silver," the sum in Zechariah, and states that it fulfilled what was spoken by the prophet. (Mark 14:11; Matthew 26:15, 27:9–10; Zechariah 11:12–13)\
         P4.3.3: Where Mark has wine "mixed with myrrh," Matthew has wine "mixed with gall," the word of the Greek Psalm, "they gave me gall for my food." (Mark 15:23; Matthew 27:34; Psalm 68:22, Septuagint)\
     P4.4: No record independent of the Gospels tells of the two animals, the thirty pieces of silver, or the gall.\
-P5: Some of the prophecies the Gospels cite were not about the future, or are not in the prophets. (P5.1)\
+P5: Some of the prophecies the Gospels cite were not about the future, or are not in the prophets. (P5.1, P5.2, P5.3)\
     P5.1: The Bible states two propositions about what its prophets foretold, one requiring the negation of the other. (7.18)\
+    P5.2: Matthew states that the flight to Egypt fulfilled "Out of Egypt I called my son," and Hosea states it of Israel, in the past: "When Israel was a child, I loved him, and out of Egypt I called my son." (Matthew 2:15; Hosea 11:1)\
+    P5.3: The Bible states two propositions about the words "they took the thirty pieces of silver," one requiring the negation of the other. (7.7.86)\
 C1: So the fulfillments in the Gospels are not evidence that the prophecies came from knowledge of the future. (P3, P4, P5)\
 C: Therefore, fulfilled prophecy does not show that Christianity is true. (P1, P2, C1)
 
@@ -5169,6 +5352,7 @@ P3: That the apostles died rather than deny that they saw him has not been shown
     P3.1: The Bible tells the death of James the son of Zebedee, and hints at the death of Peter, and states of neither that he could have lived by denying that he saw Jesus. (Acts 12:1–2; John 21:18–19)\
     P3.2: Josephus tells that James the brother of Jesus was stoned as a breaker of the law, and states no offer to spare him. (Josephus, Antiquities 20.200)\
     P3.3: The deaths of most of the twelve are told only in writings from a century or more after them. (McDowell 2015)\
+    P3.4: The evangelical scholar who has studied their fates most fully rates the martyrdom of Peter, Paul, James the son of Zebedee, and James the brother of Jesus at the highest probability, that of Thomas as more probable than not, and that of Andrew as more plausible than not, and of the rest writes that "we simply don't know what happened to them." (McDowell 2015; McDowell 2017)\
 P4: That someone dies for a belief is evidence that he held it, not that it is true.\
     P4.1: Believing a proposition does not depend on whether it is true. (1.4)\
     P4.2: Dying for a religion is no more likely if it is true than if it is false. (2.10, C2)\
@@ -5194,6 +5378,7 @@ P1: The argument from 1948 is that the prophets foretold the return of the Jews 
 P2: A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7)\
 P3: The return was brought about by people who knew of the prophecies.\
     P3.1: The movement that founded the state, Zionism, worked from 1896 on to gather the Jews into the land, and many of its supporters knew and cited the prophecies. (Herzl 1896)\
+    P3.2: The state was declared in 1948 after the United Nations General Assembly voted in 1947 to divide the land, and was held by war. (United Nations General Assembly Resolution 181)\
 P4: "Shall a nation be brought forth in one moment?" names no time, no state, and no year.\
 C: Therefore, the founding of the state of Israel in 1948 does not show that the Bible's prophecies came from knowledge of the future. (P1, P2, P3, P4)
 
@@ -5212,8 +5397,7 @@ P3: That the Gospels are based closely on the testimony of eyewitnesses has not 
         P3.2.2: Papias reports that Matthew put together sayings "in the Hebrew language," and the Gospel of Matthew we have was written in Greek, and is not a translation. (Eusebius, Church History 3.39.16; Brown 1997)\
         P3.2.3: The Bible states that Luke was not an eyewitness, but wrote what "those who from the beginning were eyewitnesses" handed down. (Luke 1:1–3)\
     P3.3: The writers of Matthew and Luke copied from Mark. (26.2)\
-        P3.3.1: Matthew's account of the call of Matthew is Mark's account of the call of Levi, in Mark's words, with the name changed. (P3.3.1.1)\
-            P3.3.1.1: Matthew's account of the call of Matthew is Mark's account of the call of Levi, in Mark's words, with the name changed: "he saw Levi the son of Alphaeus sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him," and "he saw a man called Matthew sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him." (26.2, P2.3)\
+        P3.3.1: Matthew's account of the call of Matthew is Mark's account of the call of Levi, in Mark's words, with the name changed: "he saw Levi the son of Alphaeus sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him," and "he saw a man called Matthew sitting at the tax booth, and he said to him, 'Follow me.' And he rose and followed him." (26.2, P2.3)\
         P3.3.2: An eyewitness does not need to take the account of his own call from the words of one who, by the earliest report, was not there. (P3.2.1)\
     P3.4: The Gospels were written in Greek, forty to seventy years after Jesus's death.\
         P3.4.1: Mark is dated about AD 70, Matthew and Luke about 80 to 90, and John about 90 to 110. (Brown 1997)\
@@ -5269,7 +5453,7 @@ P4: That the servant is Jesus has not been shown.\
     P4.2: The servant "shall see his offspring; he shall prolong his days," and "offspring" is the Hebrew zera, the word for children, as in "so shall your offspring be." (Isaiah 53:10; Genesis 15:5)\
     P4.3: That the servant is one man who stands for Israel is unlikely. (P4.3.1; 7.2)\
         P4.3.1: The passage that gives the servant a task toward Israel opens by naming him, "You are my servant, Israel," and the servant "shall see his offspring." (Isaiah 49:3–6, 53:10; P4.1, P4.2)\
-P5: Isaiah 40–55 was written in the 6th century BC, during the exile, by someone other than Isaiah. (Blenkinsopp 2002)\
+P5: The Bible states that Isaiah, of the days of Hezekiah, spoke the words of Isaiah 40–55, and the evidence for its negation is stronger than the evidence for it. (26.1.5)\
 C: Therefore, the servant of Isaiah 53 does not show that the Bible's prophecies came from knowledge of the future. (P1, P2, P3, P4, P5)
 
 ### 30.13 The Bayesian case for the resurrection does not show that the resurrection happened
@@ -5290,14 +5474,16 @@ P1: An argument shows us that its conclusion is true only if it is valid and its
 P2: The argument from corroborating evidence is that writers outside the Bible, such as Tacitus and Josephus, confirm what the New Testament reports about Jesus, and so that its reports can be trusted. (Strobel 1998)\
 P3: Tacitus reports that Christus was put to death under Pontius Pilate, and does not report that he rose. (Tacitus, Annals 15.44)\
 P4: Josephus calls James "the brother of Jesus who was called Christ," and does not there report that Jesus rose. (Josephus, Antiquities 20.200)\
-P5: The passage of Josephus that reports that Jesus "appeared to them alive again the third day" is held by most scholars to have been added to or changed by Christian copyists. (Josephus, Antiquities 18.63–64; Meier 1991)\
-    P5.1: That the line is Josephus's own is unlikely. (P5.1.1)\
-        P5.1.1: Origen, who read Josephus, wrote that Josephus did not believe that Jesus was the Christ, and no writer before Eusebius, in the 4th century, quotes the passage. (Origen, Against Celsus 1.47; Eusebius, Church History 1.11; Meier 1991)\
-    P5.2: Josephus was a Jew who did not become a Christian, and a Jew who believed that Jesus rose and was the Christ would have been a Christian.\
-C1: So the writers outside the Bible confirm at most that Jesus lived and was put to death, not that he rose. (P3, P4, P5)\
-P6: That a text is right about some things does not show that it is right about others, as a text can name real places and state what did not happen in them. (P6.1)\
-    P6.1: A text can name real places and state what did not happen in them, as novels do. (2.19, P1.4)\
-C: Therefore, mentions of Jesus outside the Bible do not show that the resurrection happened. (P1, P2, C1, P6)
+P5: Pliny the Younger, about AD 112, reports that Christians sang "a hymn to Christ as to a god," and does not report that he rose. (Pliny, Letters 10.96)\
+P6: Suetonius reports that Claudius expelled from Rome the Jews who made disturbances "at the instigation of Chrestus," and does not report that anyone rose. (Suetonius, Claudius 25.4)\
+P7: The passage of Josephus that reports that Jesus "appeared to them alive again the third day" is held by most scholars to have been added to or changed by Christian copyists. (Josephus, Antiquities 18.63–64; Meier 1991)\
+    P7.1: That the line is Josephus's own is unlikely. (P7.1.1)\
+        P7.1.1: Origen, who read Josephus, wrote that Josephus did not believe that Jesus was the Christ, and no writer before Eusebius, in the 4th century, quotes the passage. (Origen, Against Celsus 1.47; Eusebius, Church History 1.11; Meier 1991)\
+    P7.2: Josephus was a Jew who did not become a Christian, and a Jew who believed that Jesus rose and was the Christ would have been a Christian.\
+C1: So the writers outside the Bible confirm at most that Jesus lived and was put to death, and that his followers worshiped him, not that he rose. (P3, P4, P5, P6, P7)\
+P8: That a text is right about some things does not show that it is right about others, as a text can name real places and state what did not happen in them. (P8.1)\
+    P8.1: A text can name real places and state what did not happen in them, as novels do. (2.19, P1.4)\
+C: Therefore, mentions of Jesus outside the Bible do not show that the resurrection happened. (P1, P2, C1, P8)
 
 ### 30.15 Embarrassing details in the Gospels do not show that their miracles happened
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
@@ -5310,13 +5496,15 @@ P4: Texts of religions that contradict each other report details that shamed the
 P5: That a detail shamed its writer has not been shown, since a detail can serve the writer's purpose.\
     P5.1: The Bible states that the doubt was overcome: "Do not disbelieve, but believe," and Thomas answered, "My Lord and my God!" (John 20:27–28)\
     P5.2: A doubt that is overcome in the story serves the story's purpose: "these are written so that you may believe." (John 20:31)\
+    P5.3: Where a detail shamed their side, later writers changed it: where Mark has "he could do no mighty work there," Matthew has "he did not do many mighty works there." (Mark 6:5; Matthew 13:58; 26.2)\
 C: Therefore, embarrassing details in the Gospels do not show that their miracles happened. (P1, P2, P3, P4, P5)
 
 ### 30.16 What Jesus taught about the Bible does not show that the Bible is true
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
 P2: The argument from Jesus's teaching about the Bible is that Jesus is God, that what God teaches is true, that Jesus taught that the Hebrew Bible is God's word and true, and so that it is true. (Geisler and Turek 2004)\
-P3: That Jesus is God has not been shown. (P3.1)\
+P3: That Jesus is God has not been shown. (P3.1, P3.2)\
     P3.1: The trilemma does not show that Jesus is God. (30.3)\
+    P3.2: By the Bible's own test of a prophet, the words it gives Jesus about when the end would come are words that the LORD has not spoken. (7.25)\
 P4: The Bible states that Jesus spoke of the flood as something that happened on a day: "until the day when Noah entered the ark," "the flood came and swept them all away." (Matthew 24:38–39)\
     P4.1: "Until the day when Noah entered the ark" is to a day on which it happened, as "the coming of the Son of Man" is to a day on which it will happen. (Matthew 24:38–39)\
     P4.2: That Jesus spoke of the flood only as a story his hearers knew is unlikely. (P4.2.1; 7.2)\
@@ -5335,6 +5523,7 @@ P3: That a nation could not come to accept such a claim unless it happened has n
     P3.1: A claim can come to be accepted generations after the time it names, when no one who could deny it is alive.\
     P3.2: The Bible states that the book of the law was found in the temple in Josiah's reign, after its words had not been kept: "I have found the Book of the Law in the house of the LORD," and "our fathers have not obeyed the words of this book." (2 Kings 22:8, 22:13)\
     P3.3: The Bible states that the Passover had not been kept as it was then kept "since the days of the judges who judged Israel." (2 Kings 23:22)\
+    P3.4: The Bible states that the generation after Joshua "did not know the LORD or the work that he had done for Israel." (Judges 2:10)\
 P4: That the Exodus and the conquest happened as the Bible states is unlikely. (P4.1)\
     P4.1: The Bible states at least one proposition about the Exodus and the conquest that is unlikely. (20.1)\
 C: Therefore, the argument from a revelation to a whole nation does not show that the revelation at Sinai happened. (P1, P2, P3, P4)
@@ -5343,10 +5532,9 @@ C: Therefore, the argument from a revelation to a whole nation does not show tha
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
 P2: The argument from the unity of the Bible is that the Bible was written over about 1,500 years by more than 40 writers, on three continents and in three languages, that so many writers so far apart could not agree in one message unless God guided them, that they do agree, and so that the Bible is from God. (McDowell and McDowell 2017)\
 P3: That the Bible was written over about 1,500 years by more than 40 writers has not been shown.\
-    P3.1: The count gives the first five books to Moses, and they tell his death and burial: "So Moses the servant of the LORD died there," and "no one knows the place of his burial to this day." (Deuteronomy 34:5–6)\
+    P3.1: The count gives the first five books to Moses, which it is unlikely he wrote, and they tell his death and burial: "So Moses the servant of the LORD died there," and "no one knows the place of his burial to this day." (Deuteronomy 34:5–6; 26.1.4)\
     P3.2: The count gives books to Daniel, to Peter, and to Paul that it is unlikely they wrote. (26.1.1–26.1.3)\
-    P3.3: The count gives Isaiah 40–55 to Isaiah, and Isaiah 40–55 was written in the 6th century BC, during the exile, by someone other than Isaiah. (P3.3.1)\
-        P3.3.1: Isaiah 40–55 was written in the 6th century BC, during the exile, by someone other than Isaiah. (30.12, P5)\
+    P3.3: The count gives Isaiah 40–55 to Isaiah, which it is unlikely he wrote. (26.1.5)\
     P3.4: The span of 1,500 years begins with Moses at the Exodus, and that the Exodus happened as the Bible states is unlikely. (P3.4.1)\
         P3.4.1: The Bible states at least one proposition about the Exodus and the conquest that is unlikely. (20.1)\
 P4: The writers counted were of one people and one tradition, and those after the first had the earlier books before them.\
@@ -5394,22 +5582,21 @@ P6: The verses offered, read in their own words, state what was commonly held wh
     P6.2: The same verse has God spread out the heavens "like a tent to dwell in." (Isaiah 40:22)\
     P6.3: The Bible has a word for a ball, kaddur, and uses it elsewhere: "and throw you like a ball into a wide land." (Isaiah 22:18)\
     P6.4: The book that states that God "hangs the earth on nothing" also states that he "shakes the earth out of its place, and its pillars tremble," and asks, "On what were its bases sunk, or who laid its cornerstone?" (Job 26:7, 9:6, 38:6)\
-    P6.5: The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it. (P6.5.1)\
-        P6.5.1: The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it: "separated the waters that were under the expanse from the waters that were above the expanse," and "God set them in the expanse of the heavens." (14.1.1, P1)\
+    P6.5: The Bible states that a solid expanse holds back waters above it, and that the sun, moon, and stars are set in it: "separated the waters that were under the expanse from the waters that were above the expanse," and "God set them in the expanse of the heavens." (14.1.1, P1)\
 P7: "Whatever passes along the paths of the seas" is said of the creatures of the sea, beside "the birds of the heavens, and the fish of the sea." (Psalm 8:8)\
     P7.1: Sailors knew the great currents before any reading of the verse: Benjamin Franklin and Timothy Folger charted the Gulf Stream about 1770. (Franklin 1786)\
 C: Therefore, claims that the Bible foretold modern science are not evidence that it is from God. (C2, P4, P5, P6, P7)
 
 ### 30.20 Finds of archaeology that confirm people named in the Bible do not show that its miracles happened
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
-P2: The argument from archaeology is that finds confirm people and places named in the Bible, and so that the Bible can be trusted in what it reports. (Strobel 1998)\
+P2: The argument from archaeology is that finds confirm people and places named in the Bible, that "no archaeological discovery has ever controverted a Biblical reference," and so that the Bible can be trusted in what it reports. (Strobel 1998; Glueck 1959)\
 P3: Finds confirm people named in the Bible. (P3.1, P3.2, P3.3)\
     P3.1: A stele found at Tel Dan in 1993, from the 9th century BC, names the "House of David." (Biran and Naveh 1993)\
     P3.2: A stone found at Caesarea in 1961 names Pontius Pilate as prefect of Judea. (Pilate Stone)\
     P3.3: An ossuary found in Jerusalem in 1990 is inscribed "Joseph son of Caiaphas." (Greenhut 1992)\
 P4: That a text names real people and places is no more likely if its miracles happened than if they did not. (P4.1)\
     P4.1: A text can name real places and state what did not happen in them, as novels do. (2.19, P1.4)\
-P5: Finds also stand against what the Bible states about the past, as at Jericho, Ai, Arad, and Gibeon. (20.1.2–20.1.5)\
+P5: Finds also stand against what the Bible states about the past, as at Jericho, Ai, Arad, and Gibeon, so that the claim that no find has gone against it is false. (20.1.2–20.1.5)\
 P6: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
 C: Therefore, finds of archaeology that confirm people named in the Bible do not show that its miracles happened. (P1, P2, P3, P4, P5, P6)
 
@@ -5422,7 +5609,7 @@ P3: Acts gets details right. (P3.1, P3.2)\
 P4: Acts also gets details wrong. (P4.1, P4.2, P4.3)\
     P4.1: Acts states that Theudas rose before Judas the Galilean, and Theudas rose about forty years after him. (25.1.4, P1, P2)\
     P4.2: Acts states, in Stephen's speech, that Jacob was laid in a tomb at Shechem that Abraham bought, and Genesis states otherwise. (7.7.102, 7.7.103)\
-    P4.3: Acts states that the men with Saul heard the voice, and in another place that they did not. (7.7.105)\
+    P4.3: The Bible states two propositions about whether the men with Saul heard the voice, one requiring the negation of the other. (7.7.105)\
 P5: That a writer gets ordinary details right is no more likely if the miracles he reports happened than if they did not. (P5.1)\
     P5.1: A text can name real places and state what did not happen in them, as novels do. (2.19, P1.4)\
 P6: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
@@ -5448,12 +5635,133 @@ P4: Science also advanced among those who did not hold Christianity: in Cairo, b
 P5: That admired scientists believed a religion is not evidence that it is true. (2.12)\
 C: Therefore, that modern science arose in Christian Europe is not evidence that Christianity is true. (P1, P2, P3, P4, P5)
 
-### 30.24 The common arguments for Christianity do not show that it is true, even together
+### 30.24 The argument that legend could not grow within two generations does not show that the resurrection happened
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that, in the writing of ancient history, legend took more than two generations to wipe out the core of what happened, that the Gospels were written within two generations of Jesus, and so that their accounts of the resurrection are not legend. (Sherwin-White 1963; Craig 2008)\
+P3: That legend takes more than two generations to grow has not been shown. (P3.1, P3.2)\
+    P3.1: In 1665 and 1666, within his lifetime, reports of miracles done by Sabbatai Zevi, who was proclaimed the Messiah, spread through the Jewish communities of Europe and the Near East. (Scholem 1973)\
+    P3.2: The Book of Mormon was printed in 1830 with the signed statement of three witnesses that an angel showed them golden plates, less than a year after they said it happened. (30.2, P3.2)\
+P4: That a belief was stated soon after an event is evidence of when the belief arose, not of whether it is true. (30.2, P3)\
+P5: The evidence that the resurrection happened is weaker than the evidence for its negation. (29.2, C4)\
+C: Therefore, the argument that legend could not grow within two generations does not show that the resurrection happened. (P1, P2, P3, P4, P5)
+
+### 30.25 The argument that every natural explanation fails does not show that the resurrection happened
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the natural explanations of the reports, that the body was stolen, that Jesus did not die, and that the disciples hallucinated, each fail, and so that the resurrection happened. (Habermas and Licona 2004)\
+P3: An argument that rules out the explanations it names shows its conclusion only if no explanation it does not name remains.\
+P4: Explanations it does not name remain. (P4.1, P4.2)\
+    P4.1: That the accounts grew in the retelling, as the reports of Sabbatai Zevi's miracles did, is not among those ruled out. (30.24, P3.1)\
+    P4.2: That what happened is not known is not among those ruled out, and not knowing what explains an event is not evidence. (1.11)\
+P5: The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it. (2.6)\
+C: Therefore, the argument that every natural explanation fails does not show that the resurrection happened. (P1, P2, P3, P4, P5)
+
+### 30.26 The argument that the preaching in Jerusalem needed an empty tomb does not show that the resurrection happened
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the disciples preached the resurrection in Jerusalem, where the tomb was, that the preaching could not have lasted if the body were still there, and so that the tomb was empty. (Craig 2008)\
+P3: The Bible states that the first public preaching came at Pentecost, fifty days after the Passover at which Jesus died. (Acts 2:1–36; Leviticus 23:15–16)\
+    P3.1: After fifty days a body could not be known by its face.\
+P4: The earliest writer on the resurrection does not mention the tomb. (P4.1)\
+    P4.1: Paul's list of what he "delivered" states that Jesus "was buried" and "was raised," and names no tomb, no women, and no one who found it empty. (1 Corinthians 15:3–8)\
+P5: In Mark, the earliest Gospel, the women "said nothing to anyone." (Mark 16:8; 7.7.96)\
+P6: That the Jews said the disciples took the body is reported only by Matthew, written about 80 to 90, as a story told "to this day." (Matthew 28:15; 30.10, P3.4.1)\
+P7: An empty tomb is not a risen body. (30.5, P3.3)\
+C: Therefore, the argument that the preaching in Jerusalem needed an empty tomb does not show that the resurrection happened. (P1, P2, P3, P4, P5, P6, P7)
+
+### 30.27 Paul's conversion does not show that the resurrection happened
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that Paul persecuted the church, that only a sight of the risen Jesus would turn such a man, and so that Jesus rose. (Habermas and Licona 2004)\
+P3: That only a sight of the risen Jesus would turn him has not been shown. (P3.1, P3.2, P3.3)\
+    P3.1: People turn from a faith to its opposite: a preacher of nineteen years became an atheist. (Barker 1992)\
+    P3.2: Paul calls it a revealing in himself: God "was pleased to reveal his Son to me," in the Greek en emoi, "in me." (Galatians 1:15–16)\
+    P3.3: The Bible states two propositions about whether the men with Saul heard the voice, one requiring the negation of the other. (7.7.105)\
+P4: That Paul believed he saw Jesus is evidence of what he believed, not of what he saw. (P4.1)\
+    P4.1: Believing a proposition does not depend on whether it is true. (1.4)\
+P5: The Bible calls Paul's sight of the risen Jesus "the heavenly vision." (Acts 26:19)\
+C: Therefore, Paul's conversion does not show that the resurrection happened. (P1, P2, P3, P4, P5)
+
+### 30.28 The odds that one man would fulfill eight prophecies do not show that the Bible's prophecies came from knowledge of the future
+P1: The argument from the odds is that the chance that any man would fulfill eight prophecies of the Messiah, such as birth in Bethlehem, the entry on a donkey, and the thirty pieces of silver, is one in 10^17, and so that Jesus's fulfilling them shows that they came from God. (Stoner 1969)\
+P2: A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7)\
+P3: The odds are of a man fulfilling the prophecies by chance, and the fulfillments were reported by writers who knew the prophecies, and some brought about by people who knew them. (P3.1, P3.2)\
+    P3.1: Each prophecy the Gospels report fulfilled is shown to match only by those who report it fulfilled. (30.4, P4)\
+    P3.2: The Bible states that Jesus had a donkey brought for his entry into Jerusalem, and that "this took place to fulfill what was spoken by the prophet." (2.7, P5.1)\
+P4: Where Mark has Judas promised "money," Matthew has "thirty pieces of silver," the sum in Zechariah, and states that it fulfilled what was spoken by the prophet. (30.4, P4.3.2)\
+P5: The Bible states that the ruler from Bethlehem whom Micah foretold is not Jesus. (7.18, P1.8)\
+P6: The odds given for each prophecy are estimates, not counts of events. (Stoner 1969)\
+C: Therefore, the odds that one man would fulfill eight prophecies do not show that the Bible's prophecies came from knowledge of the future. (P1, P2, P3, P4, P5, P6)
+
+### 30.29 The Dead Sea Scrolls do not show that what the Bible states is true
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the Great Isaiah Scroll, copied about a thousand years before the oldest Hebrew manuscripts known before it, agrees closely with them, and so that the Bible was kept without change and can be trusted. (McDowell and McDowell 2017)\
+P3: That a text was copied without change is evidence of what its first copy stated, not that what it stated is true. (P3.1)\
+    P3.1: A religious text surviving in many early manuscripts is not evidence that what it states is true. (2.20)\
+P4: The scrolls also show the text changing. (P4.1, P4.2)\
+    P4.1: The Masoretic Hebrew gives Goliath's height as "six cubits and a span," and a scroll of Samuel from Qumran and the oldest Greek translation give "four cubits and a span." (1 Samuel 17:4; 4QSama; Ulrich 2010)\
+    P4.2: Scrolls of Jeremiah from Qumran have a shorter text, like that of the Greek translation, beside the longer text of the Masoretic Hebrew. (4QJerb; Tov 2012)\
+C: Therefore, the Dead Sea Scrolls do not show that what the Bible states is true. (P1, P2, P3, P4)
+
+### 30.30 Isaiah's naming of Cyrus does not show that the Bible's prophecies came from knowledge of the future
+P1: The argument from Cyrus is that Isaiah named Cyrus, who would let Jerusalem be rebuilt, about 150 years before he ruled. (Isaiah 44:28, 45:1; McDowell and McDowell 2017)\
+P2: A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7)\
+P3: That the words naming Cyrus were written before Cyrus has not been shown. (P3.1)\
+    P3.1: The Bible states that Isaiah, of the days of Hezekiah, spoke the words of Isaiah 40–55, and the evidence for its negation is stronger than the evidence for it. (26.1.5)\
+C: Therefore, Isaiah's naming of Cyrus does not show that the Bible's prophecies came from knowledge of the future. (P1, P2, P3)
+
+### 30.31 Psalm 22 does not show that the Bible's prophecies came from knowledge of the future
+P1: The argument from Psalm 22 is that it foretold the crucifixion: "they have pierced my hands and feet," and "they divide my garments among them, and for my clothing they cast lots." (Psalm 22:16, 22:18)\
+P2: A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7)\
+P3: "They have pierced" is not the reading of the Masoretic Hebrew. (P3.1)\
+    P3.1: The Masoretic Hebrew of Psalm 22:16 reads ka'ari, "like a lion, my hands and my feet," and the oldest Greek translation reads "they dug my hands and my feet." (7.4, P1.4)\
+P4: The Gospel writers knew the psalm and tell the crucifixion in its words. (P4.1, P4.2)\
+    P4.1: Mark gives Jesus's cry in the psalm's first words: "My God, my God, why have you forsaken me?" (Mark 15:34; Psalm 22:1)\
+    P4.2: John states of the soldiers' casting lots: "This was to fulfill the Scripture." (John 19:24)\
+P5: A prophecy shown to match only by those who report it fulfilled is as likely to match the event whether or not it came from knowledge of the future. (2.7, P6)\
+C: Therefore, Psalm 22 does not show that the Bible's prophecies came from knowledge of the future. (P1, P2, P3, P4, P5)
+
+### 30.32 Jesus's foretelling of the temple's fall does not show that the Bible's prophecies came from knowledge of the future
+P1: The argument is that Jesus foretold the fall of the temple, "There will not be left here one stone upon another," about forty years before the Romans destroyed it in AD 70. (Mark 13:2)\
+P2: A prophecy matching an event is evidence that it came from knowledge of the future only if it is specific, written before the event, not brought about by people who knew of it, and shown to match by evidence independent of those who report it fulfilled. (2.7)\
+P3: That the words were written before the event has not been shown. (P3.1)\
+    P3.1: Mark is dated about AD 70, Matthew and Luke about 80 to 90, and John about 90 to 110. (30.10, P3.4.1)\
+P4: Others foretold the same in those years with no knowledge of the future claimed for them: from AD 62, Jesus son of Ananias cried "a voice against Jerusalem and the holy house" until the siege. (Josephus, Jewish War 6.300–309)\
+P5: The Bible states a false proposition about when the end would come. (7.24)\
+    P5.1: It is in the same discourse as the temple's fall. (Mark 13:2, 13:30)\
+C: Therefore, Jesus's foretelling of the temple's fall does not show that the Bible's prophecies came from knowledge of the future. (P1, P2, P3, P4, P5)
+
+### 30.33 The early worship of Jesus does not show that Jesus is God
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that Jesus was worshiped as divine within a few years of his death, by Jews who worshiped one God, who would not have done so unless he rose and was God. (Hurtado 2003)\
+P3: That a belief was stated soon after an event is evidence of when the belief arose, not of whether it is true. (30.2, P3)\
+P4: Jews who held to one God have come to hold beliefs about a Messiah that their tradition did not lead them to expect: many followers of Sabbatai Zevi went on believing in him after he became a Muslim in 1666. (Scholem 1973)\
+P5: Believing a proposition does not depend on whether it is true. (1.4)\
+C: Therefore, the early worship of Jesus does not show that Jesus is God. (P1, P2, P3, P4, P5)
+
+### 30.34 The argument that Acts ends before Paul's death does not show that the resurrection happened
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that Acts ends with Paul alive in Rome, about AD 62, and says nothing of his death or of the fall of Jerusalem, so that Acts, and Luke before it, and Mark before Luke, were written before AD 62, too soon for legend, and so that what they report happened. (Acts 28:30–31; Geisler and Turek 2004)\
+P3: That Acts was written before AD 62 has not been shown. (P3.1, P3.2, P3.3)\
+    P3.1: A book can end where its story ends: Acts sets out the witness going from Jerusalem "to the end of the earth," and ends with Paul at Rome "proclaiming the kingdom of God." (Acts 1:8, 28:31)\
+    P3.2: Where Mark, which the writer of Luke copied, has "when you see the abomination of desolation," Luke has "when you see Jerusalem surrounded by armies." (Mark 13:14; Luke 21:20; 26.2)\
+    P3.3: Mark is dated about AD 70, Matthew and Luke about 80 to 90, and John about 90 to 110. (30.10, P3.4.1)\
+P4: That a belief was stated soon after an event is evidence of when the belief arose, not of whether it is true. (30.2, P3)\
+P5: The evidence that the resurrection happened is weaker than the evidence for its negation. (29.2, C4)\
+C: Therefore, the argument that Acts ends before Paul's death does not show that the resurrection happened. (P1, P2, P3, P4, P5)
+
+### 30.35 The number of the New Testament's manuscripts does not show that what it states is true
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the New Testament survives in more than 5,000 Greek manuscripts, far more than any other ancient book, and so that what it states can be trusted. (McDowell and McDowell 2017; Metzger and Ehrman 2005)\
+P3: A religious text surviving in many early manuscripts is not evidence that what it states is true. (2.20)\
+P4: The manuscripts differ from one another. (P4.1)\
+    P4.1: An evangelical scholar of the text puts the variants near 400,000, against about 138,000 words in the Greek New Testament, while holding that most of them do not change the sense. (7.3, P3.1.1)\
+C: Therefore, the number of the New Testament's manuscripts does not show that what it states is true. (P1, P2, P3, P4)
+
+### 30.36 The common arguments for Christianity do not show that it is true, even together
 P1: The common arguments for Christianity are the common arguments for a religion, the philosophical arguments for God, and the arguments taken up in this chapter.\
 P2: The common arguments for a religion are not evidence that it is true, even together. (2.30)\
 P3: The common philosophical arguments for God do not show that God exists, even together. (4.55)\
 P4: That a creator exists would not be evidence for one religion that claims a creator over another. (4.26)\
-P5: The arguments taken up in this chapter each do not show what they conclude. (30.1–30.23)\
+    P4.1: The design argument, if it showed a designer, would show one unlike God. (5.7)\
+P5: The arguments taken up in this chapter each do not show what they conclude. (30.1–30.35)\
 P6: Joining arguments together does not show a premise that none of them shows. (4.55, P3)\
 P7: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
 P8: All the evidence that these arguments offer that the resurrection happened is, taken together, testimony in the Bible, and is weaker than the evidence for its negation. (29.2, P8, C4)\
@@ -5485,7 +5793,7 @@ C: Therefore, the argument that Christianity copied gods who died and rose does 
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
 P2: The argument is that the emperor Constantine and the Council of Nicaea, in 325, chose which books went into the Bible to suit their own ends, and so that the Bible cannot be trusted. (Brown 2003)\
 P3: That the Council of Nicaea chose the books of the Bible is unlikely. (P3.1, P3.2, P3.3, P3.4, P3.5; 1.16, P1)\
-    P3.1: The council's creed and canons give no list of books. (Tanner 1990)\
+    P3.1: The council's creed and its twenty canons give no list of books. (Tanner 1990)\
     P3.2: Which books belonged was not yet settled at the time of the council. (Metzger 1987)\
     P3.3: The first list of exactly the twenty-seven books of the New Testament is in a letter of Athanasius, in 367. (Athanasius, Festal Letter 39; Metzger 1987)\
     P3.4: Christians hold different books to be the Bible: Protestant Bibles have 66 books, Catholic Bibles 73, and the Ethiopian Orthodox Bible 81. (7.5, P1)\
@@ -5497,8 +5805,9 @@ P1: An argument shows us that its conclusion is true only if it is valid and its
 P2: The argument is that miracles cannot happen, since nothing happens against the order of nature, and so that the resurrection did not happen. (Spinoza 1670)\
 P3: That miracles cannot happen is a proposition about the world, since it could be true and could be false. (P3.1)\
     P3.1: A proposition about the world is a proposition that could be true and could be false. (1.6, P3)\
-P4: That miracles cannot happen has not been shown. (P4.1)\
-    P4.1: The evidence against a miracle claim is evidence of how events usually go, which makes a miracle unlikely, not impossible. (2.6)\
+P4: That miracles cannot happen has not been shown. (P4.1, P4.2)\
+    P4.1: The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it. (2.6)\
+    P4.2: To need more evidence for a proposition is not to hold that it cannot be true. (34.2, P3)\
 C: Therefore, the argument that miracles cannot happen does not show that the resurrection did not happen. (P1, P2, P3, P4)
 
 ### 31.5 That Christians have done great wrongs is not evidence that Christianity is false
@@ -5523,9 +5832,10 @@ C: Therefore, that believing Christianity is comforting is not evidence that it 
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
 P2: The argument is that the Gospels contradict one another about the resurrection, and so that it did not happen.\
 P3: Accounts of an event that did happen can contradict one another in details. (P3.1)\
-    P3.1: Survivors of the Titanic gave the inquiries of 1912 conflicting accounts of whether the ship broke in two, and the wreck, found in 1985, lies in two pieces. (United States Senate 1912; Ballard 1987)\
+    P3.1: Survivors of the Titanic gave the inquiries of 1912 conflicting accounts of whether the ship broke in two, the Senate's report concluded that she sank intact, and the wreck, found in 1985, lies in two pieces. (United States Senate 1912; Ballard 1987)\
 C1: So that accounts contradict one another in details does not show that the event they report did not happen. (P3)\
-C: Therefore, that the Gospels contradict one another in details does not show that the resurrection did not happen. (P1, P2, C1)
+P4: What contradictions in the Gospels do show is that the Bible states at least one false proposition, as 7.7 concludes, not that the event they report did not happen. (7.7; C1)\
+C: Therefore, that the Gospels contradict one another in details does not show that the resurrection did not happen. (P1, P2, C1, P4)
 
 ### 31.8 That most leading scientists do not believe in God is not evidence that Christianity is false
 P1: Leading scientists disbelieve religions that contradict each other alike: of members of the National Academy of Sciences surveyed in 1998, about 7% believed in a personal God. (Larson and Witham 1998)\
@@ -5537,12 +5847,46 @@ P4: That a religion is true is a proposition about the world. (2.1)\
 P5: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
 C: Therefore, that most leading scientists do not believe in God is not evidence that Christianity is false. (C2, P4, P5)
 
-### 31.9 That these arguments against Christianity do not succeed does not show that it is true
+### 31.9 That the Bible commands what people now judge wrong does not show that it is false
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the Bible commands and allows what people now judge wrong, such as slavery and the killing of whole peoples, and so that it is false.\
+P3: That what people now judge wrong is wrong is not shown by their judging it so. (P3.1, P3.2)\
+    P3.1: Believing a proposition does not depend on whether it is true. (1.4)\
+    P3.2: Some held slavery to be right as a moral truth: the vice-president of the Confederacy called it the black man's "natural and normal condition," and "in conformity with the ordinance of the Creator." (34.12, P2.1)\
+C: Therefore, that the Bible commands what people now judge wrong does not show that it is false. (P1, P2, P3)
+
+### 31.10 The argument that the disciples hallucinated does not show that the resurrection did not happen
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the disciples' sights of Jesus after his death were hallucinations, and so that he did not rise. (Lüdemann 1995)\
+P3: That the sights were hallucinations has not been shown. (P3.1, P3.2, P3.3)\
+    P3.1: That the disciples, Paul, and James believed Jesus appeared to them, and that the tomb was empty, are known only from testimony in the Bible and in later Christian texts. (30.1, P4)\
+    P3.2: Grieving people often sense, see, or hear the dead: almost half of the widowed people in one study did. (30.1, P3.3)\
+    P3.3: That a proposition about the world is possible is not evidence that it is true. (1.17)\
+C: Therefore, the argument that the disciples hallucinated does not show that the resurrection did not happen. (P1, P2, P3)
+
+### 31.11 That the sea Solomon made was ten cubits across and thirty around does not show that the Bible states a false proposition
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the Bible gives the sea Solomon made as "ten cubits from brim to brim" with "a line of thirty cubits" around it, which makes a circle three times as far around as across, and so that the Bible states a false proposition. (1 Kings 7:23)\
+P3: That the Bible states the ratio of a circle's circumference to its width has not been shown. (P3.1, P3.2, P3.3)\
+    P3.1: The verse gives two measures of one vessel, in whole cubits, and states no rule for circles. (1 Kings 7:23)\
+    P3.2: The Bible states that the rim was a handbreadth thick, with a brim "like the brim of a cup," so that the measure from brim to brim and the line around need not be of one circle. (1 Kings 7:26)\
+    P3.3: A circle thirty cubits around is about 9.5 cubits across, so the measures differ from the true ratio by less than the cubit they are given in: 30 ÷ 3.14 = 9.55.\
+C: Therefore, that the sea Solomon made was ten cubits across and thirty around does not show that the Bible states a false proposition. (P1, P2, P3)
+
+### 31.12 The argument that the Bible was changed by being translated from translations does not show that the Bible we have differs from what was first written
+P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
+P2: The argument is that the Bible was translated from language to language over many centuries, each translation changing it, as a message changes when passed down a line of people, and so that what we read is not what was first written.\
+P3: That modern Bibles are translated from translations has not been shown. (P3.1, P3.2)\
+    P3.1: The ESV is translated from the Masoretic Hebrew, as printed in Biblia Hebraica Stuttgartensia, and from the Greek New Testament of the United Bible Societies and of Nestle and Aland. (ESV Preface)\
+    P3.2: The Dead Sea Scrolls, copied between about 250 BC and AD 68, hold parts of every book of the Hebrew Bible but Esther. (Tov 2012)\
+C: Therefore, the argument that the Bible was changed by being translated from translations does not show that the Bible we have differs from what was first written. (P1, P2, P3)
+
+### 31.13 That the arguments against Christianity in chapter 31 do not succeed does not show that it is true
 P1: An argument shows us that its conclusion is true only if it is valid and its premises have been shown to be true by evidence or reason. (4.1)\
 P2: An argument can fail for a true conclusion as for a false one.\
 C1: So that an argument fails does not show whether its conclusion is true or false. (P1, P2)\
-P3: The arguments against Christianity in this chapter do not succeed. (31.1–31.8)\
-C: Therefore, that these arguments against Christianity do not succeed does not show that it is true. (C1, P3)
+P3: The arguments against Christianity in this chapter do not succeed. (31.1–31.12)\
+C: Therefore, that the arguments against Christianity in chapter 31 do not succeed does not show that it is true. (C1, P3)
 
 ## Conservative and liberal Christianity
 
@@ -5552,23 +5896,32 @@ P2: How the Bible is read does not change the evidence for or against the resurr
     P2.1: The evidence that the resurrection happened is testimony in the Bible. (29.2, P8)\
     P2.2: Much evidence supports that dead bodies stay dead. (29.2, P6)\
     P2.3: How a text is read does not change what happened.\
-C: Therefore, on both conservative and liberal readings of the Bible, that Christianity is true is unlikely. (P1, P2)
+P3: A conservative reading of the Bible holds false and unlikely propositions, including one that Christianity requires. (32.2)\
+P4: A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires. (32.3)\
+C: Therefore, on both conservative and liberal readings of the Bible, that Christianity is true is unlikely. (P1, P2, P3, P4)
 
-### 32.2 A conservative reading of the Bible holds unlikely propositions, including one that Christianity requires
+### 32.2 A conservative reading of the Bible holds false and unlikely propositions, including one that Christianity requires
 P1: A conservative reading holds that the Bible we have is inerrant, except where it differs from the original texts. (Chicago Statement on Biblical Inerrancy, Article X)\
-P2: A conservative reading holds that the passages cited in 13.1 to 28.1 do not differ from the original texts.\
+    P1.1: The Chicago Statement holds that Scripture "in its entirety is inerrant, being free from all falsehood, fraud, or deceit," and denies that inerrancy is "limited to spiritual, religious, or redemptive themes, exclusive of assertions in the fields of history and science." (Chicago Statement on Biblical Inerrancy, Article XII)\
+P2: A conservative reading holds that the passages cited in 7.7, 7.9, and 13.1 to 28.1 do not differ from the original texts.\
 P3: The appeal to the original texts gives no evidence that these passages differ from them.\
     P3.1: What the original texts stated is shown only by the copies. (P3.1.1)\
         P3.1.1: To test what a text states is to test the text as we have it. (1.28)\
-P4: The Bible states unlikely propositions about the world, from creation to what would happen. (13.1–28.1)\
-C1: So a conservative reading holds unlikely propositions about the world. (P1, P2, P3, P4)\
-P5: A conservative reading holds that a bodily resurrection happened.\
-P6: That the resurrection happened is unlikely. (29.2)\
-C: Therefore, a conservative reading of the Bible holds unlikely propositions, including one that Christianity requires. (C1, P5, P6)
+P4: The Bible is not inerrant. (7.6)\
+P5: The Bible is not infallible. (7.8)\
+C1: So a conservative reading holds false propositions about the Bible: that it is inerrant and infallible. (P1, P2, P3, P4, P5)\
+P6: A conservative reading holds that all that the Bible states of God is true. (P1.1)\
+P7: No God of whom all that the Bible states is true exists. (29.8)\
+C2: So a conservative reading holds a false proposition about God: that he is all that the Bible states. (P6, P7)\
+P8: The Bible states unlikely propositions about the world, from creation to what would happen. (13.1–28.1)\
+C3: So a conservative reading holds unlikely propositions about the world. (P1, P2, P3, P8)\
+P9: A conservative reading holds that a bodily resurrection happened.\
+P10: That the resurrection happened is unlikely. (29.2)\
+C: Therefore, a conservative reading of the Bible holds false and unlikely propositions, including one that Christianity requires. (C1, C2, C3, P9, P10)
 
 ### 32.3 A liberal reading of the Bible either holds an unlikely proposition against its own method or does not hold what Christianity requires
 P1: A liberal reading does not hold what the Bible states about the world where the evidence for it is weaker than the evidence for its negation.\
-    P1.1: A liberal reading does not hold, for example, that the earth is less than a week older than man. (13.1.2)\
+    P1.1: A liberal reading does not hold, for example, that the earth is less than a week older than man. (13.1.6)\
     P1.2: We should believe what the Bible states about the world only when the evidence for it is stronger than the evidence for its negation, and only as strongly as that evidence. (11.1)\
 P2: The evidence that the resurrection happened is weaker than the evidence for its negation. (29.2, C4)\
 C1: So by its own method, a liberal reading should not hold that the resurrection happened. (P1, P2)\
@@ -5583,12 +5936,16 @@ C: Therefore, a liberal reading of the Bible either holds an unlikely propositio
 ## Is Christianity true?
 
 ### 33.1 We should not believe that Christianity is true
-P1: Christianity is a religion.\
+P1: Christianity is a religion. (7.1, P2)\
 P2: That a religion is true is a proposition about the world. (2.1)\
 C1: So that Christianity is true is a proposition about the world. (P1, P2)\
 P3: That Christianity is true is unlikely. (29.3)\
-P4: We should not believe an unlikely proposition about the world. (1.16)\
-C: Therefore, we should not believe that Christianity is true. (C1, P3, P4)
+P4: That Christianity as the creeds state it is true is unlikely. (29.7)\
+P5: On both conservative and liberal readings of the Bible, that Christianity is true is unlikely. (32.1)\
+P6: The common arguments for Christianity do not show that it is true, even together. (30.36)\
+P7: That the arguments against Christianity in chapter 31 do not succeed does not show that it is true. (31.13)\
+P8: We should not believe an unlikely proposition about the world. (1.16)\
+C: Therefore, we should not believe that Christianity is true. (C1, P3, P4, P5, P6, P7, P8)
 
 ### 33.2 Not believing that Christianity is true is neither believing nor knowing that it is false
 P1: Not believing a proposition is not the same as believing it is false. (1.20)\
@@ -5600,7 +5957,10 @@ P1: Our confidence in a proposition about the world should match the strength of
 P2: We should question our beliefs about the world. (1.26)\
 P3: That Christianity is true is a proposition about the world. (33.1, C1)\
 P4: If the strength of the evidence for a proposition changes, the confidence that matches it changes.\
-C: Therefore, what we should believe about Christianity would change if the evidence changed. (P1, P2, P3, P4)
+    P4.1: The evidence would change if, for example, trials found that the sick who are prayed for in faith recover more often than others, if a prophecy were found that is specific, written before the event, not brought about by people who knew of it, and shown to match by independent evidence, or if checked evidence found that the dead rise. (16.1.3; 2.7; 29.2)\
+P5: We should not believe dogmas. (1.12)\
+P6: A dogma is a proposition about the world that we would believe whatever the evidence shows. (1.12, P4)\
+C: Therefore, what we should believe about Christianity would change if the evidence changed. (P1, P2, P3, P4, P5, P6)
 
 ## Objections about Christianity
 
@@ -5614,18 +5974,19 @@ P2: Not believing that God exists is not the same as believing that God does not
 C1: So not believing that God exists does not require believing that God does not exist. (P2)\
 C: Therefore, not believing that God exists does not require faith. (P1, C1)
 
-### 34.2 The method of these books does not assume that miracles cannot happen
-P1: The method of these books holds that something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (P1.1)\
+### 34.2 The method of this book does not assume that miracles cannot happen
+P1: The method of this book holds that something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (P1.1)\
     P1.1: Something is evidence for a proposition about the world when, and only when, it is more likely if the proposition is true than if it is false. (1.7)\
 P2: The method holds that the more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it. (P2.1)\
     P2.1: The more evidence supports how events usually go, the more evidence for a miracle claim we need before we should believe it. (2.6)\
 P3: To need more evidence for a proposition is not to hold that it cannot be true.\
-P4: No premise of these books states that a miracle cannot happen.\
-    P4.1: These books grant that a miracle is possible, and hold only that its being possible is not evidence that it happened. (P4.1.1)\
+P4: No premise of this book states that a miracle cannot happen.\
+    P4.1: This book grants that a miracle is possible, and holds only that its being possible is not evidence that it happened. (P4.1.1, P4.1.2)\
         P4.1.1: That a proposition about the world is possible is not evidence that it is true. (1.17)\
-C: Therefore, the method of these books does not assume that miracles cannot happen. (P1, P2, P3, P4)
+        P4.1.2: We should not believe a proposition about the world unless it is likely, not merely possible. (1.18)\
+C: Therefore, the method of this book does not assume that miracles cannot happen. (P1, P2, P3, P4)
 
-### 34.3 The arguments of these books do not require that Jesus did not exist
+### 34.3 The arguments of this book do not require that Jesus did not exist
 P1: Either Jesus existed or he did not. (P1.1)\
     P1.1: Either a proposition or its negation is true. (1.0, A3)\
 P2: If Jesus did not exist, the resurrection did not happen, and so Christianity is not true, since it requires that the resurrection happened. (P2.1)\
@@ -5633,8 +5994,8 @@ P2: If Jesus did not exist, the resurrection did not happen, and so Christianity
 P3: If Jesus existed, that Christianity is true is still unlikely, since the argument that the resurrection is unlikely rests on how events usually go, not on whether Jesus existed. (29.2, 29.3)\
 P4: We should not believe that Christianity is true. (33.1)\
 C1: So, whether or not Jesus existed, we should not believe that Christianity is true. (P1, P2, P3, P4)\
-P5: No premise of these books states that Jesus did not exist.\
-C: Therefore, the arguments of these books do not require that Jesus did not exist. (C1, P5)
+P5: No premise of this book states that Jesus did not exist.\
+C: Therefore, the arguments of this book do not require that Jesus did not exist. (C1, P5)
 
 ### 34.4 That the Bible is not a science book does not change whether what it states about the world is true
 P1: Whether a proposition is true does not depend on why it was stated.\
@@ -5663,22 +6024,23 @@ P3: Whether a premise is true does not depend on who states it.\
         P3.1.1: Evidence independent of the Bible supports its negation: the sun formed before the earth. (13.1.1, P2)\
 C: Therefore, who makes an argument does not change whether it is valid or whether its premises are true. (P1, P2, P3)
 
-### 34.7 The arguments of these books do not require that Christianity copied other religions
-P1: No premise of these books states that Christianity copied its beliefs from other religions.\
+### 34.7 The arguments of this book do not require that Christianity copied other religions
+P1: No premise of this book states that Christianity copied its beliefs from other religions.\
 P2: The argument that the resurrection is unlikely rests on how events usually go, not on where the belief in it came from. (P2.1)\
     P2.1: That the resurrection happened is unlikely. (29.2)\
 P3: The arguments that the Bible states unlikely and contradictory propositions rest on what it states and on evidence independent of it, not on where its stories came from. (7.6, 32.2)\
 P4: Where a belief came from does not change whether it is true, as who makes an argument does not change whether its premises are true. (P4.1)\
     P4.1: Who makes an argument does not change whether it is valid or whether its premises are true. (34.6)\
-C: Therefore, the arguments of these books do not require that Christianity copied other religions. (P1, P2, P3, P4)
+C: Therefore, the arguments of this book do not require that Christianity copied other religions. (P1, P2, P3, P4)
 
-### 34.8 That we may not question God does not answer the moral arguments of these books
-P1: The moral arguments of these books judge what the Bible states God did and commanded by standards that the Bible states. (7.10, P2.1.3, P2.2.3, P2.3.3, P2.4.3, P2.5.2, P2.6.4)\
+### 34.8 That we may not question God does not answer the moral arguments of this book
+P1: The moral arguments of this book judge what the Bible states God did and commanded by standards that the Bible states. (7.10, P2.1.3, P2.2.3, P2.3.3, P2.4.3, P2.5.2, P2.6.4)\
 P2: An argument that judges a text by the text's own standards does not rest on the standards of the one who argues.\
 P3: The Bible answers the question "Why does he still find fault? For who can resist his will?" with "who are you, O man, to answer back to God?" (Romans 9:19–20)\
     P3.1: "Who are you" is to who may ask, not to why the act is just.\
     P3.2: That a judge may not be questioned is not evidence that the judge is just.\
-C: Therefore, that we may not question God does not answer the moral arguments of these books. (P1, P2, P3)
+    P3.3: The reply that God's ways are higher than ours, "my thoughts are not your thoughts, neither are your ways my ways," is to who may judge, as "who are you" is, and the arguments judge by the Bible's own standards. (Isaiah 55:8; P1)\
+C: Therefore, that we may not question God does not answer the moral arguments of this book. (P1, P2, P3)
 
 ### 34.9 The argument from suffering does not require that the one who makes it hold that morality is objective
 P1: The argument from suffering asks whether a God that the believer holds to be all-good would prevent suffering that serves no purpose. (P1.1)\
@@ -5716,3 +6078,25 @@ P3: That a belief has good or bad consequences is not evidence that it is true. 
 P4: Whether God exists does not depend on what those who deny it do.\
     P4.1: That some atheists did wrong is a fact about atheists, and whether God exists is a fact about God.\
 C: Therefore, that some who did not believe in God did great wrongs is not evidence that God exists. (C1, P3, P4)
+
+### 34.13 That those who stop believing were never truly Christians does not answer the arguments of this book
+P1: The reply is that those who stop believing were never truly Christians: "They went out from us, but they were not of us." (1 John 2:19)\
+P2: Who makes an argument does not change whether it is valid or whether its premises are true. (34.6)\
+P3: That one who stops believing was never truly a believer fits any case, so nothing would be different if it were false.\
+P4: We should not believe an unfalsifiable proposition. (1.22)\
+P5: That they were never believers is not what the Bible states of all who fall away. (P5.1)\
+    P5.1: The Bible speaks of some who fall away who "have once been enlightened, who have tasted the heavenly gift, and have shared in the Holy Spirit." (Hebrews 6:4–6)\
+C: Therefore, that those who stop believing were never truly Christians does not answer the arguments of this book. (P1, P2, P3, P4, P5)
+
+### 34.14 That the method of this book cannot itself be shown by evidence does not show that it is wrong
+P1: The objection is that the rule that we should determine what is true about the world by evidence cannot itself be shown by evidence, and so refutes itself.\
+P2: The rule is shown by reason, from premises about truth, believing, and arguing, not by evidence. (1.1–1.6)\
+P3: We can determine what is true only by evidence or reason. (1.23, C1)\
+P4: A rule shown by reason does not need to be shown by evidence as well.\
+C: Therefore, that the method of this book cannot itself be shown by evidence does not show that it is wrong. (P1, P2, P3, P4)
+
+### 34.15 The objections taken up in this chapter do not change the conclusion that we should not believe that Christianity is true
+P1: We should not believe that Christianity is true. (33.1)\
+P2: The objections taken up in this chapter do not succeed. (34.1–34.14)\
+P3: An objection changes a conclusion only if it succeeds.\
+C: Therefore, the objections taken up in this chapter do not change the conclusion that we should not believe that Christianity is true. (P1, P2, P3)
